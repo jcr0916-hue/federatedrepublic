@@ -40,5 +40,77 @@
     "autoMatch": true,
     "popup": "The Assembly can only remove a Civic Consul by naming their replacement in the same vote.",
     "detail": "A confidence vote that does not name a successor has no effect. This makes removal an act of choosing a different government rather than simply ending the current one — the office never falls vacant, and a coalition that can agree on removal but not on a replacement cannot force a crisis."
+  },
+  "legat-consul": {
+    "label": "Legat Consul",
+    "citation": ["§2.1", "§2.2", "§2.3"],
+    "autoMatch": true,
+    "popup": "The directly elected executive who commands the military and runs foreign affairs and external intelligence.",
+    "detail": "The Legat Consul (§2.1) holds military command, force employment, foreign affairs, external intelligence, trade agreements, and relations with indigenous nations. The term is four years, with a 12-year lifetime maximum. The Civic Consul holds everything else; neither may act in the other's domain."
+  },
+  "civic-consul": {
+    "label": "Civic Consul",
+    "citation": ["§2.5", "§2.6"],
+    "autoMatch": true,
+    "popup": "The executive chosen by and accountable to the Assembly who runs domestic government, from policy and the civil service to the budget.",
+    "detail": "The Civic Consul (§2.5) holds residual executive authority: domestic policy, regulatory frameworks, preparing the civic-domain budget, the civil service, and social state administration. The Assembly can remove a Civic Consul only through a constructive vote of no confidence that elects a named successor at the same time (§2.6). The lifetime maximum is 12 years."
+  },
+  "assembly": {
+    "label": "Assembly",
+    "citation": ["§3.1", "§3.2"],
+    "autoMatch": true,
+    "notAfter": ["State","Territorial","Territory","Local","Aldenmere","Arvane","Caldenmere","Corindal","Harren","Kelvant","Merath","Norvane","Orath","Rhovane","Selvane","Varek","Solara","Morantine","Verdmont","Korda"],
+    "popup": "The chamber of the Legislature where every bill begins. Seats are allocated by population, with at least one per State and Territory.",
+    "detail": "All legislation originates in the Assembly (§3.1). Districts use ranked-choice voting, and seats are allocated by the Webster method on population, with a minimum of one seat for each State and Territory (§3.2). The Assembly also chooses the Civic Consul (§2.6)."
+  },
+  "senate": {
+    "label": "Senate",
+    "citation": ["§3.1", "§3.5"],
+    "autoMatch": true,
+    "notAfter": ["State","Territorial","Territory","Local","Aldenmere","Arvane","Caldenmere","Corindal","Harren","Kelvant","Merath","Norvane","Orath","Rhovane","Selvane","Varek","Solara","Morantine","Verdmont","Korda"],
+    "popup": "The upper chamber of the Legislature: two senators from every State, serving staggered six-year terms.",
+    "detail": "Each State sends two senators regardless of population, elected to staggered six-year terms with a two-term limit (§3.5). The Senate reviews and may amend bills the Assembly has passed, and must act within 90 days (§3.1)."
+  },
+  "legislative-monitor": {
+    "label": "Legislative Monitor",
+    "citation": ["§9.1", "§9.1.a"],
+    "autoMatch": true,
+    "popup": "An independent watchdog that audits the Legislature and publishes its findings. Its findings inform; they do not bind.",
+    "detail": "One of three Monitors (§9.1). The Legislative Monitor audits the Legislature for fiscal accuracy and constitutional compliance, including the census and Assembly districting, and audits how the Elections Panel handles referendum eligibility (§9.1.a). Monitors observe, assess, and publish; their findings are not binding unless the Constitution expressly attaches a consequence."
+  },
+  "executive-monitor": {
+    "label": "Executive Monitor",
+    "citation": ["§9.1", "§9.1.b"],
+    "autoMatch": true,
+    "popup": "An independent watchdog that audits both Consuls, their ministers, and federal agencies, and publishes its findings.",
+    "detail": "One of three Monitors (§9.1). The Executive Monitor audits both executives, their ministers and officers, the Monetary Authority, and federal administrative agencies for constitutional compliance (§9.1.b). Monitors hold an information-only mandate; each Monitor General serves one 10-year term."
+  },
+  "judicial-monitor": {
+    "label": "Judicial Monitor",
+    "citation": ["§9.1", "§9.1.c"],
+    "autoMatch": true,
+    "popup": "An independent watchdog that audits the courts, the Elections Panel, and compliance with treaties and compacts.",
+    "detail": "One of three Monitors (§9.1). The Judicial Monitor audits the courts and judicial officers, the Elections Panel, and compliance with constitutional treaty and compact obligations (§9.1.c). Findings are published to the National Record System and are not binding on their own."
+  },
+  "elections-panel": {
+    "label": "Elections Panel",
+    "citation": ["§11.1", "§11.2"],
+    "autoMatch": true,
+    "popup": "The independent body that runs the Republic's elections, referendums, and candidate pools, and certifies every federal result.",
+    "detail": "The Elections Panel (§11.1) maintains the National Voting System, sets federal election standards, administers referendums and confirmation votes, keeps the constitutional candidate pools and registries, runs the selection lotteries, and certifies all federal election results. It is independent of the NRS Panel and of any single appointing authority."
+  },
+  "national-record-system": {
+    "label": "National Record System",
+    "citation": ["§10.1"],
+    "autoMatch": true,
+    "popup": "The Republic's permanent, tamper-evident public record, free for every Inhabitant. Official acts, findings, and certifications are published here (the NRS).",
+    "detail": "The National Record System (§10.1) is where every constitutional act, order, finding, certification, designation, declaration, and determination is published as a permanent record. It is freely accessible to every Inhabitant at no cost. In the Record on this site, these entries appear as official records."
+  },
+  "statehood-audit": {
+    "label": "Statehood Audit",
+    "citation": ["§15.2"],
+    "autoMatch": true,
+    "popup": "The review that tests whether a Territory is ready to become a State. It starts by a Territory resolution or a citizen petition.",
+    "detail": "A Territory's elected governing authority may request a Statehood Audit by resolution, or citizens may trigger one by petition signed by 5–15% of eligible voters and certified by the Elections Panel (§15.2). Each Monitor audits its portion and publishes findings. The audit examines elections, government capacity, fiscal capacity, the rule of law, and compliance with Article I."
   }
 }
