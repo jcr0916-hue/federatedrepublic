@@ -73,6 +73,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("jsonForScript", v=>JSON.stringify(v).replace(/</g,"\\u003c"));
   eleventyConfig.addFilter("arcRecords", (pieces,arc)=>pieces.filter(p=>p.data.worldArcs.includes(arc)));
   eleventyConfig.addFilter("jurisdictionRecords", (pieces,name)=>pieces.filter(p=>p.data.worldJurisdictions.includes(name)));
+  eleventyConfig.addFilter("siteOf", url => siteOfPath(url) || "framework");
   eleventyConfig.addFilter("take", (items,n)=>items.slice(0,n));
   eleventyConfig.addFilter("worldDateLabel", value=>{if(!value)return 'No published records';const [y,m]=value.split('.');return `Year ${Number(y)}, Month ${Number(m)}`;});
   eleventyConfig.addFilter("provisionAnchor", ref=>'s'+ref.slice(1).replace('.', '-').replaceAll('.',''));

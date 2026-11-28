@@ -1,5 +1,6 @@
+{% set navSite = page.url | siteOf %}{% if navSite == 'torenthia' %}{% set navItems = navigationTorenthia %}{% else %}{% set navItems = navigation %}{% endif %}
 <div id="site-nav"><nav aria-label="Primary navigation">
-<a href="/index.html" class="nav-logo"><img src="/seal.png" alt="" class="nav-seal" width="32" height="32">The Federated Republic</a>
+{% if navSite == 'torenthia' %}<a href="/torenthia.html" class="nav-logo"><img src="/seal.png" alt="" class="nav-seal" width="32" height="32">Torenthia<span class="nav-tag">a fictional country</span></a>{% else %}<a href="/index.html" class="nav-logo"><img src="/seal.png" alt="" class="nav-seal" width="32" height="32">The Federated Republic</a>{% endif %}
 <div class="nav-links">{% include "nav-links.njk" %}</div>
 <button class="hamburger" onclick="toggleMobileNav()" aria-label="Open navigation" aria-controls="mobileMenu" aria-expanded="false"><span></span><span></span><span></span></button>
 </nav><div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile navigation">{% include "nav-links.njk" %}</div>

@@ -42,33 +42,8 @@
     ]
   },
   {
-    "label": "Torenthia",
-    "links": [
-      [
-        "The Republic Now",
-        "torenthia.html"
-      ],
-      [
-        "The Record",
-        "torenthia-record.html"
-      ],
-      [
-        "Atlas",
-        "atlas.html"
-      ],
-      [
-        "States and Territories",
-        "republic-at-a-glance.html"
-      ],
-      [
-        "Korda: competing futures",
-        "dossier-korda.html"
-      ],
-      [
-        "Dispatches / Voices",
-        "torenthia.html#dispatches"
-      ]
-    ]
+    "label": "Visit our fictional world",
+    "url": "torenthia.html"
   },
   {
     "label": "Explore",
