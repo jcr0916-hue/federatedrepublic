@@ -129,6 +129,62 @@
       "dest": "/api/newsroom-ask.js"
     },
     {
+      "src": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "(?:www\\.)?torenthia\\.com"
+        }
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "https://torenthia.org/$1"
+      }
+    },
+    {
+      "src": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www\\.torenthia\\.org"
+        }
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "https://torenthia.org/$1"
+      }
+    },
+    {
+      "src": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "torenthia\\.org"
+        }
+      ],
+      "dest": "/_torenthia/torenthia.html"
+    },
+    {
+      "src": "/(.*)\\.(.+)",
+      "has": [
+        {
+          "type": "host",
+          "value": "torenthia\\.org"
+        }
+      ],
+      "dest": "/_torenthia/$1.$2"
+    },
+    {
+      "src": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "torenthia\\.org"
+        }
+      ],
+      "dest": "/_torenthia/$1.html"
+    },
+    {
       "src": "/",
       "dest": "/index.html"
     },
