@@ -80,6 +80,9 @@ for (const id of Object.keys(SITES)) {
       if (owner && !pages[where].has(target) && target !== '' && !everything[where].has(target))
         problems.push(`${id}/${p}: broken link ${url}`);
     }
+    // The Torenthia site says it is fictional on every page; the framework site never carries that footer.
+    if (id === 'torenthia' && /<footer\b/.test(html) && !html.includes('footer-fiction')) problems.push(`torenthia/${p}: footer lacks the fictional-country notice`);
+    if (id === 'framework' && html.includes('footer-fiction')) problems.push(`framework/${p}: carries the Torenthia footer`);
     // 3. Canonical / og:url use the site's own origin.
     for (const m of html.matchAll(/<link\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["']/gi)) {
       if (!m[1].startsWith(SITES[id].origin + '/')) problems.push(`${id}/${p}: canonical ${m[1]} is not on ${SITES[id].origin}`);
