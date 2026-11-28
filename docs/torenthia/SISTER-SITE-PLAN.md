@@ -32,10 +32,11 @@ About 14 `torenthia-*` pages plus `atlas.html`, `republic-at-a-glance.html`, `cr
 ## Risks and how this plan handles them
 - **Link rot** (records, annotations, State constitutions, history). Handled by the manifest-driven rewrite, generated redirects, and a cross-site link checker added to `world:publish-check`.
 - **Mistaken for a real country.** A persistent "fictional" line in the Torenthia header and footer on every page, linking back to the Constitution.
-- **Living Crossroads** calls `/api/crossroads`. It either stays on the framework project and is called by absolute URL (with CORS), or the function is included in the second project. To be decided in phase 2.
+- **Living Crossroads** is a Torenthia feature, so its API (`/api/crossroads`) ships with the Torenthia project. Settled by John, 2026-11-28; wired in phase 4.
 - **Build time and CI.** The check builds both flags; expected to add under a minute.
 - **Mid-story timing.** Phase 1 and 2 change nothing readers see on the live site, so the election buildup is not disturbed. Cutover (phase 4) is scheduled for a quiet day.
 
 ## Decisions
 - **Settled by John:** a separate sister site; the Torenthia domain; the label "Visit our fictional world"; `torenthia.org` as the primary (it pairs with `thefederatedrepublic.org`), with `torenthia.com` redirecting to it (2026-11-28).
-- **Still open:** where the Living Crossroads API lives (phase 2).
+- **Settled later the same day:** Living Crossroads and its API belong to the Torenthia site.
+- **Still open:** nothing.
