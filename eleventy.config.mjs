@@ -6,6 +6,7 @@ import { collect } from "./scripts/public-assets.mjs";
 import {loadStateTestIndex, stateTestCitations} from './lib/state-tests.mjs';
 import {renderStateConstitutionBody} from './lib/state-constitution-display.mjs';
 
+import {currentSite, rewriteHtmlLinks, pruneOtherSite, sitemapXml, siteOfPath} from './lib/sites.mjs';
 import {readLedger, areaActivity, LIT_HOURS} from './lib/world-published.mjs';
 import {validateWorld, chronology, relatedWorld, dossierRecords, validateDossiers, worldNewest, narrativeWorld, nrsRecords, streamRecords} from './lib/world.mjs';
 
@@ -286,8 +287,33 @@ export default function (eleventyConfig) {
     return `${stem}.html`;
   });
 
+  // ---- SISTER SITES (docs/torenthia/SISTER-SITE-PLAN.md, phase 2) ----------
+  // With SITE unset the build is the single site and nothing below runs. With
+  // SITE=framework or SITE=torenthia the build keeps only that site's pages, sends
+  // every cross-site link to the other site's address, and writes a sitemap.
+  const site = currentSite();
+  if (site) {
+    eleventyConfig.addTransform("siteLinks", function (content) {
+      if (!(this.page.outputPath || "").endsWith(".html")) return content;
+      return rewriteHtmlLinks(content, site.id);
+    });
+    eleventyConfig.on("eleventy.after", ({ dir, results }) => {
+      const out = path.resolve(dir.output);
+      pruneOtherSite(fs, path, out, results.map(r => r.outputPath).filter(Boolean), site);
+      const pages = [];
+      const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).forEach(e => {
+        const full = path.join(d, e.name);
+        if (e.isDirectory()) walk(full);
+        else if (e.name.endsWith(".html") && siteOfPath(path.relative(out, full).split(path.sep).join("/")) === site.id && e.name !== "404.html")
+          pages.push(path.relative(out, full).split(path.sep).join("/"));
+      });
+      walk(out);
+      fs.writeFileSync(path.join(out, "sitemap.xml"), sitemapXml(site, pages));
+    });
+  }
+
   return {
-    dir: { input: ".", output: "_site", includes: "_includes", data: "_data" },
+    dir: { input: ".", output: process.env.SITE_OUT || "_site", includes: "_includes", data: "_data" },
     htmlTemplateEngine: "njk",
     markdownTemplateEngine: false,   // do NOT template the .md docs in the repo
     templateFormats: ["html"],       // ONLY html — .md arc docs stay untouched
