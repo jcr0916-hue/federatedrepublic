@@ -171,7 +171,7 @@ export default function (eleventyConfig) {
 
     const terms = Object.entries(glossary)
       .filter(([, v]) => v.autoMatch && v.popup)
-      .map(([slug, v]) => ({ slug, label: v.label, popup: v.popup }))
+      .map(([slug, v]) => ({ slug, label: v.label, popup: v.popup, notAfter: v.notAfter || [] }))
       // longest first, so "Acting Civic Consul" wins over "Civic Consul"
       .sort((a, b) => b.label.length - a.label.length);
     if (!terms.length) return content;
@@ -197,12 +197,21 @@ export default function (eleventyConfig) {
       if (!piece.safe) continue;
       for (const term of terms) {
         if (used.has(term.slug)) continue;
-        const re = new RegExp(`\\b(${esc(term.label)})\\b`, "i");
-        if (!re.test(piece.text)) continue;
-        piece.text = piece.text.replace(re, (match) =>
-          `<span class="def" tabindex="0">${match}` +
-          `<span class="def-pop">${escAttr(term.popup)}</span></span>`
-        );
+        const re = new RegExp(`\\b(${esc(term.label)})\\b`, "gi");
+        // Some labels also name State-level bodies ("Aldenmere State Assembly").
+        // Skip a match whose preceding word marks it as State or Territory level.
+        const qualified = term.notAfter.length
+          ? new RegExp(`\\b(?:${term.notAfter.map(esc).join("|")})\\s+$`, "i")
+          : null;
+        let done = false;
+        piece.text = piece.text.replace(re, (match, _g, offset, whole) => {
+          if (done) return match;
+          if (qualified && qualified.test(whole.slice(0, offset))) return match;
+          done = true;
+          return `<span class="def" tabindex="0">${match}` +
+            `<span class="def-pop">${escAttr(term.popup)}</span></span>`;
+        });
+        if (!done) continue;
         used.add(term.slug);
       }
     }
