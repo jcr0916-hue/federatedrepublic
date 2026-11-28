@@ -16,6 +16,8 @@ const root = process.cwd();
 const base = path.join(root, '.cache/sites');
 const out = (id) => path.join(base, id);
 
+const manifest = path.join(root, '.cache/public-assets.json');
+const savedManifest = fs.existsSync(manifest) ? fs.readFileSync(manifest) : null;
 if (!process.argv.includes('--no-build')) {
   for (const id of Object.keys(SITES)) {
     fs.rmSync(out(id), { recursive: true, force: true });
@@ -25,6 +27,8 @@ if (!process.argv.includes('--no-build')) {
     if (r.status !== 0) { console.error(r.stdout + r.stderr); throw new Error(`${id} build failed`); }
   }
 }
+
+if (savedManifest) fs.writeFileSync(manifest, savedManifest); // flagged builds must not replace the main site's asset manifest
 
 const walk = (dir) => !fs.existsSync(dir) ? [] : fs.readdirSync(dir, { withFileTypes: true })
   .flatMap((e) => e.isDirectory() ? walk(path.join(dir, e.name)) : [path.join(dir, e.name)]);
