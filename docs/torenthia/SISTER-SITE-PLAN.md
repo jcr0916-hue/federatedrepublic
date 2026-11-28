@@ -37,5 +37,5 @@ About 14 `torenthia-*` pages plus `atlas.html`, `republic-at-a-glance.html`, `cr
 - **Mid-story timing.** Phase 1 and 2 change nothing readers see on the live site, so the election buildup is not disturbed. Cutover (phase 4) is scheduled for a quiet day.
 
 ## Decisions
-- **Settled by John:** a separate sister site; the Torenthia domain; the label "Visit our fictional world."
-- **Default proposed here, open for John:** `torenthia.org` as the primary, since it pairs with `thefederatedrepublic.org`, with `torenthia.com` redirecting to it.
+- **Settled by John:** a separate sister site; the Torenthia domain; the label "Visit our fictional world"; `torenthia.org` as the primary (it pairs with `thefederatedrepublic.org`), with `torenthia.com` redirecting to it (2026-11-28).
+- **Still open:** where the Living Crossroads API lives (phase 2).
