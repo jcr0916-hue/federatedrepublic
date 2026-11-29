@@ -20,6 +20,9 @@ test('Torenthia pages: own stylesheet last, flag icons, no Google Fonts', () => 
   assert.ok(out.indexOf('site.css') < out.indexOf(TORENTHIA_CSS), 'torenthia.css must come after site.css');
   assert.equal(torenthiaHead(out), out, 'running twice changes nothing');
   assert.equal(torenthiaHead('<p>fragment</p>'), '<p>fragment</p>');
+  assert.ok(out.includes('og:image" content="https://torenthia.org/torenthia-share.png"') && out.includes('summary_large_image'));
+  const own = torenthiaHead('<html><head><meta property="og:image" content="x.png"></head></html>');
+  assert.ok(!own.includes('torenthia-share.png'), 'a page with its own image keeps it');
 });
 
 test('role lines read as a description under the name', () => {
