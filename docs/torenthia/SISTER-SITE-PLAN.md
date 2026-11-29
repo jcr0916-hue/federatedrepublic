@@ -39,4 +39,15 @@ About 14 `torenthia-*` pages plus `atlas.html`, `republic-at-a-glance.html`, `cr
 ## Decisions
 - **Settled by John:** a separate sister site; the Torenthia domain; the label "Visit our fictional world"; `torenthia.org` as the primary (it pairs with `thefederatedrepublic.org`), with `torenthia.com` redirecting to it (2026-11-28).
 - **Settled later the same day:** Living Crossroads and its API belong to the Torenthia site.
-- **Still open:** nothing.
+- **Cutover done (2026-11-28):** `torenthia.org` is live; `torenthia.com` and `www` redirect to it; the main site is framework-only and sends every old Torenthia address to its new home (#415, #416).
+- **Still open:** nothing blocking. The design phase below has no date.
+
+## Next phase: Torenthia's own design
+John (2026-11-28): the Torenthia site does not have to share the Federated Republic theme; it should be designed to present the world as well as possible. Not tonight; plan for it. The separate Torenthia build tree is what makes this possible: its own stylesheet, templates and front page, with no effect on the framework site.
+
+Inputs gathered so far (an outside review John shared; he agreed with Claude's reading of it):
+- **Take:** onboarding strip explaining the premise before procedural prose; hero cut to two primary paths plus the flag card; one plain-English "what's at stake" line per Republic Now file; a role line for every voice and dispatch author; the strongest hooks higher on the home page; rule links from news items to the clause or quick sheet they turn on (needs the Constitution sync pipeline, same work as "see it in action" links).
+- **Not as written:** pinning live consul figures (seat counts, approval) at the top of the home page, which go stale; use a "state of play" strip fed from the record. A merged Atlas-and-States slide-over map is a build, decided in the design phase. Cmd/Ctrl+K search is low priority.
+- **Already handled by the split:** the review's complaints about the old combined menu; torenthia.org now has its own header, a fictional-country label and a single link back.
+
+Method when it starts: John describes what the world should feel like to a first-time reader; Claude drafts two or three directions for him to react to; the chosen one is built in the Torenthia tree only.
