@@ -1132,3 +1132,8 @@ h1.qs-title:focus,h2.section-label:focus{outline:none}
 .nav-tag{font-family:'Jost',sans-serif;font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(245,240,232,.55);margin-left:.35rem;white-space:nowrap}
 @media(max-width:1180px){.nav-tag{display:none}}
 .footer-fiction a{color:inherit}
+
+/* Home: one live Torenthia case instead of a news feed (the news lives on torenthia.org) */
+.live-spotlight .live-question { font: 400 clamp(1.3rem, 2.4vw, 1.6rem)/1.35 'Cormorant Garamond', serif; color: var(--navy); margin: 0 0 0.9rem; max-width: 46rem; }
+.live-spotlight p { max-width: 46rem; line-height: 1.7; }
+.live-spotlight .link-row { margin-top: 1rem; }

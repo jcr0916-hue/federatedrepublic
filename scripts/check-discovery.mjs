@@ -75,9 +75,9 @@ console.log('Verified every dossier timeline/date; Korda roster is core and camp
 // Latest feeds and Previous/Next follow publication streams; the archive above
 // intentionally still contains every record, including NRS.
 const {narrativeWorld,streamRecords}=await import('../lib/world.mjs');
-for(const file of ['index.html','torenthia.html']){
+for(const file of ['torenthia.html']){
  const doc=docs.get(file);
- const heading=file==='torenthia.html'?'From the papers':'Latest from Torenthia';
+ const heading='From the papers';
  const latest=DomUtils.findOne(n=>n.name==='section'&&DomUtils.findOne(h=>h.name==='h2'&&DomUtils.textContent(h)===heading,n.children,true),doc.children,true);
  assert.ok(latest,`${file}: ${heading} section`);
  const links=DomUtils.findAll(n=>n.name==='h3',latest.children).flatMap(h=>DomUtils.findAll(n=>n.name==='a',h.children)).map(a=>a.attribs.href.replace(/^\//,'').replace(/\.html$/,''));
