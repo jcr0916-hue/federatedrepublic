@@ -143,6 +143,35 @@
   </div>
 </div>
 
-<main class="refresh-wrap scenario-library">{% for entry in learning.start %}<section class="status-panel" id="start-here"><span class="section-kicker">Start Here</span><h2><a href="{{ entry.href }}">{{ entry.title | escape }}</a></h2><p>{{ entry.desc | escape }}</p><a href="{{ entry.href }}">Read {{ entry.title | escape }} →</a></section>{% endfor %}<h2>Browse by constitutional question</h2><p>Choose a situation below. All {{ site.scenarios }} scenarios remain available; each is a literary test of the constitutional framework.</p>{% for category in learning.categories %}<details id="shelf-{{ loop.index }}"><summary>{{ category.name | escape }} · {{ category.entries | length }}</summary><p>Use this if: {{ category.hook | lower | escape }}.</p><div class="scenario-grid">{% for entry in category.entries %}<article class="record-card"><span class="meta">About {{ entry.minutes }} min · {{ category.name | escape }}</span><h3><a href="{{ entry.href }}">{{ entry.title | escape }}</a></h3><p>{{ entry.desc | escape }}</p><span class="meta">{{ entry.refs | join(' · ') }}</span></article>{% endfor %}</div></details>{% endfor %}</main>
+<main class="refresh-wrap scenario-library">{% for entry in learning.start %}<section class="status-panel" id="start-here"><span class="section-kicker">Start Here</span><h2><a href="{{ entry.href }}">{{ entry.title | escape }}</a></h2><p>{{ entry.desc | escape }}</p><a href="{{ entry.href }}">Read {{ entry.title | escape }} →</a></section>{% endfor %}
+<h2 id="browse-h">Find a scenario</h2><p>Each scenario is a story that puts part of the Constitution under pressure. Choose a topic, or browse all {{ site.scenarios }}.</p>
+<div class="topic-filter" role="group" aria-labelledby="browse-h" data-topic-filter>
+  <button type="button" class="topic-chip" id="topic-all" data-topic="all" aria-pressed="true">All <span>{{ site.scenarios }}</span></button>{% for topic in learning.topics %}
+  <button type="button" class="topic-chip" id="topic-{{ topic.id }}" data-topic="{{ topic.id }}" aria-pressed="false">{{ topic.name | escape }} <span>{{ topic.count }}</span></button>{% endfor %}
+</div>
+<p class="topic-status" role="status" aria-live="polite" data-topic-status></p>
+<div class="scenario-grid" data-scenario-grid>{% for category in learning.categories %}{% for entry in category.entries %}
+  <article class="record-card" data-topic="{{ learning.topicOf[category.id] }}"><span class="meta">About {{ entry.minutes }} min · {{ category.name | escape }}</span><h3><a href="{{ entry.href }}">{{ entry.title | escape }}</a></h3><p>{{ entry.desc | escape }}</p><span class="meta">{{ entry.refs | join(' · ') }}</span></article>{% endfor %}{% endfor %}
+</div>
+<p class="topic-empty" data-topic-empty hidden>No scenarios in this topic yet.</p>
+</main>
+<script>
+(function(){
+  var chips=[].slice.call(document.querySelectorAll('[data-topic-filter] .topic-chip')),cards=[].slice.call(document.querySelectorAll('[data-scenario-grid] [data-topic]')),status=document.querySelector('[data-topic-status]'),empty=document.querySelector('[data-topic-empty]');
+  var valid=chips.map(function(c){return c.dataset.topic});
+  function show(topic,fromHash){
+    if(valid.indexOf(topic)<0)topic='all';
+    var n=0;cards.forEach(function(c){var on=topic==='all'||c.dataset.topic===topic;c.hidden=!on;if(on)n++;});
+    chips.forEach(function(c){c.setAttribute('aria-pressed',String(c.dataset.topic===topic));});
+    var name=chips.filter(function(c){return c.dataset.topic===topic})[0].firstChild.textContent.trim();
+    status.textContent=topic==='all'?'':'Showing '+n+' '+(n===1?'scenario':'scenarios')+' about '+name.toLowerCase();
+    empty.hidden=n>0;
+    if(!fromHash){try{history.replaceState(null,'',topic==='all'?location.pathname:'#topic-'+topic);}catch(e){}}
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(){show(c.dataset.topic,false);});});
+  function fromHash(){var h=location.hash.replace(/^#(topic-)?/,'');if(valid.indexOf(h)>=0)show(h,true);}
+  window.addEventListener('hashchange',fromHash);fromHash();
+})();
+</script>
 
 {% include "footer.njk" %}<script src="nav.js"></script></body></html>

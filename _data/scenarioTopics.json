@@ -1,0 +1,9 @@
+[
+  {"id": "executive", "name": "Executive", "categories": ["dual-executive", "everyday-governance"]},
+  {"id": "legislature", "name": "Legislature and money", "categories": ["legislature-lawmaking", "fiscal-monetary"]},
+  {"id": "courts", "name": "Courts", "categories": ["judiciary"]},
+  {"id": "elections", "name": "Elections", "categories": ["elections-campaigns"]},
+  {"id": "rights", "name": "Rights and emergencies", "categories": ["rights-emergency-architecture", "immigration-rights", "indigenous-minority-rights"]},
+  {"id": "territory", "name": "States and Territories", "categories": ["states-territories", "transition-ratification"]},
+  {"id": "accountability", "name": "Accountability and the record", "categories": ["monitors-accountability", "the-public-record"]}
+]

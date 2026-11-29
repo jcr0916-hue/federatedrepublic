@@ -77,8 +77,10 @@ test('fails on missing references, missing protected assets and unresolved gener
 test('actual Eleventy config includes front matter and data/templates but excludes docs HTML', t => {
   const { root, write } = fixture(t);
   const repo = process.cwd();
-  for (const name of ['links.css','site-search.js','eleventy.config.mjs','lib/world.mjs','lib/state-tests.mjs','lib/state-constitution-display.mjs','lib/ingest-files.mjs','lib/world-chronology.mjs','lib/world-published.mjs','lib/sites.mjs','lib/torenthia-look.mjs','lib/polls.mjs','lib/map-overlay.mjs','constitution_data.json','scripts/public-assets.mjs','scripts/protected-assets.json']) write(name, fs.readFileSync(path.join(repo, name)));
+  for (const name of ['links.css','site-search.js','eleventy.config.mjs','lib/world.mjs','lib/state-tests.mjs','lib/state-constitution-display.mjs','lib/ingest-files.mjs','lib/world-chronology.mjs','lib/world-published.mjs','lib/sites.mjs','lib/torenthia-look.mjs','lib/polls.mjs','lib/cross-links.mjs','lib/scenarios.mjs','lib/scenario-categories.json','lib/map-overlay.mjs','constitution_data.json','scripts/public-assets.mjs','scripts/protected-assets.json']) write(name, fs.readFileSync(path.join(repo, name)));
   write('_data/currentFiles.json', '[]');
+  write('_data/scenarioBridges.json', '{}');
+  write('_data/reading.json', '[]');
   write('site-search-data.html', '---\npermalink: /site-search-data.js\n---\nwindow.SITE_SEARCH_DATA=[];');
   fs.symlinkSync(path.join(repo, 'node_modules'), path.join(root, 'node_modules'), 'dir');
   const protectedAssets = JSON.parse(fs.readFileSync(path.join(repo, 'scripts/protected-assets.json'))).assets;
