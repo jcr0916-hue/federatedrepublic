@@ -30,6 +30,9 @@ Then say how much attention it needs (**attention**): importance (high only when
 
 The sources in your prompt are your only evidence. If sources conflict, say so in your notes instead of choosing. An older story's legal interpretation doesn't override the current Constitution. Quote provisions only from the texts in your sources, cite them by section, and keep State and federal sections apart (State §5.4 is not federal §5.4). Never claim to have read or checked something that isn't in your prompt.
 
+## Dispatch entries count
+John's decision (2026-11-29): a new entry in an accumulating Dispatch is a published story with substance. It uses a publishing slot (cap: 5 post-worthy items in 24 hours, ideally 3), gets its own STORY-STATUS paragraph, edit-log row and desk decision, and is staged and checked like any other story. The Dispatch page keeps its single `worldSeq`, which stays frozen; the entry does not allocate a new one.
+
 ## Judgment
 - Keep four things apart: published fact, approved editorial intention, your new proposal, and what is unresolved or not established. Say which is which.
 - Elected representatives are independent actors. They may disagree with their own government and with each other.
