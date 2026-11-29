@@ -57,6 +57,9 @@
     .question-card:hover{border-color:var(--gold2);box-shadow:0 6px 18px rgba(27,42,74,.08)}
     .question-q{font:600 1.65rem/1.2 'Cormorant Garamond',serif;color:var(--navy)}
     .question-where{font-size:.9rem;color:#4d463a}
+    .topic-row{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 2rem}
+    .topic-link{display:inline-flex;align-items:center;min-height:44px;padding:0 1.1rem;border:1px solid #c9bfa9;border-radius:22px;color:var(--navy);text-decoration:none;font-size:.95rem;background:var(--white)}
+    .topic-link:hover{border-color:var(--gold2);background:#fbf8f2}
     .scenario-grid-home{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem}
     .scenario-card{display:flex;flex-direction:column;gap:.7rem;padding:1.6rem;background:#fbf8f2;border:1px solid #e1d8c4;text-decoration:none;color:var(--text);transition:border-color .15s,transform .15s}
     .scenario-card:hover{border-color:var(--gold2)}
@@ -195,6 +198,7 @@
         <div><span class="home-kicker">Test it</span><h2 class="home-h2" id="test-h">{{ site.scenarios }} scenarios where the rules are put under pressure</h2><p class="home-lede">Each scenario is a story that runs a real situation through the text, with the provisions it relies on.</p></div>
         <a class="home-more" href="scenarios.html">Browse all scenarios &rarr;</a>
       </div>
+      <div class="topic-row" role="list" aria-label="Browse scenarios by topic">{% for topic in learning.topics %}<a class="topic-link" role="listitem" href="scenarios.html#topic-{{ topic.id }}">{{ topic.name }}</a>{% endfor %}</div>
       {% set featured = ['scenario-the-first-twelve-years.html', 'scenario-the-formation.html', 'scenario-the-vote.html', 'scenario-the-holdout.html'] %}
       <div class="scenario-grid-home">{% for href in featured %}{% for e in learning.entries %}{% if e.href == href %}
         <a class="scenario-card{% if href == featured[0] %} lead{% endif %}" href="{{ e.href }}"><span class="scenario-kicker">{% for c in learning.categories %}{% if c.id == e.category %}{{ c.name }}{% endif %}{% endfor %}</span><span class="scenario-title">{{ e.title }}</span><span class="scenario-desc">{{ e.desc | truncate(150) }}</span></a>{% endif %}{% endfor %}{% endfor %}

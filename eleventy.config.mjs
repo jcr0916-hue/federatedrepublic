@@ -11,6 +11,8 @@ import {readLedger, areaActivity, LIT_HOURS} from './lib/world-published.mjs';
 import {torenthiaHead, firstSentence, roleLine, recentAreas} from './lib/torenthia-look.mjs';
 import {withPolls} from './lib/polls.mjs';
 import {mapOverlaySvg} from './lib/map-overlay.mjs';
+import {buildCrossLinks, injectProvisionScenarios, injectSheetScenarios} from './lib/cross-links.mjs';
+import {loadScenarios} from './lib/scenarios.mjs';
 import {validateWorld, chronology, relatedWorld, dossierRecords, validateDossiers, worldNewest, narrativeWorld, nrsRecords, streamRecords} from './lib/world.mjs';
 
 export default function (eleventyConfig) {
@@ -167,6 +169,23 @@ export default function (eleventyConfig) {
   //   - never inside headings (h1-h4) or the page <title>
   //   - only terms with "autoMatch": true
   //   - only the first occurrence per page, so long pages don't get littered
+  // Provision ↔ scenario ↔ quick sheet links, built from the same bridges the scenario pages show.
+  let crossLinks;
+  eleventyConfig.on('eleventy.before', () => { crossLinks = undefined; });
+  const links = () => crossLinks ||= (() => {
+    const library = loadScenarios();
+    const curated = JSON.parse(fs.readFileSync('_data/scenarioBridges.json', 'utf8'));
+    const reading = JSON.parse(fs.readFileSync('_data/reading.json', 'utf8'));
+    return buildCrossLinks({entries: library.categories.flatMap(c => c.entries), bridges: library.bridges, curatedBridges: curated, reading});
+  })();
+  eleventyConfig.addTransform("crossLinks", function (content) {
+    const input = (this.page.inputPath || "").replace(/^\.\//, "");
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    if (input === "annotated.html") return injectProvisionScenarios(content, links().provisions);
+    if (/^quicksheet-[a-z0-9-]+\.html$/.test(input)) return injectSheetScenarios(content, links().sheets.get(input));
+    return content;
+  });
+
   eleventyConfig.addTransform("glossaryDefine", function (content) {
     if (!(this.page.outputPath || "").endsWith(".html")) return content;
     // State offices and majority denominators have their own definitions. Federal
