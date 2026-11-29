@@ -185,6 +185,34 @@
       "dest": "/_torenthia/$1.html"
     },
     {
+      "src": "/(torenthia(?:-[^/.]+)?|atlas|republic-at-a-glance|crossroads|dossier-[^/.]+|state-tests|state-constitution-[^/.]+|territory-[^/.]+)(?:\\.html)?",
+      "status": 308,
+      "headers": {
+        "Location": "https://torenthia.org/$1.html"
+      }
+    },
+    {
+      "src": "/state-tests/(.*)",
+      "status": 308,
+      "headers": {
+        "Location": "https://torenthia.org/state-tests/$1"
+      }
+    },
+    {
+      "src": "/State(?: |%20)Constitutions/(.*)",
+      "status": 308,
+      "headers": {
+        "Location": "https://torenthia.org/State%20Constitutions/$1"
+      }
+    },
+    {
+      "src": "/_torenthia(?:/(.*))?",
+      "status": 308,
+      "headers": {
+        "Location": "https://torenthia.org/$1"
+      }
+    },
+    {
       "src": "/",
       "dest": "/index.html"
     },
