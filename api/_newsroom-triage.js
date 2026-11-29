@@ -87,6 +87,7 @@ function buildTriageMessages({ status, items, slots, now }) {
     '3. Route each idea to "idea-board" with one plain line on what it proposes.',
     '4. Route records to "records". Flag only what looks wrong at a glance: the wrong level of government filing, anything that decides a vote, finding, certification or appointment, or an invented date.',
     '5. Flag anything that touches reserved continuity (the Rehn and Corindal matters, any national figure\'s future) or an open constitutional clock, whatever its rank.',
+    '6. New names are welcome; duplicates are not. A canon filing may invent people, places and bodies. Using the known-names list below, flag (do not return) a name that is one letter from a listed name, or a body or place that already exists under another word (a Port Authority beside a Harbor Authority), and say which listed name it resembles.',
     'You have the story status and the story clock below for what is going on now. You do not have the full canon and do not need it: do not fact-check details beyond what the story status shows.',
     '',
     'Return only a JSON object: {"summary": "<two or three sentences on the day>", "items": [{"key": "<inbox key>", "desk": "...", "title": "...", "track": "canon|idea|record", "route": "editor|bank|return|idea-board|records", "rank": <1-based rank among canon filings, or null>, "flags": ["..."], "line": "<one line: what it is and why this route>"}]}. Include every filing exactly once.',
