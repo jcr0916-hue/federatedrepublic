@@ -1,0 +1,126 @@
+# 02 Characters: look-sheets for people who already have a portrait
+
+Training file for the Torenthia picture agent.
+
+## How to use this file
+
+1. Find the person by name. The role and pronouns come from the cast registry (`_data/worldRegistry.json`). If the registry records no pronouns, the entry says so; use "the person" and match the existing portrait, and do not state a gender in captions.
+2. Copy the **Prompt block** into the image prompt **word for word**. Add the pose, framing and background lines from the recipe file. Never drop or reword the block; the block is what keeps the face the same from one picture to the next.
+3. Everything in a block was read from the person's existing portrait file in `images/`. The portraits are the source of truth. If a new picture does not look like the portrait, regenerate.
+4. If the person is not in this file, do not invent a look. Ask the editor.
+
+Ages are the apparent age in the portrait ("appears about"), not canon. Canon does not fix ages or ethnicity for anyone here. Do not add either to a caption.
+
+---
+
+## Federal officials and candidates
+
+### Elin Thoss — Civic Consul (since Year 13, Month 9)
+Registry pronouns: she. Portrait: `Elin-Thoss.png` (also `Elin-Thoss-Press-Conference.png`, not described here; check it before making a press-style picture).
+**Prompt block:** a woman who appears in her fifties, gray-streaked brown hair pulled back from her face, pale skin, light eyes, calm and level expression, wearing a gray tweed jacket over a taupe knit top, plain light gray studio backdrop.
+
+### Casimir Rehn — outgoing Legat Consul
+Registry pronouns: he. Portrait: `casimir-rehn.png`. Note: the portrait shows a dark formal uniform with ribbons and shoulder boards. That uniform is not established anywhere in the record. Use it for this person if asked for a matching portrait; do not extend it to other officials.
+**Prompt block:** a man who appears about sixty, short graying dark hair, light eyes, composed serious expression, wearing a dark formal uniform jacket with a white collared shirt, dark tie, shoulder boards and a small row of ribbons, dark slate studio backdrop.
+
+### Ines Carrow — Director of Foreign Affairs; Legat Consul candidate
+Registry pronouns: she. Portrait: `Ines-Carrow.png`. Established office is Director of Foreign Affairs (never "intelligence director").
+**Prompt block:** a woman who appears in her forties or fifties, sleek chin-length black bob with a clean line, pale skin, direct level gaze, wearing a dark blazer over a dark top, hands folded on a wooden table in front of her, plain light gray backdrop.
+
+### Seren Mak — Rhovane-based Assembly member; Legat Consul candidate
+Registry pronouns: she. Portrait: `Seren-Mak.png`.
+**Prompt block:** a woman who appears in her forties, dark skin, glossy shoulder-length dark hair in a neat bob with a thin braid at the side, small gold earrings, composed serious expression, wearing a teal blazer over a matching teal top with a small lapel pin, plain gray backdrop.
+
+### Tobias Vael — Varek and northern-Harren voice; Legat Consul candidate
+Registry pronouns: he. Portrait: `Tobias-Vael.png`.
+**Prompt block:** a man who appears in his fifties or sixties, short gray hair, weathered lined face, direct unsmiling gaze, wearing a navy crew-neck sweater over a plaid collared shirt, plain light gray backdrop.
+
+### Pell Sandris — Legat Consul candidate
+Registry pronouns: he. Portrait: `Pell-Sandris.png`. Never "Jorin Sandris".
+**Prompt block:** a man who appears in his thirties or forties, dark tousled hair, short dark beard, steady serious expression, wearing a navy blazer over a pale blue open-collar shirt, dark slate studio backdrop.
+
+### Aldous Fenn — Caldenmere senator
+Registry pronouns: he. Portrait: `Aldous-Fenn.png`. Unrelated to the journalist Aleth Fenn.
+**Prompt block:** a man who appears in his sixties or seventies, swept-back dark hair graying at the sides, tan skin, deep-set eyes, composed and self-assured expression, wearing a navy suit, white shirt, navy tie with a small gold anchor pattern and a white pocket square, plain warm beige backdrop.
+
+### Dessa Orin — Korda Assembly delegate
+Registry pronouns: she. Portrait: `Dessa-Orin.png`.
+**Prompt block:** a woman who appears in her forties or fifties, dark hair pulled back, tan skin, level serious gaze, wearing a charcoal blazer over a navy t-shirt, seated on a plain chair with her arms crossed, plain warm gray backdrop.
+
+---
+
+## Monitors and judiciary
+
+### Reya Solt — Executive Monitor
+Registry pronouns: not recorded. The portrait shows a woman. Portrait: `Reya-Solt.png`.
+**Prompt block:** a woman who appears in her forties, dark shoulder-length wavy hair with warm highlights, brown eyes, calm direct expression, wearing a dark blazer over a white blouse, dark slate studio backdrop.
+
+### Aldric Feyn — Legislative Monitor
+Registry pronouns: not recorded. The portrait shows a man. Portrait: `Aldric-Feyn.png`. Not the same person as Aldous Fenn.
+**Prompt block:** a man who appears in his fifties or sixties, short gray hair, dark rectangular glasses, thoughtful expression, face turned slightly to one side, wearing a navy blazer over a pale blue open-collar shirt, dark slate studio backdrop.
+
+### Kessa Vray — Judicial Monitor
+Registry pronouns: she. Portrait: `Kessa-Vray.png`.
+**Prompt block:** a woman who appears in her forties, dark curly hair pinned up, warm brown skin, calm direct gaze, wearing a navy blazer over a cream blouse, plain warm beige backdrop.
+
+### Herbert Sole — retired Selvane federal appellate judge; counsel for corridor petitioners
+Registry pronouns: he. Portrait: `Herbert-Sole.png`. A future Supreme Court nomination is an internal intention and must not be hinted at in any picture.
+**Prompt block:** a man who appears in his seventies, swept-back silver-gray hair, gray mustache, lined face, gentle knowing half-smile, wearing a dark jacket over a gray vest and gray shirt with a loosened gray tie, plain warm beige backdrop, face turned slightly.
+
+The nine Supreme Court justices (Ola Vrentis, Pael Doran, Careth, Norven, Aldren, Corse, Halvath, Imen, Mevra) have no portraits. Do not make any without the editor's instruction.
+
+---
+
+## Press and broadcast
+
+### Petra Vend — main political correspondent (straight reporting)
+Registry pronouns: she. Portrait: `Petra-Vend.png`.
+**Prompt block:** a woman who appears in her thirties or forties, dark curly hair pinned up, olive skin, alert direct expression, wearing a dark denim-style jacket over an olive shirt and cream vest, holding a small digital recorder in one hand and a spiral notebook with a pen in the other, plain light gray backdrop.
+
+### Dara Voss — RNN institutional and analytical reporting
+Registry pronouns: not recorded. The portrait shows a woman. Portrait: `Dara-Voss.png`. Voss moved from The Torenthian to RNN on purpose.
+**Prompt block:** a woman who appears in her thirties or forties, long wavy dark brown hair, polished broadcast-ready look, slight confident smile, wearing a black blazer over a black top with a small lavalier microphone clipped at the neckline, neutral gray studio backdrop.
+
+### Lenne Akar — procedural, factual local reporting
+Registry pronouns: she. Portrait: `Lenne-Akar.png`.
+**Prompt block:** a woman who appears in her fifties, dark skin, short layered black bob, small hoop earring and a thin gold necklace, head tilted slightly, faint warm smile, wearing a black blazer, plain gray backdrop.
+
+### Corwin Hale — Orath and Dorven local angle
+Registry pronouns: he. Portrait: `Corwin-Hale.png`.
+**Prompt block:** a man who appears in his seventies, thin gray hair, wire-rimmed glasses pushed up on his forehead, deeply lined face, wry half-smile, wearing a green and blue plaid collared shirt with the sleeves rolled, plain warm gray backdrop.
+
+---
+
+## Dispatch voices
+
+### Maren Sollis — Corindal civics teacher
+Registry pronouns: she. Portrait: `Maren-Sollis.png`. There is only one civics teacher; never invent another.
+**Prompt block:** a woman who appears in her fifties, shoulder-length wavy brown hair, dark skin, rectangular glasses, steady kind expression, wearing a dark gray cardigan over a navy top with a small round pin, plain light backdrop.
+
+### Yelka Sarn — Morantine hardware and feed-store owner
+Registry pronouns: not recorded. The portrait shows a woman. Portrait: `Yelka-Sarn.png`.
+**Prompt block:** a woman who appears in her fifties, dark hair streaked with gray pulled back, weathered tan face, direct calm expression, wearing an olive corduroy work jacket over a blue chambray shirt, plain warm taupe backdrop.
+
+---
+
+## Portraits in the library with no registry entry
+
+These five files are in `images/` but the person is not in the cast registry. Treat them as **unassigned**. Never use them as a named character and never copy their faces for a new named person. If the editor assigns one a name and a role, add them here.
+
+- `Halden-Rews.png` — man in his fifties, short dark hair, navy suit, light blue shirt, navy tie.
+- `Ivenne-Casta.png` — woman in her fifties or sixties, shoulder-length brown hair, small stud earrings, navy blazer.
+- `Nadia-Sorrel.png` — woman in her fifties or sixties, shoulder-length brown hair, navy blazer over a cream blouse, small pendant.
+- `Renata-Kell.png` — woman in her sixties, dark hair to the shoulder, navy blazer over a cream blouse, small gold pendant.
+- `Thomas-Verel.png` — man in his sixties, graying short beard, black-framed glasses, navy suit, light blue tie.
+
+## One file that must never be used
+
+`Rosalind-kade.png` shows an invented character who was removed from the record. Do not use it, copy it, describe it or imitate it. The civics teacher is Maren Sollis.
+
+## People with no portrait yet
+
+Every other registry person (for example Nella Rusk, Mara Iset, Aleth Fenn, Neris Vann, Ottoline Pree, Jalen Mire, Tomas Rell, Bern Calloway, the Supreme Court justices, and the local Dispatch voices) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file.
+
+## When the editor asks for "a person" with no name
+
+Make an unnamed person in the house look, and say in the return note that the person is unnamed. Do not give the face a resemblance to any listed person. Avoid reusing a listed person's hair, clothing and backdrop combination.

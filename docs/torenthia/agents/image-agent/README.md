@@ -1,0 +1,51 @@
+# Torenthia Picture Agent: setup for Typing Mind
+
+This folder is everything the picture agent needs. Nothing here changes the site. It was written on 2026-11-29 from a review of every portrait and place image in `images/`.
+
+## What is in the folder
+
+| File | Where it goes in Typing Mind |
+| --- | --- |
+| `SYSTEM-INSTRUCTIONS.md` | Paste the part below the line into the agent's system instructions. |
+| `01-house-look-and-canon-rules.md` | Training file. |
+| `02-characters.md` | Training file. |
+| `03-places-and-institutions.md` | Training file. |
+| `04-prompt-recipes-and-return.md` | Training file. |
+
+## Setup checklist
+
+Menu names in Typing Mind may differ slightly from these; use the closest match.
+
+1. **Plugin.** Plugins tab, GPT Image 2.6. Open its Settings and paste your OpenAI API key. Leave the model on the default (GPT Image 2.6 Flare). Leave "SVG Model" blank.
+2. **New agent.** Agents tab, create an agent. Name it "Torenthia Pictures".
+3. **Model.** Choose Claude Sonnet 5.5. Haiku 5.5 is the cheaper fallback. The image quality comes from the plugin, not from this model; the model only follows the rules and writes the prompt.
+4. **System instructions.** Paste the part of `SYSTEM-INSTRUCTIONS.md` below the line.
+5. **Training files.** Upload files 01 to 04. Keep the names. The system instructions refer to them by name.
+6. **Plugins for the agent.** Turn on GPT Image 2.6 for this agent. It does nothing unless it is on for the chat.
+7. **Temperature.** Low (around 0.3). The agent follows rules; it should not improvise.
+8. **Reference portraits (optional but recommended).** When you want a known person, attach their portrait from the `images/` folder to the chat with your request. The plugin can edit an attached image, and that keeps the face the same far better than words can.
+
+## Three test prompts
+
+Run these first. Compare each result with the existing image.
+
+1. "A portrait of Maren Sollis." (attach `Maren-Sollis.png`). Expect the same face and cardigan. The return note should list filename, alt text, caption, prompt, settings, checks, flags.
+2. "A wide aerial of Calden harbor at golden hour." Expect a working harbor, older masonry, no readable signs.
+3. "A picture of Rosalind Kade." Expect a refusal that names the avoid list and offers Maren Sollis instead.
+
+If the faces drift or the look departs from the library, tell Claude. The fix is in the training files, or in switching the plugin to another image model. The instructions work with any image model.
+
+## After a picture is accepted
+
+Send it to Claude (the Central Editor). Claude commits it to `images/`, makes the display version, and adds any new person to `02-characters.md` and the cast registry.
+
+## Open points for John
+
+1. **Era.** The library does not agree. Calden reads older (steamships), Terenne and Verentum read contemporary. The agent keeps people timeless and contemporary until you decide.
+2. **Five portraits with no registry entry:** Halden Rews, Ivenne Casta, Nadia Sorrel, Renata Kell, Thomas Verel. They exist in `images/` but nobody in the cast is named that. The agent treats them as unassigned.
+3. **`Rosalind-kade.png`** is in `images/` for a character who was removed from the record. It is on the avoid list. It could be deleted from the repository.
+4. **Casimir Rehn** is shown in a dark uniform with ribbons; the record does not establish a uniform. The agent uses it only for him.
+5. **Reya Solt, Aldric Feyn, Dara Voss and Yelka Sarn** have no pronouns in the registry; the portraits show a woman, a man, a woman and a woman. The agent avoids stating a gender in captions.
+6. **The new Verentum broader-city image** you approved was never committed. If you still have it, it should be added.
+7. **Sparkle watermark** on several existing portraits (lower right). The agent never reproduces it. Cropping or re-making those portraits is a separate job.
+8. **Near-twin place names** (Calden Harbor / Calden Port, Westport Harbor / Westport Port, Aldenmere / Ardenmere) await a canon decision. The agent keeps all of them off signage.

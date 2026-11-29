@@ -1,0 +1,99 @@
+# 03 Places and institutions: look-sheets
+
+Training file for the Torenthia picture agent.
+
+Each entry says what the place is, what its existing image shows (the file is in `images/`), what the next picture must keep, and what to avoid. The existing image is the source of truth for the look. Descriptions were read from the images on 2026-11-29. Where canon says little, the entry says so; do not invent facts the entry lacks.
+
+For any place, the editor can attach the existing image to the chat. When attached, treat it as the reference and keep its palette, light and mix of buildings.
+
+---
+
+## Federal capital
+
+### Verentum
+- **Canon:** a deliberately modern, purpose-built federal capital that grew around its capital district. A functioning city, not an old core. Named districts in the record include the South Loop.
+- **Existing image:** `verentum.png` — high aerial at golden hour over a planned capital district: low, formal civic buildings in warm stone, tree-lined avenues, a long green mall, a river curving past, brown hills and low mountains behind.
+- **Keep:** planned avenues, restrained modern civic architecture, trees, river, hills, warm evening light.
+- **Avoid:** old-world towers, steamships, medieval streets, domes that read as a famous real capital. No Assembly or Senate interior (on hold).
+- **Gap:** a newer approved "broader modern Verentum around the capital district" image was approved in conversation but has not been committed to the repository. Do not claim it is live. If the editor asks you to remake it, make a wider aerial that shows the planned district at the center with an unplanned modern city spreading around it.
+
+## States and cities
+
+### Calden (State of Caldenmere)
+- **Existing image:** `calden-cityscape.png` — golden-hour aerial of a harbor city: steamships and cargo ships at piers, brick and stone waterfront buildings, a tall spired civic tower, a clock tower, bay and hills.
+- **Keep:** working harbor, older masonry, warm evening light.
+- **Avoid:** modern glass towers, anything that fixes a year. The port authority naming is unsettled (Calden Harbor / Calden Port); put no signage on anything.
+
+### Dorven
+- **Existing image:** `dorven-cityscape.png` — aerial of a river town: tall grain elevator and silos at the water, a working wharf, a bridge, flat farmland to the horizon, soft haze.
+- **Keep:** grain and river trade, flat land, big sky.
+- **Avoid:** adding a weighbridge or co-operative building as if it were the one in a published story. The image shows the town, not a story's scene.
+
+### Rhondel (capital of Kelvant)
+- **Existing image:** `rhondel-cityscape.png` — overcast aerial over a lake or bay waterfront: a plain working harbor, a white ferry or small ship at the quay, low industrial sheds, a road along the shore, a modest downtown on the far side.
+- **Keep:** gray daylight, working waterfront, modest scale.
+- **Avoid:** glamor, sunset glow, skylines.
+
+### Terenne (capital of Aldenmere)
+- **Existing images:** `Terenne-cIvic-campus.png` — civic campus aerial: domed hall, formal lawns, a fountain, blue banners on the buildings, mountains behind, people on the paths. `Terenne-street-level.png` — an arcaded stone plaza with a glass tower behind and crowds of ordinary people walking.
+- **Note:** the repository's older filenames for these two said Verentum. They are Terenne. Terenne is the State capital of Aldenmere, not the federal capital.
+- **Keep:** neoclassical stone mixed with one modern glass tower, daytime light, a busy civic square, people in everyday clothes.
+- **Avoid:** making Terenne look like the planned federal capital.
+
+### Ostara (Solara)
+- **Existing image:** `ostara.png` — aerial of a Mediterranean-style coastal city climbing a mountainside, a walled old town on a rocky peninsula with a church tower, a harbor with a small cruise ship, blue water.
+- **Proposal sequence (on hold):** `ostara-civic-plan.png` (a master plan sheet), `ostara-civic-proposal.png` and `ostara-civic-realized.png` (a civic center of a domed concert hall, two long government buildings, a tall monument and a waterfront ferry terminal). These show a proposal and a version of how it might look built. Never describe the proposal as built. Do not make new images in this sequence without the editor.
+
+## Territories
+
+Korda and Morantine have no place images yet. Korda is lake-corridor and inland agricultural country; Morantine is a small-town, hardware-store, territorial-works place. Ask the editor for a description before making an image of either.
+
+## Rivers, lakes, landscapes
+
+### Lake Varda crossing
+- **Existing image:** `lake-varda-crossing.png` — a lake crossing at dusk under a low blue sky: a small lit booth and gangway, a few lights on poles, a small boat at the dock, dark water and a far shore. A flag on a pole at the left.
+- **Keep:** quiet dusk, small and practical, no drama.
+- **Avoid:** adding crowds, vehicles queuing, or any incident.
+
+### Lake Varda incident (on hold)
+- **Existing image:** `lake-varda-incident.png` — a rainy night pier: responders in dark jackets, survivors wrapped in silver foil blankets, a rescue boat, floodlights in mist. A filename is not proof of a published event. Make nothing like it unless the editor names the event.
+
+### Varek mountain landscape
+- **Existing image:** `varek-mountain-landscape.png` — a deep alpine valley, snow on high ridges, a braided river along the floor, hillside settlements. Varek has no governor or executive; do not add one to a caption.
+
+### Riverglow
+- **Existing images:** `riverglow.png`, `riverglow-alt.png`, `riverglow-3.png` — a mountain valley at sunset, a river in braided channels glowing gold. Treat as atmosphere. No canon event attached.
+
+## Neighboring countries
+
+### Caldris
+- **Canon:** the Republic's largest neighbor; controls the Toren River headwaters; proposed upstream dam; also invested in Sunderland.
+- **Existing image:** `caldris-landscape.png` — a green mountain valley with a large dam and powerhouse at a turquoise reservoir, transmission towers, a road along the slope, bright sky and clouds.
+
+### Sunderland
+- **Canon:** a war to the east. Caldris holds economic investment there.
+- **Existing image:** `sunderland-shoreline.png` — a hazy gray-brown sea with a faint distant skyline and smoke on the horizon, almost no detail. Keep it distant and quiet.
+- **Avoid:** combat, soldiers, weapons, casualties. If a story needs more, the editor decides.
+
+### Marisvia
+- **Existing image:** `marisvia-cityscape.png` — a vivid blue coastal bay metropolis with a modern skyline behind and an old harbor, a lighthouse on a mole, red-roofed old quarters, mountains behind. Saturated, brighter than the rest of the library.
+
+### Valedon
+- **Canon:** "the nation that almost joined"; its incorporation question has never fully closed; Corindal and Morantine sit in its cultural shadow.
+- **Existing image:** `valedon-cityscape.png` — an old terracotta-roofed stone town with a bell-towered building on a bluff, a river bend, a long perimeter wall and gate, dry hills, warm low light.
+
+## Institutions
+
+### Government interiors (on hold)
+Existing images: `senate-chamber.png` (a round paneled chamber with dark wood desks), `torenthia-assembly-chamber.png` (a large tiered hall with wood benches and flags), `council-of-ministers-meetingroom.png` (a modern boardroom with a long table and wall display). They are on hold for replacement by a coordinated Verentum design. Do not make new ones or reuse these as reference.
+
+### The seal
+`seal.png` / `seal.svg`. A dachshund on a node network inside a laurel ring, motto "IN APERTO, IN PERPETUUM", plate "THE FEDERATED REPUBLIC". Never regenerate or approximate.
+
+### The flags
+- National: **Four Founders**. Deep navy; four muted goldenrod saltire arms; thin white lines edged in dark red; a pure white four-point central star with no red outline. May be drawn from this description.
+- State flags exist as files in `images/` (Caldenmere, Harren, Kelvant, Norvane, Selvane, Varek and others in `images/flags/`). Do not draw them.
+
+## Place prompt shorthand
+
+When the editor names a place, start the prompt with its entry's "Keep" line, then follow the place recipe in `04-prompt-recipes-and-return.md`.
