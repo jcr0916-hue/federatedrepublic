@@ -24,7 +24,7 @@
   <div class="map-section" id="republic-map">
     <div class="map-section-header">
       <div class="ms-left">
-        <div class="ms-eye">The Living World · Year 13</div><!-- WORLD_YEAR -->
+        <div class="ms-eye">The Living World · {{ collections.world | worldNewest | worldDateLabel }}</div>
         <h1>Republic at a Glance</h1>
         <a href="atlas.html" style="display:inline-block;margin-top:.5rem;font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);text-decoration:none;border:1px solid rgba(201,168,76,.5);padding:.45rem .85rem;border-radius:2px">See the world Torenthia lives in &rarr;</a>
       </div>
