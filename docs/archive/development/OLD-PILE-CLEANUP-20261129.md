@@ -11,6 +11,9 @@ John asked to clear the old pile (Nov 29, 2026). This note records what was in i
 - 14 numbered copies of older policy docs were removed (`AGENTS 2-4.md`, `BRANCH-HANDOFF-TEMPLATE 2-6.md`, `BRANCH-LIFECYCLE 2-6.md`, `BRANCH-REPORTS-INDEX 2.md`): the follow-up recorded in [#360](branches/pr-360.md). Their bytes remain in history.
 - The 426 byte-identical copies in `docs/archive/constitution/` stay. The archive integrity guard rejects deleting them (`constitution-archive.py check` fails on any deleted archive file), and removing them would need a deliberate archive-policy change and a new manifest hash.
 
+## Branches
+The 35 pull requests are closed. Their branches are removed through the reviewed cleanup in [BRANCH-DELETE-BATCH-13-14.md](BRANCH-DELETE-BATCH-13-14.md).
+
 ## Heads preserved
 
 | PR | State | Opened | Branch | Head | Title |

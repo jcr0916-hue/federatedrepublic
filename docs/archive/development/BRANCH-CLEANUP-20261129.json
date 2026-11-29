@@ -1,0 +1,193 @@
+{
+ "repository": "jcr0916-hue/federatedrepublic",
+ "frozen_at": "2026-11-29",
+ "preserved_in": "36f5711aaa797b0f737ececff71d486a3199da87",
+ "note": "Heads of closed pull requests #278-#331, preserved on main by the history-only merge in #433. Run through scripts/reviewed-branch-cleanup-manifest.py (Batch 12 safety gates).",
+ "batches": [
+  {
+   "number": 13,
+   "branches": [
+    {
+     "name": "docs/orath-agent-qualification-20261102",
+     "sha": "acfef994170996484abf195777444cff824c934e",
+     "pr": 278
+    },
+    {
+     "name": "docs/agent-operating-philosophy-and-torenthia-identity-20261102",
+     "sha": "60a549c30ffc153d6c1a7ee16aa0ecd1693494e3",
+     "pr": 279
+    },
+    {
+     "name": "feature/partisan-media-agent-setup-20261103",
+     "sha": "8d2c43a5b9793f7c8a9309d3ca4525b3feb862eb",
+     "pr": 282
+    },
+    {
+     "name": "docs/rhovane-test-one-review",
+     "sha": "a0f209f2f7c6190311d4c87a91721138e021b32e",
+     "pr": 298
+    },
+    {
+     "name": "docs/norvane-qualification-20261104",
+     "sha": "0910568019f06f3638309a5a259951e880d76529",
+     "pr": 299
+    },
+    {
+     "name": "docs/corindal-political-foundation-20261104",
+     "sha": "cb4cc0cc1f00da0e42121a4595fe0f047168402c",
+     "pr": 300
+    },
+    {
+     "name": "feature/scenario-trial-duty-of-refusal",
+     "sha": "c505d038e6793bff690e25f438ef5b7306505a0f",
+     "pr": 303
+    },
+    {
+     "name": "feature/newsroom-chatgpt-oauth",
+     "sha": "9e42c3f78c894fda93837165dea80ebf37fbafb0",
+     "pr": 304
+    },
+    {
+     "name": "feature/newsroom-strict-refresh-prototype",
+     "sha": "4fda7e342b70f3ea59b151d89a7e8976572d7f39",
+     "pr": 305
+    },
+    {
+     "name": "fix/newsroom-github-iss-20261107",
+     "sha": "9069f1b47c1a1e6ae92451cd0de5b0f978762279",
+     "pr": 306
+    },
+    {
+     "name": "fix/newsroom-chatgpt-ui-locales-20261108",
+     "sha": "9e498326ebebff76e9b6ed3e9b54c92f39deef1b",
+     "pr": 307
+    },
+    {
+     "name": "fix/newsroom-mcp-server-discover-20261108",
+     "sha": "4553f7295b855315292c18364ca79294480bf744",
+     "pr": 308
+    },
+    {
+     "name": "feature/newsroom-readonly-production-gate-20261108",
+     "sha": "afc95cc362f6e25d9c5b60dd9d287b8ea381daf1",
+     "pr": 309
+    },
+    {
+     "name": "feature/newsroom-oauth-security-review-20261108",
+     "sha": "9076feb2391ffb4fa8f5fff5efb50e1ef7f4d4e0",
+     "pr": 310
+    },
+    {
+     "name": "feature/newsroom-ingress-rate-boundary-20261108",
+     "sha": "4f08ffe4f05ecf5f2ab02b00879e5ff35c5e0833",
+     "pr": 311
+    },
+    {
+     "name": "feature/newsroom-r2-readonly-s3-20261108",
+     "sha": "ff84cbfd8799b7f2d72136fc74c1b72762a776b9",
+     "pr": 312
+    },
+    {
+     "name": "feature/newsroom-s3-resource-integration-20261108",
+     "sha": "dc55fa55aa43cc60451ddabdb5d1f516c970ce28",
+     "pr": 313
+    },
+    {
+     "name": "feature/newsroom-infrastructure-completion-20261108",
+     "sha": "420897a5127794dacf11324947bfcf1ca86ef8ce",
+     "pr": 314
+    },
+    {
+     "name": "feature/newsroom-readiness-20261109",
+     "sha": "b466ecfc81e1efe99b3b57ed584744cd03f82e14",
+     "pr": 315
+    },
+    {
+     "name": "feature/torenthia-newsroom-operations-launch-20261109",
+     "sha": "80ce22335dcc3dec5b37e9eb2cb1632eef2a378d",
+     "pr": 316
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "branches": [
+    {
+     "name": "feature/newsroom-security-completion-20261109",
+     "sha": "7cab06439c285e92f8d8d6d3bab7bcd8834cf7a5",
+     "pr": 317
+    },
+    {
+     "name": "feature/newsroom-abuse-recovery-20261109",
+     "sha": "d7c65bea969be9bebe541a7bb1e069928e12c60c",
+     "pr": 318
+    },
+    {
+     "name": "feature/newsroom-current-acceptance-20261109",
+     "sha": "f9603acd867e970f6c0ded14ba04bc24a2848d97",
+     "pr": 319
+    },
+    {
+     "name": "content/torenthia-friday-beta-federal-reports-20261113",
+     "sha": "f3814aaeefde8b47003fbc055a767798cabbff6d",
+     "pr": 320
+    },
+    {
+     "name": "feature/newsroom-beta-prioritized-roadmap-20261111",
+     "sha": "baad882a18751e53adca1506b193a5c2b23f221f",
+     "pr": 321
+    },
+    {
+     "name": "feature/newsroom-chatgpt-editor-gateway-20261111",
+     "sha": "48389be5260ec70263641a8fb0fc3ca9c85e2403",
+     "pr": 322
+    },
+    {
+     "name": "feature/torenthia-agent-workspaces-20261114",
+     "sha": "c4da1959bd3fa7d3ce9c7cb42f7096efaf7b9bd0",
+     "pr": 323
+    },
+    {
+     "name": "editorial/receipt-e476a4ff-cc68-4d31-bba8-33b3e754c2f0",
+     "sha": "ca513f19431af1837aacd8b208da9d713d4c7f16",
+     "pr": 324
+    },
+    {
+     "name": "feature/torenthia-federal-managed-writer-20261114",
+     "sha": "247194c690e001cedde009ff8858b6577598a60e",
+     "pr": 325
+    },
+    {
+     "name": "feature/constitution20-gateway-integration-spec-20261115",
+     "sha": "9505d331a6ab293a47a5884e4487898601d820d1",
+     "pr": 326
+    },
+    {
+     "name": "feature/constitution20-gateway-offline-adapter-20261115",
+     "sha": "d49990b59ba23b46ab07647afc328d09f596180b",
+     "pr": 327
+    },
+    {
+     "name": "feature/constitution20-budget-claims-20261115",
+     "sha": "c19f38ae3d0f6fda3bdc9d5d09773926c45619db",
+     "pr": 328
+    },
+    {
+     "name": "feature/constitution20-managed-desk-read-20261115",
+     "sha": "e8286172d8c83c8160244545be172f19c7a950fa",
+     "pr": 329
+    },
+    {
+     "name": "feature/constitution20-supervised-offline-run-20261115",
+     "sha": "dbd97a25540a8315efd5617f6fc9162cf5540115",
+     "pr": 330
+    },
+    {
+     "name": "docs/constitution20-agent-operations-plan-20261115",
+     "sha": "d339b5c3df18e21a52ee03f8ab27f832d1073e6c",
+     "pr": 331
+    }
+   ]
+  }
+ ]
+}

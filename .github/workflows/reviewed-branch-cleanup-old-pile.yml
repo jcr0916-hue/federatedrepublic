@@ -1,0 +1,34 @@
+name: Reviewed branch cleanup — old pile (batches 13 and 14)
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: "Reviewed batch to check or delete"
+        required: true
+        default: "13"
+        type: choice
+        options:
+          - "13"
+          - "14"
+      confirmation:
+        description: "preview (default), or DELETE-BATCH-13 / DELETE-BATCH-14 matching the batch, after dependency review"
+        required: true
+        default: preview
+        type: choice
+        options:
+          - preview
+          - DELETE-BATCH-13
+          - DELETE-BATCH-14
+permissions:
+  contents: write
+  pull-requests: read
+jobs:
+  reviewed-cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check frozen branch tips and optionally delete the approved batch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CLEANUP_MODE: ${{ inputs.confirmation }}
+        run: python3 scripts/reviewed-branch-cleanup-manifest.py --batch ${{ inputs.batch }} --manifest docs/archive/development/BRANCH-CLEANUP-20261129.json
