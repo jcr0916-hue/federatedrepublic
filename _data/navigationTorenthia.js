@@ -14,7 +14,6 @@ export default [
   ] },
   { label: 'Stories', links: [
     ...files.map((f) => [f.short, `dossier-${f.id}.html`]),
-    ['Living Crossroads', 'crossroads.html'],
     ['Dispatches and voices', 'torenthia.html#dispatches'],
   ] },
   { label: 'The Constitution', links: [

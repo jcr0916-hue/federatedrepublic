@@ -133,6 +133,7 @@ export default function (eleventyConfig) {
   eleventyConfig.ignores.add("scripts/**");
   // Cold storage: source retained in-repo but omitted from the public build.
   eleventyConfig.ignores.add("survey.html");
+  eleventyConfig.ignores.add("crossroads.html"); // Living Crossroads, in storage since 2026-11-29 (John)
   eleventyConfig.addWatchTarget("images/");
   eleventyConfig.addWatchTarget("logos/");
   eleventyConfig.addWatchTarget("pdf/");

@@ -155,6 +155,19 @@
       }
     },
     {
+      "src": "/crossroads(?:\\.html)?",
+      "has": [
+        {
+          "type": "host",
+          "value": "torenthia\\.org"
+        }
+      ],
+      "status": 302,
+      "headers": {
+        "Location": "/"
+      }
+    },
+    {
       "src": "/",
       "has": [
         {

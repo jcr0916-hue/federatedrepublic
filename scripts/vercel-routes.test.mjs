@@ -72,6 +72,11 @@ test('the staged Torenthia tree is not reachable on the main host', () => {
   assert.deepEqual(resolve('thefederatedrepublic.org', '/_torenthia'), { redirect: 'https://torenthia.org/', status: 308 });
 });
 
+test('Living Crossroads is in storage: its address returns to the front page', () => {
+  assert.deepEqual(resolve('torenthia.org', '/crossroads.html'), { redirect: '/', status: 302 });
+  assert.deepEqual(resolve('torenthia.org', '/crossroads'), { redirect: '/', status: 302 });
+});
+
 test('the redirects never fire on torenthia.org itself', () => {
   assert.deepEqual(resolve('torenthia.org', '/atlas.html'), { dest: '/_torenthia/atlas.html' });
   assert.deepEqual(resolve('torenthia.org', '/state-tests/harren/x.html'), { dest: '/_torenthia/state-tests/harren/x.html' });
