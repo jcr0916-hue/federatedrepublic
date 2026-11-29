@@ -10,6 +10,7 @@ import {currentSite, rewriteHtmlLinks, pruneOtherSite, sitemapXml, siteOfPath} f
 import {readLedger, areaActivity, LIT_HOURS} from './lib/world-published.mjs';
 import {torenthiaHead, firstSentence, roleLine, recentAreas} from './lib/torenthia-look.mjs';
 import {withPolls} from './lib/polls.mjs';
+import {mapOverlaySvg} from './lib/map-overlay.mjs';
 import {validateWorld, chronology, relatedWorld, dossierRecords, validateDossiers, worldNewest, narrativeWorld, nrsRecords, streamRecords} from './lib/world.mjs';
 
 export default function (eleventyConfig) {
@@ -74,6 +75,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("recentAreas", (areas,n)=>recentAreas(areas,n));
   eleventyConfig.addFilter("firstSentence", firstSentence);
   eleventyConfig.addFilter("roleLine", roleLine);
+  eleventyConfig.addFilter("mapOverlay", (geography) => mapOverlaySvg(geography));
   eleventyConfig.addFilter("withPolls", (executive, pieces) => withPolls(executive, pieces));
   eleventyConfig.addGlobalData("litHours", LIT_HOURS);
   eleventyConfig.addFilter("jsonForScript", v=>JSON.stringify(v).replace(/</g,"\\u003c"));

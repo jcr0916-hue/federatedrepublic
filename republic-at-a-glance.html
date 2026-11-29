@@ -78,8 +78,6 @@
     function text(str,x,y,cls,size){const t=document.createElementNS(NS,'text');t.setAttribute('x',x);t.setAttribute('y',y);t.setAttribute('text-anchor','middle');t.setAttribute('class',cls);t.setAttribute('font-size',size);t.textContent=str;svg.appendChild(t);return t;}
     const L=D.labels;
     Object.entries(L.states).forEach(([n,[x,y]])=>{const nm=n.replace(' (S)','');const el=text(nm,x,y+8,'t-state',nm.includes('TERRITORY')?23:25);if(el)el.setAttribute('data-place',nm.replace(' TERRITORY','').trim().toLowerCase());});
-    text('THE FEDERATED REPUBLIC OF',L.country_label[0],L.country_label[1]-24,'t-country',17);
-    text('T O R E N T H I A',L.country_label[0],L.country_label[1]+10,'t-country',36);
     Object.entries(L.neighbors).forEach(([n,[x,y]])=>text(n,x,y+8,'t-neighbor',n==='CALDRIS'||n==='VALEDON'?31:23));
     Object.entries(L.water).forEach(([n,[x,y]])=>text(n,x,y+7,'t-water',n==='Western Sea'?27:24));
     Object.entries(L.cities).forEach(([n,v])=>{const cap=v[2]==='capital';const c=document.createElementNS(NS,'circle');c.setAttribute('cx',v[0]);c.setAttribute('cy',v[1]);c.setAttribute('r',cap?7:5);c.setAttribute('fill',cap?'#C9A84C':'#f6f1e6');c.setAttribute('stroke','#1B2A4A');c.setAttribute('stroke-width',2);svg.appendChild(c);text(cap?n.toUpperCase():n,v[0],v[1]+26,'t-city',cap?20:19);});
