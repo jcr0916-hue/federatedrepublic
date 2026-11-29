@@ -170,8 +170,14 @@ test('dual-executive freeform questions reach Sonnet with the verified cross-dom
 test('Navigator homepage presents freeform guidance instead of preset question chips', () => {
   const fs = require('node:fs');
   const html = fs.readFileSync('index.html','utf8');
-  assert.match(html, /Ask in your own words/);
-  assert.match(html, /How do the Civic and Legat Consuls divide executive authority\?/);
+  // The home page's single search box takes jumps, searches and freeform questions; questions reach the
+  // Navigator through its optional-AI "Ask" row, with the privacy link beside the box.
+  assert.match(html, /data-fs-home/);
+  assert.match(html, /Questions use an optional AI tool/);
+  assert.match(html, /href="ai-features\.html"/);
+  const search = fs.readFileSync('site-search.js','utf8');
+  assert.match(search, /Ask the Constitution/);
+  assert.match(search, /Optional AI tool/);
   assert.doesNotMatch(html, /class="nav-chip"/);
   assert.doesNotMatch(html, /function setNav\(/);
   assert.match(html, /What the Constitution establishes/);

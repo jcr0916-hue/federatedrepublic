@@ -115,7 +115,7 @@ export default function (eleventyConfig) {
   // Assets Eleventy does not template — copy through untouched.
   // If any of these is missing from _site, every page that uses it 404s.
   const passthrough = [
-    "site.css", "links.css", "republic.css", "nav.js", "discovery.js", "related-rail.js", "map-data.js", "search-index.js", "sw.js",
+    "site.css", "links.css", "republic.css", "nav.js", "site-search.js", "discovery.js", "related-rail.js", "map-data.js", "search-index.js", "sw.js",
     "favicon.ico", "favicon-32.png", "apple-touch-icon.png",
     "torenthia.css", "fonts/torenthia", "torenthia-favicon-32.png", "torenthia-apple-touch-icon.png", "torenthia-share.png",
     "verentum-four-founders-card.webp",

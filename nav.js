@@ -57,3 +57,30 @@
   });
  }
 })();
+
+/* Site search: the script loads the first time it is needed (menu button, "/" key, or the home page box). */
+(function(){
+ let loading=null;
+ function load(){
+  if(window.FRSearch&&window.FRSearch.open)return Promise.resolve(window.FRSearch);
+  if(!loading)loading=new Promise(function(resolve,reject){
+   const s=document.createElement('script');s.src='/site-search.js';
+   s.onload=function(){resolve(window.FRSearch)};s.onerror=function(){loading=null;reject(new Error('search unavailable'))};
+   document.head.appendChild(s);
+  });
+  return loading;
+ }
+ function open(from){load().then(function(api){api.open(from)}).catch(function(){location.href='/index.html'});}
+ document.addEventListener('click',function(e){
+  const trigger=e.target.closest('[data-site-search]');
+  if(!trigger)return;
+  e.preventDefault();open(trigger);
+ });
+ document.addEventListener('keydown',function(e){
+  if(e.key!=='/'||e.ctrlKey||e.metaKey||e.altKey||!document.querySelector('[data-site-search]'))return;
+  const t=e.target;
+  if(t&&(/^(input|textarea|select)$/i.test(t.tagName)||t.isContentEditable))return;
+  e.preventDefault();open(null);
+ });
+ if(document.querySelector('[data-fs-home]'))load();
+})();

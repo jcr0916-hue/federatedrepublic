@@ -1,69 +1,36 @@
 [
   {
-    "label": "Start Here",
-    "url": "index.html#start-here"
-  },
-  {
     "label": "Constitution",
     "links": [
-      [
-        "Read the Constitution",
-        "annotated.html"
-      ],
-      [
-        "Explore by question",
-        "annotated.html#reading-paths"
-      ],
-      [
-        "Design History & Change Log",
-        "constitutional-history.html"
-      ],
-      [
-        "Download the Constitution (PDF)",
-        "constitution-current.pdf"
-      ]
+      ["Read the Constitution", "annotated.html"],
+      ["Explore by question", "annotated.html#reading-paths"],
+      ["Download the Constitution (PDF)", "constitution-current.pdf"]
     ]
+  },
+  {
+    "label": "Scenarios",
+    "url": "scenarios.html"
   },
   {
     "label": "Learn",
     "links": [
-      [
-        "Scenario Library",
-        "scenarios.html"
-      ],
-      [
-        "Diagrams",
-        "diagrams.html"
-      ],
-      [
-        "Quick Sheets",
-        "quicksheets.html"
-      ]
+      ["Quick Sheets", "quicksheets.html"],
+      ["Diagrams", "diagrams.html"],
+      ["Glossary", "glossary.html"]
     ]
   },
   {
-    "label": "Visit our fictional world",
+    "label": "Torenthia",
     "url": "torenthia.html"
   },
   {
-    "label": "Explore",
+    "label": "About",
     "links": [
-      [
-        "Sources & Inspiration",
-        "sources.html"
-      ],
-      [
-        "AI Features & Privacy",
-        "ai-features.html"
-      ],
-      [
-        "Contact",
-        "contact.html"
-      ],
-      [
-        "Project repository",
-        "https://github.com/jcr0916-hue/federatedrepublic"
-      ]
+      ["Design History & Change Log", "constitutional-history.html"],
+      ["Sources & Inspiration", "sources.html"],
+      ["AI Features & Privacy", "ai-features.html"],
+      ["Contact", "contact.html"],
+      ["Project repository", "https://github.com/jcr0916-hue/federatedrepublic"]
     ]
   }
 ]
