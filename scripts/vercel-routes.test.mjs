@@ -41,8 +41,54 @@ test('the existing site is unchanged', () => {
   assert.deepEqual(resolve('thefederatedrepublic.org', '/'), { dest: '/index.html' });
   assert.deepEqual(resolve('thefederatedrepublic.org', '/annotated.html'), { dest: '/annotated.html' });
   assert.deepEqual(resolve('thefederatedrepublic.org', '/annotated'), { dest: '/annotated.html' });
-  assert.deepEqual(resolve('thefederatedrepublic.org', '/torenthia.html'), { dest: '/torenthia.html' });
   assert.deepEqual(resolve('example.vercel.app', '/'), { dest: '/index.html' });
+  for (const page of ['/scenarios.html', '/glossary', '/quicksheet-fiscal.html', '/sources.html', '/constitution-current.pdf', '/site.css', '/images/x.png'])
+    assert.ok(resolve('thefederatedrepublic.org', page)?.dest, `${page} must still be served by the main site`);
+});
+
+test('moved Torenthia paths redirect from the main site to torenthia.org', () => {
+  const to = (p, t) => assert.deepEqual(resolve('thefederatedrepublic.org', p), { redirect: t, status: 308 }, p);
+  to('/torenthia.html', 'https://torenthia.org/torenthia.html');
+  to('/torenthia', 'https://torenthia.org/torenthia.html');
+  to('/atlas.html', 'https://torenthia.org/atlas.html');
+  to('/torenthia-news-089.html', 'https://torenthia.org/torenthia-news-089.html');
+  to('/torenthia-state-harren.html', 'https://torenthia.org/torenthia-state-harren.html');
+  to('/dossier-korda', 'https://torenthia.org/dossier-korda.html');
+  to('/territory-solara.html', 'https://torenthia.org/territory-solara.html');
+  to('/crossroads.html', 'https://torenthia.org/crossroads.html');
+  to('/republic-at-a-glance.html', 'https://torenthia.org/republic-at-a-glance.html');
+  to('/state-tests.html', 'https://torenthia.org/state-tests.html');
+  to('/state-constitution-harren.html', 'https://torenthia.org/state-constitution-harren.html');
+  to('/state-tests/harren/x.html', 'https://torenthia.org/state-tests/harren/x.html');
+  to('/State%20Constitutions/harren-state-constitution.md', 'https://torenthia.org/State%20Constitutions/harren-state-constitution.md');
+  to('/State Constitutions/harren-state-constitution.md', 'https://torenthia.org/State%20Constitutions/harren-state-constitution.md');
+  // Preview deployments follow the same rules as the main host.
+  assert.deepEqual(resolve('example.vercel.app', '/atlas'), { redirect: 'https://torenthia.org/atlas.html', status: 308 });
+});
+
+test('the staged Torenthia tree is not reachable on the main host', () => {
+  assert.deepEqual(resolve('thefederatedrepublic.org', '/_torenthia/atlas.html'), { redirect: 'https://torenthia.org/atlas.html', status: 308 });
+  assert.deepEqual(resolve('thefederatedrepublic.org', '/_torenthia/'), { redirect: 'https://torenthia.org/', status: 308 });
+  assert.deepEqual(resolve('thefederatedrepublic.org', '/_torenthia'), { redirect: 'https://torenthia.org/', status: 308 });
+});
+
+test('the redirects never fire on torenthia.org itself', () => {
+  assert.deepEqual(resolve('torenthia.org', '/atlas.html'), { dest: '/_torenthia/atlas.html' });
+  assert.deepEqual(resolve('torenthia.org', '/state-tests/harren/x.html'), { dest: '/_torenthia/state-tests/harren/x.html' });
+});
+
+test('every page of each built site is routed to its own site from the main host (when built)', { skip: !fs.existsSync('.cache/sites/torenthia') || !fs.existsSync('.cache/sites/framework') }, () => {
+  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]);
+  const rels = (base) => walk(base).map((f) => path.relative(base, f).split(path.sep).join('/'));
+  for (const rel of rels('.cache/sites/torenthia')) {
+    if (rel === 'sitemap.xml' || rel === 'sw.js') continue; // each site has its own; the main host keeps its own
+    const got = resolve('thefederatedrepublic.org', '/' + encodeURI(rel));
+    if (/\.html$/.test(rel) || rel.startsWith('State Constitutions/')) assert.equal(got?.redirect, 'https://torenthia.org/' + encodeURI(rel), `${rel} must move to torenthia.org`);
+  }
+  for (const rel of rels('.cache/sites/framework').filter((r) => r.endsWith('.html') && r !== '404.html')) {
+    const got = resolve('thefederatedrepublic.org', '/' + encodeURI(rel));
+    assert.ok(got?.dest && !got.redirect, `${rel} must stay on the main site`);
+  }
 });
 
 test('every Torenthia page resolves on torenthia.org (when the sites have been built)', { skip: !fs.existsSync('.cache/sites/torenthia') }, () => {

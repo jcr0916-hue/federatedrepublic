@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { currentSite, siteOfPath, rewriteUrl, rewriteHtmlLinks, pruneOtherSite, sitemapXml, movedPaths, SITES } from '../lib/sites.mjs';
+import { currentSite, siteOfPath, rewriteUrl, rewriteHtmlLinks, pruneOtherSite, sitemapXml, movedPaths, partitionProblems, SITES } from '../lib/sites.mjs';
 
 test('SITE flag: unset means the single site; bad values fail loudly', () => {
   assert.equal(currentSite({}), null);
@@ -61,4 +61,14 @@ test('prune removes only the other site, then empty directories; sitemap lists o
 
 test('moved paths for the cutover redirect list', () => {
   assert.deepEqual(movedPaths(['glossary.html', 'torenthia.html', 'atlas.html']), ['atlas.html', 'torenthia.html']);
+});
+
+test('partitionProblems: a clean split passes; leaks, gaps and strays are named', () => {
+  const single = new Set(['index.html', 'atlas.html', '404.html']);
+  assert.deepEqual(partitionProblems(single, new Set(['index.html', '404.html']), new Set(['atlas.html'])), []);
+  const bad = partitionProblems(single, new Set(['index.html', 'atlas.html']), new Set(['index.html', 'extra.html']));
+  assert.ok(bad.some((p) => /framework tree contains atlas\.html/.test(p)));
+  assert.ok(bad.some((p) => /Torenthia tree contains index\.html/.test(p)));
+  assert.ok(bad.some((p) => /extra\.html is in the Torenthia tree but not in the single-site build/.test(p)));
+  assert.ok(partitionProblems(single, new Set(['index.html']), new Set()).some((p) => /atlas\.html is in the single-site build but in neither tree/.test(p)));
 });
