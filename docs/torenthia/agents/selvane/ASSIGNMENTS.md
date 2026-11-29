@@ -4,7 +4,6 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-- **The filing seat: Weller County waits for a ballot date (kind `article`, track `canon`).** John marked this idea GO on the idea board (inbox `6d0cec19`, 2026-11-28). Write it as canon from your filed draft: Ottoline Pree records a candidate's visit as information only and tells a voter no ballot date is set. Check the deputy registrar's authority and the county's role against the Selvane constitution and NRS 116, and say no date has been set. Keep Year 14, Month 2. (Assigned by the Central Editor.)
 
 - **State test pitch round (kind `pitch`, track `idea`).** John wants each State to show three to five constitutional tests across the Republic's first twelve years: the State wrote its constitution, and the record shows it meeting pressure over time. Selvane has 1 published; pitch **2** more (they would be tests 02, 03). Pitches only: draft no article.
   - **Already published (do not repeat these provisions or cases):** test 01 "The Appointment No One Could Block" (Year 10, Month 03; §§7, 28, 31, 64).
@@ -13,3 +12,5 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
   - **Hold the line:** no new officeholders named as current, no federal or Territory consequences, no sequence numbers, and the fictional date stays at Year 14, Month 2. If your constitution cannot support 2 distinct fresh tests, pitch fewer and say which section is the limit. (Assigned by the Central Editor, 2026-11-27, on John's yes; the choices are yours to judge.)
 
 ## Done
+
+- **The filing seat: Weller County waits for a ballot date (kind `article`, track `canon`).** John marked this idea GO on the idea board (inbox `6d0cec19`, 2026-11-28). Write it as canon from your filed draft: Ottoline Pree records a candidate's visit as information only and tells a voter no ballot date is set. Check the deputy registrar's authority and the county's role against the Selvane constitution and NRS 116, and say no date has been set. Keep Year 14, Month 2. (Assigned by the Central Editor.) **Done 2026-11-29:** accepted with edits as entry 2 of the Ottoline Pree Dispatch.
