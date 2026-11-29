@@ -70,14 +70,10 @@
     <div class="tb-consul">
       <span class="tb-consul-name">{{ ex.name }} <span>&middot; {{ ex.office }}</span></span>
       {%- for m in ex.metrics %}
-      <div class="tb-metric"><span>{{ m.label }}</span><b>{{ m.value }}{{ m.unit }}{% if m.of %} / {{ m.of }}{% endif %}</b></div>
-      {%- if m.of %}
-      <div class="tb-bar" role="img" aria-label="{{ m.value }} of {{ m.of }}{% if m.threshold %}; {{ m.threshold }} needed{% endif %}"><div class="tb-bar-fill" style="width:{{ (m.value / m.of * 100) | round(1) }}%"></div>{% if m.threshold %}<div class="tb-bar-line" style="left:{{ (m.threshold / m.of * 100) | round(1) }}%"></div>{% endif %}</div>
-      {%- if m.threshold %}<span class="tb-margin">{{ m.thresholdLabel }} &middot; {{ m.value - m.threshold }} votes of margin</span>{% endif %}
-      {%- endif %}
+      <div class="tb-metric"><span>{{ m.label }}</span><b>{{ m.value }}{{ m.unit }}</b></div>
       {%- endfor %}
-      {%- if not ex.metrics[0].threshold %}<p class="tb-consul-note">{{ ex.note | safe }}</p>{% endif %}
-      {%- if ex.poll %}<p class="tb-poll-source">Approval: <a href="{{ ex.poll.url }}">{{ ex.poll.pollster }}</a>, {{ ex.poll.date | worldDateLabel }} &middot; {{ ex.poll.n }} adults, &plusmn;{{ ex.poll.moe }}</p>{% endif %}
+      <p class="tb-consul-note">{{ ex.note | safe }}</p>
+      {%- if ex.poll %}<p class="tb-poll-source">Public support: <a href="{{ ex.poll.url }}">{{ ex.poll.pollster }}</a>, {{ ex.poll.date | worldDateLabel }} &middot; {{ ex.poll.n }} adults, &plusmn;{{ ex.poll.moe }}</p>{% endif %}
     </div>
     {%- endfor %}
     <a class="tb-more" href="quicksheet-article-2.html">Why two Consuls? The rule in plain English &rarr;</a>

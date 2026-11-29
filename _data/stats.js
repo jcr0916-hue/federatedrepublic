@@ -22,17 +22,7 @@ const executive = [
     since: "Y13 M9",
     metrics: [
       {
-        label: "Assembly support",
-        value: 266,
-        prior: 274,
-        of: 500,
-        // §2.6 constructive vote: absolute majority of full seated membership
-        threshold: 251,
-        thresholdLabel: "251 to survive",
-        tier: "high",
-      },
-      {
-        label: "Public approval",
+        label: "Public support",
         value: 43,
         prior: 46,
         unit: "%",
@@ -40,7 +30,7 @@ const executive = [
       },
     ],
     note:
-      "Her working Assembly count is fifteen votes above the survival line, down from the 274 that installed her. The §12.6 review remains the pressure point, and the Assembly campaign now makes every district a count.",
+      "Public support has slipped three points from 46%. The §12.6 review remains the pressure point, and the Assembly campaign now makes every district a count.",
   },
   {
     name: "Casimir Rehn",
@@ -48,7 +38,7 @@ const executive = [
     since: "external domain",
     metrics: [
       {
-        label: "Public approval",
+        label: "Public support",
         value: 63,
         prior: 61,
         unit: "%",
@@ -56,7 +46,7 @@ const executive = [
       },
     ],
     note:
-      "The Legat Consul answers to no confidence vote — the office is not the Assembly's to remove. Approval here is standing, not survival.",
+      "The Legat Consul answers to no confidence vote — the office is not the Assembly's to remove. Public support here is standing, not survival.",
   },
 ];
 
