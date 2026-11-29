@@ -125,10 +125,6 @@ body { background: var(--paper); color: var(--ink); }
 .tb-consul-name span { font-weight: 400; color: var(--ink3); }
 .tb-metric { display: flex; justify-content: space-between; font-size: 0.875rem; color: var(--ink2); }
 .tb-metric b { font-variant-numeric: tabular-nums; }
-.tb-bar { position: relative; height: 14px; background: #E1E1DB; }
-.tb-bar-fill { position: absolute; inset: 0 auto 0 0; background: var(--flag-navy); }
-.tb-bar-line { position: absolute; top: -5px; bottom: -5px; width: 2px; background: var(--flag-red); }
-.tb-margin { font-size: 0.8rem; font-weight: 600; color: var(--flag-red); }
 .tb-poll-source { font-size: 0.8rem; line-height: 1.45; color: var(--ink4); }
 .tb-consul-note { font-size: 0.875rem; line-height: 1.5; color: var(--ink3); }
 

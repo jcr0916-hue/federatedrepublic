@@ -12,7 +12,7 @@ const polls = records.filter((r) => r.data.worldPoll)
   .sort((a, b) => a.data.worldDate.localeCompare(b.data.worldDate, 'en', { numeric: true }) || (a.data.worldSeq ?? 0) - (b.data.worldSeq ?? 0));
 
 // Before the first documented national poll, the Stats ledger's figures are the baseline.
-const ledger = Object.fromEntries(stats.executive.flatMap((ex) => ex.metrics.filter((m) => m.label === 'Public approval').map((m) => [ex.name, { value: m.value, fromLedger: true }])));
+const ledger = Object.fromEntries(stats.executive.flatMap((ex) => ex.metrics.filter((m) => m.label === 'Public support').map((m) => [ex.name, { value: m.value, fromLedger: true }])));
 const priorByScope = { national: { ...ledger } };
 const areas = areasFrom(stats);
 let failed = 0;

@@ -41,14 +41,14 @@ test('approval moves slowly unless a published record explains it', () => {
   assert.equal(CAP.firstPoll, 5);
 });
 
-test('the newest national poll feeds the Consuls approval; Assembly support is untouched', () => {
+test('the newest national poll feeds the Consuls public support; no Assembly count is shown', () => {
   const rec = (seq, date, value, scope = 'national') => ({ url: `/p${seq}.html`, data: { worldSeq: seq, worldDate: date, worldTitle: `Poll ${seq}`, worldPoll: { ...good(), scope, area: scope === 'local' ? 'Korda' : undefined, questions: [{ measure: 'approval', subject: 'Elin Thoss', results: { Approve: value } }] } } });
   const pieces = [rec(2, '14.03', 45), rec(1, '14.02', 44), rec(3, '14.04', 30, 'local')];
   assert.equal(latestApproval(pieces)['Elin Thoss'].value, 45);
   const ex = withPolls(stats.executive, pieces);
   const thoss = ex.find((e) => e.name === 'Elin Thoss');
-  assert.equal(thoss.metrics.find((m) => m.label === 'Public approval').value, 45);
-  assert.equal(thoss.metrics.find((m) => m.label === 'Assembly support').value, stats.executive[0].metrics[0].value);
+  assert.equal(thoss.metrics.find((m) => m.label === 'Public support').value, 45);
+  assert.deepEqual(thoss.metrics.map((m) => m.label), ['Public support']);
   assert.equal(ex.find((e) => e.name === 'Casimir Rehn').poll, undefined);
 });
 
