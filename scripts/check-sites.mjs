@@ -87,6 +87,9 @@ for (const id of Object.keys(SITES)) {
     // The Torenthia site says it is fictional on every page; the framework site never carries that footer.
     if (id === 'torenthia' && /<footer\b/.test(html) && !html.includes('footer-fiction')) problems.push(`torenthia/${p}: footer lacks the fictional-country notice`);
     if (id === 'framework' && html.includes('footer-fiction')) problems.push(`framework/${p}: carries the Torenthia footer`);
+    // Torenthia pages carry Torenthia's own look; framework pages never do.
+    if (id === 'torenthia' && /<\/head>/i.test(html) && !html.includes('href="/torenthia.css"')) problems.push(`torenthia/${p}: missing torenthia.css`);
+    if (id === 'framework' && html.includes('href="/torenthia.css"')) problems.push(`framework/${p}: loads torenthia.css`);
     // 3. Canonical / og:url use the site's own origin.
     for (const m of html.matchAll(/<link\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)["']/gi)) {
       if (!m[1].startsWith(SITES[id].origin + '/')) problems.push(`${id}/${p}: canonical ${m[1]} is not on ${SITES[id].origin}`);

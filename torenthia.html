@@ -20,39 +20,131 @@
   <a href="#main-content" class="skip-nav">Skip to main content</a>
   {% include "nav.njk" %}
 
-<main id="main-content" class="torenthia-home"><section class="world-orientation refresh-wrap"><div><span class="section-kicker">The living world</span><h1>The Federated Republic of Torenthia</h1><p>Torenthia is the fictional republic where this Constitution is put into practice. Elections proceed, courts decide, territories seek statehood, and every major act leaves a public record.</p><div class="hub-doors" role="group" aria-label="Ways into Torenthia"><a class="hub-door" href="#republic-now"><span class="hub-door-kicker">Follow the stories</span><span class="hub-door-title">The Republic Now</span><span class="hub-door-text">Four active constitutional files, each with its full timeline.</span></a><a class="hub-door" href="torenthia-record.html"><span class="hub-door-kicker">Read the news</span><span class="hub-door-title">The Record</span><span class="hub-door-text">Reporting, official notices and court rulings, newest first.</span></a><a class="hub-door" href="republic-at-a-glance.html"><span class="hub-door-kicker">Explore the place</span><span class="hub-door-title">States &amp; Territories</span><span class="hub-door-text">A map where a point lights up when there is something new.</span></a></div><p class="hub-also hub-calendar"><strong>Reading dates:</strong> Torenthia counts years from Day Zero (Year 0), when the Republic&rsquo;s founding was certified. A date such as &ldquo;Year 14, Month 2&rdquo; gives the year and the month within it, from 1 to 12.</p><p class="hub-also">Also: <a href="scenario-the-first-twelve-years.html">The first twelve years</a> · <a href="atlas.html">The Atlas</a> · <a href="annotated.html">The Constitution</a></p></div></div><figure class="torenthia-flag-figure"><a href="scenario-the-first-twelve-years.html#four-founders" aria-label="How the national flag came to be"><img src="flags/torenthia-four-founders.svg" width="900" height="600" alt="Four Founders, Torenthia's national flag: a deep navy field with four muted goldenrod diagonal saltire arms bordered by thin white lines edged in dark red, and a pure white four-point central star."></a><figcaption>Four Founders, the flag of the Republic · <a href="scenario-the-first-twelve-years.html#four-founders">The story of the flag</a></figcaption></figure></section>
-<div class="refresh-wrap">{% include "current-files.njk" %}</div><section class="refresh-wrap"><h2 id="the-record">Latest from Torenthia</h2>{% set latestFour = collections.narrativeWorld | reverse | take(4) %}<div class="record-grid">{% for p in latestFour %}{% include "record-card.njk" %}{% endfor %}</div>{% set voices = collections.world | voices(latestFour, 4) %}{% if voices.length %}<div class="voices" id="dispatches"><span class="section-kicker">Voices &amp; dispatches</span><ul class="voices-list">{% for p in voices %}<li><a href="{{ p.url }}">{{ p.data.worldTitle }}</a><span class="meta">{{ p.data.worldOutlet }} · {{ p.data.worldDate | worldDateLabel }}</span></li>{% endfor %}</ul></div>{% endif %}<div class="link-row"><a href="torenthia-record.html">Read the complete Record →</a><a href="republic-at-a-glance.html">See which places have news →</a></div></section><div class="stats-band"><div class="stats-inner">        <!-- 1 · THE EXECUTIVE (most dynamic) -->
-        <section class="sblock">
-          <span class="sblock-vol">most dynamic</span>
-          <div class="sblock-eye">The Executive</div>
-          <h3 class="sblock-title">Where the Two Consuls Stand</h3>
-          <p class="sblock-sub">Co-equal offices, tracked apart. Assembly support is the floor of a Civic Consul&rsquo;s survival under &sect;2.6; public approval is a separate weather entirely.</p>
-          <div class="dial-grid">
-            {%- for ex in stats.executive %}
-            <div class="dial-card">
-              <div class="dial-who">{{ ex.name }}</div>
-              <div class="dial-role">{{ ex.office }} &middot; {{ ex.since }}</div>
-              {%- for m in ex.metrics %}
-              <div class="dial-metric">
-                <div class="dial-label">
-                  <span>{{ m.label }}</span>
-                  <span class="dial-val tier-{{ m.tier }}">{{ m.value }}{{ m.unit }}{% if m.of %}<span class="dial-of"> / {{ m.of }}</span>{% endif %}</span>
-                </div>
-                <div class="dial-bar">
-                  <div class="dial-fill fill-{{ m.tier }}" style="width:{% if m.of %}{{ (m.value / m.of * 100) | round(1) }}{% else %}{{ m.value }}{% endif %}%"></div>
-                  {%- if m.threshold %}
-                  <div class="dial-thresh" style="left:{{ (m.threshold / m.of * 100) | round(1) }}%"><span class="dial-thresh-lbl">{{ m.thresholdLabel }}</span></div>
-                  {%- endif %}
-                </div>
-              </div>
-              {%- endfor %}
-              <div class="dial-note">{{ ex.note | safe }}</div>
-            </div>
-            {%- endfor %}
-          </div>
-        </section>
+<main id="main-content" class="torenthia-home">
+<div class="tb">
+{%- set lead = currentFiles[0] %}
+{%- set leadRecords = collections.world | dossierRecords(lead) %}
+<header class="tb-masthead">
+  <div class="tb-mast-row">
+    <div class="tb-dateline">
+      <strong>{{ collections.world | worldNewest | worldDateLabel }}</strong>
+      <details><summary>How Torenthian dates work</summary><p>Torenthia counts years from Day Zero (Year 0), when the Republic&rsquo;s founding was certified. A date such as &ldquo;Year 14, Month 2&rdquo; gives the year and the month within it, from 1 to 12.</p></details>
+    </div>
+    <h1><a class="tb-wordmark" href="torenthia.html"><img src="flags/torenthia-four-founders.svg" width="72" height="48" alt=""><span>Torenthia</span></a></h1>
+    <form class="tb-search" role="search" action="torenthia-record.html" method="get">
+      <label for="tb-q" class="visually-hidden">Search the Record</label>
+      <input id="tb-q" name="q" type="search" placeholder="Search people, places, rules">
+    </form>
+  </div>
+  <p class="tb-tagline">The Federated Republic of Torenthia &middot; a fictional country and its public record</p>
+  <div class="tb-masthead-rule" aria-hidden="true"></div>
+</header>
 
-<section class="sblock"><h2>The Open Question</h2><p>{{ currentFiles[2].question }}</p><p>{{ currentFiles[2].summary }}</p><a href="dossier-fiscal-equalization.html">Follow the fiscal equalization file →</a></section></div></div><section class="refresh-wrap visual-world-rail">
+<section class="tb-section tb-door" aria-labelledby="tb-door">
+  <h2 id="tb-door" class="tb-kicker">Where do you want to go?</h2>
+  <div class="tb-door-grid">
+    <a href="#republic-now"><span class="tb-door-title">Follow a story</span><span class="tb-door-text">Every live constitutional file, each with its full timeline.</span></a>
+    <a href="torenthia-record.html"><span class="tb-door-title">Read the news</span><span class="tb-door-text">Reporting, notices and court rulings from across the Republic.</span></a>
+    <a href="republic-at-a-glance.html"><span class="tb-door-title">Explore the map</span><span class="tb-door-text">States and Territories. A point lights up where there is news.</span></a>
+    <a href="#people"><span class="tb-door-title">Meet the people</span><span class="tb-door-text">The two Consuls, and the residents writing in.</span></a>
+    <a href="annotated.html"><span class="tb-door-title">See the rules</span><span class="tb-door-text">The Constitution behind every event, clause by clause.</span></a>
+  </div>
+  <p class="tb-newcomer">New to Torenthia? <a href="scenario-the-first-twelve-years.html">Begin with the first twelve years &rarr;</a></p>
+</section>
+
+<section class="tb-section tb-lead-row" aria-label="Lead file and the state of play">
+  <article class="tb-lead">
+    <span class="tb-kicker">Lead file &middot; {{ lead.tag }}</span>
+    <h2><a href="dossier-{{ lead.id }}.html">{{ lead.title }}</a></h2>
+    <p class="tb-dek">{{ lead.question }}</p>
+    {%- if lead.image %}
+    <figure><img src="{{ lead.image }}" alt="{{ lead.imageAlt }}" width="1200" height="680" loading="lazy"><figcaption>{{ lead.caption }}</figcaption></figure>
+    {%- endif %}
+    <p class="tb-body">{{ lead.summary }}</p>
+    <span class="tb-asof">As of {{ leadRecords | worldNewest | worldDateLabel }}</span>
+    <a class="tb-more" href="dossier-{{ lead.id }}.html">Follow the {{ lead.short }} file &rarr;</a>
+  </article>
+  <aside class="tb-play" aria-labelledby="tb-play">
+    <div class="tb-play-head"><h2 id="tb-play">State of play</h2><span class="tb-asof">From the record</span></div>
+    {%- for ex in stats.executive %}
+    <div class="tb-consul">
+      <span class="tb-consul-name">{{ ex.name }} <span>&middot; {{ ex.office }}</span></span>
+      {%- for m in ex.metrics %}
+      <div class="tb-metric"><span>{{ m.label }}</span><b>{{ m.value }}{{ m.unit }}{% if m.of %} / {{ m.of }}{% endif %}</b></div>
+      {%- if m.of %}
+      <div class="tb-bar" role="img" aria-label="{{ m.value }} of {{ m.of }}{% if m.threshold %}; {{ m.threshold }} needed{% endif %}"><div class="tb-bar-fill" style="width:{{ (m.value / m.of * 100) | round(1) }}%"></div>{% if m.threshold %}<div class="tb-bar-line" style="left:{{ (m.threshold / m.of * 100) | round(1) }}%"></div>{% endif %}</div>
+      {%- if m.threshold %}<span class="tb-margin">{{ m.thresholdLabel }} &middot; {{ m.value - m.threshold }} votes of margin</span>{% endif %}
+      {%- endif %}
+      {%- endfor %}
+      {%- if not ex.metrics[0].threshold %}<p class="tb-consul-note">{{ ex.note | safe }}</p>{% endif %}
+    </div>
+    {%- endfor %}
+    <a class="tb-more" href="quicksheet-article-2.html">Why two Consuls? The rule in plain English &rarr;</a>
+  </aside>
+</section>
+
+<section class="tb-section" id="republic-now" aria-labelledby="republic-now-h">
+  <div class="tb-rule"><h2 id="republic-now-h">The Republic Now</h2><span class="tb-aside">The open question in each live file</span></div>
+  <div class="tb-files">
+    {%- for file in currentFiles %}{% set dossierRecords = collections.world | dossierRecords(file) %}
+    <article class="tb-file">
+      <span class="tb-tag">{{ file.tag }}</span>
+      <h3><a href="dossier-{{ file.id }}.html">{{ file.short }}</a></h3>
+      <p class="tb-stake">{{ file.question }}</p>
+      <span class="tb-asof">As of {{ dossierRecords | worldNewest | worldDateLabel }}</span>
+      <a class="tb-more" href="dossier-{{ file.id }}.html">Follow this file &rarr;</a>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="tb-section" id="the-record" aria-labelledby="tb-papers">
+  <div class="tb-rule"><h2 id="tb-papers">From the papers</h2><a class="tb-more" href="torenthia-record.html">The complete Record &rarr;</a></div>
+  {%- set latestFour = collections.narrativeWorld | reverse | take(4) %}
+  <div class="tb-papers">
+    {%- for p in latestFour %}
+    {%- if p.data.worldKind == 'nrs' %}{% set paperClass = 'official' %}{% elif p.data.worldKind == 'sc' %}{% set paperClass = 'court' %}{% else %}{% set paperClass = p.data.worldOutlet | slugify %}{% endif %}
+    <article class="tb-paper tb-paper--{{ paperClass }}">
+      <div class="tb-paper-mast"><span class="tb-outlet">{% if p.data.worldKind == 'nrs' %}Official record{% elif p.data.worldKind == 'sc' %}Supreme Court{% else %}{{ p.data.worldOutlet }}{% endif %}</span><span class="tb-paper-date">{{ p.data.worldDate | worldDateLabel }}</span></div>
+      <h3><a href="{{ p.url }}">{{ p.data.worldTitle }}</a></h3>
+      <p>{{ p.data.worldBlurb }}</p>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="tb-section" id="the-map" aria-labelledby="tb-map">
+  <div class="tb-map-row">
+    <div class="tb-map-text">
+      <div class="tb-rule"><h2 id="tb-map">The Map</h2></div>
+      <p class="tb-intro">Every State and Territory, with its constitution, its papers and its open files. Gold points are the places in the latest coverage.</p>
+      {%- set placesNow = collections.world | areaActivity | recentAreas(4) %}
+      <ul class="tb-places">
+        {%- for a in placesNow %}
+        <li><a href="{{ a.url }}"><span class="tb-place">{{ a.name }}<span>{{ a.kind }}</span></span><span class="tb-place-latest">{{ a.latest.title }}</span></a></li>
+        {%- endfor %}
+      </ul>
+      <a class="tb-more" href="republic-at-a-glance.html">Open the full map &rarr;</a>
+    </div>
+    <a class="tb-map" href="republic-at-a-glance.html" aria-label="Open the map of States and Territories">
+      <img src="{{ geography.baseImage }}" width="1536" height="1024" alt="" loading="lazy">
+      {%- for a in placesNow %}{% if areaPoints[a.name] %}<span class="tb-map-pt" aria-hidden="true" style="left:{{ areaPoints[a.name].left }}%;top:{{ areaPoints[a.name].top }}%"></span>{% endif %}{% endfor %}
+    </a>
+  </div>
+</section>
+
+<section class="tb-section" id="people" aria-labelledby="tb-voices">
+  <div class="tb-rule"><h2 id="tb-voices">Voices &amp; dispatches</h2><span class="tb-aside">First-person accounts from across the Republic</span></div>
+  {%- set voices = collections.world | voices(latestFour, 4) %}
+  <div class="tb-voices" id="dispatches">
+    {%- for p in voices %}
+    <a class="tb-voice" href="{{ p.url }}"><span class="tb-voice-name">{{ p.data.worldAuthor or p.data.worldTitle }}</span><span class="tb-voice-role">{{ p.data.worldBlurb | roleLine(p.data.worldAuthor) }}</span><span class="tb-asof">{{ p.data.worldOutlet }} &middot; {{ p.data.worldDate | worldDateLabel }}</span></a>
+    {%- endfor %}
+  </div>
+  <div class="tb-links"><a class="tb-more" href="torenthia-record.html">Read the complete Record &rarr;</a><a class="tb-more" href="republic-at-a-glance.html">See which places have news &rarr;</a></div>
+</section>
+</div>
+<section class="refresh-wrap visual-world-rail">
   {% set relatedRailId = 'faces-places' %}
   {% set relatedRailEyebrow = 'Faces & places' %}
   {% set relatedRailTitle = 'See the Republic' %}

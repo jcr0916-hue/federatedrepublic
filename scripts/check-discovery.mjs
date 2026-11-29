@@ -77,7 +77,9 @@ console.log('Verified every dossier timeline/date; Korda roster is core and camp
 const {narrativeWorld,streamRecords}=await import('../lib/world.mjs');
 for(const file of ['index.html','torenthia.html']){
  const doc=docs.get(file);
- const latest=DomUtils.findOne(n=>n.name==='section'&&DomUtils.findOne(h=>h.name==='h2'&&DomUtils.textContent(h)==='Latest from Torenthia',n.children,true),doc.children,true);
+ const heading=file==='torenthia.html'?'From the papers':'Latest from Torenthia';
+ const latest=DomUtils.findOne(n=>n.name==='section'&&DomUtils.findOne(h=>h.name==='h2'&&DomUtils.textContent(h)===heading,n.children,true),doc.children,true);
+ assert.ok(latest,`${file}: ${heading} section`);
  const links=DomUtils.findAll(n=>n.name==='h3',latest.children).flatMap(h=>DomUtils.findAll(n=>n.name==='a',h.children)).map(a=>a.attribs.href.replace(/^\//,'').replace(/\.html$/,''));
  assert.deepEqual(links,narrativeWorld(world).slice(-4).reverse().map(p=>p.data.worldId),`${file}: narrative Latest`);
 }
@@ -92,14 +94,15 @@ for(const p of world){
 }
 console.log('Verified narrative Latest feeds and stream-specific Previous/Next links.');
 
-// Torenthia page: three doors, one news section, voices that never repeat the Latest cards.
+// Torenthia front page: the five ways in, one news section, voices that never repeat the Latest cards.
 {
  const hub=docs.get('torenthia.html'),hubText=DomUtils.textContent(hub);
- const doors=DomUtils.findAll(n=>n.attribs?.class==='hub-door',hub.children);
- assert.deepEqual(doors.map(d=>d.attribs.href),['#republic-now','torenthia-record.html','republic-at-a-glance.html'],'hub: three doors');
+ const doorGrid=DomUtils.findOne(n=>n.attribs?.class==='tb-door-grid',hub.children,true);
+ const doors=DomUtils.findAll(n=>n.name==='a',doorGrid?.children||[]);
+ assert.deepEqual(doors.map(d=>d.attribs.href.replace(/^https:\/\/thefederatedrepublic\.org\//,'')),['#republic-now','torenthia-record.html','republic-at-a-glance.html','#people','annotated.html'],'hub: five ways in');
  assert.ok(!hubText.includes('Reporting from the States'),'hub: state reporting folded into the news section');
  const latestIds=new Set(narrativeWorld(world).slice(-4).map(p=>p.data.worldId));
- const voices=DomUtils.findOne(n=>n.attribs?.class==='voices',hub.children,true);
+ const voices=DomUtils.findOne(n=>n.attribs?.class==='tb-voices',hub.children,true);
  const voiceIds=DomUtils.findAll(n=>n.name==='a',voices?.children||[]).map(a=>a.attribs.href.replace(/^\//,'').replace(/\.html$/,''));
  assert.ok(voiceIds.length>0&&voiceIds.every(id=>!latestIds.has(id)&&world.find(p=>p.data.worldId===id)?.data.worldKind==='dispatch'),'hub: voices are dispatches not already in Latest');
  // The Record: routine filings are marked so the page can tuck them away by default.
