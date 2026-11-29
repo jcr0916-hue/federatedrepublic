@@ -34,6 +34,9 @@ Separate entries with a line `=== RECORD ===`. For each one give:
 
 Do not assign reference numbers; the editor does.
 
+## Before you file: check the register
+The returns this desk file most often are repeats. Before keeping an entry, find its series in `RECORDS-REGISTER.md` and in the published records you were given. If the newest line in that series already covers this month's step (a completion, a schedule, a calibration group, a quarterly return), the entry is a repeat: file the next step instead (for example the re-inspection the register lists for a later month), or file fewer entries. One or two good entries beat four with a repeat among them, and an empty batch with a note saying so is acceptable. Every entry carries its full record text; a title and blurb alone are returned. Use figures, award numbers, office names and place spellings only as a published record or the register gives them; if you need a new one, list it as proposed in your notes.
+
 ## Tone
 Entries sound like records: plain, specific, unhurried, no argument. Small concrete details carry the texture. Use names only for officers who sign or are appointed to non-political posts, and list every new name in your notes. A routine return usually needs no named signatory: body and text are enough. Before keeping a name, check the registry for one-letter neighbors; never name a program, unit or fund that a source does not establish.
 
