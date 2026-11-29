@@ -7,7 +7,7 @@
     "annotation-history": "node scripts/build-annotation-history.cjs",
     "sync": "npm run constitution:archive && python3 scripts/sync-annotated.py && python3 scripts/build-constitution-md.py constitution_data.json docs/constitution-current.md && python3 scripts/build-quickref.py constitution_data.json docs/constitutional-quickref.md && python3 scripts/build-search-index.py",
     "check:assets": "node scripts/public-assets.mjs",
-    "vercel-build": "npm run build && node scripts/build-sites.mjs",
+    "vercel-build": "node scripts/vercel-build-once.mjs",
     "test:vercel-routes": "node --test scripts/vercel-routes.test.mjs",
     "test:sites": "node --test scripts/sites.test.mjs scripts/torenthia-look.test.mjs",
     "check:sites": "node scripts/check-sites.mjs",
