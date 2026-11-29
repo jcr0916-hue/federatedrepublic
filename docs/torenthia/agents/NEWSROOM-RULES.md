@@ -62,7 +62,7 @@ Where constitutional permission exists but implementing law isn't established, s
 
 ## Elections and opinion
 - Keep apart: preparations, candidate declarations, polling, provisional counts, certified results, and the constitutional consequences of a result. Without a certified result, report preparations and issues, never an outcome. Don't invent schedules, vote totals, ballot order or officeholders.
-- Simulated opinion is allowed, labeled plainly as a simulated estimate, not an actual survey: define the electorate and assumptions, show the uncertainty, the arguments on each side and how subgroups differ. Never invent fieldwork, respondents, sample sizes or margins of error; if the electorate isn't well characterized, keep it qualitative. Use the kind `report`. A fictional in-world survey with fieldwork and results needs an assignment.
+- Simulated opinion is allowed, labeled plainly as a simulated estimate, not an actual survey: define the electorate and assumptions, show the uncertainty, the arguments on each side and how subgroups differ. Never invent fieldwork, respondents, sample sizes or margins of error; if the electorate isn't well characterized, keep it qualitative. Use the kind `report`. A fictional in-world survey with fieldwork and results belongs to the Public Opinion desk; other desks may report or argue about its published polls but don't run their own.
 - Different measures are different: an installation vote, a working-support estimate and an approval figure are not interchangeable, and none is an election result.
 
 ## Limits

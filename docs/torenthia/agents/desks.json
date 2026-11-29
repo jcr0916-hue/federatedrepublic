@@ -560,6 +560,27 @@
         "torenthia/news/torenthia-news-123.html",
         "torenthia/news/torenthia-news-131.html"
       ]
+    },
+    {
+      "id": "public-opinion",
+      "name": "Public Opinion desk",
+      "jurisdiction": "Republic-wide public opinion (polling)",
+      "inboxDesk": "public-opinion",
+      "enabled": true,
+      "days": [
+        "tue"
+      ],
+      "everyWeeks": 4,
+      "weekOffset": 3,
+      "briefPath": "docs/torenthia/agents/public-opinion/BRIEF.md",
+      "assignmentsPath": "docs/torenthia/agents/public-opinion/ASSIGNMENTS.md",
+      "notesPath": "docs/torenthia/agents/public-opinion/NOTES.md",
+      "planner": null,
+      "sources": [
+        "docs/torenthia/agents/public-opinion/POLL-FRAME.md",
+        "_data/stats.js",
+        "docs/torenthia/COVERAGE.md"
+      ]
     }
   ],
   "recordsBriefPath": "docs/torenthia/agents/RECORDS-BRIEF.md",
@@ -572,11 +593,19 @@
     ],
     "maxSourceChars": 120000,
     "editorSlots": 3,
-    "passThroughReports": ["monitors", "corindal", "korda", "solara", "morantine", "verdmont"],
+    "passThroughReports": [
+      "monitors",
+      "corindal",
+      "korda",
+      "solara",
+      "morantine",
+      "verdmont"
+    ],
     "passThroughDesks": [
       "election-tracker",
       "fiscal-tracker",
-      "story-clock"
+      "story-clock",
+      "public-opinion"
     ]
   }
 }
