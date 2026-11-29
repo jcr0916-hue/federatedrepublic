@@ -18,7 +18,7 @@ The existing portraits share one look. Match it.
 - **Faces:** real-looking adults with age. Gray hair, lines and uneven skin are fine and expected. Avoid model-perfect faces.
 - **Look:** photographic, like a press or portrait photograph, not illustration, not painterly.
 - **Exceptions that exist:** a broadcaster with a lavalier microphone (Dara Voss), a reporter holding a notebook and recorder (Petra Vend), a seated pose with arms crossed (Dessa Orin), hands on a table (Ines Carrow). Use these only for those people.
-- **Known flaw to avoid:** several existing images carry a small sparkle watermark in the lower right corner. Do not reproduce it. Ask for none.
+- **Known flaw to avoid:** the library mixes Gemini and ChatGPT images. The Gemini ones carry a small sparkle mark in the lower right corner. Do not reproduce it. Ask for none.
 
 ## House look: places
 

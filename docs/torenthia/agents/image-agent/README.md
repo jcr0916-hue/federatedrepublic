@@ -47,5 +47,5 @@ Send it to Claude (the Central Editor). Claude commits it to `images/`, makes th
 4. **Casimir Rehn** is shown in a dark uniform with ribbons; the record does not establish a uniform. The agent uses it only for him.
 5. **Reya Solt, Aldric Feyn, Dara Voss and Yelka Sarn** have no pronouns in the registry; the portraits show a woman, a man, a woman and a woman. The agent avoids stating a gender in captions.
 6. **The new Verentum broader-city image** you approved was never committed. If you still have it, it should be added.
-7. **Sparkle watermark** on several existing portraits (lower right). The agent never reproduces it. Cropping or re-making those portraits is a separate job.
+7. **Sparkle mark** on the existing portraits made with Gemini (lower right); the rest came from ChatGPT. The agent never reproduces it. Cropping or re-making those portraits belongs to the full image inventory and audit, which still needs completing.
 8. **Near-twin place names** (Calden Harbor / Calden Port, Westport Harbor / Westport Port, Aldenmere / Ardenmere) await a canon decision. The agent keeps all of them off signage.
