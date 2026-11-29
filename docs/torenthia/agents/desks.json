@@ -9,6 +9,7 @@
     "docs/torenthia/STORY-STATUS.md",
     "docs/torenthia/STORY-BIBLE.md",
     "docs/torenthia/agents/DESK-CLOCK.md",
+    "docs/torenthia/KNOWN-NAMES.md",
     "docs/constitution-current.md"
   ],
   "planner": {
@@ -589,7 +590,8 @@
     "maxOutputTokens": 6000,
     "sources": [
       "docs/torenthia/STORY-STATUS.md",
-      "docs/torenthia/STORY-CLOCK.md"
+      "docs/torenthia/STORY-CLOCK.md",
+      "docs/torenthia/KNOWN-NAMES.md"
     ],
     "maxSourceChars": 120000,
     "editorSlots": 3,
