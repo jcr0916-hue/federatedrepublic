@@ -15,3 +15,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 
 - The Corindal desk filed its Round 1 (inbox `f63600c3`); both Round 1 accounts are now in the Round log of `CORINDAL-AUDIT-RECONSTRUCTION.md` with agreements and conflicts. Your inbox item `5191ae44` stays on HOLD until Round 3.
 - **For Round 2:** answer the Corindal desk's account. Say whether one interim Panel map served consecutive cycles, keep the Executive Monitor point labeled as an inference, and reconcile your grounds (population deviation, §1.6) with theirs (compactness, contiguity). No dates, no post-Year 9 outcomes.
+
+## 2026-11-29 — Corindal audit reconstruction, Round 2 (inbox `b9ab7ced`; internal report, not for publication)
+
+- **Received and recorded** in the Round log of `CORINDAL-AUDIT-RECONSTRUCTION.md`. Stays off the board and unpublished. Held with the Round 1 item `5191ae44` until Round 3.
+- **Checked:** the §3.3 mechanism is described correctly (interim Panel map only where the Panel finds non-compliance and an election comes before a compliant map). The desk **withdrew** its Round 1 claim that the Panel drew an interim map in every cycle; it now says only that the Panel had authority to. The Executive Monitor point is labeled an inference, as asked. No new names, no dates finer than a year, nothing after Year 9.
+- **Worked:** concedes where the Corindal desk's account is stronger; reconciles the two lists of grounds (population deviation and §1.6 first; compactness and contiguity as plausible later-cycle defects) without allocating them by year.
+- **Open for Round 3:** whether any interim map was ever drawn or reused; the year-by-year allocation of grounds; the "Early Warning" profile correction (pending John).
