@@ -173,7 +173,18 @@ body { background: var(--paper); color: var(--ink); }
 .tb-places .tb-place-latest { font: 400 0.95rem/1.4 var(--serif); color: var(--ink2); }
 .tb-map { flex: 999 1 560px; min-width: 0; position: relative; display: block; align-self: flex-start; }
 .tb-map img { width: 100%; height: auto; display: block; }
-.tb-map-pt { position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: #C29A3A; box-shadow: 0 0 0 4px rgba(194, 154, 58, 0.35), 0 0 0 5px rgba(23, 25, 29, 0.35); }
+.tb-map .map-overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.map-overlay text { font-family: var(--serif); paint-order: stroke; stroke-linejoin: round; fill: #FFFFFF; }
+.map-overlay .mo-area { letter-spacing: 3px; stroke: #9A7B2F; stroke-width: 2.8px; }
+.map-overlay .mo-neighbor { letter-spacing: 5px; stroke: #8A2433; stroke-width: 2.8px; }
+.map-overlay .mo-water { font-style: italic; letter-spacing: 1.5px; stroke: #3D5A7A; stroke-width: 2.4px; }
+.map-overlay .mo-city { letter-spacing: 1px; stroke: #3D5A7A; stroke-width: 2.4px; }
+.map-overlay .mo-halo { fill: none; stroke: #F3ECDC; stroke-linecap: round; stroke-linejoin: round; }
+.map-overlay .mo-state { fill: none; stroke: #2C2824; stroke-linecap: round; stroke-linejoin: round; }
+.map-overlay .mo-national { fill: none; stroke: #A8261C; stroke-linecap: round; stroke-linejoin: round; }
+.map-overlay .mo-capital { fill: #C9A84C; stroke: #10243F; stroke-width: 2; }
+.map-overlay .mo-city-dot { fill: #F6F1E6; stroke: #10243F; stroke-width: 2; }
+.tb-map-pt { position: absolute; z-index: 1; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: #C29A3A; box-shadow: 0 0 0 4px rgba(194, 154, 58, 0.35), 0 0 0 5px rgba(23, 25, 29, 0.35); }
 
 /* Voices */
 .tb-voices { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.5rem; }

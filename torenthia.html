@@ -129,6 +129,7 @@
     </div>
     <a class="tb-map" href="republic-at-a-glance.html" aria-label="Open the map of States and Territories">
       <img src="{{ geography.baseImage }}" width="1536" height="1024" alt="" loading="lazy">
+      {{ geography | mapOverlay | safe }}
       {%- for a in placesNow %}{% if areaPoints[a.name] %}<span class="tb-map-pt" aria-hidden="true" style="left:{{ areaPoints[a.name].left }}%;top:{{ areaPoints[a.name].top }}%"></span>{% endif %}{% endfor %}
     </a>
   </div>
