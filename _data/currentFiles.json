@@ -3,6 +3,7 @@
     "id": "korda",
     "title": "Korda: One Territory, Competing Futures",
     "short": "Korda",
+    "tag": "Statehood & borders",
     "summary": "The Korda Convention adopted the Northern Lake Settlement proposal by 28–5 and the Elections Panel has authenticated the three fixed northern districts against the original certified boundaries. The affected electorate and vote date remain unsettled; Kelvant's approval, LM–JM assessment, Senate ratification and the Territory's Statehood Audits remain outstanding. No boundary or status has changed.",
     "provisions": [
       "§15.4",
@@ -22,12 +23,16 @@
       "torenthia-news-081",
       "torenthia-news-083",
       "torenthia-nrs-040"
-    ]
+    ],
+    "image": "rhondel-cityscape.png",
+    "imageAlt": "Cityscape of Rhondel on Lake Varda",
+    "caption": "Rhondel, Kelvant's principal city on Lake Varda."
   },
   {
     "id": "lake-varda",
     "title": "Lake Varda: Diplomacy After the Crisis",
     "short": "Lake Varda",
+    "tag": "Foreign affairs",
     "summary": "The three-party Lake Varda civilian-navigation conference has opened in Valedon in Year 14, Month 1. Delegations are discussing navigation, rescue coordination and risk reduction. No agreement, common verdict on earlier incidents or participation by Sunderland is established.",
     "provisions": [
       "§2.1",
@@ -46,12 +51,16 @@
       "torenthia-news-080",
       "torenthia-nrs-052",
       "torenthia-news-094"
-    ]
+    ],
+    "image": "lake-varda-crossing.png",
+    "imageAlt": "Crossing near Lake Varda",
+    "caption": "A crossing near Lake Varda."
   },
   {
     "id": "fiscal-equalization",
     "title": "Fiscal Equalization: The Domestic Test",
     "short": "Fiscal Equalization",
+    "tag": "Budget & States",
     "summary": "The Joint Committee has directed staff to prepare comparable distributional illustrations of its three published approaches. No estimates, weights, statutory text or recommendation are adopted. The Executive Monitor’s no-failure finding remains current, and the review proceeds through ordinary legislation.",
     "provisions": [
       "§12.6"
@@ -67,12 +76,16 @@
       "torenthia-news-049",
       "torenthia-news-062",
       "torenthia-nrs-046"
-    ]
+    ],
+    "image": "verentum-four-founders-card.webp",
+    "imageAlt": "Verentum along Four Founders Boulevard",
+    "caption": "Verentum, the federal capital."
   },
   {
     "id": "argent-ridge",
     "title": "Argent Ridge: Consent, Housing, and the National Trust",
     "short": "Argent Ridge",
+    "tag": "Land & consent",
     "summary": "Varek has consented to National Trust designation for its portion. Norvane has refused consent for its parcel, citing housing needs near the northern arrival corridor. The two positions remain distinct.",
     "provisions": [
       "§18.4"
@@ -87,6 +100,9 @@
       "torenthia-news-063",
       "torenthia-news-069",
       "torenthia-news-076"
-    ]
+    ],
+    "image": "varek-mountain-landscape.png",
+    "imageAlt": "Mountain landscape in Varek",
+    "caption": "The mountains of Varek."
   }
 ]

@@ -1,0 +1,202 @@
+/* Torenthia — the Broadsheet look (chosen 2026-11-29).
+   Loaded only on Torenthia pages, after site.css, by the torenthiaLook build transform
+   (lib/torenthia-look.mjs). The Federated Republic site never loads it.
+
+   Paper: a slightly grayish off-white, like newsprint. Ink: near-black.
+   Type: Newsreader for headlines and reading, Instrument Sans for labels and UI, both
+   self-hosted. The shared stylesheet names Cormorant Garamond, Jost and JetBrains Mono;
+   on Torenthia those names resolve to the Torenthia faces below, so every page changes
+   type without per-selector overrides. */
+
+@font-face { font-family: 'Newsreader'; src: url('/fonts/torenthia/newsreader-latin-opsz-normal.woff2') format('woff2'); font-weight: 200 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Newsreader'; src: url('/fonts/torenthia/newsreader-latin-opsz-italic.woff2') format('woff2'); font-weight: 200 800; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('/fonts/torenthia/instrument-sans-latin-wght-normal.woff2') format('woff2'); font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Instrument Sans'; src: url('/fonts/torenthia/instrument-sans-latin-wght-italic.woff2') format('woff2'); font-weight: 400 700; font-style: italic; font-display: swap; }
+
+/* Shared family names, mapped to Torenthia's faces. Cormorant was drawn small, so its
+   replacement is scaled down to keep existing heading sizes in proportion. */
+@font-face { font-family: 'Cormorant Garamond'; src: url('/fonts/torenthia/newsreader-latin-opsz-normal.woff2') format('woff2'); font-weight: 200 800; font-style: normal; font-display: swap; size-adjust: 88%; }
+@font-face { font-family: 'Cormorant Garamond'; src: url('/fonts/torenthia/newsreader-latin-opsz-italic.woff2') format('woff2'); font-weight: 200 800; font-style: italic; font-display: swap; size-adjust: 88%; }
+@font-face { font-family: 'Jost'; src: url('/fonts/torenthia/instrument-sans-latin-wght-normal.woff2') format('woff2'); font-weight: 300 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Jost'; src: url('/fonts/torenthia/instrument-sans-latin-wght-italic.woff2') format('woff2'); font-weight: 300 700; font-style: italic; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('/fonts/torenthia/instrument-sans-latin-wght-normal.woff2') format('woff2'); font-weight: 400 700; font-style: normal; font-display: swap; }
+
+:root {
+  --paper: #F2F2EF;
+  --paper2: #E7E7E2;
+  --sheet: #FAFAF8;
+  --ink: #17191D;
+  --ink2: #2E3238;
+  --ink3: #4A4F57;
+  --ink4: #5C626B;
+  --hair: #CDCDC6;
+  --flag-navy: #10243F;
+  --flag-red: #8A2433;
+  --flag-gold: #B49B5C;
+  --serif: 'Newsreader', Georgia, serif;
+  --sans: 'Instrument Sans', system-ui, sans-serif;
+
+  /* The shared tokens, re-pointed at the newsprint palette. */
+  --navy: #10243F;
+  --navy2: #0B1A2E;
+  --cream: #F2F2EF;
+  --cream2: #E7E7E2;
+  --text: #17191D;
+  --muted: #5C626B;
+  --border: #CDCDC6;
+  --rule: rgba(205, 205, 198, 0.6);
+  --red: #8A2433;
+  --crimson: #8A2433;
+}
+
+body { background: var(--paper); color: var(--ink); }
+.meta { color: var(--ink4); }
+.section-kicker { color: var(--flag-red); }
+
+/* Header and footer mark: the flag. */
+#site-nav .nav-flag { width: 36px; height: 24px; display: block; flex: none; box-shadow: 0 0 0 1px rgba(242, 242, 239, 0.25); }
+.footer-logo { display: inline-flex; align-items: center; gap: 0.6rem; }
+.footer-flag { width: 36px; height: 24px; display: block; }
+
+/* ── FRONT PAGE ───────────────────────────────────────────────────────── */
+.tb { max-width: 1240px; margin: 0 auto; padding: 0 1.5rem 4rem; font-family: var(--sans); color: var(--ink); }
+.tb a { color: var(--flag-navy); }
+.tb a:hover { color: var(--flag-red); }
+.tb h1, .tb h2, .tb h3 { font-family: var(--serif); color: var(--ink); margin: 0; }
+.tb p { margin: 0; }
+.tb .tb-kicker { display: block; font: 700 0.75rem/1.4 var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--flag-red); }
+.tb-tag { display: block; font: 700 0.75rem/1.4 var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--flag-navy); }
+.tb-more { font-weight: 600; font-size: 0.95rem; }
+.tb-rule { border-top: 3px solid var(--ink); padding-top: 0.75rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.5rem 1.5rem; margin-bottom: 1.4rem; }
+.tb-rule h2 { font-size: clamp(1.8rem, 3vw, 2.15rem); font-weight: 600; line-height: 1.15; }
+.tb-rule .tb-aside { font-size: 0.9rem; color: var(--ink3); }
+.tb-section { padding: 2.25rem 0; border-bottom: 1px solid var(--hair); }
+.tb-section:last-child { border-bottom: 0; }
+
+/* Masthead */
+.tb-masthead { padding-top: calc(56px + 1.75rem); }
+.tb-masthead-rule { margin-top: 1.25rem; height: 4px; border-top: 3px double var(--ink); border-bottom: 1px solid var(--ink); }
+.tb-mast-row { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 1rem; }
+.tb-dateline { display: flex; flex-direction: column; gap: 0.15rem; font-size: 0.85rem; color: var(--ink3); }
+.tb-dateline strong { color: var(--ink); font-weight: 600; }
+.tb-dateline details summary { cursor: pointer; color: var(--flag-navy); text-decoration: underline; text-underline-offset: 2px; list-style: none; min-height: 24px; }
+.tb-dateline details summary::-webkit-details-marker { display: none; }
+.tb-dateline details p { margin-top: 0.5rem; max-width: 22rem; font-size: 0.85rem; line-height: 1.5; color: var(--ink2); }
+.tb-wordmark { display: flex; align-items: center; gap: 1rem; text-decoration: none; color: var(--ink) !important; }
+.tb-wordmark img { width: 72px; height: 48px; display: block; box-shadow: 0 0 0 1px rgba(23, 25, 29, 0.15); }
+.tb-wordmark span { font: 600 clamp(2.6rem, 6vw, 3.75rem)/1 var(--serif); letter-spacing: 0.02em; }
+.tb-search { justify-self: end; display: flex; }
+.tb-search input { width: 15rem; max-width: 100%; height: 44px; padding: 0 0.85rem; border: 1px solid #B3B3AB; border-radius: 0; background: var(--sheet); font: 400 0.9rem var(--sans); color: var(--ink); }
+.tb-search input:focus { outline: 2px solid var(--flag-navy); outline-offset: 1px; }
+.tb-tagline { margin-top: 0.9rem !important; text-align: center; font: italic 400 1.125rem/1.4 var(--serif); color: var(--ink3); }
+.tb nav.tb-sections { position: static; z-index: auto; height: auto; padding: 0; backdrop-filter: none; background: none; }
+.tb-sections { margin-top: 1.25rem; border-top: 3px double var(--ink); border-bottom: 1px solid var(--ink); display: flex; flex-wrap: wrap; justify-content: center; }
+.tb-sections a { padding: 0.85rem 1.2rem; font: 600 0.85rem/1.2 var(--sans); letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: var(--ink); min-height: 44px; display: inline-flex; align-items: center; }
+.tb-sections a.tb-start { color: var(--flag-red); font-weight: 700; }
+
+/* Front door */
+.tb-door h2 { margin-bottom: 1.1rem; }
+.tb-door-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.tb-door-grid a { display: flex; flex-direction: column; gap: 0.35rem; padding: 0.25rem 1.25rem; border-left: 1px solid var(--hair); text-decoration: none; color: var(--ink); min-height: 44px; }
+.tb-door-grid a:first-child { border-left: 0; padding-left: 0; }
+.tb-door-grid .tb-door-title { font: 600 1.5rem/1.2 var(--serif); }
+.tb-door-grid .tb-door-text { font-size: 0.875rem; line-height: 1.45; color: var(--ink3); }
+.tb-door-grid a:hover .tb-door-title { color: var(--flag-red); }
+.tb-newcomer { margin-top: 1.25rem !important; font-size: 0.95rem; }
+.tb-newcomer a { font-weight: 600; }
+
+/* Lead and state of play */
+.tb-lead-row { display: flex; flex-wrap: wrap; gap: 2.5rem; }
+.tb-lead { flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 0.85rem; }
+.tb-lead h2 { font-size: clamp(2.1rem, 4.4vw, 2.9rem); font-weight: 600; line-height: 1.08; letter-spacing: -0.01em; }
+.tb-lead h2 a { color: var(--ink); text-decoration: none; }
+.tb-lead .tb-dek { font: 400 1.35rem/1.4 var(--serif); color: var(--ink2); }
+.tb-lead figure { margin: 0.4rem 0 0; }
+.tb-lead img { width: 100%; height: 340px; object-fit: cover; display: block; }
+.tb-lead figcaption { margin-top: 0.5rem; font-size: 0.8rem; color: var(--ink4); }
+.tb-lead .tb-body { font: 400 1.05rem/1.65 var(--serif); color: var(--ink2); }
+.tb-asof { font-size: 0.8rem; color: var(--ink4); }
+.tb-play { flex: 1 1 320px; min-width: 0; border-top: 3px solid var(--ink); padding-top: 1rem; display: flex; flex-direction: column; gap: 1.25rem; }
+.tb-play-head { display: flex; justify-content: space-between; align-items: baseline; gap: 0.75rem; }
+.tb-play-head h2 { font-size: 1.6rem; font-weight: 600; }
+.tb-consul { display: flex; flex-direction: column; gap: 0.55rem; }
+.tb-consul + .tb-consul { border-top: 1px solid var(--hair); padding-top: 1.1rem; }
+.tb-consul-name { font-weight: 600; font-size: 1rem; }
+.tb-consul-name span { font-weight: 400; color: var(--ink3); }
+.tb-metric { display: flex; justify-content: space-between; font-size: 0.875rem; color: var(--ink2); }
+.tb-metric b { font-variant-numeric: tabular-nums; }
+.tb-bar { position: relative; height: 14px; background: #E1E1DB; }
+.tb-bar-fill { position: absolute; inset: 0 auto 0 0; background: var(--flag-navy); }
+.tb-bar-line { position: absolute; top: -5px; bottom: -5px; width: 2px; background: var(--flag-red); }
+.tb-margin { font-size: 0.8rem; font-weight: 600; color: var(--flag-red); }
+.tb-consul-note { font-size: 0.875rem; line-height: 1.5; color: var(--ink3); }
+
+/* The Republic Now */
+.tb-files { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.75rem; }
+.tb-file { display: flex; flex-direction: column; gap: 0.5rem; }
+.tb-file h3 { font-size: 1.5rem; font-weight: 600; }
+.tb-file h3 a { color: var(--ink); text-decoration: none; }
+.tb-file .tb-stake { font-weight: 600; font-size: 1rem; line-height: 1.45; }
+
+/* From the papers */
+.tb-papers { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+.tb-paper { background: var(--sheet); border: 1px solid #D5D5CE; border-top: 3px solid var(--flag-navy); padding: 1.1rem; display: flex; flex-direction: column; gap: 0.6rem; }
+.tb-paper-mast { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; border-bottom: 1px solid #D5D5CE; padding-bottom: 0.5rem; }
+.tb-outlet { font: italic 600 1.05rem/1.2 var(--serif); }
+.tb-paper-date { font-size: 0.75rem; color: var(--ink4); white-space: nowrap; }
+.tb-paper h3 { font-size: 1.3rem; font-weight: 600; line-height: 1.25; }
+.tb-paper h3 a { color: var(--ink); text-decoration: none; }
+.tb-paper p { font-size: 0.875rem; line-height: 1.55; color: var(--ink3); }
+/* Each paper keeps a masthead of its own; outlets without one use the house style above. */
+.tb-paper--the-ostara-register { border-top-color: #3E5A6E; }
+.tb-paper--the-ostara-register .tb-outlet { font: 700 0.8rem/1.3 var(--sans); font-style: normal; letter-spacing: 0.14em; text-transform: uppercase; }
+.tb-paper--the-korda-press { border-top-color: #5B4A2E; }
+.tb-paper--the-korda-press .tb-paper-mast { border-bottom: 3px double #D5D5CE; }
+.tb-paper--the-korda-press .tb-outlet { font-style: normal; font-weight: 700; }
+.tb-paper--the-meridian-standard { border-top-color: var(--flag-red); }
+.tb-paper--the-meridian-standard .tb-outlet { font-style: normal; font-variant: small-caps; letter-spacing: 0.04em; }
+.tb-paper--official { border-top-color: var(--ink); }
+.tb-paper--official .tb-outlet, .tb-paper--court .tb-outlet { font: 700 0.75rem/1.3 var(--sans); font-style: normal; letter-spacing: 0.1em; text-transform: uppercase; }
+.tb-paper--court { border-top-color: #4B3F6B; }
+
+/* The map */
+.tb-map-row { display: flex; flex-wrap: wrap; gap: 2.5rem; }
+.tb-map-text { flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 0.9rem; }
+.tb-map-text .tb-intro { font-size: 1rem; line-height: 1.6; color: var(--ink2); }
+.tb-places { list-style: none; margin: 0; padding: 0; }
+.tb-places li { border-top: 1px solid var(--hair); }
+.tb-places li:last-child { border-bottom: 1px solid var(--hair); }
+.tb-places a { display: flex; flex-direction: column; gap: 0.15rem; padding: 0.7rem 0; text-decoration: none; color: var(--ink); }
+.tb-places .tb-place { display: flex; justify-content: space-between; gap: 1rem; font-weight: 600; }
+.tb-places .tb-place span { font-weight: 400; font-size: 0.85rem; color: var(--ink3); }
+.tb-places .tb-place-latest { font: 400 0.95rem/1.4 var(--serif); color: var(--ink2); }
+.tb-map { flex: 999 1 560px; min-width: 0; position: relative; display: block; align-self: flex-start; }
+.tb-map img { width: 100%; height: auto; display: block; }
+.tb-map-pt { position: absolute; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: #C29A3A; box-shadow: 0 0 0 4px rgba(194, 154, 58, 0.35), 0 0 0 5px rgba(23, 25, 29, 0.35); }
+
+/* Voices */
+.tb-voices { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.5rem; }
+.tb-voice { display: flex; flex-direction: column; gap: 0.3rem; border-left: 1px solid var(--hair); padding-left: 1rem; text-decoration: none; color: var(--ink) !important; }
+.tb-voice-name { font: 600 1.3rem/1.2 var(--serif); }
+.tb-voice-role { font-size: 0.875rem; line-height: 1.45; color: var(--ink3); }
+.tb-voice:hover .tb-voice-name { color: var(--flag-red); }
+.tb-links { display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; margin-top: 1.5rem; }
+
+/* Faces & places rail, kept below the front page proper. */
+.torenthia-home .visual-world-rail { padding-top: 0.5rem; }
+
+@media (max-width: 760px) {
+  .tb-mast-row { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  .tb-dateline { align-items: center; order: 2; }
+  .tb-wordmark { order: 1; }
+  .tb-search { justify-self: stretch; order: 3; }
+  .tb-search input { width: 100%; }
+  .tb-wordmark img { width: 54px; height: 36px; }
+  .tb-sections { justify-content: flex-start; overflow-x: auto; flex-wrap: nowrap; }
+  .tb-sections a { padding: 0.85rem 0.8rem; white-space: nowrap; }
+  .tb-door-grid a, .tb-door-grid a:first-child { border-left: 0; border-top: 1px solid var(--hair); padding: 0.85rem 0; }
+  .tb-door-grid a:first-child { border-top: 0; }
+  .tb-lead img { height: 220px; }
+}
+
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

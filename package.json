@@ -9,7 +9,7 @@
     "check:assets": "node scripts/public-assets.mjs",
     "vercel-build": "npm run build && node scripts/build-sites.mjs",
     "test:vercel-routes": "node --test scripts/vercel-routes.test.mjs",
-    "test:sites": "node --test scripts/sites.test.mjs",
+    "test:sites": "node --test scripts/sites.test.mjs scripts/torenthia-look.test.mjs",
     "check:sites": "node scripts/check-sites.mjs",
     "test:optimize-images": "node --test scripts/optimize-site-images.test.mjs",
     "test:assets": "node --test scripts/public-assets.test.mjs",

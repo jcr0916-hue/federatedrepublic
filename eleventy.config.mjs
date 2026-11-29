@@ -8,6 +8,7 @@ import {renderStateConstitutionBody} from './lib/state-constitution-display.mjs'
 
 import {currentSite, rewriteHtmlLinks, pruneOtherSite, sitemapXml, siteOfPath} from './lib/sites.mjs';
 import {readLedger, areaActivity, LIT_HOURS} from './lib/world-published.mjs';
+import {torenthiaHead, firstSentence, roleLine, recentAreas} from './lib/torenthia-look.mjs';
 import {validateWorld, chronology, relatedWorld, dossierRecords, validateDossiers, worldNewest, narrativeWorld, nrsRecords, streamRecords} from './lib/world.mjs';
 
 export default function (eleventyConfig) {
@@ -69,6 +70,9 @@ export default function (eleventyConfig) {
   // Newest dispatches that are not already shown elsewhere in the section.
   eleventyConfig.addFilter("voices",(pieces,shown,n)=>{const skip=new Set([...shown].map(p=>p.url));return [...pieces].reverse().filter(p=>p.data.worldKind==="dispatch"&&!skip.has(p.url)).slice(0,n);});
   eleventyConfig.addFilter("areaActivity", pieces=>areaActivity(pieces,readLedger('.')));
+  eleventyConfig.addFilter("recentAreas", (areas,n)=>recentAreas(areas,n));
+  eleventyConfig.addFilter("firstSentence", firstSentence);
+  eleventyConfig.addFilter("roleLine", roleLine);
   eleventyConfig.addGlobalData("litHours", LIT_HOURS);
   eleventyConfig.addFilter("jsonForScript", v=>JSON.stringify(v).replace(/</g,"\\u003c"));
   eleventyConfig.addFilter("arcRecords", (pieces,arc)=>pieces.filter(p=>p.data.worldArcs.includes(arc)));
@@ -109,6 +113,7 @@ export default function (eleventyConfig) {
   const passthrough = [
     "site.css", "links.css", "republic.css", "nav.js", "discovery.js", "related-rail.js", "map-data.js", "search-index.js", "sw.js",
     "favicon.ico", "favicon-32.png", "apple-touch-icon.png",
+    "torenthia.css", "fonts/torenthia", "torenthia-favicon-32.png", "torenthia-apple-touch-icon.png",
     "verentum-four-founders-card.webp",
     "crossroads-engine.js", "korda-crossroads.json", "tier2-borders.json", "tier2-labels.json",
     "rhovane-flag.svg", "corindal-flag.svg", "aldenmere-flag.svg", "arvane-flag.svg",
@@ -286,6 +291,17 @@ export default function (eleventyConfig) {
     if (/^\/torenthia\/(?:nrs|news|court|dispatches)\/torenthia-(?:(?:news|nrs|sc)-\d+|dispatch[^/]*)$/.test(stem))
       return `/${stem.split('/').at(-1)}.html`;
     return `${stem}.html`;
+  });
+
+  // ---- TORENTHIA'S OWN LOOK (lib/torenthia-look.mjs) -------------------------
+  // Torenthia pages get their own stylesheet, self-hosted type and the flag as their icon,
+  // in every build mode. Framework pages are untouched.
+  const lookOut = path.resolve(process.env.SITE_OUT || "_site");
+  eleventyConfig.addTransform("torenthiaLook", function (content) {
+    const out = this.page.outputPath || "";
+    if (!out.endsWith(".html")) return content;
+    const rel = path.relative(lookOut, path.resolve(out)).split(path.sep).join("/");
+    return siteOfPath(rel) === "torenthia" ? torenthiaHead(content) : content;
   });
 
   // ---- SISTER SITES (docs/torenthia/SISTER-SITE-PLAN.md, phase 2) ----------
