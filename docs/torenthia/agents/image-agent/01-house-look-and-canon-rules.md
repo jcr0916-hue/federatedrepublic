@@ -71,7 +71,7 @@ A dachshund standing on a node network (connected circles) inside a laurel ring.
 
 ## Avoid list (names that must never appear)
 
-- **Rosalind Kade.** An invented character removed from the record. The existing file `Rosalind-kade.png` must not be used or copied. The civics teacher is **Maren Sollis**.
+- **Rosalind Kade.** An invented character removed from the record. Her portrait file was deleted (PR #437); do not recreate it. The civics teacher is **Maren Sollis**.
 - **Jorin Sandris.** A continuity slip. The candidate is **Pell Sandris**.
 
 ## Name pairs that are easily confused
