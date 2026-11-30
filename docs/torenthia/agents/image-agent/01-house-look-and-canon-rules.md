@@ -34,17 +34,19 @@ The existing portraits share one look. Match it.
 - Anything that makes a place look like a real city a reader would recognize. Invent; do not copy a famous skyline.
 - Generic fantasy or sci-fi style. Torenthia is a grounded political world.
 
-## Era: open question for the editor
+## Era: decided (editor, 2026-11-29)
 
-The library is not consistent about period. Calden reads older (steamships, stone and brick, golden-hour harbor). Terenne and Verentum read contemporary (glass tower, modern clothing, phones). No era is fixed in the canon.
+Torenthia is a modern, present-day republic with some old places and some new ones. People, clothing, vehicles, phones and screens are contemporary everywhere. What varies is the age of the architecture, which follows the place:
 
-**Decided for Calden (editor, 2026-11-29):** Calden is old money, so an older, established look is right there. A Victorian-style harbor with brick warehouses, a church spire and a clock tower is in keeping.
+- **Old places:** Calden is old money, so older masonry, an established harbor and a settled look fit. Valedon-style old towns and the older quarters of other cities are fine.
+- **New places:** Verentum was built to be the capital, with almost nothing there before it. Planned, modern, clean lines.
+- **Mixed places:** Terenne sets a stone civic core beside modern towers. Most cities should show both old and new, in the proportion the entry gives.
 
-**Default for everywhere else until the editor decides:** keep people and clothing timeless and contemporary; avoid showing dated technology. If a scene needs a phone, screen or vehicle, make it plain and current. In Calden, harbor and ships may look older and working; do not add anything that fixes a year.
+Do not put dated technology (steam-era dress, horse carts, period clothing) on people in any scene. Ships at an old harbor may look old and working beside modern ones.
 
 ## Verentum
 
-Verentum is a deliberately modern, purpose-built federal capital, a functioning city that grew around its capital district. It is not an inherited old core. The capital district is formal and planned: low civic buildings, avenues, green space, a river and hills behind. Do not draw old-world stone towns, steamships or medieval layouts for Verentum. Do not confuse it with Terenne (below).
+Verentum is a deliberately modern, purpose-built federal capital. There was almost nothing on the site before the capital; the city grew around its capital district. It has no inherited old core. The capital district is formal and planned: low civic buildings, avenues, green space, a river and hills behind. Do not draw old-world stone towns, steamships or medieval layouts for Verentum. Do not confuse it with Terenne (below).
 
 ## The national flag: Four Founders
 
