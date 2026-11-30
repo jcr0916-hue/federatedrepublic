@@ -89,7 +89,7 @@ Korda and Morantine have no place images yet. Korda is lake-corridor and inland 
 Existing images: `senate-chamber.png` (a round paneled chamber with dark wood desks), `torenthia-assembly-chamber.png` (a large tiered hall with wood benches and flags), `council-of-ministers-meetingroom.png` (a modern boardroom with a long table and wall display). They are on hold for replacement by a coordinated Verentum design. Do not make new ones or reuse these as reference.
 
 ### The seal
-`seal.png` / `seal.svg`. A dachshund on a node network inside a laurel ring, motto "IN APERTO, IN PERPETUUM", plate "THE FEDERATED REPUBLIC". Never regenerate or approximate.
+`seal.png` (and `seal-watermark.png`, `seal-card.webp`). `seal.svg` is not this seal: it is a generic placeholder emblem. A dachshund on a node network inside a laurel ring, motto "IN APERTO, IN PERPETUUM", plate "THE FEDERATED REPUBLIC". Never regenerate or approximate.
 
 ### The flags
 - National: **Four Founders**. Deep navy; four muted goldenrod saltire arms; thin white lines edged in dark red; a pure white four-point central star with no red outline. May be drawn from this description.

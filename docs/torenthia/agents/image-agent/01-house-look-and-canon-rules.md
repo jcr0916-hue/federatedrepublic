@@ -54,7 +54,7 @@ Deep navy field. Four muted goldenrod saltire arms (a diagonal cross). Thin whit
 
 ## The seal
 
-A dachshund standing on a node network (connected circles) inside a laurel ring. Motto "IN APERTO, IN PERPETUUM". A lower plate reading "THE FEDERATED REPUBLIC". It exists as `seal.png` and `seal.svg`. Never regenerate it.
+A dachshund standing on a node network (connected circles) inside a laurel ring. Motto "IN APERTO, IN PERPETUUM". A lower plate reading "THE FEDERATED REPUBLIC". It exists as `seal.png`. Never regenerate it. (`seal.svg` is a different, generic placeholder emblem with an arch, a star and pillars; it is not this seal.)
 
 ## What a picture may and may not imply
 
