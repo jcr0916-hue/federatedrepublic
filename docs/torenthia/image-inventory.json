@@ -267,7 +267,9 @@
    }
   },
   "sha": "93097c05ebb3",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "scripts/image-inventory.py"
+  ],
   "sparkleMark": true,
   "width": 768
  },
@@ -327,7 +329,9 @@
    }
   },
   "sha": "b57a01229e6e",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "scripts/image-inventory.py"
+  ],
   "sparkleMark": true,
   "width": 768
  },
@@ -368,7 +372,7 @@
   "width": 560
  },
  {
-  "bytes": 1499588,
+  "bytes": 1428266,
   "cardDerivative": "images/Elin-Thoss-Press-Conference-card.webp",
   "caseCollision": [],
   "deployed": {
@@ -394,15 +398,15 @@
     ]
    }
   },
-  "sha": "75b534792448",
+  "sha": "016e3a5f3037",
   "sourceRefs": [
    "torenthia/news/torenthia-news-041.html"
   ],
-  "sparkleMark": true,
+  "sparkleMark": false,
   "width": 1024
  },
  {
-  "bytes": 25666,
+  "bytes": 25824,
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
@@ -426,7 +430,7 @@
     "examples": []
    }
   },
-  "sha": "9fd92b054f8a",
+  "sha": "855495822168",
   "sourceRefs": [
    "_data/updates.js",
    "torenthia/news/torenthia-news-027.html",
@@ -439,7 +443,7 @@
   "width": 560
  },
  {
-  "bytes": 1588410,
+  "bytes": 1595321,
   "cardDerivative": "images/Elin-Thoss-card.webp",
   "caseCollision": [],
   "deployed": {
@@ -467,7 +471,7 @@
     ]
    }
   },
-  "sha": "2237c94d8755",
+  "sha": "c2ab2081a8e0",
   "sourceRefs": [
    "torenthia/news/torenthia-news-027.html",
    "torenthia/news/torenthia-news-029.html",
@@ -475,7 +479,7 @@
    "torenthia/news/torenthia-news-035.html",
    "torenthia/news/torenthia-news-036.html"
   ],
-  "sparkleMark": true,
+  "sparkleMark": false,
   "width": 1024
  },
  {
@@ -505,40 +509,11 @@
   },
   "sha": "b1baf92df4ab",
   "sourceRefs": [
-   "_data/updates.js"
+   "_data/updates.js",
+   "scripts/image-inventory.py"
   ],
   "sparkleMark": true,
   "width": 560
- },
- {
-  "bytes": 1886455,
-  "cardDerivative": null,
-  "caseCollision": [],
-  "deployed": {
-   "framework": false,
-   "torenthia": false
-  },
-  "duplicateOf": [],
-  "format": "png",
-  "height": 1254,
-  "isDerivative": false,
-  "master": null,
-  "path": "images/Halden-Rews.png",
-  "publicUrl": "/Halden-Rews.png",
-  "renderedRefs": {
-   "framework": {
-    "count": 0,
-    "examples": []
-   },
-   "torenthia": {
-    "count": 0,
-    "examples": []
-   }
-  },
-  "sha": "11ff4143a8c6",
-  "sourceRefs": [],
-  "sparkleMark": false,
-  "width": 1254
  },
  {
   "bytes": 1983354,
@@ -605,7 +580,7 @@
   "width": 560
  },
  {
-  "bytes": 1192601,
+  "bytes": 1119385,
   "cardDerivative": "images/Ines-Carrow-card.webp",
   "caseCollision": [],
   "deployed": {
@@ -633,44 +608,14 @@
     ]
    }
   },
-  "sha": "a05f6d0fa7ed",
+  "sha": "99f09a9f13b4",
   "sourceRefs": [
    "torenthia/news/torenthia-news-002.html",
    "torenthia/news/torenthia-news-006.html",
    "torenthia/news/torenthia-news-028.html"
   ],
-  "sparkleMark": true,
-  "width": 1024
- },
- {
-  "bytes": 2002505,
-  "cardDerivative": null,
-  "caseCollision": [],
-  "deployed": {
-   "framework": false,
-   "torenthia": false
-  },
-  "duplicateOf": [],
-  "format": "png",
-  "height": 1254,
-  "isDerivative": false,
-  "master": null,
-  "path": "images/Ivenne-Casta.png",
-  "publicUrl": "/Ivenne-Casta.png",
-  "renderedRefs": {
-   "framework": {
-    "count": 0,
-    "examples": []
-   },
-   "torenthia": {
-    "count": 0,
-    "examples": []
-   }
-  },
-  "sha": "66c30533d0f1",
-  "sourceRefs": [],
   "sparkleMark": false,
-  "width": 1254
+  "width": 1024
  },
  {
   "bytes": 1832199,
@@ -758,39 +703,11 @@
    }
   },
   "sha": "e8c7a2728b80",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "scripts/image-inventory.py"
+  ],
   "sparkleMark": true,
   "width": 768
- },
- {
-  "bytes": 1903079,
-  "cardDerivative": null,
-  "caseCollision": [],
-  "deployed": {
-   "framework": false,
-   "torenthia": false
-  },
-  "duplicateOf": [],
-  "format": "png",
-  "height": 1254,
-  "isDerivative": false,
-  "master": null,
-  "path": "images/Nadia-Sorrel.png",
-  "publicUrl": "/Nadia-Sorrel.png",
-  "renderedRefs": {
-   "framework": {
-    "count": 0,
-    "examples": []
-   },
-   "torenthia": {
-    "count": 0,
-    "examples": []
-   }
-  },
-  "sha": "ce73a614bc77",
-  "sourceRefs": [],
-  "sparkleMark": false,
-  "width": 1254
  },
  {
   "bytes": 1904092,
@@ -848,39 +765,11 @@
    }
   },
   "sha": "14feef18a702",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "scripts/image-inventory.py"
+  ],
   "sparkleMark": true,
   "width": 1024
- },
- {
-  "bytes": 2066964,
-  "cardDerivative": null,
-  "caseCollision": [],
-  "deployed": {
-   "framework": false,
-   "torenthia": false
-  },
-  "duplicateOf": [],
-  "format": "png",
-  "height": 1254,
-  "isDerivative": false,
-  "master": null,
-  "path": "images/Renata-Kell.png",
-  "publicUrl": "/Renata-Kell.png",
-  "renderedRefs": {
-   "framework": {
-    "count": 0,
-    "examples": []
-   },
-   "torenthia": {
-    "count": 0,
-    "examples": []
-   }
-  },
-  "sha": "db58dc0b7210",
-  "sourceRefs": [],
-  "sparkleMark": false,
-  "width": 1254
  },
  {
   "bytes": 2049656,
@@ -908,36 +797,6 @@
    }
   },
   "sha": "1499df2ea511",
-  "sourceRefs": [],
-  "sparkleMark": false,
-  "width": 1254
- },
- {
-  "bytes": 2112617,
-  "cardDerivative": null,
-  "caseCollision": [],
-  "deployed": {
-   "framework": false,
-   "torenthia": false
-  },
-  "duplicateOf": [],
-  "format": "png",
-  "height": 1254,
-  "isDerivative": false,
-  "master": null,
-  "path": "images/Rosalind-kade.png",
-  "publicUrl": "/Rosalind-kade.png",
-  "renderedRefs": {
-   "framework": {
-    "count": 0,
-    "examples": []
-   },
-   "torenthia": {
-    "count": 0,
-    "examples": []
-   }
-  },
-  "sha": "d7357f18fbde",
   "sourceRefs": [],
   "sparkleMark": false,
   "width": 1254
@@ -976,7 +835,7 @@
   "width": 560
  },
  {
-  "bytes": 1038482,
+  "bytes": 965198,
   "cardDerivative": "images/Seren-Mak-card.webp",
   "caseCollision": [],
   "deployed": {
@@ -1004,13 +863,13 @@
     ]
    }
   },
-  "sha": "81e301cc892c",
+  "sha": "106660d45d4d",
   "sourceRefs": [
    "torenthia/news/torenthia-news-005.html",
    "torenthia/news/torenthia-news-015.html",
    "torenthia/news/torenthia-news-019.html"
   ],
-  "sparkleMark": true,
+  "sparkleMark": false,
   "width": 1024
  },
  {
@@ -1078,37 +937,7 @@
   "width": 1254
  },
  {
-  "bytes": 2142232,
-  "cardDerivative": null,
-  "caseCollision": [],
-  "deployed": {
-   "framework": false,
-   "torenthia": false
-  },
-  "duplicateOf": [],
-  "format": "png",
-  "height": 1254,
-  "isDerivative": false,
-  "master": null,
-  "path": "images/Thomas-Verel.png",
-  "publicUrl": "/Thomas-Verel.png",
-  "renderedRefs": {
-   "framework": {
-    "count": 0,
-    "examples": []
-   },
-   "torenthia": {
-    "count": 0,
-    "examples": []
-   }
-  },
-  "sha": "94f33de44091",
-  "sourceRefs": [],
-  "sparkleMark": false,
-  "width": 1254
- },
- {
-  "bytes": 23402,
+  "bytes": 24252,
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
@@ -1132,7 +961,7 @@
     "examples": []
    }
   },
-  "sha": "a2583e34c098",
+  "sha": "3c6e6b07535a",
   "sourceRefs": [
    "torenthia/news/torenthia-news-010.html",
    "torenthia/news/torenthia-news-012.html",
@@ -1143,7 +972,7 @@
   "width": 560
  },
  {
-  "bytes": 593599,
+  "bytes": 1573292,
   "cardDerivative": "images/Tobias-Vael-card.webp",
   "caseCollision": [],
   "deployed": {
@@ -1171,7 +1000,7 @@
     ]
    }
   },
-  "sha": "ab3789265d6f",
+  "sha": "f2752dae38f2",
   "sourceRefs": [
    "torenthia/news/torenthia-news-001.html",
    "torenthia/news/torenthia-news-010.html",
@@ -1180,7 +1009,7 @@
    "torenthia/news/torenthia-news-023.html",
    "torenthia/news/torenthia-news-030.html"
   ],
-  "sparkleMark": true,
+  "sparkleMark": false,
   "width": 1024
  },
  {
@@ -1209,7 +1038,9 @@
    }
   },
   "sha": "721ec8d540e5",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "scripts/image-inventory.py"
+  ],
   "sparkleMark": true,
   "width": 896
  },
@@ -1515,7 +1346,9 @@
    }
   },
   "sha": "76afe6e1f7fc",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "scripts/image-inventory.py"
+  ],
   "sparkleMark": true,
   "width": 1194
  },
@@ -2402,6 +2235,7 @@
   },
   "sha": "802344920032",
   "sourceRefs": [
+   "scripts/image-inventory.py",
    "scripts/protected-assets.json"
   ],
   "sparkleMark": true,

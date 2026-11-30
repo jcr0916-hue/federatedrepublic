@@ -30,9 +30,8 @@ SRC_EXT = (".html", ".njk", ".liquid", ".md", ".js", ".mjs", ".cjs", ".json", ".
 # corner. Found by template matching and confirmed by eye on 2026-11-29 (see the audit note);
 # every other raster image was checked the same way and shows none. Update by hand after a clean-up.
 SPARKLE_MARK = {
-    "images/Corwin-Hale.png", "images/Dessa-Orin.png", "images/Elin-Thoss.png",
-    "images/Elin-Thoss-Press-Conference.png", "images/Ines-Carrow.png", "images/Maren-Sollis.png",
-    "images/Petra-Vend.png", "images/Seren-Mak.png", "images/Tobias-Vael.png", "images/Yelka-Sarn.png",
+    "images/Corwin-Hale.png", "images/Dessa-Orin.png", "images/Maren-Sollis.png",
+    "images/Petra-Vend.png", "images/Yelka-Sarn.png",
     "images/federated-republic-parchment.png", "images/Federated-Republic-Parchment-card.webp",
     "images/seal-watermark.png",
 }
