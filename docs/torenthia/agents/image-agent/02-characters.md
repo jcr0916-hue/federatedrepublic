@@ -105,19 +105,9 @@ Registry pronouns: not recorded. The portrait shows a woman. Portrait: `Yelka-Sa
 
 ---
 
-## Portraits in the library with no registry entry
+## Removed portraits
 
-These five files are in `images/` but the person is not in the cast registry. Treat them as **unassigned**. Never use them as a named character and never copy their faces for a new named person. If the editor assigns one a name and a role, add them here.
-
-- `Halden-Rews.png` — man in his fifties, short dark hair, navy suit, light blue shirt, navy tie.
-- `Ivenne-Casta.png` — woman in her fifties or sixties, shoulder-length brown hair, small stud earrings, navy blazer.
-- `Nadia-Sorrel.png` — woman in her fifties or sixties, shoulder-length brown hair, navy blazer over a cream blouse, small pendant.
-- `Renata-Kell.png` — woman in her sixties, dark hair to the shoulder, navy blazer over a cream blouse, small gold pendant.
-- `Thomas-Verel.png` — man in his sixties, graying short beard, black-framed glasses, navy suit, light blue tie.
-
-## One file that must never be used
-
-`Rosalind-kade.png` shows an invented character who was removed from the record. Do not use it, copy it, describe it or imitate it. The civics teacher is Maren Sollis.
+Six portrait files were deleted from the library on the editor's direction (Nov 29, PR #437): the five that belonged to no registry entry (Halden Rews, Ivenne Casta, Nadia Sorrel, Renata Kell, Thomas Verel) and the file for the removed character Rosalind Kade. Do not look for them, describe them or recreate them. **Rosalind Kade stays on the avoid list:** the name must never appear. The civics teacher is Maren Sollis.
 
 ## People with no portrait yet
 

@@ -42,8 +42,8 @@ Send it to Claude (the Central Editor). Claude commits it to `images/`, makes th
 ## Open points for John
 
 1. **Era: decided.** Modern republic, some old places and some new. People and technology are contemporary everywhere; architecture follows the place (Calden old money, Verentum purpose-built). Recorded in file 01.
-2. **Five portraits with no registry entry:** Halden Rews, Ivenne Casta, Nadia Sorrel, Renata Kell, Thomas Verel. They exist in `images/` but nobody in the cast is named that. The agent treats them as unassigned.
-3. **`Rosalind-kade.png`** is in `images/` for a character who was removed from the record. It is on the avoid list. It could be deleted from the repository.
+2. **Unregistered portraits and `Rosalind-kade.png`: decided.** You directed that they be deleted; the deletion is draft PR #437, waiting for your merge.
+3. **Portraits in use** (Thoss, the Thoss press conference, Carrow, Mak, Vael) still carry the Gemini sparkle mark. Cleaning them is the image audit's first action (PR #436).
 4. **Casimir Rehn** is shown in a dark uniform with ribbons; the record does not establish a uniform. The agent uses it only for him.
 5. **Reya Solt, Aldric Feyn, Dara Voss and Yelka Sarn** have no pronouns in the registry; the portraits show a woman, a man, a woman and a woman. The agent avoids stating a gender in captions.
 6. **The new Verentum broader-city image** you approved was never committed. If you still have it, it should be added.
