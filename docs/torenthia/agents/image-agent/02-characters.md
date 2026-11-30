@@ -8,6 +8,7 @@ Training file for the Torenthia picture agent.
 2. Copy the **Prompt block** into the image prompt **word for word**. Add the pose, framing and background lines from the recipe file. Never drop or reword the block; the block is what keeps the face the same from one picture to the next.
 3. Everything in a block was read from the person's existing portrait file in `images/`. The portraits are the source of truth. If a new picture does not look like the portrait, regenerate.
 4. If the person is not in this file, do not invent a look. Ask the editor.
+5. After generating, compare the eyes, hair color and mouth with the portrait. A new picture that drifts on any of them is a miss; regenerate. If a block keeps missing the same trait, tell the editor so the trait can be added to the block.
 
 Ages are the apparent age in the portrait ("appears about"), not canon. Canon does not fix ages or ethnicity for anyone here. Do not add either to a caption.
 
@@ -95,7 +96,8 @@ Registry pronouns: he. Portrait: `Corwin-Hale.png`.
 
 ### Maren Sollis — Corindal civics teacher
 Registry pronouns: she. Portrait: `Maren-Sollis.png`. There is only one civics teacher; never invent another.
-**Prompt block:** a woman who appears in her fifties, shoulder-length wavy brown hair, dark skin, rectangular glasses, steady kind expression, wearing a dark gray cardigan over a navy top with a small round pin, plain light backdrop.
+**Prompt block:** a woman who appears in her fifties, shoulder-length wavy medium-brown hair, dark skin with a few freckles, blue-gray eyes, dark rectangular glasses, steady kind expression with the mouth closed or barely parted, wearing a dark gray cardigan over a navy top with a small plain round silver pin, plain light warm-gray backdrop.
+Test note (2026-11-29): the first regenerated version gave brown eyes, redder hair and a more open mouth. Eye color and the glasses frame are part of the face; the block now names them.
 
 ### Yelka Sarn — Morantine hardware and feed-store owner
 Registry pronouns: not recorded. The portrait shows a woman. Portrait: `Yelka-Sarn.png`.

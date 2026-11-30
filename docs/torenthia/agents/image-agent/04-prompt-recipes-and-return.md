@@ -64,7 +64,7 @@ Look at the picture and answer each question. Any "no" in the first group, or an
 
 Must be true:
 - It shows what the request asked for and nothing it did not ask for.
-- A known person matches the portrait file named in `02-characters.md`.
+- A known person matches the portrait file named in `02-characters.md`: same eye color, hair color and length, glasses, expression, and clothing.
 - The look matches the house look (format, backdrop, light, expression for portraits; light and view for places).
 - A place matches its entry's Keep line and does not contradict canon.
 
