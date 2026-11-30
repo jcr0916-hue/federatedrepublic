@@ -4,13 +4,13 @@ Corindal bodies that have filed routine entries to the Corindal Register (State 
 
 Published frontier at last update: nrsSeq **216**, latest reference **NRS-Y14-0128** (Year 14, Month 2).
 
-## Town of Ardenmere (State constitution §6.2)
+## Town of Ardwell (State constitution §6.2)
 - Seasonal readiness checklist at the public works yard; no purchase, service or ordinance change (NRS-Y14-0125). *Seasonal.*
 
-## Ardenmere County Public Works Department (State constitution §6.1)
+## Ardwell County Public Works Department (State constitution §6.1)
 - County Route 17 bridge and culvert inspection cycle: 11 bridges, 26 culverts; West Branch span deck joint listed for resealing; mile 6.2 culvert inlet cleared and re-inspected after a drainage complaint, no change, complaint on file (NRS-Y14-0076). *Inspection cycle.*
 
-## Ardenmere County Water Works (State constitution §6.1)
+## Ardwell County Water Works (State constitution §6.1)
 - Monthly pump-station log reconciliation (11 stations and the elevated tank); High Street station relief valve replaced; meter-read routes posted (NRS-Y14-0077). *Recurring monthly.*
 - Hydrant inspection schedule, High Street corridor first; no hydrant listed for repair (NRS-Y14-0126). *Recurring.*
 

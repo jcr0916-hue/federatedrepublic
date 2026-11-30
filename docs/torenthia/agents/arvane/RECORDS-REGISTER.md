@@ -4,7 +4,7 @@ Arvane bodies that have filed routine entries to the Arvane State Record (the St
 
 Published frontier at last update: nrsSeq **186**, latest reference **NRS-Y14-0098** (Year 14, Month 2).
 
-## Westport Port maintenance office
+## Westport Harbor maintenance office
 - Monthly equipment return under the standing inspection schedule: two shore cranes, fuel-dispensing station, north-pier fendering (one section rotated at berth six); nothing failed (NRS-Y14-0089). *Monthly; no passenger-terminal or ferry items. Keep it to port equipment: federal navigational markers belong to the Federal Maritime Maintenance Service (NRS-Y14-0088).*
 
 ## Westport municipal office

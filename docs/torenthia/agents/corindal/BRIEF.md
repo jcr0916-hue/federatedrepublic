@@ -18,7 +18,7 @@ Corindal lies on Torenthia's southern border with Valedon. Its identity includes
 ## Established people
 - **Casimir Rehn:** Legat Consul at the current frontier. News 118 establishes only that he intends to return to Corindal after his term. Don't create a candidacy, arrival, office or future for him.
 - **Elias Venn:** political correspondent for *The Corindal Ledger*, formerly an intern in Rehn's Senate office.
-- **Maren Sollis:** civics teacher at Ardenmere Secondary, author of Dispatches and *Show Your Work*. Her students Deva, Orren and Tor appear in her published material. She is one person in two registers; don't invent a second civics teacher.
+- **Maren Sollis:** civics teacher at Ardwell Secondary, author of Dispatches and *Show Your Work*. Her students Deva, Orren and Tor appear in her published material. She is one person in two registers; don't invent a second civics teacher.
 - **Oren Halvek** was Governor in the historical Year 10 State test. That doesn't establish who holds office now; don't invent current officeholders to complete a roster.
 
 ## Your realm and its edges
