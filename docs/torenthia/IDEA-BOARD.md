@@ -24,6 +24,8 @@ Document fields: `week` (the Monday, `YYYY-MM-DD`), `order` (number within the w
 
 Decisions and assignments, newest first, one line each: date, desk, idea, decision, what was assigned.
 
+- 2026-11-30 · Monday board: five ideas put on the board as `pending` (`w20261130-aldenmere-1`, `-federal-1`, `-varek-1`, `-arvane-1`, `-orath-1`). The Arvane and Orath pitches state their court outcomes as proposed; the Federal pitch must name the Joint Committee as the only body that could close the NRS 128 window. No GO ideas were waiting for assignment.
+
 - 2026-11-28 · Federal desk · Three ways the first formal notice could open the ballot (`w20261123-federal-1`) · **GO** · assigned to the Federal desk (canon article) and Election Tracker (note on publication).
 - 2026-11-28 · Kelvant desk · Who speaks for Kelvant when the lake agreement arrives? (`w20261123-kelvant-1`) · **GO** · assigned to the Kelvant desk (canon article); Korda desk offered an optional reaction.
 - 2026-11-28 · Norvane desk · The equalization ledger at the shore (`w20261123-norvane-1`) · **GO** · assigned to the Norvane desk (canon article, fiscal language checked); Varek desk offered an optional reaction.
