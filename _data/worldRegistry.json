@@ -91,7 +91,12 @@
     { "id": "tova-ferrin", "name": "Tova Ferrin", "role": "Survey coordinator, Morantine territorial works office (news 142)", "tier": "minor", "pronouns": "she", "pronounsLocked": true, "pronounEvidence": "scan: she x1" },
     { "id": "bren-aldane", "name": "Bren Aldane", "role": "Reporter, The Rhovane Post (Rhovane; news 147)", "outlets": ["The Rhovane Post"] },
     { "id": "tove-merral", "name": "Tove Merral", "role": "Lendower resident, plaintiff in a public-trust action over a shoreline fence (news 147)", "tier": "minor" },
-    { "id": "hesper-dunmore", "name": "Hesper Dunmore", "role": "Lendower resident (news 147)", "tier": "minor" }
+    { "id": "hesper-dunmore", "name": "Hesper Dunmore", "role": "Lendower resident (news 147)", "tier": "minor" },
+    { "id": "joran-pike", "name": "Joran Pike", "role": "Reporter, The Lakeland Gazette (Kelvant; news 148)", "outlets": ["The Lakeland Gazette"] },
+    { "id": "mael-tarrow", "name": "Mael Tarrow", "role": "Kelvant State Senator, lakeshore border district (news 148)", "tier": "minor" },
+    { "id": "olenna-orrow", "name": "Olenna Orrow", "role": "Lawyer in the Kelvant Governor's office (news 148)", "tier": "minor" },
+    { "id": "tannis-cobb", "name": "Tannis Cobb", "role": "Lawyer who advises the Kelvant State Assembly (news 148)", "tier": "minor" },
+    { "id": "sora-iver", "name": "Sora Iver", "role": "County counsel, Lorvale County, Kelvant (news 148)", "tier": "minor" }
   ],
   "avoid": [
     { "pattern": "Jorin Sandris", "reason": "Corrected continuity slip: the candidate is Pell Sandris." },

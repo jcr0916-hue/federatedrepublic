@@ -24,3 +24,4 @@ The draft is the inbox submission (its JSON, or the story text saved to a file).
 | news 146 · Solara · The Island Side of the Two-Sailing Week | 548 | 455 | 128 | 35 | 17 | 16% |
 | news 147 · Rhovane · A Fence Below the High-Water Mark | 607 | 579 | 40 | 12 | 12 | 4% |
 | Pree dispatch entry 2 · Selvane · The Filing Seat | 291 | 298 | 44 | 51 | 20 | 16% |
+| news 148 · Kelvant · Who Can Say Yes for Kelvant? | 708 | 607 | 126 | 25 | 21 | 12% |
