@@ -16,6 +16,7 @@ The existing portraits share one look. Match it.
 - **Clothing:** formal and plain. Dark blazers, navy sweaters, gray tweed, a few neutral shirts. No logos, no slogans. Officials in dark jackets, no sashes or costumes.
 - **Expression:** calm, direct gaze at the camera, mouth closed or a very slight smile. Serious, not stern. Nobody is posing heroically.
 - **Faces:** real-looking adults with age. Gray hair, lines and uneven skin are fine and expected. Avoid model-perfect faces.
+- **A varied cast (editor, 2026-11-30):** the library should read as a real country: a mix of men and women and of apparent backgrounds and ages. The pictures tend to drift toward women and toward white faces; correct for it. For any batch of new people, count the mix first and balance it. Keep it quiet: no background is tied to a State, party or role, and none is a story point. The current 18 portraits are a good mix, with the thinnest spots being people under 40 and men of color.
 - **Look:** photographic, like a press or portrait photograph, not illustration, not painterly.
 - **Exceptions that exist:** a broadcaster with a lavalier microphone (Dara Voss), a reporter holding a notebook and recorder (Petra Vend), a seated pose with arms crossed (Dessa Orin), hands on a table (Ines Carrow). Use these only for those people.
 - **Known flaw to avoid:** the library mixes Gemini and ChatGPT images. The Gemini ones carry a small sparkle mark in the lower right corner. Do not reproduce it. Ask for none.
