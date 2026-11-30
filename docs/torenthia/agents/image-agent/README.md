@@ -23,7 +23,7 @@ Menu names in Typing Mind may differ slightly from these; use the closest match.
 5. **Training files.** Upload files 01 to 04. Keep the names. The system instructions refer to them by name.
 6. **Plugins for the agent.** Turn on GPT Image 2.6 for this agent. It does nothing unless it is on for the chat.
 7. **Temperature.** Low (around 0.3). The agent follows rules; it should not improvise.
-8. **Reference portraits (optional but recommended).** When you want a known person, attach their portrait from the `images/` folder to the chat with your request. The plugin can edit an attached image, and that keeps the face the same far better than words can.
+8. **Reference images (optional but recommended).** When you want a known person or a known place, attach its existing image from the `images/` folder to the chat with your request. The plugin can edit an attached image, and that keeps the face the same far better than words can.
 
 ## Three test prompts
 
