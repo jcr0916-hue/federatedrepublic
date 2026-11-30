@@ -1,4 +1,4 @@
-# Branch lifecycle — preserve knowledge and retain three completed branches
+# Branch lifecycle — preserve knowledge and keep no completed branches
 
 `main` and `archive/legacy-project-material` are permanent. Cold storage is never a rotation candidate. GitHub's unconditional delete-on-merge setting must remain disabled.
 
@@ -10,7 +10,7 @@ Prefer **Create a merge commit**, preserving the original branch tip and interme
 
 ## Three-branch rotation and exceptions
 
-Keep the **three newest eligible completed branches by PR merge timestamp**, with PR number as a deterministic tie-breaker. An eligible branch must have a same-repository merged PR to main, the exact merged tip still live, both original tip and merge commit reachable through permanent history, a handoff on main, and current dependency clearance. Every older eligible branch is a deletion candidate.
+Since 2026-11-30 the retained count (`retain_completed` in the policy file) is **0**: no completed branch is kept. Before that date the rule was the three newest eligible completed branches by PR merge timestamp, with PR number as a deterministic tie-breaker; the script still supports 1 to 3. An eligible branch must have a same-repository merged PR to main, the exact merged tip still live, both original tip and merge commit reachable through permanent history, a handoff on main, and current dependency clearance. Every eligible branch is a deletion candidate.
 
 Retain **in addition** all permanent/default/protected refs, applicable branch rules, open PR heads/bases, unfinished work, unique unpreserved commits, active workflow/deployment references, and uncertain or expired dependency reviews. Never force a numerical target by deleting an uncertain branch. The [policy manifest](branch-cleanup-policy.json) records frozen historical reviews and explicit holds.
 
@@ -34,4 +34,4 @@ Each run publishes a mobile-readable Actions summary and a JSON preview/actual l
 
 ## Natural stopping rule
 
-Stop when only the three-branch buffer and documented exceptions remain. Review unique historical work substantively before adopting, archiving, or retiring it. Reuse the October 18 [results](BRANCH-CLEANUP-RESULTS-20261018.md), [older preservation manifest](COMPLETE-BRANCH-PRESERVATION-MANIFEST-20261013.md), and [reports](BRANCH-REPORTS-INDEX.md) before repeating earlier research.
+Stop when only documented exceptions remain. Review unique historical work substantively before adopting, archiving, or retiring it. Reuse the October 18 [results](BRANCH-CLEANUP-RESULTS-20261018.md), [older preservation manifest](COMPLETE-BRANCH-PRESERVATION-MANIFEST-20261013.md), and [reports](BRANCH-REPORTS-INDEX.md) before repeating earlier research.

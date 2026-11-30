@@ -42,6 +42,12 @@ class SafetyTests(unittest.TestCase):
     def names(self, key="delete"):
         return {r["name"] for r in self.plan()[key]}
 
+    def test_zero_retention_deletes_every_eligible_branch(self):
+        self.policy["retain_completed"] = 0
+        plan = self.plan()
+        self.assertEqual(self.names("retain") & {"done/1", "done/2", "done/3", "done/4", "done/5"}, set())
+        self.assertEqual({r["name"] for r in plan["delete"]}, {"done/1", "done/2", "done/3", "done/4", "done/5"})
+
     def test_keep_exactly_three_by_merge_time(self):
         self.assertEqual(self.names(), {"done/1", "done/2"})
         self.assertEqual(self.names("retain"), {"done/3", "done/4", "done/5"})

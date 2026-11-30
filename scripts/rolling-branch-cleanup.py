@@ -145,16 +145,17 @@ def classify(snapshot, policy, now=None):
         else:
             eligible.append(row)
     eligible.sort(key=lambda r: (r["merged_at"], r["pr"], r["name"]), reverse=True)
-    retained.extend({**row, "reason": "three newest eligible completed branches"} for row in eligible[:3])
+    keep = policy["retain_completed"]
+    retained.extend({**row, "reason": f"{keep} newest eligible completed branches"} for row in eligible[:keep])
     return {"repository": snapshot["repository"], "main_sha": snapshot["main_sha"],
             "archive_sha": snapshot["archive_sha"], "generated_at": now.isoformat(),
-            "inventory_count": len(snapshot["branches"]), "delete": eligible[3:],
+            "inventory_count": len(snapshot["branches"]), "delete": eligible[keep:],
             "retain": sorted(retained, key=lambda r: r["name"])}
 
 
 def capture(policy):
     repository = os.environ["GITHUB_REPOSITORY"]
-    if repository != policy["repository"] or policy["retain_completed"] != 3:
+    if repository != policy["repository"] or policy["retain_completed"] not in (0, 1, 2, 3):
         raise RuntimeError("Policy repository/retention mismatch")
     git("fetch", "--quiet", "origin", "+refs/heads/*:refs/remotes/origin/*")
     metadata = api("")
