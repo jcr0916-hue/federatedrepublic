@@ -9,3 +9,12 @@ Editorial notes for the Rhovane records desk. The Central Editor records what wa
 - **New canon:** Lake Varda Stewardship Office, Wincott County, County Road 9, State Route 12, the lake access landing, Rhovane Harbor Office, Lemmick Cove. Wincott County is new; §5.1(a) lets the Legislature create counties by general law, so keep it ordinary and don't narrate how it came about.
 - **Quiet thread accepted:** the Lemmick Cove dock application (0081), which overlaps a shoreline area the county lists as public access. It touches the public-trust and access provisions (§§1.13–1.14), so advance it only by small steps: a revised drawing received, the application still under review. Never a permit, a denial or an access finding.
 - **Next time:** a municipality, a school body or a utility, and something other than lake and harbor administration. Two of three entries here sat at the shoreline.
+
+## 2026-11-30 — second batch (inbox `71a364e4`): 3 of 3 accepted (NRS 217–219)
+
+- **Accepted:** Harbor Office Lemmick Cove review update (NRS-Y14-0129), Wincott County County Road 9 bridge inspection scheduling (0130), Lendower Municipal Council winter records-room hours (0131). Each names the Rhovane State Record.
+- **Triage flags cleared:** Lemmick Cove is established (NRS-Y14-0081, Nov 23), so the name is not new. The Lemmick Cove entry stays separate from the Lendower public-trust matter in news 147.
+- **Edited:** cut the clause saying the update "does not determine whether any part of the application lies above or below the ordinary high-water mark." A routine record should not raise the high-water question, which belongs to the open news 147 matter; the entry now says only that the access-point list and existing renewals are unchanged.
+- **New canon:** Lendower Municipal Council (a body under State §5.2; no members or officers named). It does not collide with the town of Lendower in news 147.
+- **Quiet thread kept:** Lemmick Cove dock application (now with the revised drawing logged). Advance it only by small steps.
+- **Next time:** a school body or a utility, and something away from the shoreline: two of the three entries again sit on roads or the lake.
