@@ -1,3 +1,10 @@
 # Kelvant State desk — notes
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
+
+## 2026-11-30 — "Who Can Say Yes for Kelvant?" (ACCEPTED with edits, published as news 148; inbox `cae891bb`)
+
+- **Worked:** the desk's first Kelvant canon piece names constitutional silence instead of resolving it. The Senator, the Governor's-office lawyer, the Assembly lawyer and the county lawyer each offer a position, and none claims the authority. State §2.3(h) is quoted accurately; the Convention's 28–5 vote and the pending §15.4 steps match STORY-STATUS. No request, hearing, resolution or ruling is created.
+- **Edits made:** renamed Olenna Farr to Olenna Orrow (Lena Farr is a Korda resident in news 133), Tannis Rehl to Tannis Cobb (one letter from Casimir Rehn and Tomas Rell), Mael Kest to Mael Tarrow (near Kessa/Kessel) and the reporter Marl Dace to Joran Pike (one letter from Maren Dael); changed "State Assembly's nonpartisan legal staff" to "a lawyer who advises the State Assembly" (no such staff office is established); cut the "Silence is not an answer" line, the "That last point is the whole room" line and the closing "the argument has already begun" sentence, so it ends on the lists each office has started.
+- **New canon:** Joran Pike (reporter, *The Lakeland Gazette*), Mael Tarrow, Olenna Orrow, Tannis Cobb, Sora Iver (county counsel) and Lorvale County, all added to the registry (the county is not yet in KNOWN-NAMES; confirmed no twin among the listed counties).
+- **Next time:** keep Kelvant's approval open. Come back only when a published record moves the Korda ratification or a Kelvant body acts. Do not invent a committee, hearing or joint resolution; Tarrow's "joint resolution" is his view, not an established instrument.
