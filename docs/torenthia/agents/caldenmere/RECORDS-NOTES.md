@@ -18,5 +18,5 @@ Editorial notes for the Caldenmere records desk. The Central Editor records what
 - **Cut:** "the State's small-harbor maintenance program" (a named program not in the record); "Month 2" kept only where it dates the inspection.
 - **New canon:** none beyond the bodies already in the State constitution; the Port of Calden approach channel, outer harbor and main terminal are generic.
 - **Quiet thread accepted:** the eight spare shore-power reels (see the register).
-- **Watch:** published NRS 105 uses "Calden Harbor Authority." Use the Calden Port Authority (§6.4) unless John decides the pilotage body is separate.
+- **Watch:** published NRS 105 uses "Calden Harbor Authority." Resolved 2026-11-30: NRS 105 was changed to "Calden Port Authority"; use that name.
 - **Next time:** try the House of Districts' clerk, the High Chancery's registry office, or a municipality; one quiet thread at most.

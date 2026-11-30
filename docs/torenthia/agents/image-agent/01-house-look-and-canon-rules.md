@@ -78,4 +78,4 @@ A dachshund standing on a node network (connected circles) inside a laurel ring.
 
 - Aldous Fenn (Caldenmere senator) and Aleth Fenn (journalist) are unrelated.
 - Terenne is Aldenmere's State capital. Verentum is the federal capital. Calden is the port city of Caldenmere.
-- The canon has some near-twin place names awaiting an editor's decision (Calden Harbor vs Calden Port, Westport Harbor vs Westport Port, Aldenmere vs Ardenmere). Do not choose between them in a picture. Avoid putting either on signage.
+- Place names decided by the editor on 2026-11-30: Calden's body is the Calden Port Authority (never "Calden Harbor Authority"); Westport's is the Westport Harbor (never "Westport Port"); the Corindal town is Ardwell (formerly "Ardenmere"; never use that name), distinct from the State of Aldenmere. Signage stays off pictures regardless.

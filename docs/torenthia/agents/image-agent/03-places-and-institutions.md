@@ -23,7 +23,7 @@ For any place, the editor can attach the existing image to the chat. When attach
 - **Existing image:** `calden-cityscape.png` — golden-hour aerial of a harbor city: steamships and cargo ships at piers, brick and stone waterfront buildings, a tall spired civic tower, a clock tower, bay and hills.
 - **Canon note (editor, 2026-11-29):** Calden is old money. Older masonry, an established harbor and a settled look fit. This is the editor's statement; no published record says it yet.
 - **Keep:** working harbor, older masonry, warm evening light.
-- **Avoid:** modern glass towers, anything that fixes a year. The port authority naming is unsettled (Calden Harbor / Calden Port); put no signage on anything.
+- **Avoid:** modern glass towers, anything that fixes a year. The authority is the Calden Port Authority; put no signage on anything.
 
 ### Dorven
 - **Existing image:** `dorven-cityscape.png` — aerial of a river town: tall grain elevator and silos at the water, a working wharf, a bridge, flat farmland to the horizon, soft haze.
