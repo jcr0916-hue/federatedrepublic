@@ -21,6 +21,7 @@ For any place, the editor can attach the existing image to the chat. When attach
 
 ### Calden (State of Caldenmere)
 - **Existing image:** `calden-cityscape.png` — golden-hour aerial of a harbor city: steamships and cargo ships at piers, brick and stone waterfront buildings, a tall spired civic tower, a clock tower, bay and hills.
+- **Canon note (editor, 2026-11-29):** Calden is old money. Older masonry, an established harbor and a settled look fit. This is the editor's statement; no published record says it yet.
 - **Keep:** working harbor, older masonry, warm evening light.
 - **Avoid:** modern glass towers, anything that fixes a year. The port authority naming is unsettled (Calden Harbor / Calden Port); put no signage on anything.
 

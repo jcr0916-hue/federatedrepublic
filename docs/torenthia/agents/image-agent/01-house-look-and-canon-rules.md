@@ -38,7 +38,9 @@ The existing portraits share one look. Match it.
 
 The library is not consistent about period. Calden reads older (steamships, stone and brick, golden-hour harbor). Terenne and Verentum read contemporary (glass tower, modern clothing, phones). No era is fixed in the canon.
 
-**Default until the editor decides:** keep people and clothing timeless and contemporary; avoid showing dated technology. If a scene needs a phone, screen or vehicle, make it plain and current. In Calden, harbor and ships may look older and working; do not add anything that fixes a year.
+**Decided for Calden (editor, 2026-11-29):** Calden is old money, so an older, established look is right there. A Victorian-style harbor with brick warehouses, a church spire and a clock tower is in keeping.
+
+**Default for everywhere else until the editor decides:** keep people and clothing timeless and contemporary; avoid showing dated technology. If a scene needs a phone, screen or vehicle, make it plain and current. In Calden, harbor and ships may look older and working; do not add anything that fixes a year.
 
 ## Verentum
 
