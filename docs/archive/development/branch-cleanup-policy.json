@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "jcr0916-hue/federatedrepublic",
-  "retain_completed": 3,
+  "retain_completed": 0,
   "permanent": [
     "main",
     "archive/legacy-project-material"
