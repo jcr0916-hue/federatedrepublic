@@ -2,7 +2,7 @@
 
 The living file for the Republic's election package. It records **only what has been published**, with the record that established each fact. The Election Tracker desk reads it, recommends corrections and beats each Monday, and the Central Editor edits it in the notes PR. Story numbers are file numbers (`torenthia-news-123.html` is "news 123"); `COVERAGE.md` counts in worldSeq, the running order of all World records.
 
-**Seeded:** November 19, 2026, from the published record through worldSeq 189 (news 142, NRS 141).
+**Seeded:** November 19, 2026, from the published record through worldSeq 189 (news 142, NRS 141). **Updated:** November 30, 2026, through worldSeq 194 (news 147, NRS 216; Pree's second Dispatch is entry 2 on its page and takes no new worldSeq).
 
 ## Status
 
@@ -30,10 +30,10 @@ The living file for the Republic's election package. It records **only what has 
 
 The intended package (STORY-STATUS, bundled-ballot guardrail) is Assembly elections, the Legat Consul race, an Executive Monitor confirmation vote and the Senate class then due.
 
-- **Assembly:** 500 seats. Published qualification rolls: Orath's Dorven seat (NRS 104: Renna Ostrow, incumbent; Dev Marrick; Fenwick Lund) and Solara's Ostara district, three seats by proportional ranked-choice voting (NRS 109, news 119: Ilka Saremi, incumbent; Anse Dorvallo; Mira Tollan; Joss Brenner; Teo Varrin). Solara has nine Assembly seats. The Panel explained counting methods (NRS 129).
+- **Assembly:** 500 seats. Halsey Maddox (he), a Port of Calden gantry operator and first-time candidate for the federal Assembly in Caldenmere, has received the equal initial §8.4 allocation (news 120, news 143); no district roll, date or ballot order is published for Caldenmere. Published qualification rolls: Orath's Dorven seat (NRS 104: Renna Ostrow, incumbent; Dev Marrick; Fenwick Lund) and Solara's Ostara district, three seats by proportional ranked-choice voting (NRS 109, news 119: Ilka Saremi, incumbent; Anse Dorvallo; Mira Tollan; Joss Brenner; Teo Varrin). Solara has nine Assembly seats. The Panel explained counting methods (NRS 129).
 - **Civic Consul:** Elin Thoss took office in Year 13 Month 9 and is not on the ballot; there is no general-election reset (news 122). Installation vote 274; reported working support 266.
 - **Executive Monitor:** the seven-member candidate pool passed a roster-compliance audit (NRS 122). The Speakers recorded separate consultations and no joint nominee (NRS 123). Reya Solt's term-end date and the confirmation trigger are not established; the 60-day lottery fallback starts only on a vacancy.
-- **Senate:** which class is due is not established. Do not imply every Senate seat is being elected.
+- **Senate:** which class is due is not established. Do not imply every Senate seat is being elected. Both Ottoline Pree Dispatch entries (Weller County, Selvane) say one Selvane Senate seat is on the spring window and that no ballot date has been set; her office sets no election dates.
 - **Money and process:** the Panel's contribution-record intake and publication-readiness review is complete (NRS 135). Registrar training on ranked-choice tabulation was scheduled by Selvane (NRS 106).
 
 ## Open questions that block the full ballot
@@ -64,7 +64,7 @@ Added November 19, 2026 from a conversation between John and the Central Editor.
 ## Beats still to build (proposals, not canon)
 
 - The Panel's first formal notice and election calendar, answering the open questions above.
-- Candidate profiles and issue comparisons that return to Carrow, Mak, Vael and Sandris (none has been named in the recent run of stories; see `COVERAGE.md`).
+- Candidate profiles and issue comparisons that return to Carrow, Mak, Vael and Sandris (none has been named in the recent run of stories; the last coverage was the practice-ballot stories around news 131; see `COVERAGE.md`).
 - The ballot-order lot, with the Panel as the actor.
 - Electoral-finance mechanics under §8.1 using the contribution records.
 - How the Lake Varda conference and the Korda settlement shape the campaigns.
