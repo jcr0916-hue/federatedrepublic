@@ -43,7 +43,7 @@ Send it to Claude (the Central Editor). Claude commits it to `images/`, makes th
 
 1. **Era: decided.** Modern republic, some old places and some new. People and technology are contemporary everywhere; architecture follows the place (Calden old money, Verentum purpose-built). Recorded in file 01.
 2. **Unregistered portraits and `Rosalind-kade.png`: decided.** You directed that they be deleted; the deletion is draft PR #437, waiting for your merge.
-3. **Sparkle mark on portraits: done.** The five live portraits (Thoss, the Thoss press conference, Carrow, Mak, Vael) were cleaned or replaced earlier, and Petra Vend, Dessa Orin, Corwin Hale, Maren Sollis and Yelka Sarn were replaced with clean versions on 2026-12-01 (PR #458). Still open: `seal-watermark.png` and the parchment (`federated-republic-parchment.png` and its card).
+3. **Sparkle mark on portraits: done.** The five live portraits (Thoss, the Thoss press conference, Carrow, Mak, Vael) were cleaned or replaced earlier, and Petra Vend, Dessa Orin, Corwin Hale, Maren Sollis and Yelka Sarn were replaced with clean versions on 2026-12-01 (PR #458). Still open: `seal-watermark.png` (which also shows the seal retired on 2026-12-01, so replacing or retiring it is pending John's call) and the parchment (`federated-republic-parchment.png` and its card).
 4. **Casimir Rehn** is shown in a dark uniform with ribbons; the record does not establish a uniform. The agent uses it only for him.
 5. **Reya Solt, Aldric Feyn, Dara Voss and Yelka Sarn** have no pronouns in the registry; the portraits show a woman, a man, a woman and a woman. The agent avoids stating a gender in captions.
 6. **The new Verentum broader-city image** you approved was never committed. If you still have it, it should be added.

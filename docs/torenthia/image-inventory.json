@@ -141,7 +141,7 @@
   "width": 1536
  },
  {
-  "bytes": 10766,
+  "bytes": 10667,
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
@@ -169,7 +169,7 @@
     "examples": []
    }
   },
-  "sha": "b74934e4710e",
+  "sha": "f380d67c6aa7",
   "sourceRefs": [
    "404.html",
    "_includes/editorial.njk",
@@ -362,7 +362,7 @@
   "width": 768
  },
  {
-  "bytes": 31324,
+  "bytes": 26016,
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
@@ -388,7 +388,7 @@
     ]
    }
   },
-  "sha": "7b45cff991b8",
+  "sha": "1046b689f8e2",
   "sourceRefs": [
    "torenthia.html",
    "torenthia/news/torenthia-news-041.html",
@@ -398,7 +398,7 @@
   "width": 560
  },
  {
-  "bytes": 1428266,
+  "bytes": 1200279,
   "cardDerivative": "images/Elin-Thoss-Press-Conference-card.webp",
   "caseCollision": [],
   "deployed": {
@@ -424,7 +424,7 @@
     ]
    }
   },
-  "sha": "016e3a5f3037",
+  "sha": "1b79e8dfadbf",
   "sourceRefs": [
    "torenthia/news/torenthia-news-041.html"
   ],
@@ -1335,7 +1335,7 @@
   "width": 896
  },
  {
-  "bytes": 77715,
+  "bytes": 61687,
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
@@ -1363,7 +1363,7 @@
     "examples": []
    }
   },
-  "sha": "2af90605dd56",
+  "sha": "f7f000041f11",
   "sourceRefs": [
    "404.html",
    "annotated.html",
@@ -1374,6 +1374,66 @@
   ],
   "sparkleMark": false,
   "width": 180
+ },
+ {
+  "bytes": 1428266,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/archive/Elin-Thoss-Press-Conference-old-seal.png",
+  "publicUrl": "/archive/Elin-Thoss-Press-Conference-old-seal.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "016e3a5f3037",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 1024
+ },
+ {
+  "bytes": 2064370,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/archive/seal-network-2026-11.png",
+  "publicUrl": "/archive/seal-network-2026-11.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "01fb007eb76a",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 1024
  },
  {
   "bytes": 2783716,
@@ -1570,7 +1630,7 @@
   "width": 1254
  },
  {
-  "bytes": 3120,
+  "bytes": 3167,
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
@@ -1598,7 +1658,7 @@
     "examples": []
    }
   },
-  "sha": "744a20be28e6",
+  "sha": "6d94bdf19d49",
   "sourceRefs": [
    "404.html",
    "annotated.html",
@@ -1767,7 +1827,7 @@
     ]
    },
    "torenthia": {
-    "count": 449,
+    "count": 450,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",
@@ -2467,7 +2527,7 @@
   "width": 1672
  },
  {
-  "bytes": 28790,
+  "bytes": 20902,
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
@@ -2491,7 +2551,7 @@
     "examples": []
    }
   },
-  "sha": "59b635786cc6",
+  "sha": "78933bbdf83c",
   "sourceRefs": [
    "_data/updates.js"
   ],
@@ -2532,7 +2592,7 @@
   "width": 1024
  },
  {
-  "bytes": 2064370,
+  "bytes": 1536763,
   "cardDerivative": "images/seal-card.webp",
   "caseCollision": [],
   "deployed": {
@@ -2562,7 +2622,7 @@
     ]
    }
   },
-  "sha": "01fb007eb76a",
+  "sha": "d09c9641b099",
   "sourceRefs": [
    "_includes/nav.njk",
    "index.html",
@@ -3405,7 +3465,7 @@
     "examples": []
    },
    "torenthia": {
-    "count": 450,
+    "count": 451,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",
@@ -3442,7 +3502,7 @@
     "examples": []
    },
    "torenthia": {
-    "count": 450,
+    "count": 451,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",
@@ -3479,7 +3539,7 @@
     "examples": []
    },
    "torenthia": {
-    "count": 450,
+    "count": 451,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",

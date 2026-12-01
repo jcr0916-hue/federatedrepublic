@@ -55,7 +55,7 @@ Deep navy field. Four muted goldenrod saltire arms (a diagonal cross). Thin whit
 
 ## The seal
 
-A dachshund standing on a node network (connected circles) inside a laurel ring. Motto "IN APERTO, IN PERPETUUM". A lower plate reading "THE FEDERATED REPUBLIC". It exists as `seal.png`. Never regenerate it. (`seal.svg` is a different, generic placeholder emblem with an arch, a star and pillars; it is not this seal.)
+A round seal (adopted 2026-12-01, approved by John). A tan dachshund stands in profile on a green hill, facing right, under a plain pale-blue sky with soft blue hills behind. A teal ring carries "THE FEDERATED REPUBLIC" in cream serif capitals across the top, with cream laurel branches around the bottom. No motto. It exists as `seal.png`, a transparent PNG cut to the outer circle. Never regenerate it. The earlier seal (a dachshund on a node network, motto "IN APERTO, IN PERPETUUM", "NRS" monogram) is retired and kept only as `images/archive/seal-network-2026-11.png`; `seal-watermark.png` still shows that old design. (`seal.svg` is a different, generic placeholder emblem with an arch, a star and pillars; it is not the seal.)
 
 ## What a picture may and may not imply
 
