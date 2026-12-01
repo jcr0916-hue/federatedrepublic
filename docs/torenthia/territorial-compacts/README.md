@@ -15,7 +15,7 @@ The Constitution remains the project. These fictional territorial governing refe
 
 The Solara, Morantine, and Verdmont Markdown documents are preserved verbatim from the President-approved copies previously stored in ChatGPT Library `/Torenthia/Agent Governance/`. Their bodies, including historical **working draft** headings and internal editorial cautions, are intentionally **not rewritten**. Their approval status is documented in the respective [qualification records](../agents/) and in [Editorial Current Status](../EDITORIAL-CURRENT-STATUS.md).
 
-This folder is internal documentation in `docs/**`, not a public Torenthia website feature or publishing feed. Website canon remains governed by the existing reviewed World/NRS publication process. Do not include compacts as officially enacted text without a distinct author-approved legal/canonical process.
+This folder is internal documentation in `docs/**`, not a publishing feed. The Torenthia site renders the Articles of each Compact at `territory-<name>-compact.html` directly from these files (editorial notes after the last Article are not shown), labeled as an approved editorial design and not enacted law. Website canon remains governed by the existing reviewed World/NRS publication process. Do not include compacts as officially enacted text without a distinct author-approved legal/canonical process.
 
 ## Provenance and maintenance
 

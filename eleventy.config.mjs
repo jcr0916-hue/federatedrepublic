@@ -5,6 +5,7 @@ import path from "node:path";
 import { collect } from "./scripts/public-assets.mjs";
 import {loadStateTestIndex, stateTestCitations} from './lib/state-tests.mjs';
 import {renderStateConstitutionBody} from './lib/state-constitution-display.mjs';
+import {renderCompactBody} from './lib/territorial-compact-display.mjs';
 
 import {currentSite, rewriteHtmlLinks, pruneOtherSite, sitemapXml, siteOfPath} from './lib/sites.mjs';
 import {readLedger, areaActivity, LIT_HOURS} from './lib/world-published.mjs';
@@ -101,6 +102,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("stateTestsForProvision", (entries,state,number)=>entries.filter(test=>test.state===String(state).toLowerCase() && test.displayProvision===String(number)));
   eleventyConfig.addFilter("stateTestDateLabel", value=>{const [year,month]=String(value).split('.');return `Year ${Number(year)}, Month ${Number(month)}`;});
   eleventyConfig.addFilter("stateConstitutionBody", renderStateConstitutionBody);
+  eleventyConfig.addFilter("compactBody", renderCompactBody);
   eleventyConfig.addPassthroughCopy("State Constitutions/harren-state-constitution.md");
   eleventyConfig.addPassthroughCopy("State Constitutions/varek-state-constitution.md");
   eleventyConfig.addPassthroughCopy("State Constitutions/norvane-state-constitution.md");
@@ -190,8 +192,9 @@ export default function (eleventyConfig) {
     if (!(this.page.outputPath || "").endsWith(".html")) return content;
     // State offices and majority denominators have their own definitions. Federal
     // popups must not reinterpret State prose or the State constitutional text.
+    // Territorial Compact pages carry their own text and are likewise left unannotated.
     // The federal print page likewise contains only canonical text.
-    if (/\/(?:glossary|constitution-print|state-constitution-[a-z]+|torenthia-state-[a-z]+)\.html$/.test(this.page.inputPath || "")) return content;
+    if (/\/(?:glossary|constitution-print|state-constitution-[a-z]+|territory-[a-z]+-compact|torenthia-state-[a-z]+)\.html$/.test(this.page.inputPath || "")) return content;
 
     let glossary;
     try {

@@ -1,0 +1,38 @@
+{
+  "korda": {
+    "name": "Korda",
+    "title": "Korda Territorial Compact",
+    "kind": "Founding compact · editorial reconstruction",
+    "subtitle": "The incorporation agreement that stands as Korda's Territorial Compact under §15.1 of the Constitution.",
+    "status": "This is the approved editorial reconstruction of Korda's founding compact. It is not a verified historical transcript and not a published National Record System record.",
+    "profile": "dossier-korda.html",
+    "source": "docs/torenthia/KORDA-TERRITORIAL-COMPACT.md"
+  },
+  "morantine": {
+    "name": "Morantine",
+    "title": "Morantine Territorial Compact",
+    "kind": "Territorial Compact · editorial design v0.2",
+    "subtitle": "A standard territorial framework under §15.1 for Morantine's elected Assembly and territorial administration.",
+    "status": "This is the approved editorial design for Morantine's territorial government. In the Republic's published record it has not been enacted or ratified, and it names no vote, signing date or officeholder.",
+    "profile": "territory-morantine.html",
+    "source": "docs/torenthia/territorial-compacts/MORANTINE-TERRITORIAL-COMPACT-v0.2-APPROVED-EDITORIAL.md"
+  },
+  "solara": {
+    "name": "Solara",
+    "title": "Solara Territorial Compact",
+    "kind": "Territorial Compact · editorial design v0.3",
+    "subtitle": "A standard territorial framework under §15.1 for Solara's elected Assembly, island government and public services.",
+    "status": "This is the approved editorial design for Solara's territorial government. In the Republic's published record it has not been enacted or ratified, and it names no vote, signing date or officeholder.",
+    "profile": "territory-solara.html",
+    "source": "docs/torenthia/territorial-compacts/SOLARA-TERRITORIAL-COMPACT-v0.3-APPROVED-EDITORIAL.md"
+  },
+  "verdmont": {
+    "name": "Verdmont",
+    "title": "Verdmont Territorial Compact",
+    "kind": "Territorial Compact · editorial design v0.2",
+    "subtitle": "A territorial framework under §15.1 with a population-based People's Assembly and an Executive Council elected across four sections.",
+    "status": "This is the approved editorial design for Verdmont's territorial government. In the Republic's published record it has not been enacted or ratified, and it names no vote, signing date or officeholder. The section boundaries are provisional.",
+    "profile": "territory-verdmont.html",
+    "source": "docs/torenthia/territorial-compacts/VERDMONT-TERRITORIAL-COMPACT-v0.2-APPROVED-EDITORIAL.md"
+  }
+}
