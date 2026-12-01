@@ -314,6 +314,20 @@ test('a desk may ask for a longer writer timeout, within what the run can afford
   assert.equal(core.writerTimeoutMs({ timeoutMs: 1000 }, false), 30000, 'floor');
 });
 
+test('in a run, the writer gets the time the run has left after the planner actually finished', () => {
+  assert.equal(core.writerTimeoutMs({}, true, 40000), 245000, 'a 40 s planner leaves 245 s, not a fixed 105 s');
+  assert.equal(core.writerTimeoutMs({}, false, 5000), 270000, 'never more than 270 s');
+  assert.equal(core.writerTimeoutMs({}, true, 175000), 110000, 'a planner that used its full 175 s leaves 110 s');
+  assert.equal(core.writerTimeoutMs({ timeoutMs: 200000 }, false, 5000), 200000, 'a desk limit is kept when the run can afford it');
+  assert.equal(core.writerTimeoutMs({ timeoutMs: 200000 }, true, 150000), 135000, 'and cut to what is left when it cannot');
+  assert.equal(core.writerTimeoutMs({}, true, 280000), 30000, 'floor');
+});
+
+test('the run report shows how long each model call took', () => {
+  const report = core.renderRunReport({ results: [{ desk: 'federal', status: 'submitted', title: 'T', usage: { planner: { completion_tokens: 900, ms: 41200 }, writer: { completion_tokens: 9100, ms: 118600 } } }] }, new Date('2026-12-01T16:07:00Z'));
+  assert.match(report, /\(10000 output tokens, planner 41 s, writer 119 s\)/);
+});
+
 test('the writer call uses the desk timeout, and a slow model fails the desk with that time named', async () => {
   const roster = JSON.parse(fs.readFileSync(core.ROSTER_PATH, 'utf8'));
   const tracker = roster.desks.find((d) => d.id === 'election-tracker');

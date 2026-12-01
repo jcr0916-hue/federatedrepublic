@@ -180,6 +180,7 @@ function parseProposal(text) {
 }
 
 async function callModel(fetchImpl, { token, model, messages, maxTokens, timeoutMs = 120000, deskId, json = true }) {
+  const t0 = Date.now();
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
@@ -202,7 +203,7 @@ async function callModel(fetchImpl, { token, model, messages, maxTokens, timeout
     if (!text.trim()) {
       throw new Error(`empty reply from ${model} (finish_reason=${choice.finish_reason || 'unknown'}, completion_tokens=${data?.usage?.completion_tokens ?? '?'})`);
     }
-    return { text, usage: data?.usage || null };
+    return { text, usage: data?.usage || null, ms: Date.now() - t0 };
   } catch (e) {
     if (e?.name === 'AbortError' || /aborted/i.test(String(e?.message))) {
       throw new Error(`${model} did not finish within ${Math.round(timeoutMs / 1000)}s`);
@@ -213,17 +214,27 @@ async function callModel(fetchImpl, { token, model, messages, maxTokens, timeout
   }
 }
 
-// The writer call's time limit. Default 105 s. A desk may ask for longer with `timeoutMs` in
-// desks.json. The cap keeps the whole run inside the function's 300 s limit: a planner takes up to
-// 175 s, so a desk with one can't stretch past what is left; a desk with no planner may use up to 270 s.
+// The writer call's time limit. A desk may ask for a specific limit with `timeoutMs` in desks.json.
+// In a run, the writer gets whatever the run has left: the function stops at 300 s, RUN_BUDGET_MS
+// keeps 15 s for filing and the run report, and the planner's actual time (not its 175 s maximum) is
+// what has been spent. A fixed 105 s limit was failing desks whose planner finished in well under a
+// minute (Federal and Merath on 2026-11-30), with most of the run's time still unused.
+// Called without elapsedMs (tests, older callers), it keeps the earlier fixed rules.
 const WRITER_TIMEOUT_DEFAULT_MS = 105000;
 const WRITER_TIMEOUT_MIN_MS = 30000;
+const WRITER_TIMEOUT_MAX_MS = 270000;
 const PLANNER_TIMEOUT_MS = 175000;
 const RUN_BUDGET_MS = 285000;
-function writerTimeoutMs(desk, hasPlanner) {
+function writerTimeoutMs(desk, hasPlanner, elapsedMs) {
   const asked = Number(desk && desk.timeoutMs);
-  if (!Number.isFinite(asked) || asked <= 0) return WRITER_TIMEOUT_DEFAULT_MS;
-  const cap = hasPlanner ? RUN_BUDGET_MS - PLANNER_TIMEOUT_MS : 270000;
+  const valid = Number.isFinite(asked) && asked > 0;
+  if (Number.isFinite(elapsedMs)) {
+    const left = RUN_BUDGET_MS - Math.max(0, elapsedMs);
+    const wanted = valid ? Math.round(asked) : left;
+    return Math.max(WRITER_TIMEOUT_MIN_MS, Math.min(wanted, left, WRITER_TIMEOUT_MAX_MS));
+  }
+  if (!valid) return WRITER_TIMEOUT_DEFAULT_MS;
+  const cap = hasPlanner ? RUN_BUDGET_MS - PLANNER_TIMEOUT_MS : WRITER_TIMEOUT_MAX_MS;
   return Math.max(WRITER_TIMEOUT_MIN_MS, Math.min(Math.round(asked), Math.max(cap, WRITER_TIMEOUT_DEFAULT_MS)));
 }
 
@@ -261,7 +272,7 @@ async function filedRecently(fetchImpl, { inboxUrl, key, now, authHeaders }) {
   return null;
 }
 
-async function runDesk(desk, { roster, env, fetchImpl, now, dryRun, ref = 'main' }) {
+async function runDesk(desk, { roster, env, fetchImpl, now, dryRun, ref = 'main', startedMs = Date.now() }) {
   // A desk's own inbox key is used when one is configured. Otherwise the shared
   // runner key files on the desk's behalf, naming the desk in x-newsroom-desk.
   const deskKey = env[`NEWSROOM_KEY_${String(desk.inboxDesk || '').toUpperCase().replace(/-/g, '_')}`];
@@ -318,18 +329,18 @@ async function runDesk(desk, { roster, env, fetchImpl, now, dryRun, ref = 'main'
   if (planner) {
     const r = await callModel(fetchImpl, {
       token, model: planner.model, messages: buildPlanMessages({ ...base, sharedSources: plannerSources }),
-      maxTokens: planner.maxOutputTokens || 3000, deskId: desk.id, timeoutMs: 175000,
+      maxTokens: planner.maxOutputTokens || 3000, deskId: desk.id, timeoutMs: PLANNER_TIMEOUT_MS,
     });
-    usage.planner = { model: planner.model, ...(r.usage || {}) };
+    usage.planner = { model: planner.model, ...(r.usage || {}), ms: r.ms };
     try { plan = extractJson(r.text); } catch { throw new Error(`planner reply was not JSON: ${r.text.slice(0, 200)}`); }
     if (plan && plan.skip) return { desk: desk.id, status: 'no-submission', reason: String(plan.reason || '').slice(0, 600), usage };
   }
   const model = desk.model || roster.defaultModel;
   const maxTokens = desk.maxOutputTokens || roster.maxOutputTokens || 8000;
   const w = await callModel(fetchImpl, {
-    token, model, messages: buildMessages({ ...base, sharedSources: writerSources, plan }), maxTokens, deskId: desk.id, timeoutMs: writerTimeoutMs(desk, !!planner),
+    token, model, messages: buildMessages({ ...base, sharedSources: writerSources, plan }), maxTokens, deskId: desk.id, timeoutMs: writerTimeoutMs(desk, !!planner, Date.now() - startedMs),
   });
-  usage.writer = { model, ...(w.usage || {}) };
+  usage.writer = { model, ...(w.usage || {}), ms: w.ms };
   let proposal;
   try { proposal = parseProposal(w.text); } catch (e) { throw new Error(`writer: ${e.message}: ${w.text.slice(0, 200)}`); }
   if (proposal.skip) return { desk: desk.id, status: 'no-submission', reason: proposal.reason, usage };
@@ -366,6 +377,7 @@ function withRecordDesks(roster) {
 }
 
 async function runNewsroom({ env = process.env, fetchImpl = fetch, now = new Date(), only = '', dryRun = false } = {}) {
+  const startedMs = Date.now();
   const ref = await resolveCommit(fetchImpl);
   const roster = withRecordDesks(JSON.parse(await loadText(fetchImpl, ROSTER_PATH, undefined, ref)));
   if (roster.paused) return { paused: true, commit: ref, results: [] };
@@ -379,7 +391,7 @@ async function runNewsroom({ env = process.env, fetchImpl = fetch, now = new Dat
     }
   }
   const results = await Promise.all(desks.map((d) =>
-    runDesk(d, { roster, env, fetchImpl, now, dryRun, ref })
+    runDesk(d, { roster, env, fetchImpl, now, dryRun, ref, startedMs })
       .catch((e) => ({ desk: d.id, status: 'failed', error: String(e.message || e).slice(0, 300) }))));
   return { paused: false, date: now.toISOString(), commit: ref, results };
 }
@@ -398,7 +410,9 @@ function renderRunReport(result, now) {
   for (const r of [...rows].sort((a, b) => String(a.desk).localeCompare(String(b.desk)))) {
     const why = String(r.reason || r.error || '').replace(/\s+/g, ' ').slice(0, 500);
     const tokens = r.usage ? Object.values(r.usage).reduce((n, u) => n + (u && (u.completion_tokens || 0)), 0) : 0;
-    lines.push(`- **${r.desk}**: ${r.status}${r.title ? ` — ${r.title}` : ''}${why ? ` — ${why}` : ''}${tokens ? ` (${tokens} output tokens)` : ''}`);
+    const secs = r.usage ? ['planner', 'writer'].filter((k) => r.usage[k] && Number.isFinite(r.usage[k].ms)).map((k) => `${k} ${Math.round(r.usage[k].ms / 1000)} s`) : [];
+    const meta = [tokens ? `${tokens} output tokens` : '', ...secs].filter(Boolean).join(', ');
+    lines.push(`- **${r.desk}**: ${r.status}${r.title ? ` — ${r.title}` : ''}${why ? ` — ${why}` : ''}${meta ? ` (${meta})` : ''}`);
   }
   return lines.join('\n');
 }
