@@ -10,3 +10,12 @@ Editorial notes for the Arvane records desk. The Central Editor records what was
 - **0091, edited.** Moved the constitutional basis into the text and tied the "not renewed, not financing a deficit" language to §7.8(c). Section citations checked against the Arvane constitution (§3.7(f), §7.4, §7.6, §7.7, §7.8(c)).
 - **New canon:** none beyond the bodies already named: Westport Harbor maintenance office, Westport municipal office, State Treasurer's office.
 - **Next time:** ask what Westport's wider civic life files (schools, a library, a clinic, a market) before a third port return. Keep ferry and passenger-terminal matters out of State records unless the Solara desk and the editor open them.
+
+## 2026-12-01 — second batch (inbox `4cfe27de`): 2 of 3 accepted (NRS 225–226), 1 held
+
+- **Accepted:** Westport Public Library quarterly return (NRS-Y14-0137), State Treasurer's monthly interest and investment income reconciliation (0138). Each names the Arvane State Record.
+- **0137, edited.** Cut the operating expense figure (61,400 marks): "marks" is not an established currency and no unit is needed for a circulation return. The patron and circulation counts add up (5,611 + 2,047 + 1,246 = 8,904) and stay. Westport Public Library is accepted as the name of the municipal office's library; no home-rule claim, no new body beyond that.
+- **0138, edited.** "marks" became "units", the unit the published record already uses (340,000 units elsewhere). Figures add up (112,300 + 72,450 = 184,750). Keeps the Treasurer-records, Controller-certifies line and the no-certification-under-§7.7 language.
+- **Held: Dune County public works office winter road salt return.** Arvane has counties and municipalities (State §5.1(a)), the Legislature creates and alters counties by general law (§5.1(b)), and every county carries at least two Assembly seats (§2.2(a)). A "proposed new coastal county" is therefore a representation and apportionment decision, not routine texture, and no Arvane county is named in the published record. Not staged. If the desk wants county texture, ask the editor to name an established county first, or use an established body (the Westport Harbor maintenance office or the Westport municipal office).
+- **New canon:** Westport Public Library.
+- **Next time:** a school, a clinic or a market from Westport's civic life, not another seasonal return. Keep county names out until John settles whether Arvane's counties get names.

@@ -2,7 +2,7 @@
 
 Arvane bodies that have filed routine entries to the Arvane State Record (the State Record in the State constitution), and their series. The Arvane State Record and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **186**, latest reference **NRS-Y14-0098** (Year 14, Month 2).
+Published frontier at last update: nrsSeq **236**, latest reference **NRS-Y14-0148** (Year 14, Month 2).
 
 ## Westport Harbor maintenance office
 - Monthly equipment return under the standing inspection schedule: two shore cranes, fuel-dispensing station, north-pier fendering (one section rotated at berth six); nothing failed (NRS-Y14-0089). *Monthly; no passenger-terminal or ferry items. Keep it to port equipment: federal navigational markers belong to the Federal Maritime Maintenance Service (NRS-Y14-0088).*
@@ -10,8 +10,11 @@ Published frontier at last update: nrsSeq **186**, latest reference **NRS-Y14-00
 ## Westport municipal office
 - Water-frontage permit batch: twelve permits for shore maintenance and minor works, nothing new, no exclusive privilege (NRS-Y14-0090). *Whether Westport has adopted a home-rule charter (State §5.2(a)) is not established; do not cite home rule for it.*
 
+## Westport Public Library (filing through the Westport municipal office)
+- Quarterly circulation and operating return: 3,412 registered patrons, 8,904 items circulated, no program or position changed (NRS-Y14-0137). *Quarterly. No money figure; where a unit is needed, the published record uses "units", not "marks".*
+
 ## State Treasurer's office (State §3.7(f), Article VII)
-- Intrayear cash-flow register reconciliation: instruments mature within the fiscal year, no certification under §7.4 or §7.7 (NRS-Y14-0091). *The Controller certifies; the Treasurer records custody only.*
+- Intrayear cash-flow register reconciliation: instruments mature within the fiscal year, no certification under §7.4 or §7.7 (NRS-Y14-0091). Monthly interest and investment income reconciliation, a custody record only (NRS-Y14-0138). *The Controller certifies; the Treasurer records custody only.*
 
 ## Quiet threads
-None accepted. The desk's passenger-terminal gangway seal item was cut: no earlier return reports it, and at a Westport terminal it could read as explaining the Ostara–Westport timetable, which stays unexplained.
+None accepted. The desk's Dune County winter road salt return was held (2026-12-01): no Arvane county is named in the published record, and counties carry Assembly seats (State §2.2, §5.1), so a "new county" is a decision for John, not a routine record. The desk's passenger-terminal gangway seal item was cut: no earlier return reports it, and at a Westport terminal it could read as explaining the Ostara–Westport timetable, which stays unexplained.

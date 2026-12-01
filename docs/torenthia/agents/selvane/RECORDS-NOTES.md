@@ -11,3 +11,10 @@ Editorial notes for the Selvane records desk. The Central Editor records what wa
 - **Returned (REVISE): Office of the State Record quarterly access and correction return.** The entry has a title and blurb and then "Text follows." with no record text, so there was nothing to review. Refile the entry whole. Reminder for the text: §62 makes the State Record the permanent public record and allows corrections only by a further public entry that preserves the prior one; a return should not state access or correction figures the sources don't support, and it must not correct any earlier record.
 - **New canon:** none beyond bodies the constitution establishes. Weller County's County Engineer's Office is descriptive.
 - **Next time:** try a county or municipal body that isn't road or bridge maintenance, and a body from the Elections Authority's administrative side (never a date or a result).
+
+## 2026-12-01 — routine batch (inbox `152450aa`): 4 of 4 accepted (NRS 230–233)
+
+- **Accepted as filed (typography and one citation moved into the text):** motor-pool first lot completed (NRS-Y14-0142, continues 0096), Weller County public records counter schedule (0143), State Elections Authority administrative maintenance schedule (0144), Office of the State Record quarterly access and correction return (0145).
+- **Worked:** entry 4 is the refiled return the 11-26 note asked for, now whole and without unsupported figures. The Elections Authority entry stays on the administrative side: it sets no date, ballot order, certification or result, and cites §60 only for independence. The Weller County counter is a descriptive service, not a new body; §62(c) now sits in the record text.
+- **New canon:** none.
+- **Next time:** Selvane's State Record now carries every body the desk was asked to use. Add a municipal or county body that is not a counter or a road (a school board schedule, a market notice). Never a ballot date or result.

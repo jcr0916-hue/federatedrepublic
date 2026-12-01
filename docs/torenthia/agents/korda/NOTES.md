@@ -34,3 +34,9 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Answered:** leave SC-Y13-0119 out of the public background; if the ruling is mentioned, refer only to the published 6–3 referral and the temporary stay, without the record number.
 - **Trim next time:** the report ran about 80 words over the 400-word cap. Cut the second paragraph's list of Compact features first.
 - **Not for publication:** a working report only; nothing goes on the Korda page until John approves the reconciled accounts.
+
+## 2026-12-01 — Compact background, Round 1b check (inbox `b116f92a`; working report, USE; nothing staged)
+
+- **Worked:** the desk checked the editor's Round 3 wording against the published record and proposes no edits. Keeps the Territory Convention (§15.5.a) apart from the Territorial Assembly (§15.1), leaves SC-Y13-0119 out, and names what stays open. Agrees with the Korda background in `_data/territorialCompactsMeta.json` and the 28–5 / NRS 086 / 091 / 095 / 131 chain. No conflict.
+- **Recorded** in the Round log of `COMPACT-BACKGROUND.md`. Not published; the Korda page waits for John's Round 3 decision.
+- **Next time:** nothing further on the background until John decides. The Vell thread and the ratification clock stay with the desk as assigned.

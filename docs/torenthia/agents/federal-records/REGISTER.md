@@ -2,10 +2,11 @@
 
 Federal bodies that have filed routine NRS records, and their series. The Central Editor updates this when records are published. Desks: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **209**, latest reference **NRS-Y14-0121** (Year 14, Month 2).
+Published frontier at last update: nrsSeq **236**, latest reference **NRS-Y14-0148** (Year 14, Month 2).
 
 ## NRS Panel
 - **Administration / Records Administration.** Records-storage cabinet order **RP-13-118** (24 cabinets): contract modification (NRS-Y13-0707), first consignment of 12 accepted (0715), final 12 accepted (0722), final payment authorized with warranty in force (0728), placement and inventory tagging (0735). *Series complete; warranty open.*
+- Records-storage cabinet warranty inspection, all 24 cabinets serviceable, no claim made (NRS-Y14-0134). *One-off; the warranty series is complete, do not file further returns.*
 - Archive scanner maintenance, quarterly (0719; Y14 M2 service NRS-Y14-0050). *Next quarterly service due in a later quarter.*
 - Quarterly records imaging return, administrative archive series (0731; Y14 M2 return NRS-Y14-0100, nothing carried over). *Recurring quarterly; next return a quarter later.*
 - Archive environmental-control filter replacement, four archive rooms (0739; Y14 M2 cycle NRS-Y14-0061, Archive Room 3 humidity logger to be calibration-checked). *Recurring.*
@@ -25,6 +26,7 @@ Published frontier at last update: nrsSeq **209**, latest reference **NRS-Y14-01
 
 ## Ministry of Transport / Federal Transport Maintenance Service
 - Bridge deck and expansion-joint inspection award, western trunk route (0720).
+- Winter service equipment inventory at the depot serving the western trunk route, nothing needing service (NRS-Y14-0135). *New series; the depot is a facility detail, not a named place. Next: the depot's ordinary winter maintenance return, not another inventory.*
 - Quarterly bridge-inspection work-order reconciliation; two follow-up inspections rescheduled, no closure (0745). Follow-up measurements completed, no restriction, findings with the Service's engineering review (NRS-Y14-0063). Engineering review complete, no restriction, no repair ordered, work order closed (NRS-Y14-0115). *Series complete; a return follows only if a later inspection round or repair is ordered.*
 
 ## Federal Maritime Maintenance Service
@@ -34,6 +36,7 @@ Published frontier at last update: nrsSeq **209**, latest reference **NRS-Y14-01
 - Municipal service-desk accessibility equipment return (0741; Month 2 return NRS-Y14-0086, nothing removed from service). *Recurring.*
 - Public counter queue-system maintenance returns (0744; NRS-Y14-0052, one display unit replaced from spares).
 - District records office public-counter equipment renewal (NRS-Y14-0005).
+- Spare display-unit order restoring the spare-stock level, nothing installed (NRS-Y14-0136). *Series closed for Month 2; the next return needs a new round or a different system.*
 
 ## Elections Panel (administrative work only)
 - **Equipment Certification.** Arvane access-terminal configuration certified (0709). Caldenmere backup power units: acceptance testing (0714), installation of 36 units in three groups of 12 (0724, 0727, 0732). *Series complete.*
