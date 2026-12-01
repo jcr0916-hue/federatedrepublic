@@ -160,12 +160,16 @@ body { background: var(--paper); color: var(--ink); }
 .tb-map-row { display: flex; flex-wrap: wrap; gap: 2.5rem; }
 .tb-map-text { flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 0.9rem; }
 .tb-map-text .tb-intro { font-size: 1rem; line-height: 1.6; color: var(--ink2); }
+.tb-places-label { margin: 0; font: 600 0.75rem/1 var(--sans, inherit); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink3); }
 .tb-places { list-style: none; margin: 0; padding: 0; }
 .tb-places li { border-top: 1px solid var(--hair); }
 .tb-places li:last-child { border-bottom: 1px solid var(--hair); }
 .tb-places a { display: flex; flex-direction: column; gap: 0.15rem; padding: 0.7rem 0; text-decoration: none; color: var(--ink); }
-.tb-places .tb-place { display: flex; justify-content: space-between; gap: 1rem; font-weight: 600; }
-.tb-places .tb-place span { font-weight: 400; font-size: 0.85rem; color: var(--ink3); }
+.tb-places .tb-place { display: flex; align-items: center; gap: 0.6rem; font-weight: 600; }
+.tb-places .tb-place-n { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 1.35rem; height: 1.35rem; border-radius: 50%; background: #C29A3A; color: #17191d; font: 700 0.75rem/1 var(--sans, inherit); }
+.tb-places .tb-place-kind { margin-left: auto; font-weight: 400; font-size: 0.85rem; color: var(--ink3); }
+.tb-places .tb-place-latest { padding-left: 1.95rem; }
+.tb-places .tb-place-same { font-style: italic; color: var(--ink3); }
 .tb-places .tb-place-latest { font: 400 0.95rem/1.4 var(--serif); color: var(--ink2); }
 .tb-map { flex: 999 1 560px; min-width: 0; position: relative; display: block; align-self: flex-start; }
 .tb-map img { width: 100%; height: auto; display: block; }
@@ -180,7 +184,7 @@ body { background: var(--paper); color: var(--ink); }
 .map-overlay .mo-national { fill: none; stroke: #A8261C; stroke-linecap: round; stroke-linejoin: round; }
 .map-overlay .mo-capital { fill: #C9A84C; stroke: #10243F; stroke-width: 2; }
 .map-overlay .mo-city-dot { fill: #F6F1E6; stroke: #10243F; stroke-width: 2; }
-.tb-map-pt { position: absolute; z-index: 1; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: #C29A3A; box-shadow: 0 0 0 4px rgba(194, 154, 58, 0.35), 0 0 0 5px rgba(23, 25, 29, 0.35); }
+.tb-map-pt { position: absolute; z-index: 1; display: flex; align-items: center; justify-content: center; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 50%; background: #C29A3A; color: #17191d; font: 700 11px/1 var(--sans, inherit); box-shadow: 0 0 0 4px rgba(194, 154, 58, 0.35), 0 0 0 5px rgba(23, 25, 29, 0.35); }
 
 /* Voices */
 .tb-voices { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.5rem; }
