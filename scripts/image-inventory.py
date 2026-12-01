@@ -29,9 +29,8 @@ SRC_EXT = (".html", ".njk", ".liquid", ".md", ".js", ".mjs", ".cjs", ".json", ".
 # Files that carry the small four-point "sparkle" mark of a Gemini-made image in the lower-right
 # corner. Found by template matching and confirmed by eye on 2026-11-29 (see the audit note);
 # every other raster image was checked the same way and shows none. Update by hand after a clean-up.
+# Cleaned 2026-12-01 (PR #458): Corwin-Hale, Dessa-Orin, Maren-Sollis, Petra-Vend, Yelka-Sarn.
 SPARKLE_MARK = {
-    "images/Corwin-Hale.png", "images/Dessa-Orin.png", "images/Maren-Sollis.png",
-    "images/Petra-Vend.png", "images/Yelka-Sarn.png",
     "images/federated-republic-parchment.png", "images/Federated-Republic-Parchment-card.webp",
     "images/seal-watermark.png",
 }

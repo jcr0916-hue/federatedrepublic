@@ -175,8 +175,8 @@
    "_includes/editorial.njk",
    "_includes/state-constitution.njk",
    "_includes/state-profile.njk",
-   "annotated.html",
-   "atlas.html"
+   "_includes/territorial-compact.njk",
+   "annotated.html"
   ],
   "sparkleMark": false,
   "width": 48
@@ -242,7 +242,7 @@
   "width": 1254
  },
  {
-  "bytes": 1565255,
+  "bytes": 1523985,
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
@@ -266,11 +266,9 @@
     "examples": []
    }
   },
-  "sha": "93097c05ebb3",
-  "sourceRefs": [
-   "scripts/image-inventory.py"
-  ],
-  "sparkleMark": true,
+  "sha": "0f5a37e36b28",
+  "sourceRefs": [],
+  "sparkleMark": false,
   "width": 768
  },
  {
@@ -304,7 +302,37 @@
   "width": 1254
  },
  {
-  "bytes": 1445496,
+  "bytes": 1464935,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Desmond-Careth.png",
+  "publicUrl": "/Desmond-Careth.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "06add0452fc4",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 1024
+ },
+ {
+  "bytes": 1402662,
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
@@ -328,11 +356,9 @@
     "examples": []
    }
   },
-  "sha": "b57a01229e6e",
-  "sourceRefs": [
-   "scripts/image-inventory.py"
-  ],
-  "sparkleMark": true,
+  "sha": "8fc6bf38d924",
+  "sourceRefs": [],
+  "sparkleMark": false,
   "width": 768
  },
  {
@@ -546,6 +572,36 @@
   "width": 1254
  },
  {
+  "bytes": 1335397,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Idris-Mevra.png",
+  "publicUrl": "/Idris-Mevra.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "12d04e691944",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 1024
+ },
+ {
   "bytes": 9304,
   "cardDerivative": null,
   "caseCollision": [],
@@ -678,7 +734,7 @@
   "width": 1254
  },
  {
-  "bytes": 1540487,
+  "bytes": 1492297,
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
@@ -702,12 +758,130 @@
     "examples": []
    }
   },
-  "sha": "e8c7a2728b80",
-  "sourceRefs": [
-   "scripts/image-inventory.py"
-  ],
-  "sparkleMark": true,
+  "sha": "02c296c14947",
+  "sourceRefs": [],
+  "sparkleMark": false,
   "width": 768
+ },
+ {
+  "bytes": 1417624,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Matthis-Aldren.png",
+  "publicUrl": "/Matthis-Aldren.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "f55e1947e210",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 1024
+ },
+ {
+  "bytes": 1345172,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Noor-Imen.png",
+  "publicUrl": "/Noor-Imen.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "b6bcbc82e851",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 1024
+ },
+ {
+  "bytes": 1378041,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Ola-Vrentis.png",
+  "publicUrl": "/Ola-Vrentis.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "fbda97b2a2e1",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 1024
+ },
+ {
+  "bytes": 1422086,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Pael-Doran.png",
+  "publicUrl": "/Pael-Doran.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "28255fc79289",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 1024
  },
  {
   "bytes": 1904092,
@@ -740,7 +914,7 @@
   "width": 1254
  },
  {
-  "bytes": 1262461,
+  "bytes": 1219767,
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
@@ -764,11 +938,39 @@
     "examples": []
    }
   },
-  "sha": "14feef18a702",
-  "sourceRefs": [
-   "scripts/image-inventory.py"
-  ],
-  "sparkleMark": true,
+  "sha": "f80791e3d729",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 1024
+ },
+ {
+  "bytes": 1549424,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Rafe-Halvath.png",
+  "publicUrl": "/Rafe-Halvath.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "4b4766b2e60d",
+  "sourceRefs": [],
+  "sparkleMark": false,
   "width": 1024
  },
  {
@@ -800,6 +1002,36 @@
   "sourceRefs": [],
   "sparkleMark": false,
   "width": 1254
+ },
+ {
+  "bytes": 1584274,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Sabine-Corse.png",
+  "publicUrl": "/Sabine-Corse.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "497bc27a8ce3",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 1024
  },
  {
   "bytes": 10788,
@@ -873,6 +1105,36 @@
   "width": 1024
  },
  {
+  "bytes": 2678267,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Supreme-Court-Bench.png",
+  "publicUrl": "/Supreme-Court-Bench.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "1c0164e0025d",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 1536
+ },
+ {
   "bytes": 3372085,
   "cardDerivative": null,
   "caseCollision": [],
@@ -935,6 +1197,36 @@
   ],
   "sparkleMark": false,
   "width": 1254
+ },
+ {
+  "bytes": 1431148,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Thea-Norven.png",
+  "publicUrl": "/Thea-Norven.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "6afb697a91bb",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 1024
  },
  {
   "bytes": 24252,
@@ -1013,7 +1305,7 @@
   "width": 1024
  },
  {
-  "bytes": 1647698,
+  "bytes": 1589785,
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
@@ -1037,11 +1329,9 @@
     "examples": []
    }
   },
-  "sha": "721ec8d540e5",
-  "sourceRefs": [
-   "scripts/image-inventory.py"
-  ],
-  "sparkleMark": true,
+  "sha": "51653914bddb",
+  "sourceRefs": [],
+  "sparkleMark": false,
   "width": 896
  },
  {
@@ -1477,7 +1767,7 @@
     ]
    },
    "torenthia": {
-    "count": 423,
+    "count": 449,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",
@@ -3115,7 +3405,7 @@
     "examples": []
    },
    "torenthia": {
-    "count": 424,
+    "count": 450,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",
@@ -3152,7 +3442,7 @@
     "examples": []
    },
    "torenthia": {
-    "count": 424,
+    "count": 450,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",
@@ -3189,7 +3479,7 @@
     "examples": []
    },
    "torenthia": {
-    "count": 424,
+    "count": 450,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",
