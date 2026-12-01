@@ -114,19 +114,21 @@
   <div class="tb-map-row">
     <div class="tb-map-text">
       <div class="tb-rule"><h2 id="tb-map">The Map</h2></div>
-      <p class="tb-intro">Every State and Territory, with its constitution, its papers and its open files. Gold points are the places in the latest coverage.</p>
+      <p class="tb-intro">Every State and Territory has its own page with its constitution, papers and open files. The numbered gold points mark where the latest coverage is.</p>
       {%- set placesNow = collections.world | areaActivity | recentAreas(4) %}
-      <ul class="tb-places">
+      <p class="tb-places-label">In the latest coverage</p>
+      <ol class="tb-places">
         {%- for a in placesNow %}
-        <li><a href="{{ a.url }}"><span class="tb-place">{{ a.name }}<span>{{ a.kind }}</span></span><span class="tb-place-latest">{{ a.latest.title }}</span></a></li>
+        {%- set prevA = placesNow[loop.index0 - 1] if loop.index0 > 0 else false %}
+        <li><a href="{{ a.url }}"><span class="tb-place"><span class="tb-place-n" aria-hidden="true">{{ loop.index }}</span><span class="tb-place-name">{{ a.name }}</span><span class="tb-place-kind">{{ a.kind }}</span></span>{% if prevA and a.latest.title == prevA.latest.title %}<span class="tb-place-latest tb-place-same">Same story as {{ prevA.name }}</span>{% else %}<span class="tb-place-latest">{{ a.latest.title }}</span>{% endif %}</a></li>
         {%- endfor %}
-      </ul>
+      </ol>
       <a class="tb-more" href="republic-at-a-glance.html">Open the full map &rarr;</a>
     </div>
     <a class="tb-map" href="republic-at-a-glance.html" aria-label="Open the map of States and Territories">
       <img src="{{ geography.baseImage }}" width="1536" height="1024" alt="" loading="lazy">
       {{ geography | mapOverlay | safe }}
-      {%- for a in placesNow %}{% if areaPoints[a.name] %}<span class="tb-map-pt" aria-hidden="true" style="left:{{ areaPoints[a.name].left }}%;top:{{ areaPoints[a.name].top }}%"></span>{% endif %}{% endfor %}
+      {%- for a in placesNow %}{% if areaPoints[a.name] %}<span class="tb-map-pt" aria-hidden="true" style="left:{{ areaPoints[a.name].left }}%;top:{{ areaPoints[a.name].top }}%">{{ loop.index }}</span>{% endif %}{% endfor %}
     </a>
   </div>
 </section>
