@@ -26,7 +26,7 @@ Give the seven Supreme Court justices who had surnames only a first name and pro
 
 ## Open follow-ups
 - No page uses the new portraits yet. `seal-watermark.png` still carries the sparkle (no clean supplied).
-- `Yelka-Sarn.png` shows a real clothing-brand label on the jacket pocket (present before cleaning).
+- None for Yelka Sarn: the real clothing-brand label on the jacket pocket was painted out (corduroy patched from the same pocket, lighting matched) at the editor's request. The editor is updating the picture agent's instructions to avoid brand marks.
 
 ## Preservation and branch disposition
 - Branch name dependencies: not checked.
