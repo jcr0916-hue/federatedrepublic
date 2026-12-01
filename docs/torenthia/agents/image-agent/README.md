@@ -43,9 +43,10 @@ Send it to Claude (the Central Editor). Claude commits it to `images/`, makes th
 
 1. **Era: decided.** Modern republic, some old places and some new. People and technology are contemporary everywhere; architecture follows the place (Calden old money, Verentum purpose-built). Recorded in file 01.
 2. **Unregistered portraits and `Rosalind-kade.png`: decided.** You directed that they be deleted; the deletion is draft PR #437, waiting for your merge.
-3. **Portraits in use** (Thoss, the Thoss press conference, Carrow, Mak, Vael) still carry the Gemini sparkle mark. Cleaning them is the image audit's first action (PR #436).
+3. **Sparkle mark on portraits: done.** The five live portraits (Thoss, the Thoss press conference, Carrow, Mak, Vael) were cleaned or replaced earlier, and Petra Vend, Dessa Orin, Corwin Hale, Maren Sollis and Yelka Sarn were replaced with clean versions on 2026-12-01 (PR #458). Still open: `seal-watermark.png` and the parchment (`federated-republic-parchment.png` and its card).
 4. **Casimir Rehn** is shown in a dark uniform with ribbons; the record does not establish a uniform. The agent uses it only for him.
 5. **Reya Solt, Aldric Feyn, Dara Voss and Yelka Sarn** have no pronouns in the registry; the portraits show a woman, a man, a woman and a woman. The agent avoids stating a gender in captions.
 6. **The new Verentum broader-city image** you approved was never committed. If you still have it, it should be added.
-7. **Sparkle mark** on the existing portraits made with Gemini (lower right); the rest came from ChatGPT. The agent never reproduces it. Cropping or re-making those portraits belongs to the full image inventory and audit, which still needs completing.
+7. **Sparkle mark** (lower right) came from Gemini-made images. No portrait carries it now. The agent never reproduces it, and never shows a real brand label or logo on clothing.
+9. **Supreme Court: decided (2026-12-01).** All nine justices have first names, locked pronouns and portraits, plus a bench group picture (`Supreme-Court-Bench.png`). See file 02.
 8. **Place names settled (2026-11-30):** Calden Port Authority, Westport Harbor, and Ardwell (the Corindal town, formerly Ardenmere). The agent still keeps names off signage.
