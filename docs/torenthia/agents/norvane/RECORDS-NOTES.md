@@ -11,3 +11,12 @@ Editorial notes for the Norvane records desk. The Central Editor records what wa
 - **0095, accepted as filed.** The Sponsorship Administration Office is a descriptive name for the subordinate office §9.5(c) requires; it is new to the record. §1.2(e) and §9.5(a) check out. No application, criterion or status is touched.
 - **New canon:** City of Ilyr (municipality, the State seat), Sponsorship Administration Office.
 - **Next time:** this batch leaned on arrival and reception; add something from another part of Norvane's civic life. NRS 038 (the consent refusal) and the federal housing bill's siting language belong to other desks.
+
+## 2026-12-01 — second batch (inbox `6ffcd7db`): 3 of 3 accepted (NRS 227–229)
+
+- **Accepted:** State Auditor local equalization review work plan and data request (NRS-Y14-0139), Brannen County Public Works Office winter road service return (0140), Secretary of Housing and Reception second cold-season supply delivery (0141). Each names the Norvane State Record.
+- **0139, edited; quiet thread advanced.** Cut "Responses are requested within sixty days of posting": an invented deadline, and the file already says no deadline may appear. §5.6(b) factors are the constitution's own list. No finding, weight, formula or result. Kept strictly apart from the federal §12.6 review.
+- **0140, edited.** Cut "and to the State Auditor's annual review of public expenditure": no annual review is established. The flagged name is distinct: Brannen County Public Works Office is a Norvane county body, not the Varek County Public Works Office or the federal County Public Works Department. Brannen is new to the record; near-names checked (Brindle County, Bram Odegaard, Elian Brask), none a one-letter twin.
+- **0141, edited.** Cut "A final reconciliation notice will follow the office's review of the facility receipts": a promised later record. The text now says the reconciliation is under way.
+- **New canon:** Brannen County (county, name only), Brannen County Public Works Office.
+- **Next time:** the Auditor series next advances only with a response summary or a schedule note, never a finding. Keep non-reception texture coming (a municipal body outside Ilyr).

@@ -42,3 +42,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Edited (0116):** filing body kept as the Public Record Access Service; basis §10.1 rather than "Article X".
 - **Returned (counter queue):** NRS-Y14-0052 (NRS 140) already reported the Month 2 maintenance round with one display unit replaced from spares; this entry repeats it almost word for word. Next FPAA return should have something new (the next round, a different system), not a second Month 2 round.
 - **Next time:** both the water-laboratory award and the bridge review are complete; leave them. Try other bodies (an Elections Panel quarterly return when due, the NRS Panel imaging return, a Department of Health storage visit).
+
+## 2026-12-01 — Routine administration batch, Year 14 Month 2 (3 of 3 ACCEPTED; NRS 222–224; inbox `48f75572`)
+
+- **Accepted as filed (typography only):** records-storage cabinet warranty inspection (NRS-Y14-0134), winter service equipment inventory at the western trunk-route depot (0135), queue-system spare display-unit order (0136). Each continues an open series and decides nothing.
+- **Worked:** the desk read the 11-27 return note and replaced the repeated Month 2 round with a spare-stock replenishment, which is a different act. Cabinet order RP-13-118 and the NRS Panel Records Administration checked against NRS Y13 records and the register. No quiet thread, as filed.
+- **New canon:** none. The depot is a facility detail, not a named place.
+- **Next time:** the cabinet warranty series and the queue-system Month 2 series are both complete; leave them. Try the Elections Panel's administrative return, the Department of Health's next storage visit, or the Federal Environmental Laboratory Service's next rotation group.

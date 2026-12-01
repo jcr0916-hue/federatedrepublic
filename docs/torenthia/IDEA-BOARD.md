@@ -24,6 +24,9 @@ Document fields: `week` (the Monday, `YYYY-MM-DD`), `order` (number within the w
 
 Decisions and assignments, newest first, one line each: date, desk, idea, decision, what was assigned.
 
+- 2026-12-01 · Arvane, Federal, Orath and Varek ideas marked **GO** on 2026-11-30 (`w20261130-arvane-1`, `-federal-1`, `-orath-1`, `-varek-1`) · assigned to the proposing desks (Arvane and Orath as backdated State tests, Federal as an `other` proposal checked against the fiscal tracker, Varek as a canon article); Varek also gets an optional reaction to the Federal item.
+- 2026-12-01 · Aldenmere desk · The water notice on the window (`w20261130-aldenmere-1`) · **NO** · logged; stays on the board.
+- 2026-12-01 · Harren desk · Constitutional tests 02 and 03 (inbox `235b9383`) · held for the Monday board. The proposed place names Ashwold County and Kettlesham pass the registry near-name check (no neighbors); both tests are historical proposals with conditional High Court outcomes.
 - 2026-11-30 · Monday board: five ideas put on the board as `pending` (`w20261130-aldenmere-1`, `-federal-1`, `-varek-1`, `-arvane-1`, `-orath-1`). The Arvane and Orath pitches state their court outcomes as proposed; the Federal pitch must name the Joint Committee as the only body that could close the NRS 128 window. No GO ideas were waiting for assignment.
 
 - 2026-11-28 · Federal desk · Three ways the first formal notice could open the ballot (`w20261123-federal-1`) · **GO** · assigned to the Federal desk (canon article) and Election Tracker (note on publication).
