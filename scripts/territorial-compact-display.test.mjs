@@ -1,0 +1,54 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {loadTerritorialCompacts, parseTerritorialCompact, renderCompactBody} from '../lib/territorial-compact-display.mjs';
+
+const compacts = loadTerritorialCompacts();
+const IDS = ['korda', 'morantine', 'solara', 'verdmont'];
+
+test('each Territory has a Compact page file, a profile to return to and a status notice', () => {
+  assert.deepEqual(Object.keys(compacts).sort(), IDS);
+  for (const id of IDS) {
+    const c = compacts[id];
+    assert.ok(fs.existsSync(`territory-${id}-compact.html`), `${id} page`);
+    assert.ok(fs.existsSync(c.profile), `${id} profile ${c.profile}`);
+    assert.match(c.status, /not (?:been )?(?:enacted|a verified)/i, `${id} says it is not enacted law`);
+  }
+});
+
+test('the parser keeps every Article and stops before editorial notes', () => {
+  const expected = {korda: 12, morantine: 13, solara: 14, verdmont: 13};
+  for (const id of IDS) {
+    const c = compacts[id];
+    assert.equal(c.articles.length, expected[id], `${id} article count`);
+    assert.deepEqual(c.articles.map(a => Number(a.number)), c.articles.map((_, i) => i + 1), `${id} numbering`);
+    for (const a of c.articles) assert.ok(a.body.length > 40, `${id} article ${a.number} has text`);
+    const all = c.articles.map(a => a.body).join('\n') + c.intro;
+    assert.doesNotMatch(all, /Editorial decision register|Presidential approval and outstanding|Source and verification manifest|Canon and source checklist/);
+  }
+});
+
+test('the parser ignores material after the last Article', () => {
+  const doc = '# T\n\n## Purpose\n\nIntro.\n\n---\n\n## Article 1 — One\n\n1. First.\n\n---\n\n# Editorial notes\n\nInternal.\n';
+  const c = parseTerritorialCompact(doc, 'x', 'x.md');
+  assert.equal(c.articles.length, 1);
+  assert.equal(c.introTitle, 'Purpose');
+  assert.doesNotMatch(JSON.stringify(c), /Internal/);
+});
+
+test('bodies render lists, bold and italics without stray Markdown', () => {
+  const html = renderCompactBody('1. The **Assembly** sits *within* each section.\n2. Second <b>.');
+  assert.match(html, /<strong>Assembly<\/strong>/);
+  assert.match(html, /<em>within<\/em>/);
+  assert.match(html, /&lt;b&gt;/);
+  for (const id of IDS) for (const a of compacts[id].articles) assert.doesNotMatch(renderCompactBody(a.body), /\*\*|`/, `${id} article ${a.number}`);
+});
+
+test('profiles link to the on-site Compact page, not to GitHub', () => {
+  const files = {korda: 'dossier-korda.html', morantine: 'territory-morantine.html', solara: 'territory-solara.html', verdmont: 'territory-verdmont.html'};
+  for (const [id, file] of Object.entries(files)) {
+    const html = fs.readFileSync(file, 'utf8');
+    assert.ok(html.includes(`href="territory-${id}-compact.html"`), `${file} links to the page`);
+    assert.doesNotMatch(html, /github\.com\/[^"]*COMPACT/i, `${file} has no GitHub Compact link`);
+  }
+});

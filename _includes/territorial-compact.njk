@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  {% set compact = territorialCompacts[territorialCompact] %}
+  <title>{{ compact.title }} — The Federated Republic</title>
+  <meta name="description" content="{{ description or compact.subtitle }}">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a href="#main-content" class="skip-nav">Skip to main content</a>
+{% include "nav.njk" %}
+{% set constitution = stateConstitutions[stateConstitution] %}
+{% set constitutionHistoricalTests = stateTests.entries | stateTestsFor(stateConstitution) %}
+<main class="state-constitution-page territorial-compact-page" id="main-content">
+  <header class="state-constitution-hero state-constitution-hero--text-only">
+    <div>
+      <p class="section-kicker">{{ compact.kind }}</p>
+      <h1>{{ compact.title }}</h1>
+      <p class="state-constitution-subtitle">{{ compact.subtitle }}</p>
+      <div class="link-row">
+        <a href="{{ compact.profile }}">← {{ compact.name }} profile</a>
+        <a href="annotated.html#s15-1">Constitution §15.1</a>
+        <a href="quicksheet-states.html">States and Territories Quick Sheet</a>
+      </div>
+    </div>
+  </header>
+
+  <p class="compact-status" role="note"><strong>Status.</strong> {{ compact.status }}</p>
+
+  <div class="state-constitution-layout">
+    <aside class="state-constitution-toc state-constitution-toc--desktop" aria-label="Articles">
+      <span class="section-kicker">Contents</span>
+      {% if compact.introTitle %}<a href="#{{ territorialCompact }}-intro">{{ compact.introTitle }}</a>{% endif %}
+      {% for article in compact.articles %}
+      <a href="#{{ territorialCompact }}-article-{{ article.number }}">{{ article.number }} · {{ article.title }}</a>
+      {% endfor %}
+    </aside>
+    <details class="state-constitution-toc-mobile">
+      <summary>Contents</summary>
+      <nav aria-label="Articles">
+        {% if compact.introTitle %}<a href="#{{ territorialCompact }}-intro">{{ compact.introTitle }}</a>{% endif %}
+        {% for article in compact.articles %}
+        <a href="#{{ territorialCompact }}-article-{{ article.number }}">{{ article.number }} · {{ article.title }}</a>
+        {% endfor %}
+      </nav>
+    </details>
+
+    <div class="state-constitution-text">
+      {% if compact.introTitle %}
+      <section class="state-constitution-preamble" id="{{ territorialCompact }}-intro">
+        <span class="section-kicker">{{ compact.introTitle }}</span>
+        <div class="state-constitution-body">{{ compact.intro | compactBody | safe }}</div>
+      </section>
+      {% endif %}
+
+      {% for article in compact.articles %}
+      <section class="state-constitution-article" id="{{ territorialCompact }}-article-{{ article.number }}">
+        <header class="state-constitution-article-head">
+          <span>Article {{ article.number }}</span>
+          <h2>{{ article.title }}</h2>
+        </header>
+        <div class="state-constitution-body">{{ article.body | compactBody | safe }}</div>
+      </section>
+      {% endfor %}
+    </div>
+  </div>
+</main>
+{% include "footer.njk" %}
+<script src="nav.js"></script>
+</body>
+</html>
