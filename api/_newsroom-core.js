@@ -203,7 +203,7 @@ async function callModel(fetchImpl, { token, model, messages, maxTokens, timeout
     if (!text.trim()) {
       throw new Error(`empty reply from ${model} (finish_reason=${choice.finish_reason || 'unknown'}, completion_tokens=${data?.usage?.completion_tokens ?? '?'})`);
     }
-    return { text, usage: data?.usage || null, ms: Date.now() - t0 };
+    return { text, usage: data?.usage || null, ms: Date.now() - t0, finishReason: choice.finish_reason || null };
   } catch (e) {
     if (e?.name === 'AbortError' || /aborted/i.test(String(e?.message))) {
       throw new Error(`${model} did not finish within ${Math.round(timeoutMs / 1000)}s`);
@@ -337,12 +337,27 @@ async function runDesk(desk, { roster, env, fetchImpl, now, dryRun, ref = 'main'
   }
   const model = desk.model || roster.defaultModel;
   const maxTokens = desk.maxOutputTokens || roster.maxOutputTokens || 8000;
+  const writerMessages = buildMessages({ ...base, sharedSources: writerSources, plan });
   const w = await callModel(fetchImpl, {
-    token, model, messages: buildMessages({ ...base, sharedSources: writerSources, plan }), maxTokens, deskId: desk.id, timeoutMs: writerTimeoutMs(desk, !!planner, Date.now() - startedMs),
+    token, model, messages: writerMessages, maxTokens, deskId: desk.id, timeoutMs: writerTimeoutMs(desk, !!planner, Date.now() - startedMs),
   });
   usage.writer = { model, ...(w.usage || {}), ms: w.ms };
   let proposal;
-  try { proposal = parseProposal(w.text); } catch (e) { throw new Error(`writer: ${e.message}: ${w.text.slice(0, 200)}`); }
+  try { proposal = parseProposal(w.text); } catch (e) {
+    // A reply that isn't valid JSON (an unescaped quote, a cut-off reply) used to fail the desk
+    // outright, and a desk on a four-week cadence then lost its turn (Public Opinion, 2026-12-01).
+    // Ask once for the same filing as valid JSON, if the run has time left for it.
+    const left = RUN_BUDGET_MS - (Date.now() - startedMs);
+    const why = `${e.message} (finish_reason=${w.finishReason || 'unknown'}, completion_tokens=${(w.usage && w.usage.completion_tokens) ?? '?'})`;
+    if (left < WRITER_TIMEOUT_MIN_MS) throw new Error(`writer: ${why}: ${w.text.slice(0, 200)}`);
+    const cut = w.finishReason === 'length';
+    const repair = [...writerMessages, { role: 'assistant', content: w.text.slice(0, 60000) }, { role: 'user', content: cut
+      ? 'Your reply was cut off before the JSON object closed. Send the same filing again as one complete, valid JSON object with the same fields, shortening the body so it fits. JSON only.'
+      : 'Your reply could not be parsed as JSON. Send the same filing again as one valid JSON object with the same fields: escape every double quote and line break inside strings, no comments, no trailing commas. JSON only.' }];
+    const w2 = await callModel(fetchImpl, { token, model, messages: repair, maxTokens, deskId: desk.id, timeoutMs: Math.min(left, WRITER_TIMEOUT_MAX_MS) });
+    usage.writerRetry = { model, ...(w2.usage || {}), ms: w2.ms };
+    try { proposal = parseProposal(w2.text); } catch (e2) { throw new Error(`writer: ${why}; retry: ${e2.message}: ${w2.text.slice(0, 200)}`); }
+  }
   if (proposal.skip) return { desk: desk.id, status: 'no-submission', reason: proposal.reason, usage };
   if (ref !== 'main') proposal.sourceRefs = [`commit:${ref}`, ...proposal.sourceRefs].slice(0, 15);
   const receipt = await submitProposal(fetchImpl, { inboxUrl, key, proposal, authHeaders });
@@ -410,7 +425,7 @@ function renderRunReport(result, now) {
   for (const r of [...rows].sort((a, b) => String(a.desk).localeCompare(String(b.desk)))) {
     const why = String(r.reason || r.error || '').replace(/\s+/g, ' ').slice(0, 500);
     const tokens = r.usage ? Object.values(r.usage).reduce((n, u) => n + (u && (u.completion_tokens || 0)), 0) : 0;
-    const secs = r.usage ? ['planner', 'writer'].filter((k) => r.usage[k] && Number.isFinite(r.usage[k].ms)).map((k) => `${k} ${Math.round(r.usage[k].ms / 1000)} s`) : [];
+    const secs = r.usage ? ['planner', 'writer', 'writerRetry'].filter((k) => r.usage[k] && Number.isFinite(r.usage[k].ms)).map((k) => `${k} ${Math.round(r.usage[k].ms / 1000)} s`) : [];
     const meta = [tokens ? `${tokens} output tokens` : '', ...secs].filter(Boolean).join(', ');
     lines.push(`- **${r.desk}**: ${r.status}${r.title ? ` — ${r.title}` : ''}${why ? ` — ${why}` : ''}${meta ? ` (${meta})` : ''}`);
   }
