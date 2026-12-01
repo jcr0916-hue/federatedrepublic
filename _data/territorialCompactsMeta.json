@@ -2,29 +2,32 @@
   "korda": {
     "name": "Korda",
     "title": "Korda Territorial Compact",
-    "kind": "Founding compact · editorial reconstruction",
+    "kind": "Territorial Compact · In force",
     "subtitle": "The incorporation agreement that stands as Korda's Territorial Compact under §15.1 of the Constitution.",
-    "status": "This is the approved editorial reconstruction of Korda's founding compact. It is not a verified historical transcript and not a published National Record System record.",
+    "status": "In force since adoption. This is the incorporation agreement the Legislature ratified under §§15.6 and 16.2 during the Republic's founding period. It stands as Korda's Territorial Compact under §15.1, and the Constitution prevails wherever the two differ.",
     "profile": "dossier-korda.html",
-    "source": "docs/torenthia/KORDA-TERRITORIAL-COMPACT.md"
+    "source": "docs/torenthia/KORDA-TERRITORIAL-COMPACT.md",
+    "inForce": true
   },
   "morantine": {
     "name": "Morantine",
     "title": "Morantine Territorial Compact",
-    "kind": "Territorial Compact · editorial design v0.2",
+    "kind": "Territorial Compact · In force",
     "subtitle": "A standard territorial framework under §15.1 for Morantine's elected Assembly and territorial administration.",
-    "status": "This is the approved editorial design for Morantine's territorial government. In the Republic's published record it has not been enacted or ratified, and it names no vote, signing date or officeholder.",
+    "status": "In force since adoption. This is the standard statutory framework for Morantine under §15.1, adopted during the Republic's founding period. The Constitution prevails wherever the two differ.",
     "profile": "territory-morantine.html",
-    "source": "docs/torenthia/territorial-compacts/MORANTINE-TERRITORIAL-COMPACT-v0.2-APPROVED-EDITORIAL.md"
+    "source": "docs/torenthia/territorial-compacts/MORANTINE-TERRITORIAL-COMPACT-v0.2-APPROVED-EDITORIAL.md",
+    "inForce": true
   },
   "solara": {
     "name": "Solara",
     "title": "Solara Territorial Compact",
-    "kind": "Territorial Compact · editorial design v0.3",
+    "kind": "Territorial Compact · In force",
     "subtitle": "A standard territorial framework under §15.1 for Solara's elected Assembly, island government and public services.",
-    "status": "This is the approved editorial design for Solara's territorial government. In the Republic's published record it has not been enacted or ratified, and it names no vote, signing date or officeholder.",
+    "status": "In force since adoption. This is the standard statutory framework for Solara under §15.1, adopted during the Republic's founding period. The Constitution prevails wherever the two differ.",
     "profile": "territory-solara.html",
-    "source": "docs/torenthia/territorial-compacts/SOLARA-TERRITORIAL-COMPACT-v0.3-APPROVED-EDITORIAL.md"
+    "source": "docs/torenthia/territorial-compacts/SOLARA-TERRITORIAL-COMPACT-v0.3-APPROVED-EDITORIAL.md",
+    "inForce": true
   },
   "verdmont": {
     "name": "Verdmont",

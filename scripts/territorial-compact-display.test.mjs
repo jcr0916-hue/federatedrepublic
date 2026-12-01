@@ -57,6 +57,14 @@ test('in-force Compacts carry no draft wording or later-year record citations in
   }
 });
 
+test('the Korda Compact source has no draft header and its notes stay unpublished', () => {
+  const src = fs.readFileSync('docs/torenthia/KORDA-TERRITORIAL-COMPACT.md', 'utf8');
+  assert.match(src, /^\*\*Status:\*\* In force\./m);
+  assert.doesNotMatch(src.split('# Editorial notes')[0], /reconstruction for|agent training|this Constitution/);
+  const published = JSON.stringify(compacts.korda.articles) + compacts.korda.intro;
+  assert.doesNotMatch(published, /Editorial notes|Numbered edits/);
+});
+
 test('profiles link to the on-site Compact page, not to GitHub', () => {
   const files = {korda: 'dossier-korda.html', morantine: 'territory-morantine.html', solara: 'territory-solara.html', verdmont: 'territory-verdmont.html'};
   for (const [id, file] of Object.entries(files)) {
