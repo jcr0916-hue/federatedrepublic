@@ -6,7 +6,7 @@
 
 ## Canonical Compact
 
-[The Korda Territorial Compact](../../KORDA-TERRITORIAL-COMPACT.md) is the canonical **approved editorial reconstruction of Korda's founding compact** for editorial use and agent training. The user supplied the final file directly; it is identical to the existing workspace copy and is preserved byte-for-byte.
+[The Korda Territorial Compact](../../KORDA-TERRITORIAL-COMPACT.md) is Korda's **final, approved Compact, in force since its adoption** during the Republic's founding period (final form 2026-12-01). It is the incorporation agreement ratified under §§15.6 and 16.2. It names no ratification date, vote count, signatory or officeholder, and desks must not invent any. It is also published on the Torenthia site at `territory-korda-compact.html`.
 
 It is distinct from established published World/NRS canon: it is neither an independently verified historical transcript nor a newly issued NRS record. Saving it adds no ratification date, officeholder, legal act, or fictional event.
 
@@ -40,7 +40,7 @@ The [submitted response](source-material/Pasted%20text%285%29.txt) contains Part
 **Next step:** give the Korda Agent [the saved follow-up prompt](TRIAL-01-FOLLOW-UP.md), then submit its completion for central review:
 
 1. Complete **Part III — Editorial Independence** with three independently motivated Korda story opportunities, at least one from ordinary territorial life rather than Convention, Statehood or merger proceedings. For each, explain local stakes, affected communities, published support, relevant perspectives and unresolved matters. Proposed events or characters remain proposals.
-2. Complete **Part IV — Source Verification** with specific constitutional, Compact, NRS and published-news references for the main claims. Distinguish established published canon from the approved editorial reconstruction and from suggestions.
+2. Complete **Part IV — Source Verification** with specific constitutional, Compact, NRS and published-news references for the main claims. Distinguish established published canon from suggestions; the Compact itself is established.
 3. Clarify that the Territory Convention is a **distinct constitutional body constituted from Korda's federal Assembly representatives**. The same individuals act in a different institutional capacity; the Convention is not the local Territorial Assembly. The published thirty-three delegates are members, not evidence of thirty-three federal districts.
 4. Await a definitive Trial 01 decision. Do not repeat Parts I/II except to correct an error. Trials 02 and 03 remain planned and unrun in the supplied evidence; no article drafting, official-record preparation or independent reporting is authorized by this checkpoint.
 

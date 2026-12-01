@@ -26,7 +26,7 @@ This is the navigation home for Torenthia material on `main`. **Published record
 - [Year 14 storylines](STORYLINES-Y14.md) — planning proposals, **not canon**.
 - [Political and character planning](POLITICAL-CHARACTER-PLANNING.md) — internal six-party reference, author intentions and unresolved possibilities; **not published canon or a public plot synopsis**.
 - [State-story pilot](STATE-STORY-PILOT.md) — supervised editorial pilots, independent federal/State perspectives, maintained source packets and central publication review.
-- [Korda Territorial Compact](KORDA-TERRITORIAL-COMPACT.md) — canonical approved editorial reconstruction for training; distinct from a published NRS record.
+- [Korda Territorial Compact](KORDA-TERRITORIAL-COMPACT.md) — final text, in force since adoption during the founding period; published on the site at `territory-korda-compact.html`. Names no date, vote count or officeholder.
 - [Korda Agent checkpoint](agents/korda/README.md) — historical setup/checkpoint only; current qualifications are in the newer status linked above.
 - [Publishing workflow](PUBLISHING.md) — authoring, metadata, validation, and release process.
 
