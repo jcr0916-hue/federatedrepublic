@@ -12,11 +12,12 @@
   "morantine": {
     "name": "Morantine",
     "title": "Morantine Territorial Compact",
-    "kind": "Territorial Compact · editorial design v0.2",
+    "kind": "Territorial Compact · In force",
     "subtitle": "A standard territorial framework under §15.1 for Morantine's elected Assembly and territorial administration.",
-    "status": "This is the approved editorial design for Morantine's territorial government. In the Republic's published record it has not been enacted or ratified, and it names no vote, signing date or officeholder.",
+    "status": "In force since adoption. This is the standard statutory framework for Morantine under §15.1, adopted during the Republic's founding period. The Constitution prevails wherever the two differ.",
     "profile": "territory-morantine.html",
-    "source": "docs/torenthia/territorial-compacts/MORANTINE-TERRITORIAL-COMPACT-v0.2-APPROVED-EDITORIAL.md"
+    "source": "docs/torenthia/territorial-compacts/MORANTINE-TERRITORIAL-COMPACT-v0.2-APPROVED-EDITORIAL.md",
+    "inForce": true
   },
   "solara": {
     "name": "Solara",

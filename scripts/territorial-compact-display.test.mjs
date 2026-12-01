@@ -49,6 +49,14 @@ test('bodies render lists, bold and italics without stray Markdown', () => {
   for (const id of IDS) for (const a of compacts[id].articles) assert.doesNotMatch(renderCompactBody(a.body), /\*\*|`/, `${id} article ${a.number}`);
 });
 
+test('in-force Compacts carry no draft wording or later-year record citations in their published text', () => {
+  for (const [id, c] of Object.entries(compacts)) {
+    if (!c.inForce) continue;
+    const published = c.intro + '\n' + c.articles.map(a => a.body).join('\n');
+    assert.doesNotMatch(published, /editorial|agent training|President-approved|not established here|left open|NRS[ -]?(?:Y\d+-)?\d{3}|Continuity:/i, `${id} published text`);
+  }
+});
+
 test('the Korda Compact source has no draft header and its notes stay unpublished', () => {
   const src = fs.readFileSync('docs/torenthia/KORDA-TERRITORIAL-COMPACT.md', 'utf8');
   assert.match(src, /^\*\*Status:\*\* In force\./m);
