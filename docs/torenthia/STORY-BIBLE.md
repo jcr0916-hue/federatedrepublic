@@ -204,15 +204,17 @@ Sollis’s recurring students: **Deva**, **Orren**, and **Tor**.
 
 Nine justices. Two major published lineups currently matter:
 
-- **Ola Vrentis** wrote both the 7–2 *Corindal Industrial Partners v. NRS Panel* majority and the
+- **Ola Vrentis** (she) wrote both the 7–2 *Corindal Industrial Partners v. NRS Panel* majority and the
   6–3 *Korda Corridor Petitioners v. Joint Monitor Council* majority.
-- **Pael Doran** dissented in both, consistently threshold-first: he does not decide a merits issue
+- **Pael Doran** (he) dissented in both, consistently threshold-first: he does not decide a merits issue
   while a jurisdiction/authorization question remains unresolved beneath it.
-- **Careth** joined Doran both times. First name is not established.
-- **Norven** joined Vrentis in *Corindal* and Doran in *Korda*. No published explanation exists;
+- **Desmond Careth** (he) joined Doran both times.
+- **Thea Norven** (she) joined Vrentis in *Corindal* and Doran in *Korda*. No published explanation exists;
   do not invent one.
-- **Aldren, Corse, Halvath, Imen, Mevra** joined Vrentis in both. Do not invent first names or
-  motivations.
+- **Matthis Aldren** (he), **Sabine Corse** (she), **Rafe Halvath** (he), **Noor Imen** (she) and
+  **Idris Mevra** (he) joined Vrentis in both. Do not invent motivations.
+- First names and pronouns for the seven associate justices were set by the editor on 2026-12-01,
+  matching their portraits. Published pages use surnames only ("Justice Careth"), which stays correct.
 - The Court gives no interviews. Public contact runs through the clerk.
 
 ### Name-collision / continuity warnings
