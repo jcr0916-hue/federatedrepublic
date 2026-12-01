@@ -12,7 +12,12 @@ test('each Territory has a Compact page file, a profile to return to and a statu
     const c = compacts[id];
     assert.ok(fs.existsSync(`territory-${id}-compact.html`), `${id} page`);
     assert.ok(fs.existsSync(c.profile), `${id} profile ${c.profile}`);
-    assert.match(c.status, /not (?:been )?(?:enacted|a verified)/i, `${id} says it is not enacted law`);
+    if (c.inForce) {
+      assert.match(c.status, /^In force/, `${id} says it is in force`);
+      assert.doesNotMatch(c.status + c.kind, /editorial|not (?:been )?enacted|reconstruction/i, `${id} carries no draft wording`);
+    } else {
+      assert.match(c.status, /not (?:been )?(?:enacted|a verified)/i, `${id} says it is not enacted law`);
+    }
   }
 });
 
@@ -42,6 +47,14 @@ test('bodies render lists, bold and italics without stray Markdown', () => {
   assert.match(html, /<em>within<\/em>/);
   assert.match(html, /&lt;b&gt;/);
   for (const id of IDS) for (const a of compacts[id].articles) assert.doesNotMatch(renderCompactBody(a.body), /\*\*|`/, `${id} article ${a.number}`);
+});
+
+test('in-force Compacts carry no draft wording or later-year record citations in their published text', () => {
+  for (const [id, c] of Object.entries(compacts)) {
+    if (!c.inForce) continue;
+    const published = c.intro + '\n' + c.articles.map(a => a.body).join('\n');
+    assert.doesNotMatch(published, /editorial|agent training|President-approved|not established here|left open|NRS[ -]?(?:Y\d+-)?\d{3}|Continuity:/i, `${id} published text`);
+  }
 });
 
 test('profiles link to the on-site Compact page, not to GitHub', () => {

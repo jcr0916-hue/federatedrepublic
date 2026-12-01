@@ -1,40 +1,30 @@
-# Verdmont Territorial Compact — v0.2 (Approved Editorial Reference)
+# Verdmont Territorial Compact
 
-**Status:** **President-approved complete editorial governing reference (2026-11-03).** The institutional architecture and operative procedures of v0.2 are approved for Verdmont agent training and editorial continuity: one population-based People's Assembly of 24 members and a separate collective eight-member Territorial Executive Council, elected two from each of four sections. **Not an enacted law, a published NRS record, or a new fictional event.** Section names, boundaries, population figures by section, and election history remain unspecified; constitutional-equality review is required before any future portrayal of enactment.
-
-**Revised:** November 3, 2026 (real-world editorial time). **Fictional setting:** Year 14, Month 2, unchanged.
-
-## Source and continuity guardrails
-
-**Established in published sources:** Verdmont lies in the northwest, from the Northern Alps toward the coast; its economy includes resource extraction. Population approximately **400,000**, **four federal Assembly seats**, **zero federal Senate seats**; **no Statehood Audit initiated**. NRS-Y14-0029 (published in `torenthia/nrs/torenthia-nrs-117.html`, Year 14 Month 1) establishes seasonal high-pass road closures, valley routes remaining subject to weather advisories, and freight rerouting for extraction sites.
-
-**President's accepted design direction:** a rugged coastal/mountain Territory, with much of its population likely outside the mountains; smaller mountain communities deserve meaningful territorial executive representation and may contain people with cultural or migration links to Varek who disagree among themselves. The President has **approved** replacing the earlier bicameral/upper-senate model with **a unicameral population-based Assembly plus a geographically balanced collective executive**. Neither the exact section boundaries nor their names/populations are established.
-
-**Supersession:** This draft replaces v0.1 Articles 2–8's Council-of-Sections-as-upper-legislative-chamber / Territorial-Convenor-as-single-executive model. Any prior v0.1 provision requiring passage by *both chambers* or a lower-house *override* is **withdrawn**. The eight councillors are executives, **not territorial senators**.
+**Status:** In force. This is the standard statutory framework for Verdmont under §15.1 of the Constitution, adopted during the founding period of the Republic.
 
 ---
 
 ## Article 1 — Territorial status and constitutional supremacy
 
-1. Verdmont is a Territory under Federal Constitution §15.1 and applicable Republic law. Its territorial institutions exercise delegated local self-government, not State sovereignty.
+1. Verdmont is a Territory of the Republic, recognized from Day Zero under §19.6(2) of the Constitution and governed under §15.1 and applicable Republic law. Its territorial institutions exercise delegated local self-government, not State sovereignty.
 2. Federal constitutional rights and exclusive competences prevail, including foreign affairs, federal elections, Statehood Audits, national fiscal mechanisms, federal Monitors and final constitutional adjudication.
-3. Editorial approval of this Compact does not imply a fictional enactment, ratification date, officeholder, election, prior legal act or alteration of the published NRS.
+3. This Compact is the standard statutory framework for Verdmont under §15.1. It was adopted during the founding period of the Republic and has been in force since.
 
 ## Article 2 — People's Assembly
 
 1. The **People's Assembly** is Verdmont's **sole territorial legislative chamber**, consisting of **24 elected members**.
-2. Members serve **four-year terms**, provisionally chosen by **proportional ranked-choice voting (single transferable vote)** in multi-member constituencies apportioned primarily by population, subject to applicable electoral law, equal suffrage and practical accessibility. Constituency boundaries are separate from Verdmont's four **federal** Assembly seats.
+2. Members serve **four-year terms**, chosen by **proportional ranked-choice voting (single transferable vote)** in multi-member constituencies apportioned primarily by population, subject to applicable electoral law, equal suffrage and practical accessibility. Constituency boundaries are separate from Verdmont's **federal** Assembly districts.
 3. The Assembly enacts territorial legislation, taxation, budgets and appropriations within delegated competence; questions and investigates the executive; receives public audit reports; and may summon councillors to explain decisions under lawful procedures.
 4. Bills pass under the Assembly's published standing orders by majority of votes cast with quorum, except where this Compact lawfully prescribes a higher threshold. The Executive Council has **no legislative veto or upper-house vote**.
 5. Elections and certifications follow the applicable constitutional election-administration framework; the Assembly cannot appropriate federal Elections Panel authority.
 
 ## Article 3 — Geographic sections and equality
 
-1. For this approved editorial design, Verdmont comprises **four geographic sections**, provisionally labelled **Sections A–D** until names, boundaries and population data receive separate editorial review.
+1. Verdmont comprises **four geographic sections**. Territorial law fixes their names and boundaries.
 2. Each section elects **two members** to the Territorial Executive Council, regardless of its share of territorial population. Each eligible elector has equal voting rights *within* that elector's section.
 3. Boundaries must be coherent and grounded in geography, accessibility, settlement patterns and continuing communities; they must not be manipulated to privilege a party, family, extractive operator or particular incumbent.
 4. A regular independent boundary review examines population changes, travel barriers and representational effects. Any actual change to section boundaries requires public consultation and the Compact's enhanced amendment process, together with all applicable federal approvals.
-5. The deliberate *between-section* representational imbalance is designed to protect sparsely populated regions. Before final enactment or any fictional history of enactment, it requires constitutional equality and rights review; this Compact does not assert an automatic exemption from equality guarantees.
+5. The deliberate *between-section* representational imbalance is designed to protect sparsely populated regions. It remains subject to constitutional equality and rights review, and this Compact asserts no exemption from the equality guarantees of the Constitution.
 
 ## Article 4 — Territorial Executive Council: election and composition
 
@@ -85,7 +75,7 @@
 
 ## Article 10 — Individual rights and plural identities
 
-1. All people in Verdmont enjoy the rights secured by the Federal Constitution regardless of section, migration history, occupation, political affiliation or opinion of Varek's earlier institutions.
+1. All people in Verdmont enjoy the rights secured by the Constitution regardless of section, migration history, occupation, political affiliation or opinion of Varek's earlier institutions.
 2. Geographic equality **among the four executive sections** must be balanced with individual voting rights, access to public services and meaningful legal remedies. The population-based Assembly provides a distinct, territorial-wide representative check.
 3. Residents from Varek and their descendants may disagree about its institutional history; neither affection for nor opposition to Varek's earlier government is a constitutional prerequisite to office.
 4. Elections and public information must be accessible across seasonal road disruptions and remote communities, consistent with applicable law.
@@ -98,39 +88,41 @@
 
 ## Article 12 — Federal representation and Statehood
 
-1. Verdmont currently has **four elected federal Assembly representatives** and **no federal Senate representation** because it remains a Territory. The eight-person Executive Council is not a federal chamber.
-2. Published Statehood status: **no Statehood Audit initiated**. This Compact establishes no audit, result, Statehood entitlement or Senate election.
-3. Future Statehood proceedings remain governed exclusively by Federal Constitution §15.2 and competent independent institutions. This Compact cannot predetermine the outcome.
+1. Verdmont is represented in the federal Assembly and has **no federal Senate representation** while it remains a Territory. The eight-person Executive Council is not a federal chamber.
+2. This Compact establishes no audit, result, Statehood entitlement or Senate election.
+3. Future Statehood proceedings remain governed exclusively by §15.2 of the Constitution and competent independent institutions. This Compact cannot predetermine the outcome.
 
 ## Article 13 — Amendment and transition
 
 1. Changes to this governing framework require public notice, consultation, a **two-thirds vote of the People's Assembly (16 of 24)** and **six affirmative votes of the eight-member Executive Council**, plus any federal approval or legal steps required by §15.1 and applicable law.
 2. Replacing equal two-per-section executive representation, changing section boundaries, or transferring legislative authority to the Council additionally requires independent constitutional-equality review; an ordinary Assembly statute or Council resolution cannot accomplish those changes.
-3. Any lawful transition from a prior territorial administrative arrangement must be separately defined and authorized. This approved editorial Compact does **not** establish that Verdmont already conducted its first Council election or enacted the arrangement in Year 14.
-4. Where there is conflict with the Federal Constitution, its requirements prevail.
+3. Where there is conflict with the Constitution, its requirements prevail.
 
 ---
 
-## Presidential approval and outstanding factual/legal gates
+# Editorial notes (not published on the site)
 
-**Approved complete editorial governing design** (reflected here):
-- A **unicameral, 24-member, population-apportioned People's Assembly**, not two territorial legislative houses.
-- A **collective eight-member Executive Council**, two directly elected from each of four territorial sections.
-- A **Council Chair as first among equals**, not an independently powerful Chief Minister; the eight councillors collectively administer the Territory.
+**Final form, 2026-12-01.** John directed that the Territorial Compacts are approved and have been in force since they were adopted during the two-year founding period. This file is now the final text of Verdmont's Compact. The v0.2 header, the source and continuity guardrails, the supersession note, the approval checklist and the "not enacted" wording are retired. The filename keeps its old form so links from the desk files continue to work.
 
-**Approved internal procedures and implementation parameters (subject to constitutional compliance before fictional enactment):**
-- Council four-year terms; Chair one-year renewable term; five-vote decision threshold and six-person quorum with three sections present.
-- Special-election/section-based vacancy replacement, legally bounded regional recall, and continuity if voting locks at four–four.
-- Assembly-only legislation and appropriations, public oversight without an ordinary political removal vote, and 16/24 Assembly + 6/8 Council thresholds for amendment.
-- Geographic sections' names, precise boundaries, demography and election timetable remain **undecided and are not approved canon**. Section labels A–D are placeholders; examples such as “Coastal” or “Mountain” are not final boundaries.
-- Independent constitutional rights/electoral review is still required before fictionally enacting a system with unequal executive electors-per-seat.
+**One judgment to confirm.** Verdmont's design gives each of four sections two seats on the eight-member Executive Council regardless of population. The Verdmont desk's equality review (filed 2026-11-29) set out the provisions in play (§§1.2, 1.6 and 1.8), arguments each way and three options (keep, weight Council votes, redraw sections), and recommended no choice. Treating the Compact as in force means the two-per-section Council is the adopted arrangement. Article 3(5) keeps it open to constitutional equality and rights review, and Article 13(2) still requires independent review before anyone replaces it. No review, ruling or outcome is established; the desks must not invent one.
 
-## Source references
+**What the text does not contain.** No adoption date, vote count, signatory, named officeholder, election history, or section names and boundaries. None is established. The account of how the Compact came about is kept in `docs/torenthia/agents/COMPACT-BACKGROUND.md` until the Verdmont desk's background is approved for the Territory page.
 
-- `docs/torenthia/STORY-BIBLE.md` — Verdmont northwest from Alps toward coast; resource-extraction Territory.
-- `_data/stats.js` — Verdmont 0.4m population, four federal Assembly seats, no Senate seats, Statehood Audit not started.
-- `torenthia/nrs/torenthia-nrs-117.html` — Year 14 Month 1 high-pass closure schedule; no other transport event inferred.
-- `VERDMONT-TERRITORIAL-DESIGN-NOTE-20261103.md` (persistent ChatGPT Library) — President's geographic and equal-regional-representation concept.
-- v0.1 draft archived locally; v0.2 explicitly supersedes the upper-legislative-chamber and single-Convenor model; this copy incorporates the President's subsequent approval of all v0.2 editorial provisions.
+**Numbered edits made in the final form:**
 
-**Publication gate:** no new canon, invented elected officeholders, government acts, NRS records, timetable advancement, GitHub commits, or deployment merely because this draft was created.
+1. Header: the v0.2 title and "Approved Editorial Reference" label, "Not an enacted law...", "Revised", "Fictional setting", the source and continuity guardrails and the supersession note removed; replaced by an "In force" status line.
+2. Article 1(1): added recognition from Day Zero under §19.6(2). Article 1(3): the sentence that editorial approval implies no enactment is replaced by the statement that the Compact is the standard §15.1 framework, adopted during the founding period and in force since.
+3. Article 2(2): "provisionally" removed; "four federal Assembly seats" became "federal Assembly districts" so the Compact does not fix a number that apportionment can change.
+4. Article 3(1): "For this approved editorial design... provisionally labelled Sections A-D" became "Verdmont comprises four geographic sections. Territorial law fixes their names and boundaries." Section names stay unassigned.
+5. Article 3(5): "Before final enactment or any fictional history of enactment, it requires... review" became "It remains subject to constitutional equality and rights review".
+6. Article 12(1): "currently has four elected federal Assembly representatives" became "is represented in the federal Assembly". Article 12(2): "Published Statehood status: no Statehood Audit initiated" removed (a Year 14 status); the rest of the clause stands.
+7. Article 13(3) removed (the sentence that the Compact does not establish a first Council election in Year 14); 13(4) is now 13(3).
+8. "Federal Constitution" became "the Constitution" throughout.
+
+**Guardrails that still bind the desks:**
+
+- Do not invent section names, boundaries or populations, councillors, officeholders or election results without a published source.
+- The Council is not a Senate or second legislative chamber; its eight seats carry no federal Senate representation.
+- Published records stand independently: the Year 14 high-pass closure schedule (NRS-Y14-0029, `torenthia/nrs/torenthia-nrs-117.html`) and the Statehood position (no audit initiated).
+
+**Source references:** `docs/torenthia/STORY-BIBLE.md`; `_data/stats.js`; `torenthia/nrs/torenthia-nrs-117.html`; the President's design note of 2026-11-03.
