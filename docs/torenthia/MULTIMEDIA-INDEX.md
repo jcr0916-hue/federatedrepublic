@@ -83,10 +83,11 @@ only as a *lookup*; the older documents retain their value as dated reasoning an
 | `images/world-map-card.webp` | WEBP | 0.07 | Known | News `worldImage` metadata; updates fallback; 560×315 (16:9) |
 | `images/region-map-tier2-temporary.webp` | WEBP | 2.06 | Known | **Main context map** (`_data/geography.js`) — `torenthia.html`, State profiles, `republic-at-a-glance.html`. Filename says "temporary"; quality/accuracy check pending |
 | `images/region-map-tier2-base.webp` | WEBP | 0.49 | Known | Preserved older map master; 1536×1024 |
-| `images/seal.png` | PNG | 1.97 | Known | **Site identity** — hero, nav, `og:image`, service worker cache, NRS header |
+| `images/seal.png` | PNG | 1.47 | Known | **Site identity** — hero, nav, `og:image`, service worker cache. Dachshund-on-a-hill seal adopted 2026-12-01; 1024×1024 RGBA, transparent outside the circle; favicons and touch icon cut from it |
+| `images/archive/seal-network-2026-11.png` | PNG | 1.97 | Known | **Retired** node-network seal (motto "IN APERTO, IN PERPETUUM"), site seal until 2026-12-01; kept on file, not referenced |
 | `images/seal.svg` | SVG | — | Known | Seal vector source; viewBox 500×500, no intrinsic size |
-| `images/seal-card.webp` | WEBP | 0.03 | Known | Carousel fallback; 560×420 |
-| `images/seal-watermark.png` | PNG | 0.28 | Known | Protected watermark — **but actually JPEG data**; 1024×1024 |
+| `images/seal-card.webp` | WEBP | 0.02 | Known | Carousel fallback; 560×420; remade from the new seal 2026-12-01 |
+| `images/seal-watermark.png` | PNG | 0.28 | Known | Protected watermark — **but actually JPEG data**; 1024×1024; shows the **retired** seal design since 2026-12-01 |
 | `images/favicon-32.png` | PNG | — | Known | Favicon; 32×32 RGBA |
 | `images/apple-touch-icon.png` | PNG | 0.07 | Known | Apple touch icon; 180×180 RGBA |
 
