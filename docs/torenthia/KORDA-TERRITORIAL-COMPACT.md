@@ -1,16 +1,12 @@
 # Korda Territorial Compact
 
-**Status:** Approved editorial reconstruction of the founding compact for Korda agent training.
-
-**Source:** The latest user-provided corrected compact in `Pasted text(4).txt`, with only the two copyedits approved in *Constitution 15*, to Articles 1(2) and 6(3).
-
-**Canon status:** This training reference is distinct from published National Record System (NRS) canon. It is not an independently verified historical transcript or a newly published NRS record. No ratification dates or additional historical details have been invented.
+**Status:** In force. This is the incorporation agreement ratified by the Legislature under §§15.6 and 16.2 of the Constitution during the founding period of the Republic. It stands as the Territorial Compact of Korda under §15.1.
 
 ---
 
 ## Preamble
 
-The Korda people, a recognized Indigenous political entity at the founding of the Federated Republic, having elected Territorial Integration through their own lawful governance process during the transition to the constituted Republic; and the Republic, acting through its Legislature; having negotiated an incorporation agreement under §§16.2 and 15.6 of the Constitution, and that agreement having received the constitutionally required legislative ratification;
+The Korda people, a recognized Indigenous political entity at the founding of the Federated Republic, having elected Territorial Integration through their own lawful governance process during the transition to the constituted Republic; and the Republic, acting through its Legislature, having negotiated an incorporation agreement under §§16.2 and 15.6 of the Constitution, and that agreement having received the legislative ratification the Constitution requires;
 
 Now therefore the parties record that the incorporation agreement stands as the Territorial Compact of Korda under §15.1 of the Constitution, upon the terms set out below.
 
@@ -22,7 +18,7 @@ Now therefore the parties record that the incorporation agreement stands as the 
 
 2. The Republic holds the governing authority over the Territory. This Compact establishes the framework for Korda's delegated and protected local self-government.
 
-3. Where this Compact does not establish a governing arrangement, responsibility, or structure, applicable Republic law governs. Korda's territorial legislation must comply with the Federal Constitution, this Compact, and valid superseding federal law.
+3. Where this Compact does not establish a governing arrangement, responsibility, or structure, applicable Republic law governs. Korda's territorial legislation must comply with the Constitution, this Compact, and valid superseding federal law.
 
 4. Korda's election of Territorial Integration permanently ended the founding Associated Community option available to it under §16.2. The incorporation transition contemplated by §15.6 having been completed, this Compact now provides for the ordinary government of the Territory. Nothing in this Compact reopens, or implies a fresh ratification of, the incorporation itself.
 
@@ -42,7 +38,7 @@ Now therefore the parties record that the incorporation agreement stands as the 
 
 5. Separation. Membership in the Territorial Assembly is institutionally separate from representation in the federal Assembly. The two offices, their mandates, and their removal are distinct.
 
-6. The Territorial Assembly enacts territorial legislation on matters of local concern, subject to this Constitution, this Compact, and valid federal law.
+6. The Territorial Assembly enacts territorial legislation on matters of local concern, subject to the Constitution, this Compact, and valid federal law.
 
 ## Article 3 — Change in Districts or Territorial Extent
 
@@ -70,7 +66,7 @@ Now therefore the parties record that the incorporation agreement stands as the 
 
 2. Removal requires due process and a vote of two-thirds of the full membership of the Territorial Assembly. Disagreement with the Chief Minister's policies, judgments, or lawful exercise of discretion is not a ground for removal.
 
-3. A removal is subject to judicial review of its constitutional and procedural legality. A removal contrary to this Constitution or to the procedures established under this Article is void.
+3. A removal is subject to judicial review of its constitutional and procedural legality. A removal contrary to the Constitution or to the procedures established under this Article is void.
 
 ## Article 6 — Succession
 
@@ -78,19 +74,19 @@ Now therefore the parties record that the incorporation agreement stands as the 
 
 2. A territory-wide special election to fill the vacancy is held within ninety days. The elected successor serves the remainder of the existing term.
 
-3. Where the Speaker is unable to serve, the Civic Consul may appoint a temporary acting executive from among eligible territorial officials, pursuant to applicable federal law authorizing such appointment, subject to this Constitution. The appointee exercises only the authority necessary to preserve the continuity of existing territorial administration; may not enact territorial legislation, make permanent appointments, or alter this Compact; and serves until the election and installation of a successor under this Article. Any such appointment is subject to judicial review of its constitutional and procedural legality.
+3. Where the Speaker is unable to serve, the Civic Consul may appoint a temporary acting executive from among eligible territorial officials, pursuant to applicable federal law authorizing such appointment, subject to the Constitution. The appointee exercises only the authority necessary to preserve the continuity of existing territorial administration; may not enact territorial legislation, make permanent appointments, or alter this Compact; and serves until the election and installation of a successor under this Article. Any such appointment is subject to judicial review of its constitutional and procedural legality.
 
 ## Article 7 — Local Government and Indigenous Continuity
 
 1. Korda possessed local governing institutions before incorporation. This Compact preserves its ability to maintain, recognize, reorganize, or establish counties, municipalities, cities, and other local governments, and traditional or customary community institutions.
 
-2. Such bodies may exercise authority over local matters consistent with Article I, applicable federal law, and this Compact. Federal Assembly electoral districts do not replace traditional or municipal jurisdictions.
+2. Such bodies may exercise authority over local matters consistent with the rights guaranteed by Article I of the Constitution, applicable federal law, and this Compact. Federal Assembly electoral districts do not replace traditional or municipal jurisdictions.
 
 3. Korda's Indigenous identity is preserved. The Republic's obligations to recognized Indigenous nations under §16.3, and the continuity of existing arrangements under §16.5, are not extinguished or diminished by this Compact.
 
 ## Article 8 — Judicial Arrangements
 
-1. Korda's principal judicial framework is the federal judicial system under Article IV.
+1. Korda's principal judicial framework is the federal judicial system under Article IV of the Constitution.
 
 2. Korda may organize local courts, community tribunals, and customary dispute-resolution institutions to the extent authorized by applicable Republic law. Territorial institutions determine the selection, tenure, organization, and procedures of local adjudicators within constitutional and statutory limits.
 
@@ -98,7 +94,7 @@ Now therefore the parties record that the incorporation agreement stands as the 
 
 4. Korda shall not establish a separate territorial supreme court.
 
-5. Traditional dispute resolution remains subject to the rights guaranteed by Article I, including the right to an independent and impartial court under §1.1.
+5. Traditional dispute resolution remains subject to the rights guaranteed by Article I of the Constitution, including the right to an independent and impartial court under §1.1.
 
 ## Article 9 — Territorial Finances
 
@@ -106,13 +102,13 @@ Now therefore the parties record that the incorporation agreement stands as the 
 
 2. Valid federal legislation specifically governing territorial finances may supersede conflicting territorial provisions within the scope of federal constitutional authority. Where this Compact does not govern and federal law applies, federal law controls.
 
-3. Korda's participation in applicable federal fiscal transfers, equalization arrangements under §12.6, and the social-state systems of Article XII is preserved, together with constitutional financial oversight by the Executive Monitor.
+3. Korda's participation in applicable federal fiscal transfers, equalization arrangements under §12.6, and the social-state systems of Article XII of the Constitution is preserved, together with constitutional financial oversight by the Executive Monitor.
 
 ## Article 10 — Public Records
 
-1. The National Record System is the authoritative system for official territorial legal records. Territorial legislation, regulations, and official acts requiring publication are filed with the National Record System under Article X.
+1. The National Record System is the authoritative system for official territorial legal records. Territorial legislation, regulations, and official acts requiring publication are filed with the National Record System under Article X of the Constitution.
 
-2. Korda operates no separate authoritative territorial legal publication system. Ordinary internal administrative records may be maintained locally, subject to the record obligations of Article X.
+2. Korda operates no separate authoritative territorial legal publication system. Ordinary internal administrative records may be maintained locally, subject to the record obligations of Article X of the Constitution.
 
 ## Article 11 — Amendment
 
@@ -122,6 +118,23 @@ Now therefore the parties record that the incorporation agreement stands as the 
 
 ## Article 12 — Construction and Severability
 
-1. If a provision of this Compact is held contrary to this Constitution, it is severed to that extent and the remainder stands.
+1. If a provision of this Compact is held contrary to the Constitution, it is severed to that extent and the remainder stands.
 
-2. Nothing in this Compact impairs the independence of the Monitors, the Elections Panel, the NRS Panel, the Monetary Authority, or the Judiciary, or any right under Article I, including the non-derogable rights under §1.16.a.
+2. Nothing in this Compact impairs the independence of the Monitors, the Elections Panel, the NRS Panel, the Monetary Authority, or the Judiciary, or any right under Article I of the Constitution, including the non-derogable rights under §1.16.a.
+
+---
+
+# Editorial notes (not published on the site)
+
+**Final form, 2026-12-01.** John directed that the Territorial Compacts are approved and have been in force since they were adopted during the two-year founding period. This file is now the final text of Korda's Compact. Earlier headers described it as an editorial reconstruction for agent training; that status is retired.
+
+**What the text does not contain.** No ratification date, vote count, signatory or named officeholder. None is established in the published record, and none is part of the Compact. The account of how the Compact came about is kept in `docs/torenthia/agents/COMPACT-BACKGROUND.md` until the Korda desk's background is approved for the Territory page.
+
+**Numbered edits made in the final form** (wording only; no provision changed):
+
+1. Preamble: sentence punctuation tidied so the Republic "having negotiated" and the agreement "having received" ratification read as one sentence. Meaning unchanged.
+2. "this Constitution" became "the Constitution" in Articles 2(6), 5(3), 6(3) and 12(1) (a Compact is not the Constitution, and Article 1 already says "the Constitution").
+3. Article 1(3): "the Federal Constitution" became "the Constitution", matching the rest of the text.
+4. Articles 7(2), 8(1), 8(5), 9(3), 10(1), 10(2) and 12(2): each reference to Article I, IV, X or XII now says "of the Constitution", so a reader does not confuse a Roman-numeral federal Article with an Arabic-numeral Article of this Compact. In 7(2) the reference reads as the federal rights Article, as in 8(5) and 12(2).
+
+**Earlier edits kept from the approved reconstruction:** the two copyedits approved in *Constitution 15*, to Articles 1(2) and 6(3).
