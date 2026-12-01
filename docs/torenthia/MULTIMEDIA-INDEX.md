@@ -168,8 +168,9 @@ All seven are 560×420 (4:3) with explicit dimensions — a consistent, well-for
 | --- | --- | ---: | --- | --- |
 | `images/Elin-Thoss.png` | PNG | 1.51 | Known | news 027, 029, 033, 035, 036 |
 | `images/Elin-Thoss-card.webp` | WEBP | 0.02 | Known | News metadata; 560×420 |
-| `images/Elin-Thoss-Press-Conference.png` | PNG | 1.43 | Known | news 041 inline |
-| `images/Elin-Thoss-Press-Conference-card.webp` | WEBP | 0.03 | Known | Homepage tour; news 041 metadata; 560×420 |
+| `images/Elin-Thoss-Press-Conference.png` | PNG | 1.14 | Known | news 041 inline. Old seal removed from the podium front 2026-12-01 (plain wood podium now) |
+| `images/archive/Elin-Thoss-Press-Conference-old-seal.png` | PNG | 1.36 | Known | **Retired** original with the old seal on the podium; kept on file, not referenced |
+| `images/Elin-Thoss-Press-Conference-card.webp` | WEBP | 0.02 | Known | Homepage tour; news 041 and 043 metadata; 560×420; remade from the edited photo 2026-12-01 |
 | `images/Ines-Carrow.png` | PNG | 1.14 | Known | news 002, 006, 028 |
 | `images/Ines-Carrow-card.webp` | WEBP | 0.01 | Known | News metadata; 560×420 |
 | `images/Seren-Mak.png` | PNG | 0.99 | Known | news 005, 015, 019; measured 1024×1024 |

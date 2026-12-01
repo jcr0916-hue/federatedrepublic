@@ -17,7 +17,7 @@ Ages are the apparent age in the portrait ("appears about"), not canon. Canon do
 ## Federal officials and candidates
 
 ### Elin Thoss — Civic Consul (since Year 13, Month 9)
-Registry pronouns: she. Portrait: `Elin-Thoss.png` (also `Elin-Thoss-Press-Conference.png`, not described here; check it before making a press-style picture).
+Registry pronouns: she. Portrait: `Elin-Thoss.png` (also `Elin-Thoss-Press-Conference.png`, not described here; check it before making a press-style picture. Since 2026-12-01 its podium front is plain wood: the old seal was removed, and no seal should be added to podiums unless it is the current seal).
 **Prompt block:** a woman who appears in her fifties, gray-streaked brown hair pulled back from her face, pale skin, light eyes, calm and level expression, wearing a gray tweed jacket over a taupe knit top, plain light gray studio backdrop.
 
 ### Casimir Rehn — outgoing Legat Consul
