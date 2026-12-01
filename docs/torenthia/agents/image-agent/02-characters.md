@@ -68,7 +68,44 @@ Registry pronouns: she. Portrait: `Kessa-Vray.png`.
 Registry pronouns: he. Portrait: `Herbert-Sole.png`. A future Supreme Court nomination is an internal intention and must not be hinted at in any picture.
 **Prompt block:** a man who appears in his seventies, swept-back silver-gray hair, gray mustache, lined face, gentle knowing half-smile, wearing a dark jacket over a gray vest and gray shirt with a loosened gray tie, plain warm beige backdrop, face turned slightly.
 
-The nine Supreme Court justices (Ola Vrentis, Pael Doran, Careth, Norven, Aldren, Corse, Halvath, Imen, Mevra) have no portraits. Do not make any without the editor's instruction.
+### The Supreme Court bench
+All nine justices have portraits (added 2026-12-01). Group picture: `Supreme-Court-Bench.png` (1536x1024, all nine). Published pages call the associate justices by surname only.
+
+### Ola Vrentis — Supreme Court justice; wrote the Corindal and Korda majorities
+Registry pronouns: she. Portrait: `Ola-Vrentis.png`.
+**Prompt block:** a woman who appears in her late sixties, short cropped silver-white curly hair, dark brown skin, small earrings, composed slight smile, wearing a black blazer over a charcoal turtleneck, plain gray studio backdrop.
+
+### Pael Doran — Supreme Court justice; threshold-first dissenter
+Registry pronouns: he. Portrait: `Pael-Doran.png`.
+**Prompt block:** a man who appears in his fifties, short dark hair graying at the temples, light olive skin, serious level gaze, wearing a charcoal suit, white shirt and burgundy tie, plain gray studio backdrop.
+
+### Desmond Careth — Supreme Court justice; joined Doran in both dissents
+Registry pronouns: he. Portrait: `Desmond-Careth.png`.
+**Prompt block:** a man who appears in his seventies, short white hair and a full white beard, dark brown skin, round tortoiseshell glasses, calm serious expression, wearing a black suit, white shirt and dark gray tie, warm tan backdrop.
+
+### Thea Norven — Supreme Court justice; switched sides between Corindal and Korda (no published explanation)
+Registry pronouns: she. Portrait: `Thea-Norven.png`.
+**Prompt block:** a woman who appears in her fifties, shoulder-length black hair with gray strands, light skin, dark eyes, steady neutral expression, wearing a navy blazer over an open-collared white shirt, pale gray backdrop.
+
+### Matthis Aldren — Supreme Court justice; joined Vrentis in both
+Registry pronouns: he. Portrait: `Matthis-Aldren.png`.
+**Prompt block:** a man who appears in his fifties, short dark hair, dark brown skin, trimmed mustache, firm expression, wearing a charcoal jacket over an open-collared light blue shirt, light gray backdrop.
+
+### Sabine Corse — Supreme Court justice; joined Vrentis in both
+Registry pronouns: she. Portrait: `Sabine-Corse.png`.
+**Prompt block:** a woman who appears in her sixties, shoulder-length curly gray hair, pale skin, light eyes, faint smile, wearing a navy blazer over a gray turtleneck, dark slate backdrop.
+
+### Rafe Halvath — Supreme Court justice; joined Vrentis in both
+Registry pronouns: he. Portrait: `Rafe-Halvath.png`.
+**Prompt block:** a man who appears in his seventies, balding with short white hair at the sides, pale ruddy skin, stern expression, wearing a brown tweed jacket, white shirt and dark green tie, taupe backdrop.
+
+### Noor Imen — Supreme Court justice; joined Vrentis in both
+Registry pronouns: she. Portrait: `Noor-Imen.png`.
+**Prompt block:** a woman who appears in her late forties or fifties, dark hair pulled back, medium-brown skin, thin-framed glasses, composed expression, wearing a black jacket over a white blouse, warm taupe backdrop.
+
+### Idris Mevra — Supreme Court justice; joined Vrentis in both
+Registry pronouns: he. Portrait: `Idris-Mevra.png`.
+**Prompt block:** a man who appears in his forties, short curly dark hair, medium-brown skin, short beard stubble, serious expression, wearing a black jacket over an open-collared white shirt, plain gray backdrop.
 
 ---
 
@@ -111,7 +148,7 @@ Six portrait files were deleted from the library on the editor's direction (Nov 
 
 ## People with no portrait yet
 
-Every other registry person (for example Nella Rusk, Mara Iset, Aleth Fenn, Neris Vann, Ottoline Pree, Jalen Mire, Tomas Rell, Bern Calloway, the Supreme Court justices, and the local Dispatch voices) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file.
+Every other registry person (for example Nella Rusk, Mara Iset, Aleth Fenn, Neris Vann, Ottoline Pree, Jalen Mire, Tomas Rell, Bern Calloway, and the local Dispatch voices) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file.
 
 ## When the editor asks for "a person" with no name
 
