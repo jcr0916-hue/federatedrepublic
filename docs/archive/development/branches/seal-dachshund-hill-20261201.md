@@ -1,7 +1,7 @@
 # Branch history — claude/project-thread-hgsudo
 
 **Original branch:** `claude/project-thread-hgsudo`
-**PR:** see the PR that adds this note
+**PR:** https://github.com/jcr0916-hue/federatedrepublic/pull/462
 **Head commit at handoff:** pending (see PR)
 **Status:** proposed
 
