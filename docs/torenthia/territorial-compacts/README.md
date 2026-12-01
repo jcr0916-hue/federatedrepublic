@@ -9,7 +9,7 @@ The Constitution remains the project. These fictional territorial governing refe
 | Territory | Approved reference | Version and status |
 | --- | --- | --- |
 | Korda | [Korda Territorial Compact](../KORDA-TERRITORIAL-COMPACT.md) | Final text, in force since adoption during the founding period (2026-12-01); names no date, vote count or officeholder |
-| Solara | [Solara Territorial Compact](SOLARA-TERRITORIAL-COMPACT-v0.3-APPROVED-EDITORIAL.md) | v0.3, approved editorial reference, not enacted |
+| Solara | [Solara Territorial Compact](SOLARA-TERRITORIAL-COMPACT-v0.3-APPROVED-EDITORIAL.md) | Final text, in force since adoption during the founding period (2026-12-01); names no date, vote count or officeholder. The filename keeps its old form so desk links work |
 | Morantine | [Morantine Territorial Compact](MORANTINE-TERRITORIAL-COMPACT-v0.2-APPROVED-EDITORIAL.md) | Final text, in force since adoption during the founding period (2026-12-01); names no date, vote count or officeholder. The filename keeps its old form so desk links work |
 | Verdmont | [Verdmont Territorial Compact](VERDMONT-TERRITORIAL-COMPACT-v0.2-APPROVED-EDITORIAL.md) | v0.2, approved editorial reference, not enacted |
 

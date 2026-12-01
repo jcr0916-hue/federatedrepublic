@@ -22,11 +22,12 @@
   "solara": {
     "name": "Solara",
     "title": "Solara Territorial Compact",
-    "kind": "Territorial Compact · editorial design v0.3",
+    "kind": "Territorial Compact · In force",
     "subtitle": "A standard territorial framework under §15.1 for Solara's elected Assembly, island government and public services.",
-    "status": "This is the approved editorial design for Solara's territorial government. In the Republic's published record it has not been enacted or ratified, and it names no vote, signing date or officeholder.",
+    "status": "In force since adoption. This is the standard statutory framework for Solara under §15.1, adopted during the Republic's founding period. The Constitution prevails wherever the two differ.",
     "profile": "territory-solara.html",
-    "source": "docs/torenthia/territorial-compacts/SOLARA-TERRITORIAL-COMPACT-v0.3-APPROVED-EDITORIAL.md"
+    "source": "docs/torenthia/territorial-compacts/SOLARA-TERRITORIAL-COMPACT-v0.3-APPROVED-EDITORIAL.md",
+    "inForce": true
   },
   "verdmont": {
     "name": "Verdmont",
