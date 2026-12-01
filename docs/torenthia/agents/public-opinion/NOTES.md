@@ -3,7 +3,14 @@
 The editor keeps this file current after each published poll, so the next poll can see the series.
 
 ## Published polls
-None yet. Before the first documented poll, the Stats ledger (`_data/stats.js`) carries undocumented figures: Elin Thoss 43% approval, Casimir Rehn 63%.
+None yet as full releases. Before the first documented poll, the Stats ledger (`_data/stats.js`) carried undocumented figures: Elin Thoss 43% approval (prior 46%), Casimir Rehn 63% (prior 61%).
+
+## Polls used for their numbers only
+- **Torenthia Index, Year 14 Month 2** (inbox `61533299`, key `submissions/public-opinion/2026-12-01/61533299-*`, filed 2026-12-01 on the re-run). **John's decision, 2026-12-01: use the numbers, do not publish the release for now; bank the filing, since full poll reports may be published later.** Approval moved into the Stats ledger: Thoss **44%** (prior 43%), Rehn **64%** (prior 63%). Both within the movement rules (+1 each, no shiftCause). Fieldwork Year 14, Month 2, Days 3–6; n 1,200; MOE ±3.2. The next monthly poll measures its movement against these figures.
+  - Not canon, ignored: respondent quotes and their places (Halem Dore, Dorven; Siffran Ode, "North Landing", Kelvant; Tolli Marn, Weller County). Do not add them to the registry or the known-names list.
+  - Dropped: the release's comparison of Thoss with "46% recorded in Month 1". 46% was the ledger's earlier prior; the reading before this poll was 43%.
+  - Issue questions (equalization attention, Lake Varda expectation, Korda ratification timing) are banked with the filing, not canon until a release is published.
+  - Inbox disposition: HOLD (banked), not ARCHIVED, so it stays available if John later publishes poll reports.
 
 ## Accepted canon
-- Polling firm: not yet proposed.
+- Polling firm: Meridian Public Research Consortium (MPRC), Verentum, *proposed* in the Month 2 filing; not yet accepted. Keep using it.

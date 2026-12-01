@@ -23,14 +23,14 @@ const executive = [
     metrics: [
       {
         label: "Public support",
-        value: 43,
-        prior: 46,
+        value: 44,
+        prior: 43,
         unit: "%",
         tier: "mid",
       },
     ],
     note:
-      "Public support has slipped three points from 46%. The §12.6 review remains the pressure point, and the Assembly campaign now makes every district a count.",
+      "Public support is steady at 44% in the first Torenthia Index. The §12.6 review remains the pressure point, and the Assembly campaign now makes every district a count.",
   },
   {
     name: "Casimir Rehn",
@@ -39,8 +39,8 @@ const executive = [
     metrics: [
       {
         label: "Public support",
-        value: 63,
-        prior: 61,
+        value: 64,
+        prior: 63,
         unit: "%",
         tier: "high",
       },
