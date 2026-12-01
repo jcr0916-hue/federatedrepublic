@@ -95,6 +95,44 @@ test('Pro plans, Flash writes, and one proposal reaches the federal inbox', asyn
   assert.match(calls.inbox[0].body.body, /Notes for the editor:\nNew name: Ilse Marr\./);
 });
 
+function brokenFirstWriter(finishReason, secondOk = true) {
+  const f = fakeFetch({ planReply: plan, writeReply: draft });
+  let writes = 0;
+  const impl = async (url, init) => {
+    if (String(url).startsWith('https://ai-gateway.vercel.sh/') && !JSON.parse(init.body).messages[1].content.includes('## Your task: plan, do not write')) {
+      writes += 1;
+      if (writes === 1 || !secondOk) {
+        f.calls.gateway.push(JSON.parse(init.body));
+        return Response.json({ choices: [{ message: { content: '{ "kind": "report", "title": "Poll", "body": "He said "no"' }, finish_reason: finishReason }], usage: { completion_tokens: 7 } });
+      }
+    }
+    return f.impl(url, init);
+  };
+  return { impl, calls: f.calls };
+}
+
+test('a writer reply that is not valid JSON gets one repair request, and the desk still files', async () => {
+  const { impl, calls } = brokenFirstWriter('stop');
+  const out = await core.runNewsroom({ env, fetchImpl: impl, now: MONDAY, only: 'federal' });
+  assert.equal(out.results[0].status, 'submitted');
+  assert.equal(calls.gateway.length, 3, 'planner, writer, one repair');
+  const last = calls.gateway[2].messages;
+  assert.equal(last[last.length - 2].role, 'assistant');
+  assert.match(last[last.length - 1].content, /could not be parsed as JSON/);
+  assert.ok(out.results[0].usage.writerRetry);
+  assert.equal(calls.inbox.length, 1);
+});
+
+test('a cut-off writer reply asks for a shorter complete filing; a second bad reply fails with both reasons', async () => {
+  const { impl, calls } = brokenFirstWriter('length', false);
+  const out = await core.runNewsroom({ env, fetchImpl: impl, now: MONDAY, only: 'federal' });
+  assert.equal(out.results[0].status, 'failed');
+  assert.match(out.results[0].error, /finish_reason=length/);
+  assert.match(out.results[0].error, /retry: model did not return JSON/);
+  assert.match(calls.gateway[2].messages.at(-1).content, /cut off/);
+  assert.equal(calls.inbox.length, 0);
+});
+
 test('a rejected inbox key stops the desk before any model call', async () => {
   const { impl, calls } = fakeFetch({ planReply: plan, writeReply: draft, keyOk: false });
   const out = await core.runNewsroom({ env, fetchImpl: impl, now: MONDAY, only: 'federal' });
