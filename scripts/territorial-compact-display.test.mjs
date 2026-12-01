@@ -73,3 +73,21 @@ test('profiles link to the on-site Compact page, not to GitHub', () => {
     assert.doesNotMatch(html, /github\.com\/[^"]*COMPACT/i, `${file} has no GitHub Compact link`);
   }
 });
+
+test('each Compact page carries a short Background that names no date, vote count or officeholder of its own', () => {
+  for (const id of IDS) {
+    const bg = compacts[id].background;
+    assert.ok(Array.isArray(bg) && bg.length >= 3, `${id} has a Background`);
+    const text = bg.join(' ');
+    const words = text.split(/\s+/).length;
+    assert.ok(words >= 200 && words <= 500, `${id} Background is short (${words} words)`);
+    assert.doesNotMatch(text, /editorial|working report|desk|not (?:been )?enacted|reconstruction|placeholder|\b(?:Year (?:[0-9]|1[0-2])\b)/i, `${id} Background reads as in-world history`);
+    assert.doesNotMatch(text, /\bsigned\b|\bsignator/i, `${id} names no signatory`);
+    if (id !== 'korda') {
+      assert.match(text, /§19\.6\(2\)/, `${id} gives the Day Zero route`);
+      assert.match(text, /§19\.3/, `${id} gives the continuity rule`);
+      assert.doesNotMatch(text, /\b\d+ to \d+\b|\d+–\d+/, `${id} gives no vote count`);
+    }
+  }
+  assert.match(compacts.verdmont.background.join(' '), /remains open/, 'the Verdmont equality question stays open');
+});

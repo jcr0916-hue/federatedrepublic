@@ -34,6 +34,7 @@
   <div class="state-constitution-layout">
     <aside class="state-constitution-toc state-constitution-toc--desktop" aria-label="Articles">
       <span class="section-kicker">Contents</span>
+      {% if compact.background %}<a href="#{{ territorialCompact }}-background">Background</a>{% endif %}
       {% if compact.introTitle %}<a href="#{{ territorialCompact }}-intro">{{ compact.introTitle }}</a>{% endif %}
       {% for article in compact.articles %}
       <a href="#{{ territorialCompact }}-article-{{ article.number }}">{{ article.number }} · {{ article.title }}</a>
@@ -42,6 +43,7 @@
     <details class="state-constitution-toc-mobile">
       <summary>Contents</summary>
       <nav aria-label="Articles">
+        {% if compact.background %}<a href="#{{ territorialCompact }}-background">Background</a>{% endif %}
         {% if compact.introTitle %}<a href="#{{ territorialCompact }}-intro">{{ compact.introTitle }}</a>{% endif %}
         {% for article in compact.articles %}
         <a href="#{{ territorialCompact }}-article-{{ article.number }}">{{ article.number }} · {{ article.title }}</a>
@@ -50,6 +52,12 @@
     </details>
 
     <div class="state-constitution-text">
+      {% if compact.background %}
+      <section class="state-constitution-preamble compact-background" id="{{ territorialCompact }}-background" aria-labelledby="{{ territorialCompact }}-background-title">
+        <span class="section-kicker" id="{{ territorialCompact }}-background-title">Background</span>
+        <div class="state-constitution-body">{% for paragraph in compact.background %}<p>{{ paragraph }}</p>{% endfor %}</div>
+      </section>
+      {% endif %}
       {% if compact.introTitle %}
       <section class="state-constitution-preamble" id="{{ territorialCompact }}-intro">
         <span class="section-kicker">{{ compact.introTitle }}</span>
