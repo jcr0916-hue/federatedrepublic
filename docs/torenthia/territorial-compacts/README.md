@@ -11,7 +11,7 @@ The Constitution remains the project. These fictional territorial governing refe
 | Korda | [Korda Territorial Compact](../KORDA-TERRITORIAL-COMPACT.md) | Final text, in force since adoption during the founding period (2026-12-01); names no date, vote count or officeholder |
 | Solara | [Solara Territorial Compact](SOLARA-TERRITORIAL-COMPACT-v0.3-APPROVED-EDITORIAL.md) | Final text, in force since adoption during the founding period (2026-12-01); names no date, vote count or officeholder. The filename keeps its old form so desk links work |
 | Morantine | [Morantine Territorial Compact](MORANTINE-TERRITORIAL-COMPACT-v0.2-APPROVED-EDITORIAL.md) | Final text, in force since adoption during the founding period (2026-12-01); names no date, vote count or officeholder. The filename keeps its old form so desk links work |
-| Verdmont | [Verdmont Territorial Compact](VERDMONT-TERRITORIAL-COMPACT-v0.2-APPROVED-EDITORIAL.md) | v0.2, approved editorial reference, not enacted |
+| Verdmont | [Verdmont Territorial Compact](VERDMONT-TERRITORIAL-COMPACT-v0.2-APPROVED-EDITORIAL.md) | Final text, in force since adoption during the founding period (2026-12-01); names no date, vote count or officeholder. The filename keeps its old form so desk links work |
 
 The Solara, Morantine, and Verdmont Markdown documents are preserved verbatim from the President-approved copies previously stored in ChatGPT Library `/Torenthia/Agent Governance/`. Their bodies, including historical **working draft** headings and internal editorial cautions, are intentionally **not rewritten**. Their approval status is documented in the respective [qualification records](../agents/) and in [Editorial Current Status](../EDITORIAL-CURRENT-STATUS.md).
 

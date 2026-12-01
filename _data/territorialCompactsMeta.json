@@ -32,10 +32,11 @@
   "verdmont": {
     "name": "Verdmont",
     "title": "Verdmont Territorial Compact",
-    "kind": "Territorial Compact · editorial design v0.2",
+    "kind": "Territorial Compact · In force",
     "subtitle": "A territorial framework under §15.1 with a population-based People's Assembly and an Executive Council elected across four sections.",
-    "status": "This is the approved editorial design for Verdmont's territorial government. In the Republic's published record it has not been enacted or ratified, and it names no vote, signing date or officeholder. The section boundaries are provisional.",
+    "status": "In force since adoption. This is the standard statutory framework for Verdmont under §15.1, adopted during the Republic's founding period. Section names and boundaries are set by territorial law, and the Constitution prevails wherever the two differ.",
     "profile": "territory-verdmont.html",
-    "source": "docs/torenthia/territorial-compacts/VERDMONT-TERRITORIAL-COMPACT-v0.2-APPROVED-EDITORIAL.md"
+    "source": "docs/torenthia/territorial-compacts/VERDMONT-TERRITORIAL-COMPACT-v0.2-APPROVED-EDITORIAL.md",
+    "inForce": true
   }
 }
