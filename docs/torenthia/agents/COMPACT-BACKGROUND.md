@@ -3,6 +3,8 @@
 A shared question for the **Korda, Solara, Morantine and Verdmont desks**, kept by the Central Editor. Each desk reads this file every run. Nothing here is canon until John approves it; the editor records each round below.
 
 ## The question
+**Update 2026-12-01.** John has directed that the Territorial Compacts are approved and have been in force since they were adopted during the two-year founding period. Korda's Compact is already in its final form. The other three are being finalized one at a time. What the desks still owe is the background account below.
+
 John approved a Territorial Compact for each Territory as the editorial design for its local institutions. The texts are in `docs/torenthia/territorial-compacts/` (Solara v0.3, Morantine v0.2, Verdmont v0.2) and `docs/torenthia/KORDA-TERRITORIAL-COMPACT.md`. They are designs, and no record in the story yet says how any of them became the governing framework. John's direction is that each Compact was adopted during the formation of the Republic: after Day Zero, within the founding implementation period, and not in Year 14. Each Territory page will present its Compact as background, in the way State pages present State constitutions, with a short in-world account of where it came from. That account does not exist yet. The four desks are asked to propose it, each for its own Territory, and the editor reconciles the four so they agree with each other.
 
 ## What is already established (do not contradict)

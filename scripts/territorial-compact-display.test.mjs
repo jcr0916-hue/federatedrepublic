@@ -12,7 +12,12 @@ test('each Territory has a Compact page file, a profile to return to and a statu
     const c = compacts[id];
     assert.ok(fs.existsSync(`territory-${id}-compact.html`), `${id} page`);
     assert.ok(fs.existsSync(c.profile), `${id} profile ${c.profile}`);
-    assert.match(c.status, /not (?:been )?(?:enacted|a verified)/i, `${id} says it is not enacted law`);
+    if (c.inForce) {
+      assert.match(c.status, /^In force/, `${id} says it is in force`);
+      assert.doesNotMatch(c.status + c.kind, /editorial|not (?:been )?enacted|reconstruction/i, `${id} carries no draft wording`);
+    } else {
+      assert.match(c.status, /not (?:been )?(?:enacted|a verified)/i, `${id} says it is not enacted law`);
+    }
   }
 });
 
@@ -42,6 +47,14 @@ test('bodies render lists, bold and italics without stray Markdown', () => {
   assert.match(html, /<em>within<\/em>/);
   assert.match(html, /&lt;b&gt;/);
   for (const id of IDS) for (const a of compacts[id].articles) assert.doesNotMatch(renderCompactBody(a.body), /\*\*|`/, `${id} article ${a.number}`);
+});
+
+test('the Korda Compact source has no draft header and its notes stay unpublished', () => {
+  const src = fs.readFileSync('docs/torenthia/KORDA-TERRITORIAL-COMPACT.md', 'utf8');
+  assert.match(src, /^\*\*Status:\*\* In force\./m);
+  assert.doesNotMatch(src.split('# Editorial notes')[0], /reconstruction for|agent training|this Constitution/);
+  const published = JSON.stringify(compacts.korda.articles) + compacts.korda.intro;
+  assert.doesNotMatch(published, /Editorial notes|Numbered edits/);
 });
 
 test('profiles link to the on-site Compact page, not to GitHub', () => {
