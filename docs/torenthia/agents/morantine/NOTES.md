@@ -19,3 +19,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Cut:** the real-world month "April" (use seasons; Torenthia numbers its months) and the stagey "not water stopped" line. Ended on the concrete scene.
 - **New canon:** *The Tessom Chronicle* (Morantine local outlet); Nellis Dacre (reporter); Tova Ferrin (survey coordinator, territorial works office). *The Tessom Standard*, Fenna Krell and the Tessom Grain and Feed Cooperative remain proposals only.
 - **Next time:** the culvert has now had a record and a story. Come back to it only when the works office files something new; find another Morantine subject in the meantime (the Territorial Assembly, border commerce, Statehood opinion).
+
+## 2026-12-02 — Compact background conformity check, Round 1b (inbox `88151840`)
+
+- **Worked:** the desk rechecked its Round 1 account against the final Compact text (2026-12-01) and found it conforms: Territory by §19.6(2) carryover, Compact as the §15.1 standard statutory framework adopted in the founding period, continuity by §§19.3 and 19.5, no §15.4 or §15.6 origin, nothing invented about instrument, date, vote or signatory. The report checks against Article 1(1) and (5) of the final text and against NRS 048 and 133.
+- **Folded in:** the Round 1 note that the Article 1 copyedit "awaits John" is closed in `COMPACT-BACKGROUND.md`: the sentence the desk proposed is Article 1(1) of the final text (editorial note item 2). Round 3 still awaits John.
+- **Edited:** nothing; this is a conformity report, not a draft for the site.
+- **Next time:** nothing further on the Compact until John rules on Round 3. The named-person-and-delay suggestion on your list stays optional.

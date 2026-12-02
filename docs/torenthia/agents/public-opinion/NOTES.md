@@ -10,7 +10,7 @@ None yet as full releases. Before the first documented poll, the Stats ledger (`
   - Not canon, ignored: respondent quotes and their places (Halem Dore, Dorven; Siffran Ode, "North Landing", Kelvant; Tolli Marn, Weller County). Do not add them to the registry or the known-names list.
   - Dropped: the release's comparison of Thoss with "46% recorded in Month 1". 46% was the ledger's earlier prior; the reading before this poll was 43%.
   - Issue questions (equalization attention, Lake Varda expectation, Korda ratification timing) are banked with the filing, not canon until a release is published.
-  - Inbox disposition: HOLD (banked), not ARCHIVED, so it stays available if John later publishes poll reports.
+  - Inbox disposition: HOLD (banked), not ARCHIVED, so it stays available if John later publishes poll reports. Recorded on the relay 2026-12-02: the desk editor's 2026-12-02 triage listed the filing again as a tracker pass-through, but John's 2026-12-01 decision stands; nothing from the release is published.
 
 ## Accepted canon
 - Polling firm: Meridian Public Research Consortium (MPRC), Verentum, *proposed* in the Month 2 filing; not yet accepted. Keep using it.
