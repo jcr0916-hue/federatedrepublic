@@ -1,7 +1,7 @@
 # Working Constitutional Amendments — Unadopted
 
-**Updated:** 23 November 2026  
-**Status:** Amendments 1–4 are adopted into the Constitution. This file keeps their rationale for the Constitutional History page and collects future proposals between review and formal amendment.  
+**Updated:** 2 December 2026  
+**Status:** Amendments 1–5 are adopted into the Constitution. This file keeps their rationale for the Constitutional History page and collects future proposals between review and formal amendment.  
 **Authority:** The adopted Constitution remains the sole authoritative text. This file collects proposals between review and formal amendment. Add future settled proposals here at reasonable intervals, preserving concise rationale notes for the Constitutional History page.
 
 ## Proposed amendment 1 — Fiscal sustainability and independent reporting
@@ -86,6 +86,26 @@ The Executive Monitor must audit and review the mechanism's compliance with cons
 - **Alternatives examined and set aside:** (1) Keep a mandatory legislative response but soften the trigger; this still forces an action on the strength of a Monitor finding. (2) Let the Legislature "request review and remediation by the Monetary Authority"; remediation is fiscal-policy work, which the Monetary Authority does not hold (Proposed amendment 1: no fiscal-policy power). (3) Add a clause allowing the chambers to request an MA review; unnecessary. Nothing in the text bars a chamber from asking the Monetary Authority for analysis, and a request is not a command, so it does not touch MA independence (§12.1.a). The Constitution gives one request an enforceable footing, an assessment of pending legislation under §12.2(2); outside that, the MA is free to decline, which is the right balance for an independent agency. Note for accuracy: the Constitution mandates the MA as an independent agency (§12.1.a), and under §3.9 statute governs its organization, terms and oversight, so the Legislature builds it but may not abolish it or impair the functions the Constitution assigns it. §3.9.a makes it operationally independent of the Legislature too, which is why a request cannot bind it.
 - **Tradeoff acknowledged:** The paragraph no longer states an answering step of its own. A shortfall can be documented, published and delivered to the Speakers and the Civic Consul, and §9.5.a supplies a transparency-only response duty whose reach to the Legislature is not settled by the text; nothing makes anyone adopt a remedy. The first paragraph still obliges the Legislature to maintain an equalization mechanism meeting the standard, and a court can still hear a concrete rights claim, so the duty itself is untouched; only the §12.6-specific response requirement is removed.
 - **Downstream updates at release:** `constitution_data.json`, `annotated.html`, `docs/constitution-current.md`, `search-index.js`, the print edition and PDF, and a Constitutional History entry. The §12.6 annotation (`annotations.json`) must be rewritten where it says the Monitor "publishes findings of noncompliance," the Legislature "must publish a response," and that the loop is "a notice-and-response structure" with "both mandatory." Scenario and world text that treats the response as a constitutional requirement needs a pass: `scenario-the-formula.html` (subtitle, the "A published response is required" beat, the Year 9 beat, and the closing summary) and the matching entry in `_data/scenarioBridges.json` (about line 965). Published world records are not edited silently: `torenthia/nrs/torenthia-nrs-005.html` already attributes its 90-day window to "the reporting statute implementing §12.6," which stays consistent because a statute may still require a response; its sentence that "the Legislature's obligation under §12.6 is to respond" would need a dated correction or an editor's note rather than a quiet rewrite. `scenario-critical-finding.html` concerns the Legislative Monitor under §9.5.a, not §12.6, and is unaffected. The State constitutions are separate texts and are not changed by this proposal.
+
+## Proposed amendment 5 — Monitor General terms run on a fixed clock
+
+**Status (2 December 2026):** Adopted by the editor's decision of 2 December 2026 and applied to the Constitution in the same pull request; Constitutional History entry `monitor-term-fixed-clock-261202`. Retained here for its rationale notes.
+
+**Scope:** Add one sentence to §9.3 after "For a scheduled succession, … the precise moment the incumbent's term concludes." Preserve the rest of §9.3, §9.1.d and Article IX's ten-year non-renewable term.
+
+### Proposed §9.3, added sentence
+
+Where a term concludes before a successor is confirmed, the next term begins at that moment; the Acting Monitor General serves within it under §9.1.d, and the confirmed successor assumes full authority upon certification of the confirmation result and serves the remainder of that term, which counts as a full term for purposes of this section.
+
+### Rationale and testing notes for future Constitutional History entry
+
+- **Gap:** §9.3 covered scheduled succession and unscheduled vacancies. A term ending on schedule with no confirmed successor is a vacancy under §9.1.d but not clearly "unscheduled", and "the remainder of the original term" is empty once that term has ended. Raised by the 2 December 2026 scenario review (Deadlock, Long Count).
+- **Design decision:** The term belongs to the office, not the person ("the king is dead, long live the king"). This matches the Legat Consul: authority transfers immediately on term expiration (§2.1) and a successor serves the remainder of the term (§2.9(5)).
+- **§7.9:** A late successor serves less than ten years. §7.9 forbids shortening an elected mandate except through an express mechanism; the added sentence is that express mechanism, so the voters confirm a mandate whose length is already fixed.
+- **Spacing:** The fixed clock keeps the 18-month spacing between the three Monitor General terms from drifting with each delayed confirmation.
+- **Pool eligibility:** The late successor is treated as having served a full term and may not re-enter any Monitor General pool, because the person was confirmed to the scheduled term. The narrower same-capacity bar stays limited to remainder service after an unscheduled vacancy.
+- **Alternative set aside:** A full ten years from confirmation. It reads more naturally against §7.9 but lets every delay move that Monitor's calendar, and the spacing rule would then need its own fix.
+- **Downstream updates at release:** `constitution_data.json`, `docs/constitution-current.md`, `annotated.html`, `annotations.json` (§9.3), `search-index.js`, the PDF, `quicksheet-monitors.html` and its PDF, the Deadlock and Long Count scenarios, and a Constitutional History entry.
 
 ## Future entries
 
