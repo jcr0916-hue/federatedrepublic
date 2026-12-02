@@ -143,7 +143,12 @@ Torenthia is not a peninsula.
 ### Geography rules
 
 - The map and this written canon move together; never silently “fix” one against the other.
-- Scenario-only place names are not World canon.
+- Scenario-only place names are not World canon. Apart from `scenario-the-first-twelve-years.html` and
+  `scenario-winning-bid.html`, the scenario library is a set of independent constitutional tests set in a
+  fictional test country with fixed starting conditions (20 States, 4 Territories, about 60 million people,
+  a 500-seat Assembly, a 40-seat Senate), recorded in `_data/scenarioConditions.json` and shown on the
+  scenario library page. Those numbers are not Torenthia's, and a test scenario's names may differ from one
+  scenario to the next; keep Torenthia canon names out of test scenarios.
 - Map detail follows coverage: do not add a named facility, town, border, or landmark before a
   published story earns it.
 

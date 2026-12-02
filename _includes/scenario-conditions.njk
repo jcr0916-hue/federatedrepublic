@@ -1,0 +1,5 @@
+{%- if page.fileSlug in scenarioConditions.history -%}
+<p class="scenario-conditions"><span class="scenario-conditions-label">Torenthia history</span> {{ scenarioConditions.historyNote }} <a href="scenarios.html#test-conditions">About the test conditions</a></p>
+{%- else -%}
+<p class="scenario-conditions"><span class="scenario-conditions-label">Test conditions: standard</span> {{ scenarioConditions.short }}. <a href="scenarios.html#test-conditions">Full sheet</a></p>
+{%- endif -%}
