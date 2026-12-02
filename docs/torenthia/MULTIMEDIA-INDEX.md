@@ -73,7 +73,7 @@ only as a *lookup*; the older documents retain their value as dated reasoning an
 > 12 State flags (6 SVG + 6 PNG). Flag design docs exist under
 > `docs/world/visual-identity/` (Kelvant, Varek, Caldenmere).
 
-### Maps and seals (12)
+### Maps and seals (13)
 
 | Path | Format | Size | Status | Use / note |
 | --- | --- | ---: | --- | --- |
@@ -88,6 +88,7 @@ only as a *lookup*; the older documents retain their value as dated reasoning an
 | `images/seal.svg` | SVG | — | Known | Seal vector source; viewBox 500×500, no intrinsic size |
 | `images/seal-card.webp` | WEBP | 0.02 | Known | Carousel fallback; 560×420; remade from the new seal 2026-12-01 |
 | `images/seal-watermark.png` | PNG | 0.28 | Known | Protected watermark — **but actually JPEG data**; 1024×1024; shows the **retired** seal design since 2026-12-01 |
+| `images/torenthia-consul-seal.png` | PNG | 0.28 | Known | **Consul office seal** (not a national emblem): gull over waves and a green headland, "TORENTHIA / Consul of the Republic", rope border. John's design, adopted 2026-12-02. Used only for Consul office content: `torenthia.html` State of play (beside the two Consuls). 512×512 RGBA, transparent outside the rope; sky flattened (blurry clouds painted out) |
 | `images/favicon-32.png` | PNG | — | Known | Favicon; 32×32 RGBA |
 | `images/apple-touch-icon.png` | PNG | 0.07 | Known | Apple touch icon; 180×180 RGBA |
 

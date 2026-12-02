@@ -91,6 +91,9 @@ Existing images: `senate-chamber.png` (a round paneled chamber with dark wood de
 ### The seal
 `seal.png` (and its card, `seal-card.webp`; the favicons and `apple-touch-icon.png` are cut from it). Adopted 2026-12-01: a tan dachshund on a green hill under a plain sky, inside a teal ring reading "THE FEDERATED REPUBLIC" with cream laurels. No motto. Transparent outside the circle. `seal.svg` is not this seal: it is a generic placeholder emblem. `seal-watermark.png` shows the retired node-network seal (motto "IN APERTO, IN PERPETUUM"), archived as `images/archive/seal-network-2026-11.png`. Never regenerate or approximate.
 
+### The Consul seal
+`torenthia-consul-seal.png`. Adopted 2026-12-02 (John's design): a gull over waves and a green headland under a plain teal sky, navy ring reading "TORENTHIA" / "Consul of the Republic", rope border. Transparent outside the rope. For the office of the Consuls only (Civic and Legat), not a national emblem and not a substitute for `seal.png`. Do not draw it into scenes; never regenerate or approximate.
+
 ### The flags
 - National: **Four Founders**. Deep navy; four muted goldenrod saltire arms; thin white lines edged in dark red; a pure white four-point central star with no red outline. May be drawn from this description.
 - State flags exist as files in `images/` (Caldenmere, Harren, Kelvant, Norvane, Selvane, Varek and others in `images/flags/`). Do not draw them.
