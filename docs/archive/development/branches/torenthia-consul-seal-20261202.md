@@ -1,7 +1,7 @@
 # Branch history — claude/project-thread-0entc3
 
 **Original branch:** `claude/project-thread-0entc3`
-**PR:** pending (see PR list)
+**PR:** https://github.com/jcr0916-hue/federatedrepublic/pull/463
 **Status:** proposed
 
 ## Purpose
