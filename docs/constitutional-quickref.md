@@ -434,7 +434,7 @@ A Supreme Court justice may be removed by 2/3 of both chambers for serious misco
 - **Time limits:**
   - (2) The Civic Consul nominates within the period defined by statute following a vacancy, not to exceed 90 days
   - (3) The Senate must vote within the period defined by statute following nomination, not to exceed 120 days
-- **Cross-refs:** §11.1.a
+- **Cross-refs:** §11.1.a, §7.9
 
 ### §4.4.a — Public Confirmation
 
@@ -571,8 +571,9 @@ No person may simultaneously hold office in more than one branch of government, 
 
 ### §7.9 — Inviolability of Electoral Mandates
 
-An elected constitutional mandate may not be shortened, suspended, or terminated except through a mechanism expressly provided or authorized by this Constitution.
+(1) An elected constitutional mandate may not be shortened, suspended, or terminated except through a mechanism expressly provided or authorized by this Constitution. (2) Where this Constitution fixes the length of a term and requires the terms of an office to be staggered or spaced, as for Supreme Court justices under §4.3 and Monitor Generals under §9.3, each term belongs to the seat and begins and ends on its…
 
+- **Cross-refs:** §4.3, §9.3
 
 ### §7.10 — Ethics and Financial Disclosure
 
@@ -678,7 +679,7 @@ All Monitor General confirmations follow the same process: the nominated or lott
   - Where the SC fails to nominate an LM Monitor General within 60 days of a vacancy, the JMC must select a nominee by public lottery from the eligible LM candidate pool
   - where the Speakers fail to jointly nominate within 60 days of a vacancy, the JMC must select a nominee by public lottery from the eligible EM candidate pool
   - No two Monitor General full terms may be scheduled to begin within 18 months of each other
-- **Cross-refs:** §11.1.a, §9.1.d, §9.4
+- **Cross-refs:** §11.1.a, §7.9, §9.1.d, §9.4
 
 ### §9.4 — Judicial Monitor Candidate Pool
 

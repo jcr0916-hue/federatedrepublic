@@ -87,25 +87,38 @@ The Executive Monitor must audit and review the mechanism's compliance with cons
 - **Tradeoff acknowledged:** The paragraph no longer states an answering step of its own. A shortfall can be documented, published and delivered to the Speakers and the Civic Consul, and §9.5.a supplies a transparency-only response duty whose reach to the Legislature is not settled by the text; nothing makes anyone adopt a remedy. The first paragraph still obliges the Legislature to maintain an equalization mechanism meeting the standard, and a court can still hear a concrete rights claim, so the duty itself is untouched; only the §12.6-specific response requirement is removed.
 - **Downstream updates at release:** `constitution_data.json`, `annotated.html`, `docs/constitution-current.md`, `search-index.js`, the print edition and PDF, and a Constitutional History entry. The §12.6 annotation (`annotations.json`) must be rewritten where it says the Monitor "publishes findings of noncompliance," the Legislature "must publish a response," and that the loop is "a notice-and-response structure" with "both mandatory." Scenario and world text that treats the response as a constitutional requirement needs a pass: `scenario-the-formula.html` (subtitle, the "A published response is required" beat, the Year 9 beat, and the closing summary) and the matching entry in `_data/scenarioBridges.json` (about line 965). Published world records are not edited silently: `torenthia/nrs/torenthia-nrs-005.html` already attributes its 90-day window to "the reporting statute implementing §12.6," which stays consistent because a statute may still require a response; its sentence that "the Legislature's obligation under §12.6 is to respond" would need a dated correction or an editor's note rather than a quiet rewrite. `scenario-critical-finding.html` concerns the Legislative Monitor under §9.5.a, not §12.6, and is unaffected. The State constitutions are separate texts and are not changed by this proposal.
 
-## Proposed amendment 5 — Monitor General terms run on a fixed clock
+## Proposed amendment 5 — Staggered terms run on a fixed clock
 
-**Status (2 December 2026):** Adopted by the editor's decision of 2 December 2026 and applied to the Constitution in the same pull request; Constitutional History entry `monitor-term-fixed-clock-261202`. Retained here for its rationale notes.
+**Status (2 December 2026):** Adopted by the editor's decisions of 2 December 2026 and applied to the Constitution in the same pull request; Constitutional History entry `fixed-term-clock-261202`. Retained here for its rationale notes.
 
-**Scope:** Add one sentence to §9.3 after "For a scheduled succession, … the precise moment the incumbent's term concludes." Preserve the rest of §9.3, §9.1.d and Article IX's ten-year non-renewable term.
+**Scope:** Number the existing §7.9 text as paragraph (1) and add paragraph (2). Replace §4.4(5). Add one sentence to §9.3 after "For a scheduled succession, … the precise moment the incumbent's term concludes." Preserve the rest of §4.4, §9.3, §9.1.d, the Court's twelve-year and the Monitors' ten-year non-renewable terms, and §4.4.a.
+
+### Proposed §7.9(2)
+
+(2) Where this Constitution fixes the length of a term and requires the terms of an office to be staggered or spaced, as for Supreme Court justices under §4.3 and Monitor Generals under §9.3, each term belongs to the seat and begins and ends on its scheduled date. A term that concludes before a successor takes office is followed at that moment by the next term; any temporary or acting officer serves within it, and the successor serves its remainder. A term so shortened is shortened by this Constitution for purposes of paragraph (1).
+
+### Proposed §4.4(5)
+
+(5) Each seat's terms follow the schedule of its staggered class under §7.9(2). A justice confirmed after the seat's term has begun, whether following a scheduled expiry or a mid-term vacancy, serves only the remainder of that term; the Temporary Associate Justice serves within it.
+
+Replaces: "(5) A justice's term runs from confirmation; a justice filling a mid-term vacancy serves only the remainder of the original term."
 
 ### Proposed §9.3, added sentence
 
-Where a term concludes before a successor is confirmed, the next term begins at that moment; the Acting Monitor General serves within it under §9.1.d, and the confirmed successor assumes full authority upon certification of the confirmation result and serves the remainder of that term, which counts as a full term for purposes of this section.
+Where a term concludes before a successor is confirmed, the next term begins under §7.9(2); the Acting Monitor General serves within it under §9.1.d, and the confirmed successor assumes full authority upon certification of the confirmation result and serves its remainder, which counts as a full term for purposes of this section.
 
 ### Rationale and testing notes for future Constitutional History entry
 
-- **Gap:** §9.3 covered scheduled succession and unscheduled vacancies. A term ending on schedule with no confirmed successor is a vacancy under §9.1.d but not clearly "unscheduled", and "the remainder of the original term" is empty once that term has ended. Raised by the 2 December 2026 scenario review (Deadlock, Long Count).
+- **Gap:** Neither office had a rule for a term ending on schedule with no confirmed successor. For the Monitors, §9.1.d supplies an acting officer but "the remainder of the original term" is empty once that term has ended. For the Court, §4.4(4) supplies a Temporary Associate Justice, and "a justice's term runs from confirmation" let each delay push a seat out of its class. Raised by the 2 December 2026 scenario review (Deadlock, Long Count).
 - **Design decision:** The term belongs to the office, not the person ("the king is dead, long live the king"). This matches the Legat Consul: authority transfers immediately on term expiration (§2.1) and a successor serves the remainder of the term (§2.9(5)).
-- **§7.9:** A late successor serves less than ten years. §7.9 forbids shortening an elected mandate except through an express mechanism; the added sentence is that express mechanism, so the voters confirm a mandate whose length is already fixed.
-- **Spacing:** The fixed clock keeps the 18-month spacing between the three Monitor General terms from drifting with each delayed confirmation.
-- **Pool eligibility:** The late successor is treated as having served a full term and may not re-enter any Monitor General pool, because the person was confirmed to the scheduled term. The narrower same-capacity bar stays limited to remainder service after an unscheduled vacancy.
-- **Alternative set aside:** A full ten years from confirmation. It reads more naturally against §7.9 but lets every delay move that Monitor's calendar, and the spacing rule would then need its own fix.
-- **Downstream updates at release:** `constitution_data.json`, `docs/constitution-current.md`, `annotated.html`, `annotations.json` (§9.3), `search-index.js`, the PDF, `quicksheet-monitors.html` and its PDF, the Deadlock and Long Count scenarios, and a Constitutional History entry.
+- **One home:** The editor asked whether the fixed clock applies to the judges too, and chose to state it once and apply it where relevant (One Home Rule, `docs/CONSTITUTIONAL-DESIGN-PRINCIPLES.md`). §7.9 is the provision that says when a mandate may be shorter than its stated length, so the rule sits there and §4.4(5) and §9.3 point to it.
+- **Reach:** Only terms the Constitution itself fixes and staggers or spaces: Supreme Court justices (§4.3) and Monitor Generals (§9.3). Elected offices already run on the §7.2 calendar. The Monetary Authority's staggered terms are set by statute under §12.1.a and §3.9; the editor directed that the Legislature decide how they run. Inferior judges' terms are not staggered.
+- **§7.9(1):** A late successor serves less than a full term. Paragraph (2) states that it is the Constitution that shortens the term, so paragraph (1) is satisfied.
+- **Spacing:** The fixed clock keeps the Court's staggered classes and the 18-month spacing between the three Monitor General terms from drifting with each delayed confirmation.
+- **Pool eligibility:** A late Monitor General successor is treated as having served a full term and may not re-enter any Monitor General pool, because the person was confirmed to the scheduled term. The narrower same-capacity bar stays limited to remainder service after an unscheduled vacancy. A former justice can never re-enter the Judicial Pool (§4.2.a), so the Court needs no counting rule.
+- **Founding:** §19's founding lots already set the Court's first classes at four, eight and twelve years, so every seat has a schedule from the start.
+- **Alternatives set aside:** (1) A full term from confirmation. It reads more naturally against §7.9(1) but lets every delay move the calendar, and the spacing rules would then need their own fix. (2) A Monitor-only sentence in §9.3, the first draft; it left the same gap open for the Court. (3) Covering the Monetary Authority; its terms are statutory.
+- **Downstream updates at release:** `constitution_data.json`, `docs/constitution-current.md`, `docs/constitutional-quickref.md`, `annotated.html`, `annotations.json` (§7.9, §4.4, §9.3 edited; neighbors re-hashed), `search-index.js`, the PDF, `quicksheet-monitors.html`, `quicksheet-judiciary.html` and their PDFs, `_data/glossary.json` (§7.9 entry), `_data/worldClocks.json` (Supreme Court seat cycle), the Deadlock and Long Count scenarios, and a Constitutional History entry.
 
 ## Future entries
 

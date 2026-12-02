@@ -178,12 +178,12 @@
       "stages": [
         {
           "id": "term-expiration",
-          "trigger": "confirmation or original seat term for mid-term replacement",
+          "trigger": "scheduled end of the seat's staggered-class term (§7.9(2))",
           "duration": {
             "amount": 12,
             "unit": "years"
           },
-          "note": "Mid-term replacement serves only the remainder of the original term."
+          "note": "Each term runs on the seat's schedule; a justice confirmed after the term has begun, after a scheduled expiry or a mid-term vacancy, serves only its remainder."
         },
         {
           "id": "nomination",
