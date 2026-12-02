@@ -144,6 +144,7 @@
 </div>
 
 <main class="refresh-wrap scenario-library">{% for entry in learning.start %}<section class="status-panel" id="start-here"><span class="section-kicker">Start Here</span><h2><a href="{{ entry.href }}">{{ entry.title | escape }}</a></h2><p>{{ entry.desc | escape }}</p><a href="{{ entry.href }}">Read {{ entry.title | escape }} →</a></section>{% endfor %}
+<section class="test-conditions" id="test-conditions" aria-labelledby="test-conditions-h"><span class="section-kicker">The test subject</span><h2 id="test-conditions-h">{{ scenarioConditions.title }}</h2><p>{{ scenarioConditions.summary }}</p><dl>{% for item in scenarioConditions.constants %}<dt>{{ item.label }}</dt><dd><strong>{{ item.value }}</strong><span>{{ item.note }}</span></dd>{% endfor %}</dl><ul>{% for rule in scenarioConditions.rules %}<li>{{ rule }}</li>{% endfor %}</ul></section>
 <h2 id="browse-h">Find a scenario</h2><p>Each scenario is a story that puts part of the Constitution under pressure. Choose a topic, or browse all {{ site.scenarios }}.</p>
 <div class="topic-filter" role="group" aria-labelledby="browse-h" data-topic-filter>
   <button type="button" class="topic-chip" id="topic-all" data-topic="all" aria-pressed="true">All <span>{{ site.scenarios }}</span></button>{% for topic in learning.topics %}

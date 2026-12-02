@@ -11,7 +11,7 @@ scenarioOrder: 40
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Graduation — The Federated Republic</title>
-  <meta name="description" content="Maret Ven graduates from Halvern University, takes a job in Delvane, and moves across state lines. Ten months later there is a federal election. She wants to vote. The National Voting System, residency rules, and §1.8 under ordinary pressure — no crisis, just the system doing what it is supposed to do.">
+  <meta name="description" content="Maret Ven graduates from Halvern University, takes a job in Delvane, and moves across state lines. Four months later there is a federal election. She wants to vote. The National Voting System, residency rules, and §1.8 under ordinary pressure — no crisis, just the system doing what it is supposed to do.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Jost:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -33,27 +33,29 @@ scenarioOrder: 40
     <div class="scenario-meta">
       <span class="scenario-tag">Rights &amp; Protections · §1.8 · §11.2 · Electoral Systems</span>
       <h1 class="scenario-title">The Graduation</h1>
-      <p class="scenario-subtitle">Maret Ven graduates from Halvern University, takes a job in Delvane, and moves across state lines. Ten months later there is a federal election. She wants to vote. The National Voting System, residency rules, and §1.8 under ordinary pressure — no crisis, just the system doing what it is supposed to do.</p>
+      <p class="scenario-subtitle">Maret Ven graduates from Halvern University, takes a job in Delvane, and moves across state lines. Four months later there is a federal election. She wants to vote. The National Voting System, residency rules, and §1.8 under ordinary pressure — no crisis, just the system doing what it is supposed to do.</p>
       <div class="provisions-tested">
         <span class="prov-tag">§1.8 Democratic Participation</span>
         <span class="prov-tag">§11.2 NVS Properties and Voting Rights</span>
         <span class="prov-tag">§11.1 NRS Panel and Elections Panel</span>
         <span class="prov-tag">§7.2 Federal Elections</span>
+        <span class="prov-tag">§5.1.a State and Territory Voting Citizenship</span>
       </div>
+      {% include "scenario-conditions.njk" %}
     </div>
 
     <div class="scenario-body">
 
       <h2>The Situation</h2>
 
-      <p>Maret Ven is 23 years old. She grew up in Neldrath, voted in her first federal election from her parents' address at age 19, then enrolled at Halvern University in a different state. She updated her NVS registration to her Halvern address in Year 11 and voted in the Year 11 federal election from there. She graduated in Month 6 of Year 12, accepted a position at a civil engineering firm in Delvane, and moved to an apartment in Delvane's capital district in Month 8.</p>
+      <p>Maret Ven is 23 years old. She grew up in Neldrath, voted in her first federal election from her parents' address at age 19, then enrolled at Halvern University in a different state. She updated her NVS registration to her Halvern address in Year 11 and voted in the Year 11 federal election from there. She graduated in Month 12 of Year 12, accepted a position at a civil engineering firm in Delvane, and moved to an apartment in Delvane's capital district in Month 2 of Year 13.</p>
 
-      <p>The next federal election is Month 6 of Year 13 — ten months after her move. She wants to vote in Delvane. She goes to the NVS portal to update her registration.</p>
+      <p>The next federal election is Month 6 of Year 13 — four months after her move. She wants to vote in Delvane. She goes to the NVS portal to update her registration.</p>
 
       <h2>The NVS Registration</h2>
 
       <div class="beat">
-        <div class="beat-label">Month 8, Year 12 · Residency update</div>
+        <div class="beat-label">Month 2, Year 13 · Residency update</div>
         <div class="beat-title">The National Voting System is the Republic's federal voting platform. The eligibility registry is separate; verification may not store or expose voter identity within the NVS. Under the Panel’s procedures, an eligible citizen may register or update their registration at any time; no registration window applies to federal elections.</div>
         <p>Maret updates her residency through the Elections Panel’s registration procedure. Citizenship and residency records are maintained separately from the NVS; eligibility is verified by cryptographic matching. The NVS holds cryptographic identifiers, not her name, lease, employment records, or biometric data. Her district assignment changes without creating a second voting entitlement.</p>
         <p>Address verification takes eleven days — standard processing for a first registration in a new state. On Day 12, her Delvane registration is confirmed through the separate eligibility system. She is now a registered voter in Delvane's capital district.</p>
@@ -61,29 +63,31 @@ scenarioOrder: 40
 
       <h2>The Question She Didn't Expect</h2>
 
-      <p>In Month 3 of Year 13 — three months before the election — Maret receives a letter from the Delvane Elections Compliance Office. The letter notes that Delvane has a statutory residency requirement: a citizen must have established residency in the state at least six months before the election to vote in that state's Assembly district allocation. Maret moved in Month 8 of Year 12. The election is Month 6 of Year 13. She is ten months resident. She clears the requirement by four months.</p>
+      <p>In Month 3 of Year 13 — three months before the election — Maret receives a letter from the Delvane Elections Compliance Office. Delvane has a statutory rule: a citizen must have lived in the State for six months before an election to vote in Delvane's own State elections. Maret moved in Month 2. The election is in Month 6. She will be four months resident, two months short.</p>
 
-      <p>But the letter raises a second point: Delvane's six-month rule is a state rule for state elections. For federal elections — Assembly, Senate, LC, and EM confirmation — the NVS and §11.2 govern. The state may not impose a residency requirement that effectively restricts access to federal elections beyond what §1.8 and §11.2 permit. The letter is informational, not a restriction. She is eligible to vote in federal elections from Day 1 of NVS registration in Delvane.</p>
+      <p>The letter's second paragraph matters more. Delvane's six-month rule is a State rule for State elections. For federal elections — Assembly, Senate, Legat Consul, and the EM confirmation — the NVS and §11.2 govern, and §11.2 is blunt: "No State may impose requirements or intermediaries that effectively reduce NVS access or impose burdens not present in direct NVS participation." A six-month wait would be exactly such a burden. The letter is informational, not a restriction. She is eligible to vote in federal elections from the day her Delvane registration is confirmed.</p>
+
+      <p>There is one more consequence, and it is the one Maret had not thought about. Under §5.1.a every citizen is a voting citizen of exactly one State or Territory, and recognition in one jurisdiction terminates recognition in another. When Delvane confirmed her registration, Halvern's recognition ended. She cannot vote in Halvern's State elections this cycle, and she cannot yet vote in Delvane's. For one election she has no State ballot at all. What §5.1.a guarantees is that no law leaves her without a State of voting citizenship, and none does: she belongs to Delvane, and her federal vote goes with her.</p>
 
       <h2>What §1.8 Actually Provides</h2>
 
       <div class="beat">
         <div class="beat-label">The constitutional floor</div>
         <div class="beat-title">§1.8 guarantees the right to vote to every eligible citizen; the NVS is the mechanism; no state may restrict access to federal elections beyond what §11.2 permits.</div>
-        <p>Maret could have voted in federal elections from the day her Delvane NVS registration was confirmed — Month 9 of Year 12. She could not have voted in Halvern's state elections after cancelling her Halvern registration. She could not vote in Delvane's state elections until meeting Delvane's six-month residency requirement, which she cleared in Month 2 of Year 13.</p>
-        <p>The federal and state electoral systems run in parallel. The NVS governs federal eligibility. State registration rules govern state eligibility. A citizen moving between states may be temporarily eligible for federal elections but not state elections in their new home. This is not a constitutional gap — it is a deliberate separation of federal and state electoral administration.</p>
+        <p>Maret can vote in federal elections from the day her Delvane registration was confirmed — Month 3 of Year 13. She cannot vote in Halvern's State elections after her voting citizenship moved. She cannot vote in Delvane's State elections until she meets Delvane's six-month requirement in Month 8.</p>
+        <p>The federal and state electoral systems run in parallel. The NVS governs federal eligibility. State registration rules govern state eligibility. A citizen moving between States may be eligible for federal elections but not yet for State elections in the new home. The Constitution protects the first completely and leaves the second to the State, within §1.8.</p>
       </div>
 
       <h2>Election Day</h2>
 
-      <p>Month 6, Year 13: Maret votes in Delvane's capital district. She votes in four simultaneous federal elections: Assembly member for Delvane Capital District, her Senate seat in Delvane's staggered cycle (if applicable), the LC election, and the EM confirmation vote. She also votes in Delvane's own state elections — she cleared the residency requirement in Month 2.</p>
+      <p>Month 6, Year 13: Maret votes in Delvane's capital district. She votes in the federal elections on the ballot: Assembly member for Delvane Capital District, Delvane's Senate seat in this year's staggered class, the Legat Consul election, and the EM confirmation vote. Delvane's State races are not on her ballot. She will vote in them next cycle.</p>
 
-      <p>Her ballot is processed through the NVS. There is no provisional ballot, no challenge, no exception to file. Her registration has been confirmed for ten months. The system processed her move, cancelled her old registration, verified her new address, and enrolled her in the correct district — all without human intervention beyond her own submissions.</p>
+      <p>Her ballot is processed through the NVS. There is no provisional ballot, no challenge, no exception to file. Her registration has been confirmed for three months. The system processed her move, cancelled her old registration, verified her new address, and enrolled her in the correct district — all without human intervention beyond her own submissions.</p>
 
       <div class="finding">
         <div class="finding-label">What This Scenario Tests</div>
         <p>§1.8 protects the franchise and requires accessible voting. §11.2 forbids State requirements or intermediaries that reduce direct NVS access and requires secure separation of identity records from the voting system. The eleven-day address-verification procedure in this story is an administrative detail, not a constitutional waiting period.</p>
-        <p>State procedures remain subject to §1.8’s prohibition on suppressing or substantially reducing access to the franchise. They cannot add burdens to direct federal NVS participation. The NVS is the federal floor. State election procedures remain subject to the federal Article I rights floor. They cannot add burdens to direct federal NVS participation.</p>
+        <p>State procedures remain subject to §1.8’s prohibition on suppressing or substantially reducing access to the franchise, and they cannot add burdens to direct federal NVS participation. A State may set its own residency rule for its own elections. It may not let that rule reach the federal ballot. And §5.1.a makes sure the move leaves her with exactly one State of voting citizenship, never two and never none.</p>
         <p>What makes this scenario worth examining is precisely that nothing went wrong. The system processed a common life event — graduation, relocation, new job — without friction, exception, or bureaucratic failure. The constitution does not only need to be tested under crisis conditions. Ordinary lives moving through a well-designed system is its own kind of proof.</p>
       </div>
 

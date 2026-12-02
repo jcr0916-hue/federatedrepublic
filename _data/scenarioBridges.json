@@ -344,10 +344,6 @@
       {
         "ref": "§9.1.a",
         "label": "The Legislative Monitor"
-      },
-      {
-        "ref": "§12.2",
-        "label": "Fiscal Accountability"
       }
     ],
     "links": [
@@ -475,7 +471,7 @@
     ]
   },
   "scenario-finality-act": {
-    "summary": "Year 8. The Legislature declares intelligence-based residency denials unreviewable. A permanent resident denied renewal with no reason, no hearing, and no forum petitions the SC directly. The Act is void to the extent it eliminates the forum.",
+    "summary": "Year 8. The Legislature declares intelligence-based residency denials unreviewable. A permanent resident denied renewal with no reason, no hearing, and no forum takes the Act to court. The Act is void to the extent it eliminates the forum.",
     "provisions": [
       {
         "ref": "§4.5",
@@ -510,7 +506,7 @@
     ]
   },
   "scenario-first-nomination": {
-    "summary": "Year 2. The first SC vacancy. The Civic Consul nominates from the Elections Panel-maintained Judicial Pool. The Senate votes 41-59 — short of the majority required. What happens next.",
+    "summary": "Year 2. The first SC vacancy. The Civic Consul nominates from the Elections Panel-maintained Judicial Pool. The Senate votes 16-24 — short of the majority required. What happens next.",
     "provisions": [
       {
         "ref": "§4.4",
@@ -562,10 +558,6 @@
       {
         "ref": "§11.2",
         "label": "NVS Properties and Voting Rights"
-      },
-      {
-        "ref": "§9.1.a",
-        "label": "The Legislative Monitor"
       }
     ],
     "links": [
@@ -815,10 +807,6 @@
       {
         "ref": "§9.1.b",
         "label": "The Executive Monitor"
-      },
-      {
-        "ref": "§10.1",
-        "label": "National Record System"
       }
     ],
     "links": [
@@ -1061,6 +1049,10 @@
       {
         "ref": "§7.2",
         "label": "Federal Elections"
+      },
+      {
+        "ref": "§5.1.a",
+        "label": "State and Territory Voting Citizenship"
       }
     ],
     "links": [
@@ -1244,6 +1236,14 @@
       {
         "ref": "§2.3",
         "label": "Consular Intelligence"
+      },
+      {
+        "ref": "§1.18",
+        "label": "Non-Refoulement"
+      },
+      {
+        "ref": "§1.3",
+        "label": "Prohibition of Torture and Cruel Treatment"
       }
     ],
     "links": [
@@ -1351,8 +1351,8 @@
     "summary": "Year 12. The Monetary Authority raises rates into a weak economy. The elected branches hate the decision and discover that controlling an institution's structure is not the same thing as controlling its judgment.",
     "provisions": [
       {
-        "ref": "§12.1",
-        "label": "The Social State"
+        "ref": "§12.1.a",
+        "label": "The Monetary Authority"
       },
       {
         "ref": "§4.5",
@@ -1361,10 +1361,6 @@
       {
         "ref": "§7.5",
         "label": "Removal from Federal Office"
-      },
-      {
-        "ref": "§7.14",
-        "label": "Compensation of Federal Officials"
       }
     ],
     "links": [
@@ -1717,18 +1713,6 @@
         "label": "Executive Incapacity"
       },
       {
-        "ref": "§2.16",
-        "label": "Executive Incapacity"
-      },
-      {
-        "ref": "§2.16",
-        "label": "Executive Incapacity"
-      },
-      {
-        "ref": "§2.16",
-        "label": "Executive Incapacity"
-      },
-      {
         "ref": "§2.6",
         "label": "Constructive Vote of No Confidence"
       },
@@ -1827,7 +1811,7 @@
     ]
   },
   "scenario-the-waiver": {
-    "summary": "Year 13. The consular election produces a candidate with 47 percent of first preferences — and 61.8 percent after final-round transfers. Under §7.1, a national RCV majority at or above 60 percent waives the State plurality qualification. She carried pluralities in only 19 of 50 States. The runner-up's campaign petitions: the waiver, they argue, means first preferences. The text says otherwise.",
+    "summary": "Year 13. The consular election produces a candidate with 47 percent of first preferences — and 61.8 percent after final-round transfers. Under §7.1, a national RCV majority at or above 60 percent waives the State plurality qualification. She carried pluralities in only 7 of 20 States. The runner-up's campaign petitions: the waiver, they argue, means first preferences. The text says otherwise.",
     "provisions": [
       {
         "ref": "§7.1",

@@ -1,0 +1,20 @@
+{
+  "title": "Test conditions",
+  "summary": "Every scenario in this library tests the Constitution in the same country, under the same starting conditions. Each scenario is its own story inside that country. Names of people and places change from one scenario to the next; the conditions below do not.",
+  "constants": [
+    { "id": "rulebook", "label": "Rulebook", "value": "The Constitution as published on this site", "note": "Years are counted from ratification, Year 0. Each scenario sets its own year; a formation test can begin before Year 0." },
+    { "id": "country", "label": "Country", "value": "A fictional federal republic", "note": "Every person, place, organization and foreign country in a scenario is fictional." },
+    { "id": "states", "label": "States", "value": "20", "note": "At the start of every scenario." },
+    { "id": "territories", "label": "Territories", "value": "4", "note": "At the start of every scenario." },
+    { "id": "population", "label": "Population", "value": "About 60 million", "note": "At the start. A scenario may give a growth formula or make the figure itself the thing under test." },
+    { "id": "assembly", "label": "Assembly", "value": "500 seats", "note": "A majority of the full Assembly is 251; two-thirds is 334." },
+    { "id": "senate", "label": "Senate", "value": "40 seats", "note": "Two senators per State. A majority of the full Senate is 21; two-thirds is 27." }
+  ],
+  "rules": [
+    "A scenario may add facts of its own, such as a year, a State's name or a vote count, but never contradicts these conditions.",
+    "A starting figure changes only when the change is what the scenario tests, such as a Territory becoming a State, and the scenario says so."
+  ],
+  "short": "20 States · 4 Territories · about 60 million people · 500-seat Assembly · 40-seat Senate",
+  "history": ["scenario-the-first-twelve-years", "scenario-winning-bid"],
+  "historyNote": "Not a test scenario. It follows the Torenthia story bible rather than the standard test conditions."
+}
