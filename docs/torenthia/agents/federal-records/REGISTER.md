@@ -2,7 +2,7 @@
 
 Federal bodies that have filed routine NRS records, and their series. The Central Editor updates this when records are published. Desks: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **236**, latest reference **NRS-Y14-0148** (Year 14, Month 2).
+Published frontier at last update: nrsSeq **250**, latest reference **NRS-Y14-0162** (Year 14, Month 2).
 
 ## NRS Panel
 - **Administration / Records Administration.** Records-storage cabinet order **RP-13-118** (24 cabinets): contract modification (NRS-Y13-0707), first consignment of 12 accepted (0715), final 12 accepted (0722), final payment authorized with warranty in force (0728), placement and inventory tagging (0735). *Series complete; warranty open.*
@@ -20,14 +20,17 @@ Published frontier at last update: nrsSeq **236**, latest reference **NRS-Y14-01
 - **Procurement Office.** Preventive maintenance award **DH-13-224** for six regional refrigerated-storage units (0713). First visits, two of six units (NRS-Y14-0051); third and fourth units (NRS-Y14-0062); fifth and sixth units (NRS-Y14-0084). Closing return: award accepted and closed, no work items outstanding (NRS-Y14-0099). *Award series complete.*
 - Regional drinking-water laboratory calibration: service award (0718), staggered work schedule (0723), first, second and third group completion returns (0726, 0730, 0734). Award closed, all scheduled groups complete (NRS-Y14-0114). *Series complete; do not file further returns under this award.*
 - Regional water laboratory sample-chain review (NRS-Y14-0006).
+- Departmental records schedule reconciliation: regional health offices, procurement office and records office checked against the retention schedule, nothing overdue, nothing transferred or destroyed (NRS-Y14-0152). *New series; recurring reconciliation, no outstanding item.*
 
 ## Federal Environmental Laboratory Service
 - Regional water-sampling equipment calibration notice, rotating groups (NRS-Y13-0742); Month 2 group complete, no instrument removed from service (NRS-Y14-0085). *Recurring; the next group on the rotation remains.*
+- Calibration schedule notice for the next rotation group; no calibration done, no instrument removed from service (NRS-Y14-0151). *Recurring; the group's completion return is the next ordinary step.*
 
 ## Ministry of Transport / Federal Transport Maintenance Service
 - Bridge deck and expansion-joint inspection award, western trunk route (0720).
 - Winter service equipment inventory at the depot serving the western trunk route, nothing needing service (NRS-Y14-0135). *New series; the depot is a facility detail, not a named place. Next: the depot's ordinary winter maintenance return, not another inventory.*
 - Quarterly bridge-inspection work-order reconciliation; two follow-up inspections rescheduled, no closure (0745). Follow-up measurements completed, no restriction, findings with the Service's engineering review (NRS-Y14-0063). Engineering review complete, no restriction, no repair ordered, work order closed (NRS-Y14-0115). *Series complete; a return follows only if a later inspection round or repair is ordered.*
+- Winter maintenance return at the western trunk-route depot: service checks done, nothing removed from service; the Unit S-4 spreader conveyor bearing is within limits and scheduled for replacement at the next service cycle (NRS-Y14-0150). *Follows the inventory (0135); the depot stays an unnamed facility detail.*
 
 ## Federal Maritime Maintenance Service
 - Westport harbor marker maintenance return (NRS-Y14-0002); next round completed the two carried-over paint and fastener items (NRS-Y14-0053); Month 2 round complete, nothing carried over (NRS-Y14-0088). *Federal navigational markers; recurring; nothing carried over.*
@@ -43,6 +46,7 @@ Published frontier at last update: nrsSeq **236**, latest reference **NRS-Y14-01
 - Judicial Pool quarterly return: no admissions or removals, pool at **214** (NRS-Y14-0037). *Next quarterly return due.*
 - Contribution-record processing and publication-readiness review (NRS-Y14-0047).
 - Never set an election date, ballot, candidate list or result.
+- Backup-power maintenance return, Caldenmere public-access terminals: all 36 units passed starting and transfer tests, no fault, no part replaced (NRS-Y14-0153). *New maintenance series; the installation series (0724, 0727, 0732) stays complete. No cadence is established: do not call it quarterly.*
 
 ## Office of the Civic Consul / Council of Ministers
 - Quarterly ministry reporting calendar under the executive transparency duty (NRS-Y14-0015). *Ministries file on that calendar.*
@@ -52,3 +56,4 @@ Published frontier at last update: nrsSeq **236**, latest reference **NRS-Y14-01
 Details planted in routine records that might grow into storylines. The editor lists each accepted one here with the record that carries it. Continue an open thread only by small, ordinary steps.
 
 - **Archive Room 3 humidity logger** (NRS-Y14-0061). A brief reading above the normal band during filter work; the logger is to be checked for calibration before the next cycle. Next ordinary step: the calibration result, which may well be a faulty logger. Nothing about any record's condition is established.
+- **Unit S-4 spreader conveyor bearing (NRS-Y14-0150).** Within service limits, scheduled for replacement at the next service cycle. Next ordinary step: the replacement, reported in the next return. Anything beyond that (a deferral, a failure) needs a reason in the record and the editor.

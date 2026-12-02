@@ -10,3 +10,12 @@ Editorial notes for the Merath records desk. The Central Editor records what was
 - **0106, edited.** "Delegated infrastructure-coordination authority" asserted a grant of power no source establishes; the text now says "within the powers the district holds by law" (§5.3(b)). The Eastvale Industrial District is a new body, name proposed; no officer, enabling law or member municipality is named.
 - **New canon:** Eastvale Industrial District.
 - **Next time:** a municipal home-rule entry or a General Assembly committee notice. Keep inspection and calibration returns to one each per month.
+
+## 2026-12-02 — Merath batch (inbox `b61711da`; NRS-Y14-0157 to 0159)
+
+- **Accepted (3 of 3):** Reedford Municipal Office winter road maintenance return (0157), General Assembly Committee on Industry meeting notice (0158), Department of Social Services counter hours notice (0159). Each names the Merath State Record.
+- **Name flags resolved.** "General Assembly" is Merath's legislature, named throughout the State constitution (e.g. §2.4, §2.7, §3.8); it is not a new body. "Department of Social Services" is named by State §2.11(a); it is not a twin of Aldenmere's Department of Health and Social Services (a different State's department with a different name).
+- **0158, edited.** The basis cited §3.8(a)–(c); only §3.8(a) (standing committees for oversight of executive departments) applies, since (c) concerns the Executive Council's reports. "Under the Assembly's standing rules" cut: no source establishes those rules.
+- **0157:** Reedford is a new municipality, name proposed; it passes the registry near-name check (no neighbors). **Quiet thread accepted:** the rail-side culvert second-inspection request queued for Month 3, with no finding. **0159:** accepted as filed (basis moved into the text).
+- **New canon:** Reedford (municipality) and the General Assembly Committee on Industry (committee name), both proposed; no officers or members established.
+- **Next time:** the Month 3 inspection of the Reedford culvert only when the calendar reaches Month 3; the Labor inspection office's follow-up visits; a different municipality. No chair, members or hearing for the Committee on Industry.
