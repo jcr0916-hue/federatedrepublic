@@ -21,3 +21,20 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
   - Added the opinion label and byline role; about 700 words.
 - **New canon:** *The Meridian Standard* (right-of-center opinion outlet) and Selden Marek, both added to the cast registry.
 - **Next:** your open assignment (the worksheet reaction) still waits on the Federal desk's story. Don't return to Korda ratification until something new is published there.
+
+## 2026-12-02 — "The Quiet Is the Problem" (ACCEPTED with edits; inbox `959b5fd1`; staged as news 149)
+
+- **Worked:** a real second voice on the live Executive Monitor thread without events: it concedes Druse's law, then moves the question to what a citizen can see. Facts check against news 135, NRS 087 and STORY-STATUS (Solt incumbent, seven-member pool, Hosk and Brandt consulting separately, no joint nominee, no term-end date, no clock) and against §9.3 (public lottery by the JMC; national popular confirmation for either route). It accuses no one and says so. Sourced to published pieces only, as the standing prompt asked.
+- **Edited:**
+  - Druse's words are quoted as he wrote them ("the product of a process that had to be forced"; a republic that drifts into its backstop "has failed a test"). The draft had him calling the lottery the product of "a governing class that failed a test," which is harsher than his column.
+  - "Inherently superior" became "places negotiation above a public draw" (Druse called negotiation an accountable act, not inherently superior).
+  - "Would choose in front of everyone" and "a fact anyone can verify" became "a public lottery" and "anyone can watch it": §9.3 says only that the lottery is public, not how it is run or verified.
+  - "Settle on a nominee through separate consultations" became "reach a joint nominee" (consultations are separate; a nomination is joint).
+  - "Unrecorded meetings" became "meetings the public cannot see": the Speakers' consultations are recorded; what is unpublished is the reasoning.
+  - "The Constitution treats that route as equal for a reason" became "does not rank that route below the other": no source gives the drafters' reason.
+  - The Monitors who audit the pool are named (Legislative and Judicial); the Review is named as the outlet of Druse's column; the pool is "seven eligible members."
+  - Closer: "the public is the institution the Monitor serves, and the public has had nothing to hear" became "the public is who the Monitor serves, and so far the public has been told only that consultations took place."
+- **Not a problem:** it is a month after news 135, but the standing prompt asked for exactly this (a column on something already published, no new events), and the hook is a published piece's argument, not a development. Opinion carries no daily-hook test.
+- **New canon:** none (Ilsa Varn and *The Common Interest* are in the registry).
+- **Next:** the Executive Monitor thread has now had two columns (news 135, 149) and no record move since NRS 087 and 122–124. Do not file a third column or retell the pool and Speakers until a published record moves (a term-end date, a joint nominee, a Speaker statement). The worksheet-reaction assignment still waits on the Federal desk.
+
