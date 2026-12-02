@@ -49,3 +49,12 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Worked:** the desk read the 11-27 return note and replaced the repeated Month 2 round with a spare-stock replenishment, which is a different act. Cabinet order RP-13-118 and the NRS Panel Records Administration checked against NRS Y13 records and the register. No quiet thread, as filed.
 - **New canon:** none. The depot is a facility detail, not a named place.
 - **Next time:** the cabinet warranty series and the queue-system Month 2 series are both complete; leave them. Try the Elections Panel's administrative return, the Department of Health's next storage visit, or the Federal Environmental Laboratory Service's next rotation group.
+
+## 2026-12-02 — federal batch (inbox `0be626ea`; NRS-Y14-0150 to 0153)
+
+- **Accepted (4 of 4):** Federal Transport Maintenance Service winter maintenance return (0150), Federal Environmental Laboratory Service calibration schedule notice (0151), Department of Health records schedule reconciliation (0152), Elections Panel backup-power maintenance return (0153). None decides anything; none carries a date, vote, finding or appointment.
+- **0150, edited.** The desk listed "graders, plows, salt spreaders and support vehicles listed in the Month 2 inventory (NRS-Y14-0135)." That inventory covered snowplow fittings, grit and de-icing stocks and marking and lighting units, and said nothing needed service; the return now lists the equipment assigned to the depot and says it follows the inventory. **Quiet thread accepted:** the Unit S-4 bearing, within limits and scheduled for replacement at the next cycle. Its natural next step is the replacement; do not turn it into a deferral or an end-of-winter failure without a reason in the record.
+- **0153, edited.** "Quarterly" cut: no source establishes a maintenance cadence. "Caldenmere installation" became "Caldenmere public-access terminals," the term the installation returns use. The installation series stays complete; this is a new maintenance series.
+- **0151, 0152:** accepted as filed (typography only).
+- **New canon:** none.
+- **Next time:** the next Health storage or records step, a Public Access Administration return, or a Council of Ministers calendar item. Leave the Caldenmere installation series and the calibration series alone until the groups' completion returns are due.

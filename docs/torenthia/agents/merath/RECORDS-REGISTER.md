@@ -2,7 +2,7 @@
 
 Merath bodies that have filed routine entries to the Merath State Record (the State Record in the State constitution), and their series. The Merath State Record and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **197**, latest reference **NRS-Y14-0109** (Year 14, Month 2).
+Published frontier at last update: nrsSeq **250**, latest reference **NRS-Y14-0162** (Year 14, Month 2).
 
 ## Merath industrial inspection office (State §2.11(a), Department of Labor)
 - Inspection completion return for the Month 1 calendar (NRS-Y14-0011): all listed inspections done, one on a second visit, no penalty, no emergency order (NRS-Y14-0104). *Follow-up visits will be reported in their own returns.*
@@ -13,5 +13,14 @@ Published frontier at last update: nrsSeq **197**, latest reference **NRS-Y14-01
 ## Eastvale Industrial District (State §5.3, §5.5(b))
 - Periodic disclosure of routine contracts and governance votes (NRS-Y14-0106). *New body, proposed name. No enabling law, governing body, officer or member municipality is established: do not invent one. Powers are only those granted by law (§5.3(b)).*
 
+## Reedford Municipal Office (State §5.3)
+- Winter road maintenance return: three bridge crossings, northern service road culverts, four sand and salt bins; no closure, no emergency declaration (NRS-Y14-0157). *New municipality, name proposed. No mayor, officer or council is established: do not invent one.*
+
+## General Assembly Committee on Industry (State §3.8(a))
+- Public meeting notice: regular open meeting, Department of Industry's administrative report, no legislation, no vote (NRS-Y14-0158). *New committee, name proposed. No chair or members are established; the notice never schedules a hearing on a law.*
+
+## Department of Social Services (State §2.11(a))
+- Public counter hours notice: weekdays 9 a.m. to 3 p.m. for the rest of Month 2, no change to eligibility or benefits (NRS-Y14-0159). *Administrative only; never a benefit determination.*
+
 ## Quiet threads
-None accepted.
+- **Reedford rail-side culvert crossing (NRS-Y14-0157).** A written request for a second inspection is queued for Month 3. Next ordinary step: a Month 3 return recording the inspection. No defect is established; a finding needs the desk and the editor.
