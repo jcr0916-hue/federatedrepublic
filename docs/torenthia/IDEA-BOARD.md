@@ -24,6 +24,7 @@ Document fields: `week` (the Monday, `YYYY-MM-DD`), `order` (number within the w
 
 Decisions and assignments, newest first, one line each: date, desk, idea, decision, what was assigned.
 
+- 2026-12-02 · Aldenmere desk · Constitutional tests 02 and 03 (inbox `bbff5ca7`) · held for the Monday board. Both tests hold against the constitution (§§3.2(b), 3.3(b), 3.7, 4.7, 9.1, 9.3) and the Department of Environmental Protection is a named department; the Court outcomes are the desk's proposals, and the pitch's "statutory default period" should read "set by law or, absent a law, thirty days." No GO ideas were waiting for assignment; nothing new was decided on the board today.
 - 2026-12-01 · Arvane, Federal, Orath and Varek ideas marked **GO** on 2026-11-30 (`w20261130-arvane-1`, `-federal-1`, `-orath-1`, `-varek-1`) · assigned to the proposing desks (Arvane and Orath as backdated State tests, Federal as an `other` proposal checked against the fiscal tracker, Varek as a canon article); Varek also gets an optional reaction to the Federal item.
 - 2026-12-01 · Aldenmere desk · The water notice on the window (`w20261130-aldenmere-1`) · **NO** · logged; stays on the board.
 - 2026-12-01 · Harren desk · Constitutional tests 02 and 03 (inbox `235b9383`) · held for the Monday board. The proposed place names Ashwold County and Kettlesham pass the registry near-name check (no neighbors); both tests are historical proposals with conditional High Court outcomes.
