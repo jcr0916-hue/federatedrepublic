@@ -10,3 +10,12 @@ Editorial notes for the Kelvant records desk. The Central Editor records what wa
 - **0103, edited.** Cut the "public register of district submissions" (not established) and the §9.2 citation (it lists no such return); basis is §8.2.
 - **New canon:** North Landing and South Landing as descriptive names for Rhondel's ferry landings. No bodies beyond those the constitution names.
 - **Next time:** a county or municipal body other than Rhondel, the State Election Commission's administrative side (never a date), or the Kelvant State Record's own integrity return. Keep the Korda settlement and Kelvant's approval process out.
+
+## 2026-12-02 — Kelvant batch (inbox `a97e24ce`; NRS-Y14-0154 to 0156)
+
+- **Accepted (3 of 3):** City of Rhondel South Landing junction box replacement (0154), Lorvale County Month 2 local petition responses (0155), Kelvant State Record Month 2 integrity return (0156). Each names the Kelvant State Record.
+- **Guardrail check (desk editor flag): Lorvale.** 0155 is two ordinary resident petitions under State §1.13 (the desk also cited §5.4, the local body's duty to keep a petition process; it is left out of the text because the release check reads every section number on an NRS page against the federal list, and federal §5.4 does not exist) (gate hours, a speed review with no count date). It touches no county map, boundary, road transfer or settlement question, and implies no Kelvant approval or route for LC-N1 to LC-N3. One edit: "the lakeshore road near the public boat launch" became "the county road serving the public boat launch," so the entry does not read as a lake-side corridor detail. No quiet thread is carried for Lorvale.
+- **0154:** the junction-box quiet thread closes with this entry; the reference to NRS-Y14-0102 and State §5.1 added to the text.
+- **0156, edited.** "The full published classes listed in §9.2" became "the classes of entry listed in State §9.2"; the basis (§9.3) moved into the text. No cadence is stated; do not call it monthly.
+- **New canon:** none (Lorvale County was already in the cast through news 148).
+- **Next time:** the State Election Commission's administrative side (never a date), the Superintendent's or Treasury's next return, or another county's petition docket. Keep Lorvale, boundaries and the settlement out.
