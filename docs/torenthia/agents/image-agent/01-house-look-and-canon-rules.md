@@ -57,6 +57,10 @@ Deep navy field. Four muted goldenrod saltire arms (a diagonal cross). Thin whit
 
 A round seal (adopted 2026-12-01, approved by John). A tan dachshund stands in profile on a green hill, facing right, under a plain pale-blue sky with soft blue hills behind. A teal ring carries "THE FEDERATED REPUBLIC" in cream serif capitals across the top, with cream laurel branches around the bottom. No motto. It exists as `seal.png`, a transparent PNG cut to the outer circle. Never regenerate it. The earlier seal (a dachshund on a node network, motto "IN APERTO, IN PERPETUUM", "NRS" monogram) is retired and kept only as `images/archive/seal-network-2026-11.png`; `seal-watermark.png` still shows that old design. (`seal.svg` is a different, generic placeholder emblem with an arch, a star and pillars; it is not the seal.)
 
+## The Consul seal
+
+A separate round seal for the office of the Consuls (adopted 2026-12-02, John's design). A white gull with grey wings flies over dark-blue waves and a green headland under a plain teal sky, inside a navy ring reading "TORENTHIA" across the top and "Consul of the Republic" across the bottom in white, with a grey rope border. It exists as `torenthia-consul-seal.png`, transparent outside the rope. It belongs only to Consul office content; it is not Torenthia's national emblem (the Four Founders flag covers that) and it does not replace the dachshund seal. Never regenerate or redraw it.
+
 ## What a picture may and may not imply
 
 - A cityscape shows what the place looks like. It does not show a specific reported event.

@@ -66,6 +66,7 @@
   </article>
   <aside class="tb-play" aria-labelledby="tb-play">
     <div class="tb-play-head"><h2 id="tb-play">State of play</h2><span class="tb-asof">From the record</span></div>
+    <div class="tb-consul-office"><img src="torenthia-consul-seal.png" alt="Seal of the Consul of the Republic: a gull over the sea and a green headland" width="64" height="64" loading="lazy"><span>The Consuls of the Republic</span></div>
     {%- for ex in stats.executive | withPolls(collections.world) %}
     <div class="tb-consul">
       <span class="tb-consul-name">{{ ex.name }} <span>&middot; {{ ex.office }}</span></span>
