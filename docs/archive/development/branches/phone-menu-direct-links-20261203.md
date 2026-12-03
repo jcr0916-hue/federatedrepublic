@@ -1,7 +1,7 @@
 # Branch history — claude/project-thread-mo5cwk
 
 **Original branch:** `claude/project-thread-mo5cwk`
-**PR:** see the PR opened from this branch (number assigned on creation)
+**PR:** [#472](https://github.com/jcr0916-hue/federatedrepublic/pull/472)
 **Status:** proposed (awaiting John)
 
 ## Purpose
