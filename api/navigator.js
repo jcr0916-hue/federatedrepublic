@@ -23,6 +23,8 @@ const SCENARIOS = [
   {title:'The Recall',file:'scenario-the-recall.html',kw:['recall','removal','legat consul','referendum','participation','turnout','2.13','abuse of office']},
   {title:'The Other Veto',file:'scenario-the-other-veto.html',kw:['security veto','legat veto','intelligence','override','2.3.a','veto','lapse']},
   {title:'The Flood',file:'scenario-the-flood.html',kw:['flood','natural disaster','domestic emergency','cross-domain assistance','operational lead','postpone','postponement','2.14.b','7.2.a']},
+  {title:'Lawful at Home',file:'scenario-lawful-at-home.html',kw:['lawful elsewhere','another state','cross-border','judgment recognition','double jeopardy','1.14.a','4.6','prosecution']},
+  {title:'The Sealed Trial',file:'scenario-the-sealed-trial.html',kw:['public trial','closed trial','secret evidence','classified evidence','retroactive','espionage','fair trial','1.11','1.12','1.13']},
   {title:'The Twenty-Four Hours',file:'scenario-the-twenty-four-hours.html',kw:['incapacity','council of ministers','restoration','succession','declination','acting','unable','2.16','executive incapacity','ministers']},
   {title:'The Objection',file:'scenario-the-objection.html',kw:['reconsideration','fiscal','objection','cc','budget','assembly']},
   {title:'The Direction',file:'scenario-the-direction.html',kw:['direction','cc','prosecution','solicitor','written']},

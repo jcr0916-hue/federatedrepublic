@@ -2117,5 +2117,71 @@
         "label": "Keep the Article II — The Dual Executive Quick Sheet"
       }
     ]
+  },
+  "scenario-lawful-at-home": {
+    "summary": "Year 9. One State licenses psilocybin therapy; its neighbour bans it. A man crosses the border for treatment, a blogger writes a guide to the clinics, and a family sues the clinic. The neighbour's prosecutors bring four cases. Three fail before trial. The fourth, for what he carried home, succeeds, and the Republic prosecutes the same trip.",
+    "provisions": [
+      {
+        "ref": "§1.14.a",
+        "label": "Conduct Lawful in Another Jurisdiction"
+      },
+      {
+        "ref": "§1.14",
+        "label": "Double Jeopardy"
+      },
+      {
+        "ref": "§4.6",
+        "label": "Judgment Recognition"
+      },
+      {
+        "ref": "§3.10",
+        "label": "Federal Legislative Competence"
+      }
+    ],
+    "links": [
+      {
+        "url": "scenario-the-sealed-trial.html",
+        "label": "Read next: The Sealed Trial — criminal process under pressure"
+      },
+      {
+        "url": "quicksheet-rights.html",
+        "label": "Keep the Rights & the Non-Derogable Floor Quick Sheet"
+      }
+    ]
+  },
+  "scenario-the-sealed-trial": {
+    "summary": "Year 15. A defence analyst is charged with passing weapons designs to a foreign power. The prosecution asks for a closed trial, evidence the defence may not see, and a charge under a law passed after she acted. The court closes two days of testimony, nothing more. It refuses the secret evidence and dismisses the new charge. The government decides what it is willing to show.",
+    "provisions": [
+      {
+        "ref": "§1.11",
+        "label": "Rights of the Accused and Fair Trial"
+      },
+      {
+        "ref": "§1.12",
+        "label": "Right to a Public Trial"
+      },
+      {
+        "ref": "§1.13",
+        "label": "Freedom from Retroactive Criminal Law"
+      },
+      {
+        "ref": "§1.16.a",
+        "label": "Non-Derogable Rights"
+      }
+    ],
+    "links": [
+      {
+        "url": "scenario-the-redaction.html",
+        "label": "Compare: The Redaction — classified records and the courts"
+      },
+      {
+        "url": "scenario-void-exception.html",
+        "label": "Compare: The Void Exception — the non-derogable rights"
+      },
+      {
+        "url": "quicksheet-rights.html",
+        "label": "Keep the Rights & the Non-Derogable Floor Quick Sheet"
+      }
+    ]
   }
 }
