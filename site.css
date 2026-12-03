@@ -1145,6 +1145,9 @@ h1.qs-title:focus,h2.section-label:focus{outline:none}
 #site-nav .nav-group>summary::-webkit-details-marker{display:none}
 #site-nav .nav-group>summary::after{content:"";width:.4rem;height:.4rem;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);opacity:.75}
 #site-nav .nav-group[open]>summary::after{transform:rotate(-135deg) translateY(-2px)}
+/* Phone menu: top-level direct links (Scenarios, Torenthia) look like the group labels, as on desktop, not like indented capitalised sub-links */
+#site-nav .mobile-menu>a{font:500 1rem 'Jost',sans-serif;letter-spacing:.04em;text-transform:none;color:var(--gold);padding:.8rem .7rem;border-bottom:0;display:flex;align-items:center}
+#site-nav .mobile-menu>a:hover,#site-nav .mobile-menu>a[aria-current]{background:none;color:var(--cream)}
 
 /* ── Scenario library filters, cross-link lines ── */
 .topic-filter{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 .4rem}
