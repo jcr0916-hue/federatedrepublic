@@ -220,6 +220,7 @@ export default function (eleventyConfig) {
     // Also block provision/term name labels — a heading shouldn't define itself.
     const BLOCKED = /<(script|style|code|a|h1|h2|h3|h4|title|button|label|select|option|summary|textarea)\b[^>]*>[\s\S]*?<\/\1>|<span class="(prov-name|prov-num|term-name|sccard-title|article-headline)"[^>]*>[\s\S]*?<\/span>|<div class="(prov-label|scenario-title|article-headline|qs-scope|qs-title)"[^>]*>[\s\S]*?<\/div>|<span class="def"[\s\S]*?<\/span>\s*<\/span>|<[^>]+>/gi;
     const used = new Set();
+    const inserted = [];
     // On the Constitution, readers jump straight to an Article, so each
     // Article gets its own first occurrence.
     const PROVISION = /^<div class="provision" id="s(\d+)-/;
@@ -263,8 +264,11 @@ export default function (eleventyConfig) {
           const ref = term.ref
             ? ` data-ref="/annotated.html#${escAttr(term.ref)}" data-cite="${escAttr(term.cite || "")}"`
             : "";
-          return `<span class="def" tabindex="0" role="button" aria-expanded="false" data-term="${escAttr(term.label)}"${ref}>${match}` +
-            `<span class="def-pop" role="tooltip">${escAttr(term.popup)}</span></span>`;
+          // A placeholder for now, so later (shorter) terms never match inside
+          // this term's definition text; swapped for the markup below.
+          inserted.push(`<span class="def" tabindex="0" role="button" aria-expanded="false" data-term="${escAttr(term.label)}"${ref}>${match}` +
+            `<span class="def-pop" role="tooltip">${escAttr(term.popup)}</span></span>`);
+          return `\u0000${inserted.length - 1}\u0000`;
         });
         if (!done) continue;
         used.add(term.slug);
@@ -272,7 +276,7 @@ export default function (eleventyConfig) {
       }
     }
     if (!pieces.some((p) => p.defined)) return content;
-    let out = pieces.map((p) => p.text).join("");
+    let out = pieces.map((p) => p.text).join("").replace(/\u0000(\d+)\u0000/g, (_, i) => inserted[+i]);
     if (!out.includes("glossary-pop.css")) {
       out = out.replace(/<\/head>/i, '<link rel="stylesheet" href="/glossary-pop.css"></head>');
     }
