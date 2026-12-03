@@ -1981,5 +1981,207 @@
         "label": "Read §19.3.a in the annotated Constitution"
       }
     ]
+  },
+  "scenario-decapitation": {
+    "summary": "Year 11. A strike on the Assembly chamber kills both Consuls, both Speakers and most of the Legislature. The person who now holds the Legat Consul's office cannot be found. A State governor chosen by published lot takes military command, and a council of State heads holds the governor to account until the federal government is rebuilt.",
+    "provisions": [
+      {
+        "ref": "§2.9.a",
+        "label": "State Emergency Council"
+      },
+      {
+        "ref": "§2.11",
+        "label": "Emergency Governance"
+      },
+      {
+        "ref": "§15.7.a",
+        "label": "Reversion to the States and Territories"
+      },
+      {
+        "ref": "§2.9",
+        "label": "Legat Consul Succession and Incapacity"
+      }
+    ],
+    "links": [
+      {
+        "url": "scenario-the-twenty-four-hours.html",
+        "label": "Compare: The Twenty-Four Hours — when a Consul is unable to act"
+      },
+      {
+        "url": "scenario-second-declaration.html",
+        "label": "Read next: The Second Declaration"
+      },
+      {
+        "url": "quicksheet-article-2.html",
+        "label": "Keep the Article II — The Dual Executive Quick Sheet"
+      }
+    ]
+  },
+  "scenario-the-recall": {
+    "summary": "Year 18. The Legat Consul closes a naval station that employs eight thousand people. It is lawful, and it is deeply unpopular. The Senate sends her to a recall referendum, and most voters vote to remove her. She stays. What a recall can reach, what it cannot, and why a majority on the ballot is not enough.",
+    "provisions": [
+      {
+        "ref": "§2.13",
+        "label": "Consular Removal"
+      },
+      {
+        "ref": "§7.3",
+        "label": "Electoral Supermajority Threshold"
+      },
+      {
+        "ref": "§2.1",
+        "label": "The Legat Consul — Domain and Term"
+      },
+      {
+        "ref": "§2.9",
+        "label": "Legat Consul Succession and Incapacity"
+      }
+    ],
+    "links": [
+      {
+        "url": "scenario-recalled-senator.html",
+        "label": "Compare: The Recalled Senator — recall under State law"
+      },
+      {
+        "url": "scenario-the-coalition.html",
+        "label": "Compare: The Coalition — replacing a Civic Consul"
+      },
+      {
+        "url": "quicksheet-recall-removal.html",
+        "label": "Keep the Recall and Removal Quick Sheet"
+      }
+    ]
+  },
+  "scenario-the-other-veto": {
+    "summary": "Year 13. The Legislature passes a bill requiring a Senate committee to approve the Legat Consul's larger intelligence operations in advance. The Legat Consul returns it with written grounds. The override fails and the bill lapses. Next session the Legislature passes it again, and this time there is no veto. What the security veto can stop, for how long, and who decides in the end.",
+    "provisions": [
+      {
+        "ref": "§2.3.a",
+        "label": "Legat Consul Legislative Veto"
+      },
+      {
+        "ref": "§2.3",
+        "label": "Consular Intelligence"
+      },
+      {
+        "ref": "§2.7",
+        "label": "Civic Consul Legislative Instruments"
+      },
+      {
+        "ref": "§4.5",
+        "label": "Judicial Review and Scope"
+      }
+    ],
+    "links": [
+      {
+        "url": "scenario-the-vote.html",
+        "label": "Compare: The Vote — the Civic Consul's veto"
+      },
+      {
+        "url": "quicksheet-article-2.html",
+        "label": "Keep the Article II — The Dual Executive Quick Sheet"
+      }
+    ]
+  },
+  "scenario-the-flood": {
+    "summary": "Year 16. Five weeks before a federal election, the Sallow River floods three States. The Civic Consul declares a domestic emergency and asks the Legat Consul for helicopters, engineers and field hospitals. Then she asks for soldiers to enforce evacuations, and the answer is no. The Legislature postpones the election in the flooded States and nowhere else.",
+    "provisions": [
+      {
+        "ref": "§2.5",
+        "label": "The Civic Consul — Domain and Term"
+      },
+      {
+        "ref": "§2.14.b",
+        "label": "Cross-Domain Assistance"
+      },
+      {
+        "ref": "§2.14.a",
+        "label": "Cross-Domain Emergency Lead"
+      },
+      {
+        "ref": "§7.2.a",
+        "label": "Special Elections and Postponements"
+      }
+    ],
+    "links": [
+      {
+        "url": "scenario-coordination-failure.html",
+        "label": "Compare: The Stalemate — when the Consuls disagree"
+      },
+      {
+        "url": "scenario-decapitation.html",
+        "label": "Compare: The Decapitation — when ordinary government cannot act"
+      },
+      {
+        "url": "quicksheet-article-2.html",
+        "label": "Keep the Article II — The Dual Executive Quick Sheet"
+      }
+    ]
+  },
+  "scenario-lawful-at-home": {
+    "summary": "Year 9. One State licenses psilocybin therapy; its neighbour bans it. A man crosses the border for treatment, a blogger writes a guide to the clinics, and a family sues the clinic. The neighbour's prosecutors bring four cases. Three fail before trial. The fourth, for what he carried home, succeeds, and the Republic prosecutes the same trip.",
+    "provisions": [
+      {
+        "ref": "§1.14.a",
+        "label": "Conduct Lawful in Another Jurisdiction"
+      },
+      {
+        "ref": "§1.14",
+        "label": "Double Jeopardy"
+      },
+      {
+        "ref": "§4.6",
+        "label": "Judgment Recognition"
+      },
+      {
+        "ref": "§3.10",
+        "label": "Federal Legislative Competence"
+      }
+    ],
+    "links": [
+      {
+        "url": "scenario-the-sealed-trial.html",
+        "label": "Read next: The Sealed Trial — criminal process under pressure"
+      },
+      {
+        "url": "quicksheet-rights.html",
+        "label": "Keep the Rights & the Non-Derogable Floor Quick Sheet"
+      }
+    ]
+  },
+  "scenario-the-sealed-trial": {
+    "summary": "Year 15. A defence analyst is charged with passing weapons designs to a foreign power. The prosecution asks for a closed trial, evidence the defence may not see, and a charge under a law passed after she acted. The court closes two days of testimony, nothing more. It refuses the secret evidence and dismisses the new charge. The government decides what it is willing to show.",
+    "provisions": [
+      {
+        "ref": "§1.11",
+        "label": "Rights of the Accused and Fair Trial"
+      },
+      {
+        "ref": "§1.12",
+        "label": "Right to a Public Trial"
+      },
+      {
+        "ref": "§1.13",
+        "label": "Freedom from Retroactive Criminal Law"
+      },
+      {
+        "ref": "§1.16.a",
+        "label": "Non-Derogable Rights"
+      }
+    ],
+    "links": [
+      {
+        "url": "scenario-the-redaction.html",
+        "label": "Compare: The Redaction — classified records and the courts"
+      },
+      {
+        "url": "scenario-void-exception.html",
+        "label": "Compare: The Void Exception — the non-derogable rights"
+      },
+      {
+        "url": "quicksheet-rights.html",
+        "label": "Keep the Rights & the Non-Derogable Floor Quick Sheet"
+      }
+    ]
   }
 }
