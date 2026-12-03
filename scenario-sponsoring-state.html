@@ -2,65 +2,111 @@
 scenarioCategory: immigration-rights
 scenarioOrder: 30
 ---
-<!DOCTYPE html><html lang="en"><head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Sponsoring State — The Federated Republic</title>
-  <meta name="description" content="Year 4. A State legislature passes an act purporting to revoke State sponsorship for 340 existing residents. Legal residency is federal once the two-stage process is complete — a State&#x27;s sponsorship role then ends.">
+  <meta name="description" content="Year 4. A newly elected State legislature tries to undo its predecessor&#x27;s immigration sponsorships, naming 340 residents. It cannot: their residency is federal and vested. Then it adopts new sponsorship criteria that quietly screen out three countries of origin. A rejected applicant goes to court. Where a State&#x27;s discretion over whom it sponsors begins, and where it ends.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Jost:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="site.css">
-  <style>.finding{background:var(--navy);color:var(--white);padding:1.5rem;margin:2rem 0;border-radius:4px}.finding-label{font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem}.finding p{margin-bottom:0.8rem;font-size:0.9rem;line-height:1.7;color:rgba(245,240,232,0.9)}.finding p:last-child{margin-bottom:0}@media(max-width:820px){.doc-wrap{padding:76px 1rem 60px}.scenario-title{font-size:1.75rem}.scenario-subtitle{font-size:0.88rem}.beat{padding:1rem 1.2rem}}
-</style>
-</head><body>
+  <style>
+    .nrs-block{background:#f0f5f0;border:1px solid #a0b8a0;border-left:3px solid #2d6a4f;padding:1.1rem 1.4rem;margin:1.5rem 0;font-family:'JetBrains Mono',monospace;font-size:0.72rem;line-height:1.8;color:#1a2a1a}
+    .nrs-header{font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:#2d6a4f;margin-bottom:0.6rem}
+    .finding{background:var(--navy);color:white;padding:1.5rem;margin:2rem 0;border-radius:4px}
+    .finding-label{font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem}
+    .finding p{margin-bottom:0.8rem;font-size:0.9rem;line-height:1.7;color:rgba(245,240,232,0.9)}
+    .finding p:last-child{margin-bottom:0}
+    @media(max-width:820px){.doc-wrap{padding:76px 1rem 60px}.scenario-title{font-size:1.75rem}.beat{padding:1rem 1.2rem}}
+  </style>
+</head>
+<body>
   <a href="#main-content" class="skip-nav">Skip to main content</a>
   {% include "nav.njk" %}
 
-  
-  <main class="doc-wrap" id="main-content">
-    <div class="scenario-meta">
-      <span class="scenario-tag">Immigration · State Sponsorship · §6.1 · Federal-State Boundary</span>
-      <h1 class="scenario-title">The Sponsoring State</h1>
-      <p class="scenario-subtitle">Year 4. A State legislature passes an act purporting to revoke State sponsorship for 340 existing residents. Legal residency is federal once the two-stage process is complete — a State's sponsorship role then ends.</p>
-      <div class="provisions-tested"><span class="prov-tag">§6.1 The Two-Stage Immigration System</span><span class="prov-tag">§6.2 Enforcement, Removal, and Appeals</span><span class="prov-tag">§1.6 Equality and Non-Discrimination</span><span class="prov-tag">§4.5 Judicial Review and Scope</span></div>
+<main class="doc-wrap" id="main-content">
+<div class="scenario-meta">
+  <span class="scenario-tag">Immigration · State Sponsorship · §6.1 · §6.2 · §1.6</span>
+  <h1 class="scenario-title">The Sponsoring State</h1>
+  <p class="scenario-subtitle">Year 4. A newly elected State legislature tries to undo its predecessor's immigration sponsorships, naming 340 residents. It cannot: their residency is federal and vested. Then it adopts new sponsorship criteria that quietly screen out three countries of origin. A rejected applicant goes to court. Where a State's discretion over whom it sponsors begins, and where it ends.</p>
+  <div class="provisions-tested">
+    <span class="prov-tag">§6.1 The Two-Stage Immigration System</span>
+    <span class="prov-tag">§6.2 Enforcement, Removal, and Appeals</span>
+    <span class="prov-tag">§1.6 Equality and Non-Discrimination</span>
+    <span class="prov-tag">§4.5 Judicial Review and Scope</span>
+  </div>
       {% include "scenario-conditions.njk" %}
-    </div>
-    <div class="scenario-body">
-      <p>Yara Osman held federal legal residency. She had lived and worked in Talvenne for six years. Gate 1 had been cleared by Talvenne's sponsorship bureau. Gate 2 had been cleared by federal certification. The Civic Consul had ministerially issued her credentials. She was a legal resident of the Republic, not of Talvenne — her credentials were federal and valid in every State.</p>
+</div>
 
-      <p>Then Talvenne's new legislature passed the Residency Integrity Act. It purported to revoke State sponsorship for all residents whose original sponsorship applications had been processed under the prior administration's criteria. The Act listed 340 names. Yara Osman was one of them.</p>
+<div class="scenario-body">
 
-      <div class="beat">
-        <div class="beat-label">§6.1 — Federal Credentials Are Federal</div>
-        <div class="beat-title">Residency credentials, once issued, are federal. A State's role ends at Gate 1.</div>
-        <p>Gate 1 is the State's constitutional moment. A State sponsors or it doesn't. Once Gate 2 is cleared and federal legal residency vests, the State's Gate 1 decision has done its constitutional work. There is no mechanism by which a State may retroactively revoke a federal credential by withdrawing the State sponsorship that preceded it.</p>
-        <p>The Talvenne Act was constitutionally void on its face. Federal credentials are valid throughout the Republic — no State may create a secondary residency tier, condition an existing credential on continued State approval, or remove a person from the Republic. Only the federal government holds removal authority, and only for violations of laws the Legislature has defined.</p>
-      </div>
+  <p>Legal residency in the Republic has two stages under §6.1. First a State, or the federal framework, sponsors the applicant. Then the federal government certifies them under categories set by statute. When both stages are complete, residency vests by operation of law. Neither Consul may delay it, condition it or deny it, and the resident is a legal resident of the Republic, not of the sponsoring State.</p>
 
-      <div class="beat">
-        <div class="beat-label">§6.2 — The §1.6 Challenge</div>
-        <div class="beat-title">Even a valid future State sponsorship denial can be challenged on discrimination grounds.</div>
-        <p>The Residency Integrity Act was invalid as applied to existing credential holders. But the constitutional question about Talvenne's future Gate 1 conduct was separate. A review of the 340 names revealed a pattern: they were overwhelmingly from three countries of origin. The State's stated criteria — "prior administration's vetting standards" — was not a §1.6 criterion. But the effect was.</p>
-        <p>Affected residents filed a §6.2 challenge. The Act could not touch their existing credentials. But the challenge went to whether Talvenne could apply the same underlying criteria to future Gate 1 decisions. §6.2 is clear: State sponsorship denials may be challenged for discrimination contrary to §1.6, and the court determines the remedy. This express route does not extinguish Article I remedies for other concrete legal injuries or make policy disagreement by itself a judicial claim.</p>
-        <p>The SC found the pattern sufficient to require Talvenne to reconsider its vetting criteria. The 340 existing credentials remained valid. Talvenne's Gate 1 discretion remained intact — bounded.</p>
-      </div>
+  <p>In the State of Talvenne, a new governing majority won the Year 4 election promising to "take back control of sponsorship." Its first act was aimed at the past, and its second at the future.</p>
 
-      <p>The federal-State immigration architecture produces exactly this result: a State holds genuine discretion at Gate 1, and that discretion ends when it produces discriminatory outcomes. The credentials of those who cleared both gates are not contingent on a State's continued approval. Federal means federal.</p>
+  <h2>The First Act — 340 Names</h2>
 
-    </div>
-    <div class="scenario-nav">
-      <a href="scenarios.html">← All Scenarios</a>
-      <a href="scenarios.html">All Scenarios →</a>
-    </div>
-    <p style="margin-top:1.5rem;font-size:0.78rem;color:var(--muted)"><a href="constitution-current.pdf" download style="color:var(--gold)">Download a copy</a></p>
-    {% include "scenario-end.njk" %}
+  <div class="beat">
+    <div class="beat-label">§6.1 · Vested residency</div>
+    <div class="beat-title">Upon completion of both stages, legal residency vests by operation of law; neither executive may delay, condition, or deny that status.</div>
+    <p>The Residency Integrity Act declared that Talvenne "withdraws its sponsorship" of 340 named residents whose applications had been approved under the previous government's criteria. It directed State agencies to treat them as having no lawful status in Talvenne.</p>
+    <p>Yara Osman was one of the 340. She had been sponsored by Talvenne six years earlier, certified federally, and had lived and worked there ever since. Her residency had vested when the federal certification was complete. After that, Talvenne's sponsorship had no further work to do. There was nothing left to withdraw.</p>
+    <p>A State cannot reach a vested federal status by revoking the step that came before it. It cannot make an existing resident's status depend on its continued approval, and it cannot remove anyone: under §6.2(1), only the federal government may remove a person from the Republic. A federal court declared the Act void within three weeks, on a challenge brought by Osman and twelve others. Their counsel was appointed at public expense where they could not afford it, as §6.2(3) requires.</p>
+  </div>
+
+  <h2>The Second Act — New Criteria</h2>
+
+  <div class="beat">
+    <div class="beat-label">§6.1 · A State's discretion</div>
+    <div class="beat-title">States retain discretion over whom they sponsor but may not apply sponsorship criteria that violate §1.6. No ideological screening or nationality-based quotas may be applied at any stage. Any denial must specify the precise ground in writing.</div>
+    <p>The second act was more careful. Talvenne adopted new sponsorship criteria that looked neutral. Applicants would be scored on "verifiability of prior records," and records from countries without a recognized digital registry would score zero. Talvenne's sponsorship bureau published a list of those countries. Three of them supplied most of Talvenne's applicants.</p>
+    <p>A State is entitled to choose whom it sponsors. Talvenne could favour nurses over accountants, or residents' family members over strangers. It could tighten its standards and sponsor fewer people. What it cannot do is apply criteria that discriminate on a ground listed in §1.6, including national origin, without a compelling justification.</p>
+  </div>
+
+  <div class="nrs-block">
+    <div class="nrs-header">National Record System — Talvenne Sponsorship Bureau — Year 4, Month 11</div>
+    NRS-Y4-6612<br><br>
+    SPONSORSHIP DECISION — APPLICANT T4-02281 (D. HALIM)<br><br>
+    Decision: sponsorship denied.<br>
+    Ground: Criterion 3 (verifiability of prior records) — score 0. Applicant's prior records originate in a jurisdiction listed in Schedule B (no recognized digital registry).<br><br>
+    This denial may be challenged under §6.2(2) on grounds of discrimination contrary to §1.6.
+  </div>
+
+  <h2>The Challenge</h2>
+
+  <div class="beat">
+    <div class="beat-label">§6.2(2) · Challenging a sponsorship denial</div>
+    <div class="beat-title">State sponsorship denials may be challenged on grounds of discrimination contrary to §1.6. Courts determine the appropriate remedy.</div>
+    <p>Daniel Halim, an engineer with a job offer in Talvenne, was denied on Criterion 3. Because §6.1 requires every denial to give its precise ground in writing, his denial letter said exactly why. He challenged it under §6.2(2).</p>
+    <p>Talvenne argued the criterion was about records, not nationality. The court looked at how it worked. Schedule B was a list of countries. Every applicant from a listed country scored zero, whatever records they actually had: Halim had brought certified copies of his degrees and employment history, and they were never examined. A rule that gives the same score to everyone from a list of countries is a distinction based on national origin. It required a compelling justification. Talvenne offered administrative convenience, and that was not enough. The criterion also amounted to the kind of nationality-based screening §6.1 bars at any stage.</p>
+  </div>
+
+  <h2>The Remedy</h2>
+
+  <p>The court set aside Halim's denial and ordered Talvenne to decide his application again without Criterion 3, within sixty days. It did not order Talvenne to sponsor him. Whether to sponsor remained Talvenne's choice under lawful criteria. On reconsideration, the bureau examined his documents and sponsored him, and his federal certification followed four months later.</p>
+
+  <p>The court's ruling applied to Halim's case, because courts decide concrete cases, not abstract questions. But Talvenne could not lawfully go on applying a criterion the court had found discriminatory, and other applicants denied on Criterion 3 filed the same challenge. In Year 5 Talvenne withdrew Schedule B and replaced it with a rule that let every applicant prove their records by any reliable means.</p>
+
+  <div class="finding">
+    <div class="finding-label">What This Scenario Tests</div>
+    <p>§6.1 divides immigration in two. The States decide whom to sponsor; the Republic certifies and, once both stages are complete, residency vests as a federal status. A State's role ends at the moment of vesting, and nothing it does afterwards can reach that status. Only the federal government can remove anyone.</p>
+    <p>Inside its own stage, a State has real discretion, and the Constitution protects it. A court that strikes a discriminatory criterion orders the State to decide again lawfully. It does not decide for the State whom to sponsor.</p>
+    <p>That discretion has one hard edge: §1.6. Criteria that look neutral but sort applicants by national origin are judged by how they operate, not by their labels. Because every denial must state its precise ground in writing, an applicant can see the criterion used against them and challenge it, with counsel at public expense if needed.</p>
+  </div>
+
+</div>
+<div class="scenario-nav"><a href="scenarios.html">← All Scenarios</a></div>
+  {% include "scenario-end.njk" %}
   </main>
-
 
 {% include "footer.njk" %}
 
   <script src="nav.js"></script>
-</body></html>
+</body>
+</html>

@@ -5,109 +5,123 @@ scenarioOrder: 30
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Stalemate — The Federated Republic</title>
-  <meta name="description" content="Year 7. A ratified defense treaty needs domestic infrastructure funding. The Civic Consul objects to the proposed budget, the Legat Consul insists on the treaty timetable, and the Legislature must decide how to appropriate. Coordination supplies a forum, not a new executive power.">
+  <meta name="description" content="Year 7. A foreign cyberattack blacks out the north for nine hours. The Legat Consul orders military sensors into the private grid operators&#x27; networks; the Civic Consul issues her own security rules for the same operators. Each says the work is theirs. Both orders are frozen while the Supreme Court decides, and the country spends forty days with neither.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Jost:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="site.css">
   <style>
-    .beat p:last-child{margin-bottom:0}
-    .finding{background:var(--navy);color:var(--white);padding:1.5rem;margin:2rem 0;border-radius:4px}
+    .nrs-block{background:#f0f5f0;border:1px solid #a0b8a0;border-left:3px solid #2d6a4f;padding:1.1rem 1.4rem;margin:1.5rem 0;font-family:'JetBrains Mono',monospace;font-size:0.72rem;line-height:1.8;color:#1a2a1a}
+    .nrs-header{font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:#2d6a4f;margin-bottom:0.6rem}
+    .finding{background:var(--navy);color:white;padding:1.5rem;margin:2rem 0;border-radius:4px}
     .finding-label{font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem}
     .finding p{margin-bottom:0.8rem;font-size:0.9rem;line-height:1.7;color:rgba(245,240,232,0.9)}
     .finding p:last-child{margin-bottom:0}
-    @media(max-width:820px){.doc-wrap{padding:76px 1rem 60px}.scenario-title{font-size:1.75rem}.scenario-subtitle{font-size:0.88rem}.beat{padding:1rem 1.2rem}}
-</style>
+    @media(max-width:820px){.doc-wrap{padding:76px 1rem 60px}.scenario-title{font-size:1.75rem}.beat{padding:1rem 1.2rem}}
+  </style>
 </head>
 <body>
   <a href="#main-content" class="skip-nav">Skip to main content</a>
   {% include "nav.njk" %}
 
-  
-  <main class="doc-wrap" id="main-content">
-    <div class="scenario-meta">
-      <span class="scenario-tag">Dual Executive · Cross-Domain Coordination · §2.14 · §2.14.a</span>
-      <h1 class="scenario-title">The Stalemate</h1>
-      <p class="scenario-subtitle">Year 7. A ratified defense treaty needs domestic infrastructure funding. The Civic Consul objects to the proposed budget, the Legat Consul insists on the treaty timetable, and the Legislature must decide how to appropriate. Coordination supplies a forum, not a new executive power.</p>
-      <div class="provisions-tested">
-        <span class="prov-tag">§2.14.a Cross-Domain Emergency Lead</span>
-        <span class="prov-tag">§2.14 Council of Ministers</span>
-        <span class="prov-tag">§2.4 Legat Consul International Agreements</span>
-        <span class="prov-tag">§3.7 Legislative Process and Passage</span>
-        <span class="prov-tag">§10.1 National Record System</span>
-      </div>
+<main class="doc-wrap" id="main-content">
+<div class="scenario-meta">
+  <span class="scenario-tag">Dual Executive · Domain Dispute · §2.14 · §2.14.a · §4.5</span>
+  <h1 class="scenario-title">The Stalemate</h1>
+  <p class="scenario-subtitle">Year 7. A foreign cyberattack blacks out the north for nine hours. The Legat Consul orders military sensors into the private grid operators' networks; the Civic Consul issues her own security rules for the same operators. Each says the work is theirs. Both orders are frozen while the Supreme Court decides, and the country spends forty days with neither.</p>
+  <div class="provisions-tested">
+    <span class="prov-tag">§2.14 Council of Ministers</span>
+    <span class="prov-tag">§2.14.a Cross-Domain Emergency Lead</span>
+    <span class="prov-tag">§4.5 Judicial Review and Scope</span>
+    <span class="prov-tag">§2.3 Consular Intelligence</span>
+  </div>
       {% include "scenario-conditions.njk" %}
-    </div>
+</div>
 
-    <div class="scenario-body">
+<div class="scenario-body">
 
-      <p>The Meridian Mutual Defense Treaty committed the Republic to a fifteen-year program of joint infrastructure investment: hardened communication nodes, shared satellite ground stations, and a network of dual-use logistics facilities along the northern territorial boundary. The Legat Consul concluded the treaty in Year 6, with Senate ratification following in Year 7. The treaty's domestic implementation provisions — the infrastructure spending itself — required parliamentary appropriation.</p>
+  <p>At 6:12 PM on Year 7, Month 2, Day 1, the control systems of four regional grid operators in the north shut down at once. Three million people lost power for nine hours in midwinter. Within two days the Republic's external intelligence service traced the attack to a state-backed group abroad. The malicious code was still inside the operators' networks, and the operators, all private companies, had found only some of it.</p>
 
-      <p>The Civic Consul opposed the proposed spending schedule after reviewing the MA’s fiscal assessment. The medium-term framework established by statute required three satisfactory fiscal assessments before adding a major capital commitment. That was a statutory policy choice, not a constitutional return-to-balance test. She could argue for a different lawful budget and present her own domain proposal; she could not prevent the Assembly from originating an appropriation.</p>
+  <p>Everyone agreed something had to be done about grid security. The Consuls disagreed about whose job it was.</p>
 
-      <p>The Legat Consul's position was equally precise. The treaty was ratified. It was the law of the Republic. The domestic infrastructure commitments were treaty obligations, not discretionary spending. The Civic Consul's fiscal objection — however legitimate as fiscal policy — did not override a ratified treaty commitment. The Legat Consul was not asking the Civic Consul to violate her fiscal framework. He was stating that the Republic had a binding international obligation that the domestic fiscal framework would have to accommodate.</p>
+  <h2>Day 3 — Two Orders</h2>
 
-      <p>Both were right. Neither was wrong. The constitutional machinery had no obvious answer.</p>
+  <div class="beat">
+    <div class="beat-label">The Legat Consul's order</div>
+    <div class="beat-title">The Legat Consul holds authority over military command, force employment, foreign affairs, and external intelligence (§2.1).</div>
+    <p>Legat Consul Andreas Molnar treated the attack as an act of war carried out through a wire. On Day 3 he ordered the armed forces' cyber command to place monitoring sensors inside the control networks of every major grid operator in the Republic, and directed the operators to adopt the command's security settings within thirty days. Defending the Republic against a foreign attack, his order said, is military work wherever the attack lands.</p>
+  </div>
 
-      <h2>Why the Standard Mechanisms Failed</h2>
+  <div class="beat">
+    <div class="beat-label">The Civic Consul's order</div>
+    <div class="beat-title">The Civic Consul holds residual executive authority, including domestic policy and regulatory frameworks (§2.5).</div>
+    <p>Civic Consul Leena Sorvari treated it as a failure of infrastructure regulation. On the same day her energy ministry issued a security directive under the Grid Reliability Act: every operator must separate its control systems from the internet, report any intrusion within six hours, and pass an independent security audit within ninety days. Regulating private companies inside the Republic, her directive said, is domestic regulation, and that is hers.</p>
+    <p>The two orders set different standards for the same companies on different deadlines. The operators asked which to follow.</p>
+  </div>
 
-      <p>The disagreement concerned how to fund and implement a treaty, not who held the treaty-negotiation power. §2.14 provided coordination through the Council of Ministers. §2.14.a addressed temporary operational leadership in a cross-domain emergency; it did not create a thirty-day legislative arbitration process for this fiscal dispute. A genuine constitutional-domain dispute could go to the SC under §4.5.</p>
+  <h2>Day 5 — The Council of Ministers</h2>
 
-      <p>The Council of Ministers had been working on the problem for four months before the public dispute notice. The joint working group had identified three possible bridging mechanisms: a phased implementation schedule that deferred the most expensive commitments beyond the deficit correction window, a contingency appropriation that would activate automatically on MA certification of structural balance, and a treaty renegotiation to extend the implementation timeline. The Legat Consul found the first two inadequate to meet the treaty's Year 8 benchmarks. The Civic Consul found the third diplomatically unacceptable — renegotiating a ratified mutual defense treaty over domestic fiscal concerns would signal a constitutional unreliability she was not willing to create.</p>
+  <div class="beat">
+    <div class="beat-label">§2.14 · The forum, and the freeze</div>
+    <div class="beat-title">Pending domain dispute resolution, each Consul may continue only functions clearly within their established domain; disputed actions are suspended. Unresolved disputes may be submitted to the SC.</div>
+    <p>The Council of Ministers, made up of the Legat Consul's domain officers and the Civic Consul's ministers, met on Day 5. It is a forum, not a decision-maker: it exercises no executive authority. After eleven hours it reported no agreement. The defence officers would not accept civilian standards for what they called a military target. The energy minister would not accept soldiers inside private companies.</p>
+    <p>With the dispute unresolved, §2.14 did its work. Both orders were disputed actions, and both were suspended. No sensors went in, and the ninety-day audit clock did not start. The operators were left with the minimum their existing licences already required.</p>
+    <p>Everything clearly within one domain went on. The Legat Consul's forces hardened their own military networks and, under §2.2's defensive authority, disabled the attacking group's command servers abroad. The Civic Consul's ministry paid for emergency repairs and helped the operators restore service. The freeze covered only the ground both Consuls claimed.</p>
+  </div>
 
-      <div class="beat">
-        <div class="beat-label">§2.14 — Public Record of an Unresolved Dispute</div>
-        <div class="beat-title">Day 127</div>
-        <p>On Day 127 the Legat Consul published the unresolved treaty-implementation dispute and the Council’s work to the NRS. Publication informed the Legislature; it did not activate a constitutional deadline, transfer either executive’s domain, or permit a concurrent resolution to appropriate funds outside the ordinary budget process.</p>
-        <p>Members of both chambers began drafting an implementation bill. They set a thirty-day political target, not a constitutional deadline. Appropriations and revenue changes still required ordinary legislation.</p>
-      </div>
+  <div class="nrs-block">
+    <div class="nrs-header">National Record System — Council of Ministers — Year 7, Month 2, Day 8</div>
+    NRS-Y7-0640<br><br>
+    COUNCIL OF MINISTERS — SESSION SUMMARY<br><br>
+    Subject: authority over security of privately operated domestic grid networks following the attack of Month 2, Day 1.<br>
+    Outcome: no agreement. Legat Consul Order LC-7-019 (cyber command sensors and settings) and Energy Ministry Directive EM-7-004 (grid security standards) are disputed actions and are suspended under §2.14 pending resolution.<br><br>
+    Technical annexes withheld under §10.2. The existence and general subject of this session may not be classified.
+  </div>
 
-      <p>The Civic Consul published her fiscal concerns and offered to support legislation that addressed the treaty commitments and their budget consequences. The Republic’s international obligations and domestic appropriation requirements both remained relevant.</p>
+  <p>Molnar's office had asked for the whole session to be classified. The Council's secretary refused: §2.14 bars classifying a session's existence or its general subject. The technical annexes, which described the malicious code, were withheld under ordinary classification rules. The dispute itself was public within three days.</p>
 
-      <h2>The Concurrent Resolution</h2>
+  <h2>Day 9 — An Operational Lead, Refused</h2>
 
-      <p>The Legislature could resolve the funding policy by law within its competence. It could not permanently alter constitutional executive domains through an ordinary resolution. Missing the members’ target would not automatically transfer treaty authority to the Civic Consul.</p>
+  <div class="beat">
+    <div class="beat-label">§2.14.a · Lead requires both Consuls</div>
+    <div class="beat-title">Either Consul may propose a temporary operational lead. Designation requires concurrence of both Consuls and NRS publication. Designation coordinates operations only and does not transfer constitutional domain.</div>
+    <p>Molnar proposed a way out: designate the commander of cyber command as temporary operational lead for grid defence. Sorvari refused to concur. An operational lead coordinates work that both Consuls agree should happen. It could not settle who had the authority to put sensors in private networks or set standards for private companies, because a designation does not transfer domain. Concurring would have meant pretending the dispute was about coordination when it was about authority.</p>
+    <p>Without her concurrence there was no lead. Molnar could have asked the Supreme Court to resolve the designation, but that would only have answered the smaller question. On Day 10 Sorvari submitted the real dispute instead.</p>
+  </div>
 
-      <p>The implementation bill developed over 26 days authorized a contingency appropriation through the ordinary budget process, with the specified fiscal conditions. It called for a revised implementation schedule consistent with the Republic’s treaty obligations and a domestic offset proposal. Any change to international commitments still had to be agreed through the applicable treaty process.</p>
+  <h2>Days 10 to 41 — The Court</h2>
 
-      <div class="beat">
-        <div class="beat-label">Ordinary Legislation — Implementation Agreement</div>
-        <div class="beat-title">Day 167</div>
-        <p>The implementation bill passed both chambers and became law on Day 167. Its statutory terms governed the appropriation and reporting duties. The executives retained their constitutional domains, working through the Council on implementation.</p>
-        <p>The Legat Consul submitted the revised implementation schedule on Day 221. The Civic Consul presented the offset mechanism on Day 248. The Assembly approved it 289-211. The original fiscal authorization dispute was resolved through ordinary legislative process — which is exactly where the constitution intended it to land.</p>
-      </div>
+  <div class="beat">
+    <div class="beat-label">§4.5(5) · Original jurisdiction</div>
+    <div class="beat-title">The SC has original jurisdiction over disputes between the Legat Consul and Civic Consul concerning their respective constitutional domains under §2.14.</div>
+    <p>The case went straight to the Supreme Court. The Court heard argument on Day 24 and ruled on Day 41. Its answer split the ground three ways.</p>
+    <p><strong>The attack itself was the Legat Consul's.</strong> Defending the Republic against a foreign attack, including operations against the attackers' systems abroad and protection of military networks, is military command and force employment under §2.1. That part of his work had never been suspended and never should have been.</p>
+    <p><strong>The rules for private companies were the Civic Consul's.</strong> Setting and enforcing security standards for privately operated infrastructure inside the Republic is a domestic regulatory framework, in the Civic Consul's domain under §2.5. Her directive was valid and took effect the next day.</p>
+    <p><strong>The sensors were nobody's to order alone.</strong> Military sensors inside private domestic networks would collect the communications of people in the Republic. §2.3 does not let the Legat Consul conduct intelligence operations against the Republic's own citizens on his own authority; they require independent judicial authorization. And §2.14.b bars military assistance from being used to surveil people within the Republic. That part of his order was void.</p>
+  </div>
 
-      <h2>What This Scenario Tests</h2>
+  <h2>Afterward</h2>
 
-      <p>§2.14.a supplies a narrow emergency coordination mechanism: either executive may propose a temporary operational lead, both may concur, and disagreement may be referred to the SC. It does not alter either domain. The non-emergency fiscal disagreement here was resolved through ordinary legislation and executive coordination.</p>
+  <p>Sorvari's ninety-day audit clock started on Day 42. Molnar then sent the assistance the ruling left open: under §2.14.b the cyber command shared threat information and ran training for the operators' own security staff, with no access to their networks. Three operators asked for the command's help directly and signed contracts that let it inspect their systems with their consent. In Month 6 the Legislature passed a Grid Security Act that set up a standing channel for threat information between the military and the energy ministry.</p>
 
-      <p>There is no separate constitutional Coordination Failure Protocol with a thirty-day legislative clock or a default transfer to the Civic Consul. The public record made this disagreement visible while the ordinary institutions worked toward a lawful solution.</p>
+  <div class="finding">
+    <div class="finding-label">What This Scenario Tests</div>
+    <p>A dual executive will sometimes produce two lawful-looking orders on the same ground. §2.14's answer is to freeze only the disputed ground: each Consul continues what is clearly theirs, and the disputed actions are suspended until the dispute is resolved. Neither Consul can win by acting first. The freeze cost forty days of new grid rules, while the defence of the Republic and the repair of the grid went on untouched.</p>
+    <p>The Council of Ministers is where the Consuls must try to agree, and it has no power to decide for them. Its sessions cannot be hidden. The details can be classified; the existence and subject of the dispute cannot. The public knew from Day 8 that the Consuls were deadlocked and why.</p>
+    <p>§2.14.a's operational lead is for coordination, not for settling authority, and it requires both Consuls. A Consul who believes the dispute is about who holds a power can refuse a lead and take the question to the Supreme Court, which has original jurisdiction over domain disputes between the Consuls.</p>
+    <p>The Court's answer was not "one Consul wins." The external attack belonged to the Legat Consul, the domestic rules to the Civic Consul, and the surveillance of people in the Republic to neither without a judge. The stalemate ended where the Constitution places the answer, in the text dividing the two domains.</p>
+  </div>
 
-      <p>Publishing the unresolved dispute carried political consequences for both executives. Readers could compare the treaty obligations, fiscal concerns, Council proposals, and eventual legislation. The NRS supplied accountability without creating new decision-making authority.</p>
-
-      <p>The Meridian Treaty was ultimately implemented — late, restructured, and through a more laborious process than the Legat Consul had intended. The constitutional order held. The impasse was resolved not by one executive yielding to the other but by the Legislature performing the function that representative institutions exist to perform: resolving genuine political disagreements between constitutionally valid positions.</p>
-
-    </div>
-
-    <div class="scenario-nav">
-      <a href="scenarios.html">← All Scenarios</a>
-      <a href="scenarios.html">All Scenarios →</a>
-    </div>
-    <p style="margin-top:1.5rem;font-size:0.78rem;color:var(--muted)"><a href="constitution-current.pdf" download style="color:var(--gold)">Download a copy</a></p>
-    {% include "scenario-end.njk" %}
+</div>
+<div class="scenario-nav"><a href="scenarios.html">← All Scenarios</a></div>
+  {% include "scenario-end.njk" %}
   </main>
-  <script>
-      document.addEventListener('click',function(e){
-      const m=document.getElementById('mobileMenu');
-      if(m&&m.classList.contains('open')&&!e.target.closest('nav')&&!e.target.closest('#mobileMenu'))
-        m.classList.remove('open');
-    });
-  </script>
 
 {% include "footer.njk" %}
 

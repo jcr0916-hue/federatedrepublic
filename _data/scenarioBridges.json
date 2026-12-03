@@ -35,7 +35,7 @@
     ]
   },
   "scenario-the-audit": {
-    "summary": "Year 3. Velmora completes its second Statehood Audit on time. The Monitor findings supply the record; an affirmative legislative determination supplies the decision. An inconclusive vote and a missed deadline have different consequences.",
+    "summary": "Year 4. The Territory of Velmora has passed one Statehood Audit and completed its second. The Assembly majority expects Velmora's new senators to vote against it, so it simply never votes. On Day 91 the decision leaves the Assembly for good. The Senate's first motion fails, which decides nothing, and its second makes Velmora a State that afternoon.",
     "provisions": [
       {
         "ref": "§15.2",
@@ -46,16 +46,12 @@
         "label": "Legislative Statehood Audit Determinations"
       },
       {
-        "ref": "§9.1.a",
-        "label": "The Legislative Monitor"
+        "ref": "§3.5",
+        "label": "The Senate"
       },
       {
         "ref": "§9.1.c",
         "label": "The Judicial Monitor"
-      },
-      {
-        "ref": "§3.5",
-        "label": "The Senate"
       }
     ],
     "links": [
@@ -253,7 +249,7 @@
     ]
   },
   "scenario-the-third-strike": {
-    "summary": "Year 15. Valdrath receives its third consecutive failed biennial audit determination. The Senate separately places it into Provisional status. State and federal advisers assist remediation, and Valdrath later chooses a voluntary devolution referendum that its voters reject.",
+    "summary": "Year 15. Valdrath receives its third consecutive failed biennial audit determination. The Senate separately places it into Provisional status. State and federal advisers assist remediation, its voters reject a voluntary devolution referendum, and two compliant audits later bring it back to ordinary status, with its empty Senate seats filled.",
     "provisions": [
       {
         "ref": "§15.1.a",
@@ -280,10 +276,6 @@
       {
         "url": "quicksheet-states.html",
         "label": "Keep the States, Territories & Indigenous Nations Quick Sheet"
-      },
-      {
-        "url": "scenario-the-restoration.html",
-        "label": "Read next: The Restoration — returning to ordinary State status"
       },
       {
         "url": "scenario-the-audit.html",
@@ -331,15 +323,19 @@
     ]
   },
   "scenario-automatic-floor": {
-    "summary": "Year 7. The budget deadline passes without an enacted budget — the first time. No announcement. No emergency. The interim automatic appropriation takes effect by constitutional operation at midnight. What continues. What stops.",
+    "summary": "Year 7. The fiscal year starts without a budget for the first time. Nobody declares anything: at midnight the interim appropriation takes over. Pensions are paid, courts sit and soldiers on authorized operations are supplied. A new children's dental program does not start, cultural grants stop, and a corridor project waits. What the floor holds up, what falls through it, and who feels the difference.",
     "provisions": [
       {
         "ref": "§12.2",
         "label": "Fiscal Accountability"
       },
       {
-        "ref": "§4.5",
-        "label": "Judicial Review and Scope"
+        "ref": "§12.1",
+        "label": "The Social State"
+      },
+      {
+        "ref": "§3.10",
+        "label": "Federal Legislative Competence"
       },
       {
         "ref": "§9.1.a",
@@ -362,27 +358,23 @@
     ]
   },
   "scenario-coordination-failure": {
-    "summary": "Year 7. A ratified defense treaty needs domestic infrastructure funding. The Civic Consul objects to the proposed budget, the Legat Consul insists on the treaty timetable, and the Legislature must decide how to appropriate. Coordination supplies a forum, not a new executive power.",
+    "summary": "Year 7. A foreign cyberattack blacks out the north for nine hours. The Legat Consul orders military sensors into the private grid operators' networks; the Civic Consul issues her own security rules for the same operators. Each says the work is theirs. Both orders are frozen while the Supreme Court decides, and the country spends forty days with neither.",
     "provisions": [
-      {
-        "ref": "§2.14.a",
-        "label": "Cross-Domain Emergency Lead"
-      },
       {
         "ref": "§2.14",
         "label": "Council of Ministers"
       },
       {
-        "ref": "§2.4",
-        "label": "Legat Consul International Agreements"
+        "ref": "§2.14.a",
+        "label": "Cross-Domain Emergency Lead"
       },
       {
-        "ref": "§3.7",
-        "label": "Legislative Process and Passage"
+        "ref": "§4.5",
+        "label": "Judicial Review and Scope"
       },
       {
-        "ref": "§10.1",
-        "label": "National Record System"
+        "ref": "§2.3",
+        "label": "Consular Intelligence"
       }
     ],
     "links": [
@@ -401,23 +393,23 @@
     ]
   },
   "scenario-critical-finding": {
-    "summary": "Year 11. The LM identifies systematic overstatement of revenue projections. The Legislature must publish a response within the statutory period, but may disagree with the finding and choose its own policy. A separate suspension procedure protects oversight from retaliation.",
+    "summary": "Year 11. The Legislative Monitor finds that the Legislature has overstated its revenue forecasts for nine years. The Assembly must answer, and it does, by disagreeing. Its allies ask for the Monitor to be removed and are turned away. Four months later the Monitor General is caught concealing a financial interest, and the machinery for suspending a Monitor runs from start to finish. The finding outlives him.",
     "provisions": [
       {
         "ref": "§9.5.a",
         "label": "Compliance Standards and Findings"
       },
       {
-        "ref": "§9.1.a",
-        "label": "The Legislative Monitor"
-      },
-      {
         "ref": "§9.7.a",
         "label": "Institutional Compromise Protocol"
       },
       {
-        "ref": "§10.1",
-        "label": "National Record System"
+        "ref": "§9.9",
+        "label": "Constitutional Officer Removal"
+      },
+      {
+        "ref": "§9.9.a",
+        "label": "Monitor General Disclosure"
       }
     ],
     "links": [
@@ -498,41 +490,6 @@
       {
         "url": "scenario-the-redaction.html",
         "label": "Read next: The Redaction"
-      },
-      {
-        "url": "quicksheet-judiciary.html",
-        "label": "Keep the The Judiciary Quick Sheet"
-      }
-    ]
-  },
-  "scenario-first-nomination": {
-    "summary": "Year 2. The first SC vacancy. The Civic Consul nominates from the Elections Panel-maintained Judicial Pool. The Senate votes 16-24 — short of the majority required. What happens next.",
-    "provisions": [
-      {
-        "ref": "§4.4",
-        "label": "Supreme Court Selection"
-      },
-      {
-        "ref": "§4.2.a",
-        "label": "Judicial Pool — Eligibility Criteria"
-      },
-      {
-        "ref": "§11.1.a",
-        "label": "Constitutional Pool Framework"
-      },
-      {
-        "ref": "§3.5",
-        "label": "The Senate"
-      }
-    ],
-    "links": [
-      {
-        "url": "scenario-the-holdout.html",
-        "label": "Compare: The Holdout"
-      },
-      {
-        "url": "scenario-the-cause.html",
-        "label": "Read next: The Cause"
       },
       {
         "url": "quicksheet-judiciary.html",
@@ -685,7 +642,7 @@
     ]
   },
   "scenario-sponsoring-state": {
-    "summary": "Year 4. A State legislature passes an act purporting to revoke State sponsorship for 340 existing residents. Legal residency is federal once the two-stage process is complete — a State's sponsorship role then ends.",
+    "summary": "Year 4. A newly elected State legislature tries to undo its predecessor's immigration sponsorships, naming 340 residents. It cannot: their residency is federal and vested. Then it adopts new sponsorship criteria that quietly screen out three countries of origin. A rejected applicant goes to court. Where a State's discretion over whom it sponsors begins, and where it ends.",
     "provisions": [
       {
         "ref": "§6.1",
@@ -776,8 +733,8 @@
     ],
     "links": [
       {
-        "url": "scenario-first-nomination.html",
-        "label": "Compare: The First Nomination"
+        "url": "scenario-the-holdout.html#first-nomination",
+        "label": "Compare: The Holdout — a Senate that says no, and one that says nothing"
       },
       {
         "url": "scenario-the-suspension.html",
@@ -1071,7 +1028,7 @@
     ]
   },
   "scenario-the-holdout": {
-    "summary": "Year 7. Associate Justice Halden dies in office. The Senate Judiciary Committee Chair announces no hearings until after the Year 8 general election — nine months away. Day 120 arrives with no vote. What §4.4 and §4.4.a require at every step, and why a Senate that says nothing is constitutionally different from a Senate that says no.",
+    "summary": "Year 2: the Senate rejects the Republic's first Supreme Court nominee by a timely vote. Year 7: Associate Justice Halden dies in office. The Senate Judiciary Committee Chair announces no hearings until after the Year 8 general election — nine months away. Day 120 arrives with no vote. What §4.4 and §4.4.a require at every step, and why a Senate that says nothing is constitutionally different from a Senate that says no.",
     "provisions": [
       {
         "ref": "§4.4",
@@ -1091,10 +1048,6 @@
       }
     ],
     "links": [
-      {
-        "url": "scenario-first-nomination.html",
-        "label": "Compare: The First Nomination"
-      },
       {
         "url": "scenario-deadlock.html",
         "label": "Read next: The Deadlock"
@@ -1180,7 +1133,7 @@
     ]
   },
   "scenario-the-objection": {
-    "summary": "Year 5. The Universal Care Expansion Act passes both chambers with strong majorities — a fifteen-year social state expansion covering three new medical categories. The Civic Consul doesn't suspensive-veto it. She issues a reconsideration notice under §2.7, recommending two specific revisions to keep the expansion inside structural balance. The Assembly Speaker declines to pause the review period. The law takes effect as passed. The recommendation is permanent.",
+    "summary": "Year 5. The Universal Care Expansion Act passes both chambers with strong majorities — a fifteen-year social state expansion covering three new medical categories. The Civic Consul doesn't suspensive-veto it. She issues a reconsideration notice under §2.7, recommending two specific revisions to keep its financing sustainable. The Assembly Speaker declines to pause the review period. The law takes effect as passed. The recommendation is permanent.",
     "provisions": [
       {
         "ref": "§2.7",
@@ -1195,8 +1148,8 @@
         "label": "Fiscal Accountability"
       },
       {
-        "ref": "§9.1.b",
-        "label": "The Executive Monitor"
+        "ref": "§12.1.b",
+        "label": "Monetary Authority Reporting"
       }
     ],
     "links": [
@@ -1410,49 +1363,6 @@
       {
         "url": "annotated.html#art10",
         "label": "Read Article X — The National Record System"
-      }
-    ]
-  },
-  "scenario-the-restoration": {
-    "summary": "Year 21. In an alternative Valdrath timeline, two consecutive biennial audits receive affirmative legislative determinations of compliance. The second determination automatically restores ordinary State status; there is no separate readmission vote.",
-    "provisions": [
-      {
-        "ref": "§15.3",
-        "label": "State Remediation and Provisional Status"
-      },
-      {
-        "ref": "§15.1.a",
-        "label": "Provisional Status"
-      },
-      {
-        "ref": "§15.2",
-        "label": "The Statehood Audit"
-      },
-      {
-        "ref": "§9.1.a",
-        "label": "The Legislative Monitor"
-      },
-      {
-        "ref": "§9.1.c",
-        "label": "The Judicial Monitor"
-      },
-      {
-        "ref": "§3.5",
-        "label": "The Senate"
-      }
-    ],
-    "links": [
-      {
-        "url": "scenario-the-third-strike.html",
-        "label": "Compare: The Third Strike"
-      },
-      {
-        "url": "scenario-the-audit.html",
-        "label": "Read next: The Audit"
-      },
-      {
-        "url": "quicksheet-states.html",
-        "label": "Keep the States, Territories & Indigenous Nations Quick Sheet"
       }
     ]
   },
