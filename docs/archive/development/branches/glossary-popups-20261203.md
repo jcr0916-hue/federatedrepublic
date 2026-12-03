@@ -1,8 +1,8 @@
 # Branch history — claude/project-thread-jho2c5
 
 **Original branch:** `claude/project-thread-jho2c5`
-**PR:** see the pull request opened from this branch (number assigned on creation)
-**Status:** proposed (awaiting John)
+**PR:** [#473](https://github.com/jcr0916-hue/federatedrepublic/pull/473)
+**Status:** shipped (merge approved by John, 2026-12-03)
 
 ## Purpose
 John (2026-12-03, on his phone): drop the standalone Glossary page and build the definitions into the site as pop-ups, so readers can keep reading. Build on the existing pop-ups, only for words or concepts not in common use, and keep the box fully on screen on a phone (the old bubble was cut off past the left edge).
@@ -16,6 +16,7 @@ John (2026-12-03, on his phone): drop the standalone Glossary page and build the
 - Site search: defined terms now jump to their provision instead of the glossary page; the "Glossary" page entry is gone. The Navigator no longer suggests glossary links.
 
 ## Results and verification
+- A shorter term could match inside a longer term's pop-up text (caught by `check-scenarios.py` in CI); fixed with placeholders in the transform.
 - Built with Eleventy: 550 files; 1,444 marked terms on 414 pages.
 - Playwright, iPhone 13 profile: every pop-up on `scenarios.html` stayed inside the screen (16 of 16); `annotated.html` panel at x=12, width 366 of 390. Desktop 1280px: 40 terms on `annotated.html`, 0px overflow. No page errors.
 - Tests passing: vercel-routes, sites, site-search, navigator-deterministic, public-assets, rail, cross-links; `check:sites` and `check:discovery` pass.
