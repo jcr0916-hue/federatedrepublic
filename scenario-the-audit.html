@@ -2,66 +2,116 @@
 scenarioCategory: states-territories
 scenarioOrder: 20
 ---
-<!DOCTYPE html><html lang="en"><head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Audit — The Federated Republic</title>
-  <meta name="description" content="Year 3. Velmora completes its second Statehood Audit on time. The Monitor findings supply the record; an affirmative legislative determination supplies the decision. An inconclusive vote and a missed deadline have different consequences.">
+  <meta name="description" content="Year 4. The Territory of Velmora has passed one Statehood Audit and completed its second. The Assembly majority expects Velmora&#x27;s new senators to vote against it, so it simply never votes. On Day 91 the decision leaves the Assembly for good. The Senate&#x27;s first motion fails, which decides nothing, and its second makes Velmora a State that afternoon.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Jost:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="site.css">
-  <style>.finding{background:var(--navy);color:var(--white);padding:1.5rem;margin:2rem 0;border-radius:4px}.finding-label{font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem}.finding p{margin-bottom:0.8rem;font-size:0.9rem;line-height:1.7;color:rgba(245,240,232,0.9)}.finding p:last-child{margin-bottom:0}@media(max-width:820px){.doc-wrap{padding:76px 1rem 60px}.scenario-title{font-size:1.75rem}.scenario-subtitle{font-size:0.88rem}.beat{padding:1rem 1.2rem}}
-</style>
-</head><body>
+  <style>
+    .nrs-block{background:#f0f5f0;border:1px solid #a0b8a0;border-left:3px solid #2d6a4f;padding:1.1rem 1.4rem;margin:1.5rem 0;font-family:'JetBrains Mono',monospace;font-size:0.72rem;line-height:1.8;color:#1a2a1a}
+    .nrs-header{font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:#2d6a4f;margin-bottom:0.6rem}
+    .finding{background:var(--navy);color:white;padding:1.5rem;margin:2rem 0;border-radius:4px}
+    .finding-label{font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem}
+    .finding p{margin-bottom:0.8rem;font-size:0.9rem;line-height:1.7;color:rgba(245,240,232,0.9)}
+    .finding p:last-child{margin-bottom:0}
+    @media(max-width:820px){.doc-wrap{padding:76px 1rem 60px}.scenario-title{font-size:1.75rem}.beat{padding:1rem 1.2rem}}
+  </style>
+</head>
+<body>
   <a href="#main-content" class="skip-nav">Skip to main content</a>
   {% include "nav.njk" %}
 
-
-  <main class="doc-wrap" id="main-content">
-    <div class="scenario-meta">
-      <span class="scenario-tag">Statehood · §15.2 · Two-Audit Pathway · All Three Monitors</span>
-      <h1 class="scenario-title">The Audit</h1>
-      <p class="scenario-subtitle">Year 3. Velmora completes its second Statehood Audit on time. The Monitor findings supply the record; an affirmative legislative determination supplies the decision. An inconclusive vote and a missed deadline have different consequences.</p>
-      <div class="provisions-tested"><span class="prov-tag">§15.2 The Statehood Audit</span><span class="prov-tag">§15.2.a Legislative Statehood Audit Determinations</span><span class="prov-tag">§9.1.a The Legislative Monitor</span><span class="prov-tag">§9.1.c The Judicial Monitor</span><span class="prov-tag">§3.5 The Senate</span></div>
+<main class="doc-wrap" id="main-content">
+<div class="scenario-meta">
+  <span class="scenario-tag">Statehood · Two-Audit Pathway · §15.2 · §15.2.a</span>
+  <h1 class="scenario-title">The Audit</h1>
+  <p class="scenario-subtitle">Year 4. The Territory of Velmora has passed one Statehood Audit and completed its second. The Assembly majority expects Velmora's new senators to vote against it, so it simply never votes. On Day 91 the decision leaves the Assembly for good. The Senate's first motion fails, which decides nothing, and its second makes Velmora a State that afternoon.</p>
+  <div class="provisions-tested">
+    <span class="prov-tag">§15.2 The Statehood Audit</span>
+    <span class="prov-tag">§15.2.a Legislative Statehood Audit Determinations</span>
+    <span class="prov-tag">§3.5 The Senate</span>
+    <span class="prov-tag">§9.1.c The Judicial Monitor</span>
+  </div>
       {% include "scenario-conditions.njk" %}
-    </div>
-    <div class="scenario-body">
+</div>
 
-      <p>Velmora opened its Statehood proceeding at the beginning of Year 1. All three Monitors published their portions of the first audit before the two-year qualification period ended. That completed the audit record. It did not decide whether Velmora had met the constitutional standard.</p>
-      <p>The Assembly considered the complete record and determined compliance by a majority of its full seated membership under §15.2.a. Velmora remained a Territory. The second audit had to be completed within two years after completion of the first audit determined compliant; the later date of the Assembly's vote did not restart that clock.</p>
-      <h2>Evidence Is Not a Vote</h2>
-      <p>Year 2 brought a warning from one Monitor about an administrative defect. Neither a single adverse finding nor a count of favorable findings determines an audit's result. The responsible chamber must assess the complete record and state its reasons. Velmora corrected the defect while its qualification period continued. A noncompliant determination would not by itself end the proceeding while that period remained open or another timely completed audit awaited determination.</p>
-      <div class="beat">
-        <div class="beat-label">§§15.2 and 15.2.a — Completion and Determination</div>
-        <div class="beat-title">All three findings complete an audit. An affirmative legislative decision determines compliance.</div>
-        <p>In Year 3 all three Monitors published their findings on the second audit before the deadline. The Assembly's first motion failed to obtain a majority of full seated membership. That was an inconclusive vote, not a determination of noncompliance. Its procedures brought the matter back, and a subsequent affirmative compliance decision met the required threshold.</p>
-      </div>
-      <p>That second qualifying determination made Velmora a State immediately by constitutional operation. No separate discretionary admission act or executive confirmation followed. The legislative determination was essential; after it, Statehood was automatic.</p>
-      <p>Two Senate seats arose immediately. The Elections Panel assigned them by public lot to two distinct existing Senate classes and administered a special election within ninety days. The first senators served the remainders of those class terms.</p>
-      <h2>When a Chamber Does Nothing</h2>
-      <p>The initially responsible chamber must decide within the statutory period, at most ninety days after receipt of the completed record. If it does not, authority transfers automatically and exclusively to the other chamber. The receiving chamber has its own statutory period, also at most ninety days. It uses the same threshold, calculated against its own seated membership. The first chamber cannot reclaim the decision.</p>
-      <p>If the receiving chamber also fails to decide, expedited judicial review can enforce its duty. The court cannot decide substantive compliance in its place. Silence supplies neither admission nor rejection.</p>
-      <div class="verdict-box">
-        <p><strong>What This Scenario Tests</strong></p>
-        <p>The two-year periods govern completion of qualifying audit records. A timely completed audit remains eligible for legislative determination afterward; legislative delay does not invalidate it. A proceeding lapses only when its qualification period has expired and no timely completed audit remains awaiting determination that could satisfy it.</p>
-        <p>Monitor independence supplies evidence without turning an auditor into an admission authority. Legislative responsibility supplies an accountable decision without a power to evade it forever. Judicial enforcement protects the process without substituting a court's policy judgment.</p>
-      </div>
+<div class="scenario-body">
 
-    </div>
-    <div class="scenario-nav">
-      <a href="scenarios.html">← All Scenarios</a>
-      <a href="scenarios.html">All Scenarios →</a>
-    </div>
-    <p style="margin-top:1.5rem;font-size:0.78rem;color:var(--muted)"><a href="constitution-current.pdf" download style="color:var(--gold)">Download a copy</a></p>
+  <p>This scenario changes one starting figure, because the change is what it tests: by the end, one of the four Territories has become the Republic's twenty-first State, and the Senate has 42 seats.</p>
 
+  <h2>Years 1 and 2 — The First Audit</h2>
+
+  <div class="beat">
+    <div class="beat-label">§15.2(1)–(3) · Opening the proceeding</div>
+    <div class="beat-title">A completed Statehood Audit requires findings from all three Monitors. The responsible legislative chamber must determine overall compliance based on the complete audit record. No individual Monitor finding, nor any combination of Monitor findings, automatically determines the outcome.</div>
+    <p>Velmora's elected territorial assembly requested a Statehood Audit at the start of Year 1, which opened the proceeding and started a two-year clock for the first audit. Each Monitor examined its own part. The Legislative Monitor found Velmora's elections free and competitive. The Executive Monitor found its fiscal capacity adequate. The Judicial Monitor found a serious backlog in the territorial courts, with some criminal cases waiting more than a year for trial.</p>
+    <p>The findings were evidence, not a verdict. A single adverse finding does not fail an audit, and three favourable ones would not have passed it. In Year 2, Month 9, the Assembly weighed the whole record, noted that Velmora had hired eleven judges since the Judicial Monitor's visit, and determined that the audit was compliant by 263 votes, above the majority of its full seated membership. It published its reasons. Velmora remained a Territory, with a second audit due within two years.</p>
+  </div>
+
+  <h2>Year 4 — The Second Audit, and a Silence</h2>
+
+  <p>The second audit was completed on Year 4, Month 2, Day 10, when the last of the three Monitor findings reached the NRS. All three were favourable, and the court backlog had halved. The Assembly had ninety days, the maximum §15.2.a allows, to decide.</p>
+
+  <p>Politics had moved in the meantime. Velmora's voters leaned toward the opposition, and its two new senators would almost certainly vote against the governing coalition. The coalition leadership in the Assembly did not reject Velmora. That would have needed a majority of the full seated membership for noncompliance, and a reasoned published decision against three favourable findings. Instead it did nothing. The determination never reached the floor.</p>
+
+  <div class="beat">
+    <div class="beat-label">§15.2.a(4) · Automatic transfer</div>
+    <div class="beat-title">If the initially responsible chamber fails to determine the matter within that period, authority transfers immediately, automatically, and exclusively to the other chamber. The original chamber may not reclaim authority for that determination.</div>
+    <p>On Day 91 the decision left the Assembly. No motion or certification was needed. The Assembly Speaker, now under heavy criticism, scheduled a vote for Day 93. The Assembly's clerk advised that the vote would have no legal effect: the chamber no longer held the decision and could not take it back. The vote was cancelled.</p>
+  </div>
+
+  <div class="nrs-block">
+    <div class="nrs-header">National Record System — Assembly Clerk — Year 4, Month 5, Day 11</div>
+    NRS-Y4-1377<br><br>
+    TRANSFER OF STATEHOOD DETERMINATION — TERRITORY OF VELMORA<br><br>
+    The Assembly did not determine the second Statehood Audit (completed Year 4, Month 2, Day 10) within the statutory period of 90 days. Under §15.2.a(4), authority has transferred exclusively to the Senate. Threshold: a majority of the full seated Senate (21 of 40). Senate period: 90 days.
+  </div>
+
+  <h2>The Senate Votes</h2>
+
+  <div class="beat">
+    <div class="beat-label">§15.2.a(2)–(3) · Same threshold, inconclusive votes</div>
+    <div class="beat-title">The applicable threshold remains unchanged if authority transfers. An inconclusive vote or failed motion does not constitute an adverse determination.</div>
+    <p>The threshold did not change with the chamber. The Senate needed a majority of its full seated membership, 21 of 40, for either answer. On Day 40 of its period, a motion to determine compliance received 20 votes, with 17 against and three senators absent. The motion failed.</p>
+    <p>That decided nothing. A failed motion is not a finding of noncompliance. Under the procedure the Senate had adopted for inconclusive votes, the matter returned to the floor within thirty days. Two of the absent senators came back, and one of the seventeen changed her mind after reading the Judicial Monitor's second finding. On Day 61 the Senate determined that the second audit was compliant, 23–17, and published its reasons.</p>
+  </div>
+
+  <h2>A State by Constitutional Operation</h2>
+
+  <div class="beat">
+    <div class="beat-label">§15.2(5)–(6) · Statehood and the Senate</div>
+    <div class="beat-title">Upon an affirmative legislative determination that the second qualifying Statehood Audit satisfies the constitutional requirements, the Territory becomes a State immediately by constitutional operation. Statehood immediately creates two Senate seats.</div>
+    <p>Velmora became a State at 3:40 PM on Day 61, when the determination was made. No admission act followed and no Consul signed anything. The Republic had 21 States and three Territories.</p>
+    <p>The Senate grew to 42 seats the same moment. The Elections Panel drew lots to assign the two new seats to two different existing Senate classes, so that one would be up for election in two years and the other in four, and held a special election 74 days later. The first senators from Velmora served only the remainder of their assigned class terms. Velmora's Assembly seats were unchanged, since it had been represented in the Assembly as a Territory.</p>
+  </div>
+
+  <h2>If the Senate Had Also Stalled</h2>
+
+  <p>Had the Senate let its ninety days pass too, the decision would not have defaulted either way. Under §15.2.a(5), silence neither admits nor rejects a Territory. Velmora or any senator could have sought expedited judicial review, and a court could have ordered the Senate to decide. No court could have decided Velmora's compliance for it. And because the second audit had been completed on time, the delay would not have voided it: an audit completed within its period stays eligible for determination however long the chambers take.</p>
+
+  <div class="finding">
+    <div class="finding-label">What This Scenario Tests</div>
+    <p>Statehood is decided by an accountable vote on a public record. The Monitors supply the evidence, and no combination of findings decides the result. A chamber must weigh the whole record, decide by a majority of its full seated membership, and publish its reasons.</p>
+    <p>The design assumes a chamber may try to avoid the decision, and closes off that route. A chamber that will not decide loses the decision after its statutory period, at most ninety days, and cannot take it back. The threshold travels with the decision. Inaction produces no default result: it does not admit or reject a Territory or end its proceeding. The courts can enforce the duty to decide, but they cannot make the decision.</p>
+    <p>The Assembly coalition's silence did not keep Velmora out. It handed the decision to the Senate and put the coalition's reasons for stalling on the record. Once a chamber decided, Statehood followed by constitutional operation, with no further step anyone could withhold.</p>
+  </div>
+
+</div>
+<div class="scenario-nav"><a href="scenarios.html">← All Scenarios</a></div>
   {% include "scenario-end.njk" %}
   </main>
-
 
 {% include "footer.njk" %}
 
   <script src="nav.js"></script>
-</body></html>
+</body>
+</html>

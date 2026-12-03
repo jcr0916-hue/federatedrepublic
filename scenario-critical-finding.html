@@ -2,62 +2,123 @@
 scenarioCategory: monitors-accountability
 scenarioOrder: 10
 ---
-<!DOCTYPE html><html lang="en"><head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Critical Finding — The Federated Republic</title>
-  <meta name="description" content="Year 11. The LM identifies systematic overstatement of revenue projections. The Legislature must publish a response within the statutory period, but may disagree with the finding and choose its own policy. A separate suspension procedure protects oversight from retaliation.">
+  <meta name="description" content="Year 11. The Legislative Monitor finds that the Legislature has overstated its revenue forecasts for nine years. The Assembly must answer, and it does, by disagreeing. Its allies ask for the Monitor to be removed and are turned away. Four months later the Monitor General is caught concealing a financial interest, and the machinery for suspending a Monitor runs from start to finish. The finding outlives him.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Jost:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="site.css">
-  <style>.finding{background:var(--navy);color:var(--white);padding:1.5rem;margin:2rem 0;border-radius:4px}.finding-label{font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem}.finding p{margin-bottom:0.8rem;font-size:0.9rem;line-height:1.7;color:rgba(245,240,232,0.9)}.finding p:last-child{margin-bottom:0}@media(max-width:820px){.doc-wrap{padding:76px 1rem 60px}.scenario-title{font-size:1.75rem}.scenario-subtitle{font-size:0.88rem}.beat{padding:1rem 1.2rem}}
-</style>
-</head><body>
+  <style>
+    .nrs-block{background:#f0f5f0;border:1px solid #a0b8a0;border-left:3px solid #2d6a4f;padding:1.1rem 1.4rem;margin:1.5rem 0;font-family:'JetBrains Mono',monospace;font-size:0.72rem;line-height:1.8;color:#1a2a1a}
+    .nrs-header{font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:#2d6a4f;margin-bottom:0.6rem}
+    .finding{background:var(--navy);color:white;padding:1.5rem;margin:2rem 0;border-radius:4px}
+    .finding-label{font-family:'JetBrains Mono',monospace;font-size:0.6rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem}
+    .finding p{margin-bottom:0.8rem;font-size:0.9rem;line-height:1.7;color:rgba(245,240,232,0.9)}
+    .finding p:last-child{margin-bottom:0}
+    @media(max-width:820px){.doc-wrap{padding:76px 1rem 60px}.scenario-title{font-size:1.75rem}.beat{padding:1rem 1.2rem}}
+  </style>
+</head>
+<body>
   <a href="#main-content" class="skip-nav">Skip to main content</a>
   {% include "nav.njk" %}
 
-  
-  <main class="doc-wrap" id="main-content">
-    <div class="scenario-meta">
-      <span class="scenario-tag">Legislative Monitor · Compliance Standards · §9.5.a · §9.7.a</span>
-      <h1 class="scenario-title">The Critical Finding</h1>
-      <p class="scenario-subtitle">Year 11. The LM identifies systematic overstatement of revenue projections. The Legislature must publish a response within the statutory period, but may disagree with the finding and choose its own policy. A separate suspension procedure protects oversight from retaliation.</p>
-      <div class="provisions-tested">
-        <span class="prov-tag">§9.5.a Compliance Standards and Findings</span>
-        <span class="prov-tag">§9.1.a The Legislative Monitor</span>
-        <span class="prov-tag">§9.7.a Institutional Compromise Protocol</span>
-        <span class="prov-tag">§10.1 National Record System</span>
-      </div>
+<main class="doc-wrap" id="main-content">
+<div class="scenario-meta">
+  <span class="scenario-tag">Legislative Monitor · Findings and Suspension · §9.5.a · §9.7.a · §9.9</span>
+  <h1 class="scenario-title">The Critical Finding</h1>
+  <p class="scenario-subtitle">Year 11. The Legislative Monitor finds that the Legislature has overstated its revenue forecasts for nine years. The Assembly must answer, and it does, by disagreeing. Its allies ask for the Monitor to be removed and are turned away. Four months later the Monitor General is caught concealing a financial interest, and the machinery for suspending a Monitor runs from start to finish. The finding outlives him.</p>
+  <div class="provisions-tested">
+    <span class="prov-tag">§9.5.a Compliance Standards and Findings</span>
+    <span class="prov-tag">§9.7.a Institutional Compromise Protocol</span>
+    <span class="prov-tag">§9.9 Constitutional Officer Removal</span>
+    <span class="prov-tag">§9.9.a Monitor General Disclosure</span>
+  </div>
       {% include "scenario-conditions.njk" %}
-    </div>
-    <div class="scenario-body">
-      <p>The LM's Year 11 annual legislative audit measured the Legislature's revenue-projection accuracy against the fiscal-accuracy standard the JMC had published for that audit category the year before — a standard the JMC, not the LM alone, had defined and made public in advance, together with the methodology behind it. Revenue projections had overstated collections in seven of the prior nine budget cycles, by an average of 6.2%. Against the published standard, the aspect failed.</p>
-      <p>The Fail was published to the NRS on a Wednesday, under §9.5.a, and reported to Assembly leadership — the body responsible for that aspect. §9.5.a required the responsible body to publish its own account within the period defined by statute. It did not require agreement with the finding or a prescribed remediation plan. The finding existed permanently and publicly, on a record built from a standard the Assembly had known about since before the audit began.</p>
-      <div class="beat">
-        <div class="beat-label">§9.5.a — No Mandatory Remedy</div>
-        <div class="beat-title">The Legislature must respond. It may disagree, and the original record remains.</div>
-        <p>Assembly leaders disputed the forecast methodology. The earlier published standard made the disagreement examinable, but did not make the JMC’s view binding or prevent later criticism. The Assembly had to answer the finding within the statutory period; its answer could disagree. That political and evidentiary burden was different from a power in the Monitor to compel agreement.</p>
-        <p>Two months later the Assembly published its response within the applicable statutory period. It chose an independent forecasting review and MA fiscal analysis for the next three budget cycles, and invited LM comments before tabling. Neither a Monitor report nor its absence could be made a prerequisite to legislative business. These were policy and oversight choices, not a remedy imposed by the finding.</p>
-      </div>
-      <h2>When the Auditor Fails — §9.7.a</h2>
-      <p>The LM may publish fiscal-accuracy findings within its mandate. The Legislature can dispute their reasoning and must publish its response within the statutory period. Neither disagreement nor later response alters the original permanent record. The Monitor cannot make its preferred forecast methodology a constitutional precondition to legislation.</p>
-      <p>Under §9.7.a the other two Monitor Generals may publish findings recommending suspension for serious misconduct or abuse of office. For the LM, approval requires a majority of the Supreme Court. Their recommendation alone does not suspend authority. A valid suspension is limited to ninety days unless removal proceedings have begun, and any continued suspension remains subject to expedited independent review of necessity. Disagreement with the audit finding supplies no ground for it. Acting authority under §9.1.d follows only a valid interruption of authority.</p>
-      <h2>What This Scenario Tests</h2>
-      <p>The continuing audit made the revenue pattern visible without giving the LM governing authority. Doing nothing would still breach the statutory-period response duty and could be challenged through the available legal remedies. The Legislature’s choice of a methodology review was its own policy response; the EM and courts retained their separate functions.</p>
-    </div>
-    <div class="scenario-nav">
-      <a href="scenarios.html">← All Scenarios</a>
-      <a href="scenarios.html">All Scenarios →</a>
-    </div>
-    <p style="margin-top:1.5rem;font-size:0.78rem;color:var(--muted)"><a href="constitution-current.pdf" download style="color:var(--gold)">Download a copy</a></p>
-    {% include "scenario-end.njk" %}
-  </main>
+</div>
 
+<div class="scenario-body">
+
+  <h2>The Finding</h2>
+
+  <div class="beat">
+    <div class="beat-label">§9.1.a · §9.7 · §9.5.a · Audit and publication</div>
+    <div class="beat-title">Monitors must publish their audit findings to the NRS and submit them to the constitutional institution responsible for the matter under review.</div>
+    <p>The Legislative Monitor audits the Legislature for fiscal accuracy. In Year 11, Legislative Monitor General Tomasz Brekke measured nine years of the Legislature's revenue forecasts against what was actually collected. He used the fiscal-accuracy standard the Joint Monitor Council had published the year before under §9.7, so the method was public before the audit began.</p>
+    <p>The result was plain. Revenue had been overstated in seven of nine budgets, by an average of 6.2%. Each overstatement had let the Legislature fund more than it could pay for, and the difference had been borrowed. Brekke published the finding to the NRS and submitted it to the Assembly, which originates the budget.</p>
+  </div>
+
+  <div class="nrs-block">
+    <div class="nrs-header">National Record System — Legislative Monitor — Year 11, Month 2</div>
+    NRS-Y11-1204<br><br>
+    LEGISLATIVE MONITOR — FISCAL-ACCURACY FINDING<br><br>
+    Revenue forecasts, budget years 2 to 10: overstated in 7 of 9 years; mean overstatement 6.2%. Standard applied: JMC fiscal-accuracy standard JMC-Y10-03 (published Year 10, Month 5).<br><br>
+    Submitted to the Assembly under §9.5.a. A response is due within the statutory period (60 days).
+  </div>
+
+  <h2>The Answer, and the Attack</h2>
+
+  <div class="beat">
+    <div class="beat-label">§9.5.a · Response required, agreement not</div>
+    <div class="beat-title">A body or officer subject to a Monitor report must publish a response to the NRS within a period established by statute. The response need not agree with the Monitor's findings.</div>
+    <p>The Assembly's budget leaders were furious. Their answer, published on Day 58, disputed the method: two of the seven years had included one-time shocks no forecaster could have seen. It also announced an independent review of the Assembly's forecasting for the next three budgets. That was the Assembly's own choice. The finding could not order it, and the Assembly could have answered with disagreement alone.</p>
+    <p>Some of the Assembly's allies wanted more. They asked Civic Consul Ines Halvorsen to start removal proceedings against Brekke for "bias." For the Legislative Monitor General, only a Consul can start removal under §9.9(1), which keeps the body being audited from removing its own auditor. Halvorsen declined in a published letter. Disagreement with a Monitor's findings, she wrote, is not misconduct, and she would not use the removal power to punish an audit.</p>
+  </div>
+
+  <h2>Month 6 — The Concealed Interest</h2>
+
+  <div class="beat">
+    <div class="beat-label">§9.9.a · Disclosure</div>
+    <div class="beat-title">Concealment of a disqualifying financial interest, or failure to recuse where required, is serious misconduct for purposes of §9.9.</div>
+    <p>In Month 6 a newspaper reported that Brekke's spouse owned 30% of a forecasting consultancy, Ashgrove Analytics, that had just bid for the Assembly's independent review contract. Brekke's financial disclosure, published directly to the NRS under §9.9.a, did not list the holding. He had also sat on the JMC when it adopted the fiscal-accuracy standard that Ashgrove's own forecasting model happened to match.</p>
+    <p>Brekke said he had not known the size of the holding. The corporate registry showed he had signed the share transfer.</p>
+  </div>
+
+  <div class="beat">
+    <div class="beat-label">§9.7.a · Two Monitors recommend</div>
+    <div class="beat-title">Where two Monitor Generals find evidence that the third has engaged in serious misconduct or abuse of office, they may recommend suspension by publishing their findings to the NRS. Suspension requires approval by a majority of the Supreme Court for the Legislative Monitor General.</div>
+    <p>The Executive and Judicial Monitor Generals opened an inquiry. §9.9.a bars one Monitor from reviewing another's disclosure as a routine matter, so they did not audit his filing. They examined the evidence of concealment: the registry, the share transfer, the contract bid, and the JMC record. On Month 7, Day 3, they published their findings and recommended suspension.</p>
+    <p>Neither the Assembly nor either Consul could suspend Brekke. Only the Supreme Court could approve it, by a majority. The Court heard Brekke's lawyers, who argued the recommendation was the Assembly's revenge by other means, and noted that disagreement with a Monitor's findings is expressly not a ground. The Court agreed that it was not a ground, and found that this was not a disagreement. Concealing a disqualifying interest is serious misconduct by the Constitution's own words. It approved the suspension 6–3 on Month 7, Day 15.</p>
+  </div>
+
+  <h2>Acting Monitor, Removal Vote</h2>
+
+  <div class="beat">
+    <div class="beat-label">§9.1.d · §9.9 · Acting authority and removal</div>
+    <div class="beat-title">A suspension may continue for no more than 90 days unless removal proceedings have been initiated under §9.9. During suspension, acting authority operates under §9.1.d.</div>
+    <p>The most senior eligible member of the Legislative Monitor candidate pool by continuous tenure accepted designation and became Acting Legislative Monitor General the same day, with full authority. The suspension clock gave the system ninety days.</p>
+    <p>This time Halvorsen started removal. Her published grounds cited only the concealment and the failure to recuse, and said nothing about the revenue finding. With removal under way, the suspension could continue until the vote, subject to review by a court of whether it was still necessary. Brekke sought that review, and the court held the suspension was still necessary while a contract decision touching his family's company was pending.</p>
+    <p>The Elections Panel held the removal referendum at the next federal election, sixty-one days later. Removal needed 60% of votes cast, with no turnout floor. It received 71%. Brekke was removed, and the Supreme Court began the nomination process for a successor under §9.3.</p>
+  </div>
+
+  <h2>What Happened to the Finding</h2>
+
+  <p>Assembly leaders said the scandal had discredited the revenue audit. It had not. §9.5 makes Monitor findings permanent, and no one outside the issuing Monitor may alter or withdraw them. The Acting Legislative Monitor General reviewed the audit's data and method and published a note: the figures were drawn from the Republic's own revenue records, the standard was the JMC's published standard, and Ashgrove Analytics had played no part. The finding stood.</p>
+
+  <p>The independent review contract was re-tendered without Ashgrove. The forecasting review the Assembly had chosen went ahead, and two budgets later the Assembly's revenue forecasts were within 1% of collections.</p>
+
+  <div class="finding">
+    <div class="finding-label">What This Scenario Tests</div>
+    <p>§9.5.a gives a Monitor's finding force through publicity, not command. The audited body must answer in public within the statutory period, and it may answer by disagreeing. Whatever it does next is its own choice. The finding stays on the permanent record either way.</p>
+    <p>The Constitution keeps the audited body away from its auditor. Only a Consul can start removal of the Legislative Monitor General, and only for misconduct or abuse of office. When the Assembly's allies asked for removal over the finding itself, there was no ground and no route.</p>
+    <p>Suspension is built for the real case. Two of the three Monitors must find evidence of serious misconduct, an institution outside the suspected Monitor's mandate must approve, and a suspension lasts ninety days unless removal begins. The Acting Monitor General has full authority in the meantime. Each step was published, and the person removed had a court available at each stage.</p>
+    <p>The scandal and the finding were separate questions, and the Constitution kept them separate. Removing the man who wrote the audit did not remove the audit.</p>
+  </div>
+
+</div>
+<div class="scenario-nav"><a href="scenarios.html">← All Scenarios</a></div>
+  {% include "scenario-end.njk" %}
+  </main>
 
 {% include "footer.njk" %}
 
   <script src="nav.js"></script>
-</body></html>
+</body>
+</html>

@@ -226,6 +226,20 @@
       }
     },
     {
+      "src": "/scenario-the-restoration(?:\\.html)?",
+      "status": 308,
+      "headers": {
+        "Location": "/scenario-the-third-strike.html#restoration"
+      }
+    },
+    {
+      "src": "/scenario-first-nomination(?:\\.html)?",
+      "status": 308,
+      "headers": {
+        "Location": "/scenario-the-holdout.html#first-nomination"
+      }
+    },
+    {
       "src": "/",
       "dest": "/index.html"
     },

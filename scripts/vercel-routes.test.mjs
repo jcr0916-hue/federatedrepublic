@@ -66,6 +66,14 @@ test('moved Torenthia paths redirect from the main site to torenthia.org', () =>
   assert.deepEqual(resolve('example.vercel.app', '/atlas'), { redirect: 'https://torenthia.org/atlas.html', status: 308 });
 });
 
+test('merged scenarios redirect to the sections that absorbed them', () => {
+  const to = (p, t) => assert.deepEqual(resolve('thefederatedrepublic.org', p), { redirect: t, status: 308 }, p);
+  to('/scenario-the-restoration.html', '/scenario-the-third-strike.html#restoration');
+  to('/scenario-the-restoration', '/scenario-the-third-strike.html#restoration');
+  to('/scenario-first-nomination.html', '/scenario-the-holdout.html#first-nomination');
+  assert.deepEqual(resolve('thefederatedrepublic.org', '/scenario-the-holdout.html'), { dest: '/scenario-the-holdout.html' });
+});
+
 test('the staged Torenthia tree is not reachable on the main host', () => {
   assert.deepEqual(resolve('thefederatedrepublic.org', '/_torenthia/atlas.html'), { redirect: 'https://torenthia.org/atlas.html', status: 308 });
   assert.deepEqual(resolve('thefederatedrepublic.org', '/_torenthia/'), { redirect: 'https://torenthia.org/', status: 308 });
