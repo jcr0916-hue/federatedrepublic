@@ -1,0 +1,58 @@
+/* ---- GLOSSARY POP-UPS -------------------------------------------------
+   The glossaryDefine transform in eleventy.config.mjs marks the first use of
+   each uncommon term (definitions in _data/glossary.json) and links this file.
+   Without JavaScript the bubble shows on hover or focus; glossary-pop.js turns
+   a tap or click into one shared box that is always kept fully on screen. */
+.def{
+  text-decoration:underline dotted;
+  text-decoration-color:var(--gold2,#a8843a);
+  text-decoration-thickness:1.5px;
+  text-underline-offset:.22em;
+  cursor:help;
+  position:relative;
+  -webkit-tap-highlight-color:rgba(201,168,76,.25);
+}
+.def:focus-visible{outline:2px solid var(--gold2,#a8843a);outline-offset:2px;border-radius:2px}
+.def[aria-expanded="true"]{background:rgba(201,168,76,.18);border-radius:2px}
+
+/* Hover/focus bubble: the no-JavaScript fallback, and the desktop hover preview. */
+.def-pop{
+  position:absolute;left:0;bottom:calc(100% + .5rem);
+  width:min(20rem,calc(100vw - 2rem));
+  background:var(--ink,#0f1e38);color:#eee;
+  font-family:'Jost',sans-serif;font-size:.82rem;font-style:normal;font-weight:400;
+  line-height:1.5;text-align:left;letter-spacing:normal;text-transform:none;
+  padding:.6rem .8rem;border-radius:7px;
+  opacity:0;visibility:hidden;transform:translateY(4px);
+  transition:opacity .16s,transform .16s,visibility .16s;
+  z-index:60;box-shadow:0 8px 24px rgba(15,30,56,.28);pointer-events:none;
+}
+.def:hover .def-pop,.def:focus .def-pop{opacity:1;visibility:visible;transform:translateY(0)}
+/* With the script running, the shared box replaces the inline bubble
+   (touch screens never show the inline one, so it can't be cut off). */
+.defs-js .def:focus .def-pop,.defs-js .def[aria-expanded="true"] .def-pop{opacity:0;visibility:hidden}
+@media (hover:none){.defs-js .def-pop{display:none}}
+
+/* The shared box */
+.def-box{
+  position:absolute;z-index:1000;
+  width:min(22rem,calc(100vw - 24px));max-height:min(60vh,26rem);overflow:auto;
+  background:var(--ink,#0f1e38);color:#eee;
+  font-family:'Jost',sans-serif;font-size:.88rem;line-height:1.55;text-align:left;
+  font-style:normal;font-weight:400;letter-spacing:normal;text-transform:none;
+  padding:.75rem .95rem .85rem;border-radius:9px;border-top:2px solid var(--gold,#C9A84C);
+  box-shadow:0 10px 30px rgba(15,30,56,.35);
+}
+.def-box[hidden]{display:none}
+.def-box-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.75rem;margin-bottom:.3rem}
+.def-box-term{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:600;color:var(--gold,#C9A84C);line-height:1.2}
+.def-box-close{flex:none;background:none;border:0;color:rgba(238,238,238,.75);font-size:1.5rem;line-height:1;padding:0 .2rem;margin:-.2rem -.3rem 0 0;cursor:pointer;min-width:32px;min-height:32px}
+.def-box-close:hover,.def-box-close:focus-visible{color:var(--gold,#C9A84C)}
+.def-box-text{margin:0;color:#eee}
+.def-box-ref,.def-box-ref:visited{display:inline-block;margin-top:.55rem;color:var(--gold,#C9A84C);font-size:.8rem;text-decoration:underline;text-underline-offset:.2em}
+/* Phones: a panel along the bottom of the screen, inside the side margins. */
+.def-box.def-box-sheet{
+  position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));top:auto;
+  width:auto;max-height:55vh;font-size:.95rem;padding:.85rem 1rem 1rem;
+}
+@media print{.def-pop,.def-box{display:none!important}.def{text-decoration:none;position:static}}

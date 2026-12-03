@@ -90,32 +90,6 @@ const DIAGRAMS = {
   },
 };
 
-const GLOSSARY_BY_SECTION = {
-  '§1.16': ['Declaration of National Emergency', 'glossary.html#term-declaration-of-national-emergency'],
-  '§2.1': ['Dual Executive', 'glossary.html#term-dual-executive'],
-  '§2.4.a': ['Domain Officer', 'glossary.html#term-legat-consul-officer-appointment-removal'],
-  '§2.6': ['Constructive Vote of No Confidence', 'glossary.html#term-constructive-vote-of-no-confidence'],
-  '§2.7': ['Suspensive Veto', 'glossary.html#term-suspensive-veto'],
-  '§2.14': ['Council of Ministers', 'glossary.html#term-council-of-ministers-joint-executive-dual-executive'],
-  '§2.14.a': ['Coordination Failure Protocol', 'glossary.html#term-coordination-failure-protocol'],
-  '§3.7': ['Absolute Majority', 'glossary.html#term-absolute-majority'],
-  '§5.1': ['Civic Proficiency Assessment', 'glossary.html#term-civic-proficiency-assessment-naturalization'],
-  '§6.1': ['Legal Resident', 'glossary.html#term-legal-resident-two-stage-immigration'],
-  '§6.2': ['Non-Refoulement', 'glossary.html#term-non-refoulement'],
-  '§7.4': ['Disqualifying Offense', 'glossary.html#term-disqualifying-offense-federal-felony'],
-  '§11.1.a': ['Constitutional Pool Framework', 'glossary.html#term-constitutional-pool-framework'],
-  '§10.1': ['National Record System', 'glossary.html#term-national-record-system-nrs'],
-  '§10.2': ['Classification Ceiling', 'glossary.html#term-classification-ceiling-classified-records-sunlight'],
-  '§11.1': ['NRS Panel and Elections Panel', 'glossary.html#term-nrs-panel-elections-panel-panels'],
-  '§11.2': ['National Voting System', 'glossary.html#term-national-voting-system-nvs'],
-  '§12.1': ['Social State', 'glossary.html#term-social-state'],
-  '§14.1': ['Legislative Declaration of Defense', 'glossary.html#term-legislative-declaration-of-defense'],
-  '§15.2': ['Statehood Proceeding', 'glossary.html#term-provisional-membership-period'],
-  '§15.3': ['Mandatory Devolution', 'glossary.html#term-mandatory-devolution'],
-  '§17.3': ['Entrenchment Clause', 'glossary.html#term-entrenchment-clause'],
-  '§20.1': ['Associated Community', 'glossary.html#term-associated-community'],
-};
-
 function relatedQuickSheet(provisions) {
   const articles = [...new Set(provisions.map(p => articleNumber(p.num)).filter(Boolean))];
   for (const article of articles) {
@@ -152,31 +126,15 @@ function relatedDiagrams(provisions) {
   return out.map(d => ({ kind:'diagram', ...d }));
 }
 
-function relatedGlossary(provisions) {
-  for (const provision of provisions) {
-    const match = GLOSSARY_BY_SECTION[provision.num];
-    if (!match) continue;
-    return {
-      kind:'glossary',
-      title:match[0],
-      href:match[1],
-      note:'Glossary definition tied directly to this constitutional mechanism.',
-    };
-  }
-  return null;
-}
-
 function deterministicCompanionResources(provisions = [], max = 3) {
   const out = [];
   const sheet = relatedQuickSheet(provisions);
   const diagrams = relatedDiagrams(provisions);
-  const glossary = relatedGlossary(provisions);
 
   // Prefer one item of each complementary format before offering a second
   // diagram. The goal is breadth of explanation, not a longer link list.
   if (sheet) out.push(sheet);
   if (diagrams[0]) out.push(diagrams[0]);
-  if (glossary) out.push(glossary);
   out.push(...diagrams.slice(1));
 
   const seen = new Set();

@@ -3,11 +3,11 @@
    On first visit: cache everything. On repeat visits: instant load.
    On offline: serve cached version. */
 
-const CACHE = 'fr-v38';
+const CACHE = 'fr-v39';
 
 const PAGES = [
   '/', '/index.html',
-  '/annotated.html', '/scenarios.html', '/glossary.html',
+  '/annotated.html', '/scenarios.html',
   '/diagrams.html',  '/sources.html',
   '/constitutional-history.html',
   '/constitution-current.pdf'

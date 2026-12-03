@@ -19,7 +19,6 @@ export default [
   { label: 'The Constitution', links: [
     ['Read the Constitution', 'annotated.html'],
     ['Scenario Library', 'scenarios.html'],
-    ['Glossary', 'glossary.html'],
     ['The Federated Republic home', 'index.html'],
   ] },
 ];

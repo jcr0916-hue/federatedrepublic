@@ -4,113 +4,366 @@
     "citation": ["§3.7", "§2.6"],
     "autoMatch": true,
     "popup": "A majority of a chamber's full seated membership — counted against every seat filled, not just the members present or voting.",
-    "detail": "The standard threshold for passing legislation under §3.7, and the bar for removing a Civic Consul under §2.6's constructive vote of no confidence. Counting against full membership rather than attendance means a thin turnout cannot lower the bar — abstaining or being absent has the same practical effect as voting no."
+    "detail": "The standard threshold for passing legislation under §3.7, and the bar for removing a Civic Consul under §2.6's constructive vote of no confidence. Counting against full membership rather than attendance means a thin turnout cannot lower the bar — abstaining or being absent has the same practical effect as voting no.",
+    "ref": "s3-7"
   },
   "dual-executive": {
     "label": "Dual Executive",
     "citation": ["§2.1", "§2.5", "§2.14"],
     "autoMatch": true,
     "popup": "Two separately selected executives with enumerated, non-overlapping domains — neither one is head of government alone.",
-    "detail": "The Legat Consul (§2.1) holds military command, foreign affairs, and external intelligence. The Civic Consul (§2.5) holds residual authority over everything else. They are selected differently, removed differently, and neither can act in the other's domain. The Council of Ministers (§2.14) is where their domains coordinate — it recommends and aligns positions, but exercises no executive authority of its own."
+    "detail": "The Legat Consul (§2.1) holds military command, foreign affairs, and external intelligence. The Civic Consul (§2.5) holds residual authority over everything else. They are selected differently, removed differently, and neither can act in the other's domain. The Council of Ministers (§2.14) is where their domains coordinate — it recommends and aligns positions, but exercises no executive authority of its own.",
+    "ref": "s2-1"
   },
   "classification-ceiling": {
     "label": "Classification Ceiling",
     "citation": ["§10.2"],
     "autoMatch": true,
     "popup": "25 years maximum, extendable once by five — and never past 30 under any circumstances.",
-    "detail": "On expiry the NRS Panel publishes the record automatically, with no government act required. The single 5-year extension takes effect when the executive that classified the record publishes a justification, which the EM assesses and reports on — though that finding binds no one. Records may be classified only where required to protect national security. Any person with standing may petition at any time for release: the court orders release of every portion whose classification is not required to protect national security, and publishes the redactions and the ground for each."
+    "detail": "On expiry the NRS Panel publishes the record automatically, with no government act required. The single 5-year extension takes effect when the executive that classified the record publishes a justification, which the EM assesses and reports on — though that finding binds no one. Records may be classified only where required to protect national security. Any person with standing may petition at any time for release: the court orders release of every portion whose classification is not required to protect national security, and publishes the redactions and the ground for each.",
+    "ref": "s10-2"
   },
   "officer-removal": {
     "label": "Constitutional Officer Removal",
     "citation": ["§9.9"],
     "autoMatch": true,
     "popup": "Two separate tracks: Monitor Generals are removed by national referendum, other independent officers within §9.9’s scope by a two-thirds vote of both chambers.",
-    "detail": "For Monitor Generals, removal is initiated by the branch that Monitor does not audit — for the Executive Monitor, the Legislature by concurrent resolution — and completed only by a national referendum at 60% of votes cast with 55% participation. Filing does not suspend the Monitor General, and a failed referendum bars the same grounds for the rest of the term. For other independent officers within §9.9’s scope, one-third of either chamber or two Monitor Generals may initiate, and removal requires a concurrent two-thirds vote of each chamber on statutory grounds."
+    "detail": "For Monitor Generals, removal is initiated by the branch that Monitor does not audit — for the Executive Monitor, the Legislature by concurrent resolution — and completed only by a national referendum at 60% of votes cast with 55% participation. Filing does not suspend the Monitor General, and a failed referendum bars the same grounds for the rest of the term. For other independent officers within §9.9’s scope, one-third of either chamber or two Monitor Generals may initiate, and removal requires a concurrent two-thirds vote of each chamber on statutory grounds.",
+    "ref": "s9-9"
   },
   "electoral-mandate-inviolability": {
     "label": "Inviolability of Electoral Mandates",
     "citation": ["§7.9"],
     "autoMatch": true,
     "popup": "An elected officer serves their full term — no branch, court, Monitor, or agency can cut it short outside the paths this Constitution names.",
-    "detail": "The only exceptions are chamber expulsion, State-law recall, and removal mechanisms expressly provided by the Constitution, subject to §7.5. Creating any new way for the people to shorten a mandate requires a constitutional amendment, not a statute. Paragraph (2) runs the staggered terms of Supreme Court justices and Monitor Generals on a fixed clock: each term begins and ends on schedule, an acting or temporary officer serves within it, and a late successor serves its remainder. Expulsion, recall, and removal are political processes rather than legal ones — they end an officer's tenure without shielding them from criminal prosecution or civil liability for the underlying conduct."
+    "detail": "The only exceptions are chamber expulsion, State-law recall, and removal mechanisms expressly provided by the Constitution, subject to §7.5. Creating any new way for the people to shorten a mandate requires a constitutional amendment, not a statute. Paragraph (2) runs the staggered terms of Supreme Court justices and Monitor Generals on a fixed clock: each term begins and ends on schedule, an acting or temporary officer serves within it, and a late successor serves its remainder. Expulsion, recall, and removal are political processes rather than legal ones — they end an officer's tenure without shielding them from criminal prosecution or civil liability for the underlying conduct.",
+    "ref": "s7-9"
   },
   "constructive-vote-no-confidence": {
     "label": "Constructive Vote of No Confidence",
     "citation": ["§2.6"],
     "autoMatch": true,
     "popup": "The Assembly can only remove a Civic Consul by naming their replacement in the same vote.",
-    "detail": "A confidence vote that does not name a successor has no effect. This makes removal an act of choosing a different government rather than simply ending the current one — the office never falls vacant, and a coalition that can agree on removal but not on a replacement cannot force a crisis."
+    "detail": "A confidence vote that does not name a successor has no effect. This makes removal an act of choosing a different government rather than simply ending the current one — the office never falls vacant, and a coalition that can agree on removal but not on a replacement cannot force a crisis.",
+    "ref": "s2-6"
   },
   "legat-consul": {
     "label": "Legat Consul",
     "citation": ["§2.1", "§2.2", "§2.3"],
     "autoMatch": true,
     "popup": "The directly elected executive who commands the military and runs foreign affairs and external intelligence.",
-    "detail": "The Legat Consul (§2.1) holds military command, force employment, foreign affairs, external intelligence, trade agreements, and relations with indigenous nations. The term is four years, with a 12-year lifetime maximum. The Civic Consul holds everything else; neither may act in the other's domain."
+    "detail": "The Legat Consul (§2.1) holds military command, force employment, foreign affairs, external intelligence, trade agreements, and relations with indigenous nations. The term is four years, with a 12-year lifetime maximum. The Civic Consul holds everything else; neither may act in the other's domain.",
+    "ref": "s2-1"
   },
   "civic-consul": {
     "label": "Civic Consul",
     "citation": ["§2.5", "§2.6"],
     "autoMatch": true,
     "popup": "The executive chosen by and accountable to the Assembly who runs domestic government, from policy and the civil service to the budget.",
-    "detail": "The Civic Consul (§2.5) holds residual executive authority: domestic policy, regulatory frameworks, preparing the civic-domain budget, the civil service, and social state administration. The Assembly can remove a Civic Consul only through a constructive vote of no confidence that elects a named successor at the same time (§2.6). The lifetime maximum is 12 years."
+    "detail": "The Civic Consul (§2.5) holds residual executive authority: domestic policy, regulatory frameworks, preparing the civic-domain budget, the civil service, and social state administration. The Assembly can remove a Civic Consul only through a constructive vote of no confidence that elects a named successor at the same time (§2.6). The lifetime maximum is 12 years.",
+    "ref": "s2-5"
   },
   "assembly": {
     "label": "Assembly",
     "citation": ["§3.1", "§3.2"],
-    "autoMatch": true,
-    "notAfter": ["State","Territorial","Territory","Local","Aldenmere","Arvane","Caldenmere","Corindal","Harren","Kelvant","Merath","Norvane","Orath","Rhovane","Selvane","Varek","Solara","Morantine","Verdmont","Korda"],
+    "autoMatch": false,
+    "notAfter": ["State", "Territorial", "Territory", "Local", "Aldenmere", "Arvane", "Caldenmere", "Corindal", "Harren", "Kelvant", "Merath", "Norvane", "Orath", "Rhovane", "Selvane", "Varek", "Solara", "Morantine", "Verdmont", "Korda"],
     "popup": "The chamber of the Legislature where every bill begins. Seats are allocated by population, with at least one per State and Territory.",
-    "detail": "All legislation originates in the Assembly (§3.1). Districts use ranked-choice voting, and seats are allocated by the Webster method on population, with a minimum of one seat for each State and Territory (§3.2). The Assembly also chooses the Civic Consul (§2.6)."
+    "detail": "All legislation originates in the Assembly (§3.1). Districts use ranked-choice voting, and seats are allocated by the Webster method on population, with a minimum of one seat for each State and Territory (§3.2). The Assembly also chooses the Civic Consul (§2.6).",
+    "ref": "s3-2"
   },
   "senate": {
     "label": "Senate",
     "citation": ["§3.1", "§3.5"],
-    "autoMatch": true,
-    "notAfter": ["State","Territorial","Territory","Local","Aldenmere","Arvane","Caldenmere","Corindal","Harren","Kelvant","Merath","Norvane","Orath","Rhovane","Selvane","Varek","Solara","Morantine","Verdmont","Korda"],
+    "autoMatch": false,
+    "notAfter": ["State", "Territorial", "Territory", "Local", "Aldenmere", "Arvane", "Caldenmere", "Corindal", "Harren", "Kelvant", "Merath", "Norvane", "Orath", "Rhovane", "Selvane", "Varek", "Solara", "Morantine", "Verdmont", "Korda"],
     "popup": "The upper chamber of the Legislature: two senators from every State, serving staggered six-year terms.",
-    "detail": "Each State sends two senators regardless of population, elected to staggered six-year terms with a two-term limit (§3.5). The Senate reviews and may amend bills the Assembly has passed, and must act within 90 days (§3.1)."
+    "detail": "Each State sends two senators regardless of population, elected to staggered six-year terms with a two-term limit (§3.5). The Senate reviews and may amend bills the Assembly has passed, and must act within 90 days (§3.1).",
+    "ref": "s3-5"
   },
   "legislative-monitor": {
     "label": "Legislative Monitor",
     "citation": ["§9.1", "§9.1.a"],
     "autoMatch": true,
     "popup": "An independent watchdog that audits the Legislature and publishes its findings. Its findings inform; they do not bind.",
-    "detail": "One of three Monitors (§9.1). The Legislative Monitor audits the Legislature for fiscal accuracy and constitutional compliance, including the census and Assembly districting, and audits how the Elections Panel handles referendum eligibility (§9.1.a). Monitors observe, assess, and publish; their findings are not binding unless the Constitution expressly attaches a consequence."
+    "detail": "One of three Monitors (§9.1). The Legislative Monitor audits the Legislature for fiscal accuracy and constitutional compliance, including the census and Assembly districting, and audits how the Elections Panel handles referendum eligibility (§9.1.a). Monitors observe, assess, and publish; their findings are not binding unless the Constitution expressly attaches a consequence.",
+    "ref": "s9-1a"
   },
   "executive-monitor": {
     "label": "Executive Monitor",
     "citation": ["§9.1", "§9.1.b"],
     "autoMatch": true,
     "popup": "An independent watchdog that audits both Consuls, their ministers, and federal agencies, and publishes its findings.",
-    "detail": "One of three Monitors (§9.1). The Executive Monitor audits both executives, their ministers and officers, the Monetary Authority, and federal administrative agencies for constitutional compliance (§9.1.b). Monitors hold an information-only mandate; each Monitor General serves one 10-year term."
+    "detail": "One of three Monitors (§9.1). The Executive Monitor audits both executives, their ministers and officers, the Monetary Authority, and federal administrative agencies for constitutional compliance (§9.1.b). Monitors hold an information-only mandate; each Monitor General serves one 10-year term.",
+    "ref": "s9-1b"
   },
   "judicial-monitor": {
     "label": "Judicial Monitor",
     "citation": ["§9.1", "§9.1.c"],
     "autoMatch": true,
     "popup": "An independent watchdog that audits the courts, the Elections Panel, and compliance with treaties and compacts.",
-    "detail": "One of three Monitors (§9.1). The Judicial Monitor audits the courts and judicial officers, the Elections Panel, and compliance with constitutional treaty and compact obligations (§9.1.c). Findings are published to the National Record System and are not binding on their own."
+    "detail": "One of three Monitors (§9.1). The Judicial Monitor audits the courts and judicial officers, the Elections Panel, and compliance with constitutional treaty and compact obligations (§9.1.c). Findings are published to the National Record System and are not binding on their own.",
+    "ref": "s9-1c"
   },
   "elections-panel": {
     "label": "Elections Panel",
     "citation": ["§11.1", "§11.2"],
     "autoMatch": true,
     "popup": "The independent body that runs the Republic's elections, referendums, and candidate pools, and certifies every federal result.",
-    "detail": "The Elections Panel (§11.1) maintains the National Voting System, sets federal election standards, administers referendums and confirmation votes, keeps the constitutional candidate pools and registries, runs the selection lotteries, and certifies all federal election results. It is independent of the NRS Panel and of any single appointing authority."
+    "detail": "The Elections Panel (§11.1) maintains the National Voting System, sets federal election standards, administers referendums and confirmation votes, keeps the constitutional candidate pools and registries, runs the selection lotteries, and certifies all federal election results. It is independent of the NRS Panel and of any single appointing authority.",
+    "ref": "s11-1"
   },
   "national-record-system": {
     "label": "National Record System",
     "citation": ["§10.1"],
     "autoMatch": true,
     "popup": "The Republic's permanent, tamper-evident public record, free for every Inhabitant. Official acts, findings, and certifications are published here (the NRS).",
-    "detail": "The National Record System (§10.1) is where every constitutional act, order, finding, certification, designation, declaration, and determination is published as a permanent record. It is freely accessible to every Inhabitant at no cost. In the Record on this site, these entries appear as official records."
+    "detail": "The National Record System (§10.1) is where every constitutional act, order, finding, certification, designation, declaration, and determination is published as a permanent record. It is freely accessible to every Inhabitant at no cost. In the Record on this site, these entries appear as official records.",
+    "ref": "s10-1",
+    "aliases": ["NRS"]
   },
   "statehood-audit": {
     "label": "Statehood Audit",
     "citation": ["§15.2"],
     "autoMatch": true,
     "popup": "The review that tests whether a Territory is ready to become a State. It starts by a Territory resolution or a citizen petition.",
-    "detail": "A Territory's elected governing authority may request a Statehood Audit by resolution, or citizens may trigger one by petition signed by 5–15% of eligible voters and certified by the Elections Panel (§15.2). Each Monitor audits its portion and publishes findings. The audit examines elections, government capacity, fiscal capacity, the rule of law, and compliance with Article I."
+    "detail": "A Territory's elected governing authority may request a Statehood Audit by resolution, or citizens may trigger one by petition signed by 5–15% of eligible voters and certified by the Elections Panel (§15.2). Each Monitor audits its portion and publishes findings. The audit examines elections, government capacity, fiscal capacity, the rule of law, and compliance with Article I.",
+    "ref": "s15-2"
+  },
+  "acting-civic-consul": {
+    "label": "Acting Civic Consul",
+    "citation": ["§2.16"],
+    "autoMatch": true,
+    "ref": "s2-16",
+    "popup": "The officer who carries the Civic Consul's domestic authority while the Civic Consul is incapacitated: the Assembly Speaker first, then statute-designated officers, then the longest-serving Assembly member."
+  },
+  "associated-community": {
+    "label": "Associated Community",
+    "citation": ["§20.1"],
+    "autoMatch": true,
+    "ref": "s20-1",
+    "popup": "A fully sovereign nation in a voluntary Compact relationship with the Republic. It is not a State or Territory. It must respect the non-derogable rights, but the Republic's own system of government does not apply to it.",
+    "aliases": ["Associated Communities"]
+  },
+  "civic-proficiency-assessment": {
+    "label": "Civic Proficiency Assessment",
+    "citation": ["§5.1"],
+    "autoMatch": true,
+    "ref": "s5-1",
+    "popup": "The independent civics and constitution test every applicant for citizenship takes. It may not test political opinion or cultural loyalty."
+  },
+  "constitutional-pool": {
+    "label": "Constitutional Pool",
+    "citation": ["§11.1.a"],
+    "autoMatch": true,
+    "ref": "s11-1a",
+    "popup": "A public list of people who meet objective constitutional criteria, kept by the Elections Panel, from which certain officers are drawn by lottery. Every pool has at least five members.",
+    "aliases": ["constitutional pools"]
+  },
+  "domain-officer": {
+    "label": "Domain Officer",
+    "citation": ["§2.4.a"],
+    "autoMatch": true,
+    "ref": "s2-4a",
+    "popup": "A person the Legat Consul appoints, with Senate confirmation, to run part of the Legat Consul's domain. Domain officers sit on the Council of Ministers.",
+    "aliases": ["domain officers"]
+  },
+  "consular-veto": {
+    "label": "Consular Veto",
+    "citation": ["§2.3.a"],
+    "autoMatch": true,
+    "ref": "s2-3a",
+    "popup": "The Legat Consul's veto over bills that raise a real constitutional concern in the security domain. Unless the Senate overrides by two-thirds, the bill lapses for the session."
+  },
+  "coordination-failure-protocol": {
+    "label": "Coordination Failure Protocol",
+    "citation": ["§2.14.a"],
+    "autoMatch": true,
+    "ref": "s2-14a",
+    "popup": "For an emergency that crosses both executives' domains: the two Consuls agree on a temporary operational lead, or either asks the Supreme Court to decide quickly."
+  },
+  "council-of-ministers": {
+    "label": "Council of Ministers",
+    "citation": ["§2.14"],
+    "autoMatch": true,
+    "ref": "s2-14",
+    "popup": "The Legat Consul's domain officers and the Civic Consul's ministers meeting together. It coordinates and recommends but holds no executive power of its own."
+  },
+  "domain-default": {
+    "label": "Domain Default",
+    "citation": ["§2.1"],
+    "autoMatch": true,
+    "ref": "s2-1",
+    "popup": "When the two executives dispute whose domain an action falls in, each keeps doing only what is clearly theirs and the disputed action waits for the Supreme Court."
+  },
+  "disqualifying-offense": {
+    "label": "Disqualifying Offense",
+    "citation": ["§7.4"],
+    "autoMatch": true,
+    "ref": "s7-4",
+    "popup": "A conviction for insurrection, rebellion or treason against the Republic, or for subverting a federal election. These four are the only crimes that bar a person from federal office.",
+    "aliases": ["Disqualifying Offenses"]
+  },
+  "emergency-designee": {
+    "label": "Emergency Designee",
+    "citation": ["§2.9.a"],
+    "autoMatch": true,
+    "ref": "s2-9a",
+    "popup": "If federal authority collapses entirely, the head of the first reachable State on a public lot list steps in, with only the powers needed to restore the Republic's institutions, for six months at most."
+  },
+  "state-emergency-council": {
+    "label": "State Emergency Council",
+    "citation": ["§2.9.a"],
+    "autoMatch": true,
+    "ref": "s2-9a",
+    "popup": "The other reachable State heads who serve alongside the Emergency Designee while federal authority is being restored."
+  },
+  "entrenchment-clause": {
+    "label": "Entrenchment Clause",
+    "citation": ["§17.3"],
+    "autoMatch": true,
+    "ref": "s17-3",
+    "popup": "No amendment, however it is passed, can remove a non-derogable right. Those rights can be expanded but never taken away."
+  },
+  "early-departure-clause": {
+    "label": "Early Departure Clause",
+    "citation": ["§7.4"],
+    "autoMatch": true,
+    "ref": "s7-4",
+    "popup": "Leaving office early, by resignation, expulsion or recall, still counts as a full term for term limits, so resigning cannot be used to dodge them."
+  },
+  "reconsideration-notice": {
+    "label": "Reconsideration Notice",
+    "citation": ["§2.7"],
+    "autoMatch": true,
+    "ref": "s2-7",
+    "popup": "The Civic Consul's advisory list of changes recommended to a bill, with reasons. The Assembly may withdraw the bill, but only the Legislature can rewrite it: there is no line-item veto.",
+    "aliases": ["Reconsideration Notices"]
+  },
+  "independent-statutory-agency": {
+    "label": "Independent Statutory Agency",
+    "citation": ["§3.9"],
+    "autoMatch": true,
+    "ref": "s3-9",
+    "popup": "An agency created by statute whose leaders serve fixed terms and can be removed only for misconduct, incapacity or incompetence, not over policy.",
+    "aliases": ["Independent Statutory Agencies"]
+  },
+  "founding-status-election": {
+    "label": "Founding Status Election",
+    "citation": ["§16.2"],
+    "autoMatch": true,
+    "ref": "s16-2",
+    "popup": "A recognized Indigenous nation's choice, during the Transition Window, between Associated Community status and joining the Republic as a Territory."
+  },
+  "joint-monitor-council": {
+    "label": "Joint Monitor Council",
+    "citation": ["§9.7"],
+    "autoMatch": true,
+    "ref": "s9-7",
+    "popup": "The three Monitor Generals acting together on matters that cross their separate mandates. It cannot override an individual Monitor.",
+    "aliases": ["JMC"]
+  },
+  "monitor-general": {
+    "label": "Monitor General",
+    "citation": ["§9.1"],
+    "autoMatch": true,
+    "ref": "s9-1",
+    "popup": "The head of one of the three Monitors, which audit the Legislature, the executives and the courts. Each serves a single ten-year term, and their findings inform rather than command.",
+    "aliases": ["Monitor Generals"]
+  },
+  "national-voting-system": {
+    "label": "National Voting System",
+    "citation": ["§11.2"],
+    "autoMatch": true,
+    "ref": "s11-2",
+    "popup": "The voting platform run by the Elections Panel. It must keep ballots secret while staying publicly auditable, and it may not store voters' identities.",
+    "aliases": ["NVS"]
+  },
+  "nrs-panel": {
+    "label": "NRS Panel",
+    "citation": ["§11.1"],
+    "autoMatch": true,
+    "ref": "s11-1",
+    "popup": "The independent panel that runs the National Record System, the public record of official acts."
+  },
+  "national-endowment": {
+    "label": "National Endowment",
+    "citation": ["§12.4"],
+    "autoMatch": true,
+    "ref": "s12-4",
+    "popup": "A reserve fund, managed by the Monetary Authority, that keeps Social State guarantees paid for during a certified severe drop in revenue."
+  },
+  "non-refoulement": {
+    "label": "Non-Refoulement",
+    "citation": ["§1.18"],
+    "autoMatch": true,
+    "ref": "s1-18",
+    "popup": "An absolute ban on sending anyone to a place where they face a real risk of persecution, torture or death, whatever their immigration status. It cannot be suspended, even in an emergency."
+  },
+  "parallel-authentication-system": {
+    "label": "Parallel Authentication System",
+    "citation": ["§10.1"],
+    "autoMatch": true,
+    "ref": "s10-1",
+    "popup": "A backup record system, kept by the Judicial Monitor and fully separate from the NRS, that records every official act at all times so government can continue if the NRS fails."
+  },
+  "optional-referendum": {
+    "label": "Optional Referendum",
+    "citation": ["§13.1"],
+    "autoMatch": true,
+    "ref": "s13-1",
+    "popup": "Within ninety days after a law is enacted, citizens can petition to put it to a public vote. A simple majority repeals it.",
+    "aliases": ["optional referendums"]
+  },
+  "statehood-proceeding": {
+    "label": "Statehood Proceeding",
+    "citation": ["§15.2"],
+    "autoMatch": true,
+    "ref": "s15-2",
+    "popup": "The path from Territory to State: two compliant audits, each approved by the Legislature. The second approval makes the Territory a State.",
+    "aliases": ["Statehood Proceedings"]
+  },
+  "registry-integrity-standards": {
+    "label": "Registry Integrity Standards",
+    "citation": ["§11.1.a"],
+    "autoMatch": true,
+    "ref": "s11-1a",
+    "popup": "The rules that keep constitutional pools fair: criteria must be objective, nobody is excluded for ideology, and every exclusion is published and can be challenged in court."
+  },
+  "suspensive-veto": {
+    "label": "Suspensive Veto",
+    "citation": ["§2.7"],
+    "autoMatch": true,
+    "ref": "s2-7",
+    "popup": "The Civic Consul's veto. It sets a bill aside for one month; the Senate can override by two-thirds, or the bill must pass both chambers again. A new Civic Consul cannot sign a tabled bill."
+  },
+  "public-confirmation": {
+    "label": "Public Confirmation",
+    "citation": ["§4.4.a"],
+    "autoMatch": true,
+    "ref": "s4-4a",
+    "popup": "If a Supreme Court seat stalls because no one is nominated or the Senate does not vote, the temporary justice goes before voters at the next federal election and needs 60% to be confirmed."
+  },
+  "social-state": {
+    "label": "Social State",
+    "citation": ["§12.1"],
+    "autoMatch": true,
+    "ref": "s12-1",
+    "popup": "The Republic's binding duty to give every inhabitant basic healthcare, enough support for basic living conditions, and free schooling for children."
+  },
+  "state-plurality-requirement": {
+    "label": "State Plurality Requirement",
+    "citation": ["§7.1"],
+    "autoMatch": true,
+    "ref": "s7-1",
+    "popup": "To win the Legat Consul election outright, a candidate needs a national majority and must also lead in most States, unless they win 60% nationally."
+  },
+  "non-derogable-rights": {
+    "label": "Non-Derogable Rights",
+    "citation": ["§1.16.a"],
+    "autoMatch": true,
+    "ref": "s1-16a",
+    "popup": "The rights that can never be suspended, not even in a declared emergency, and that no amendment can remove.",
+    "aliases": ["non-derogable right", "non-derogable"]
   }
 }

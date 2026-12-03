@@ -1,6 +1,6 @@
 /* Site search for the Federated Republic: one box that jumps, searches and (optionally) asks.
    - "Article III", "art 3", "§2.6", "section 3.7"   → straight to that spot in the annotated Constitution
-   - titles of scenarios, quick sheets, diagrams, glossary terms and pages → straight to them
+   - titles of scenarios, quick sheets, diagrams, defined terms and pages → straight to them
    - anything else                                    → ranked results across all of the above, including provision text
    - a real question ("how is a law made?")           → the same results plus the optional Ask the Constitution tool
    Everything runs in the browser from data the site already ships (site-search-data.js, search-index.js);
@@ -13,7 +13,7 @@
   const STOP = new Set('a an and are as at be by can do does for from get got how i in is it of on or the to was what when where which who why with you my me'.split(' '));
   const QUESTION_START = /^(who|what|when|where|why|how|can|could|does|do|did|is|are|may|must|should|will|would|which)\b/;
   const LEAD = /^(?:please\s+)?(?:take me to|bring me to|go to|jump to|navigate to|show me|open|read|find|where is|where's|look up)\s+/;
-  const GROUPS = [['jump', 'Go to'], ['article', 'Articles'], ['provision', 'Provisions'], ['scenario', 'Scenarios'], ['sheet', 'Quick sheets'], ['term', 'Glossary'], ['diagram', 'Diagrams'], ['page', 'Pages']];
+  const GROUPS = [['jump', 'Go to'], ['article', 'Articles'], ['provision', 'Provisions'], ['scenario', 'Scenarios'], ['sheet', 'Quick sheets'], ['term', 'Defined terms'], ['diagram', 'Diagrams'], ['page', 'Pages']];
   const GROUP_LIMIT = {jump: 1, article: 3, provision: 5, scenario: 4, sheet: 3, term: 3, diagram: 2, page: 3};
 
   function romanToInt(text) {
@@ -195,7 +195,7 @@
     const id = 'fs' + (++uid);
     host.innerHTML =
       '<form class="fs-form" role="search" autocomplete="off">' +
-      '<label class="sr-only" for="' + id + '-q">Search the Constitution, scenarios, quick sheets and glossary</label>' +
+      '<label class="sr-only" for="' + id + '-q">Search the Constitution, scenarios, quick sheets and defined terms</label>' +
       '<div class="fs-row"><svg class="fs-icon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>' +
       '<input id="' + id + '-q" class="fs-input" type="text" role="combobox" aria-expanded="false" aria-controls="' + id + '-list" aria-autocomplete="list" enterkeyhint="go" spellcheck="false" placeholder="' + esc(options.placeholder || 'Try “Article III”, “§2.6”, or “how is a law made?”') + '">' +
       '<button class="fs-go" type="submit">Go</button></div>' +
@@ -213,7 +213,7 @@
     function close() { list.hidden = true; input.setAttribute('aria-expanded', 'false'); setActive(-1); }
 
     function suggestions() {
-      const picks = ['Article III', '§2.6', 'How is a law made?', 'quick sheets', 'glossary'];
+      const picks = ['Article III', '§2.6', 'How is a law made?', 'quick sheets', 'Suspensive Veto'];
       list.innerHTML = '<p class="fs-hint">Jump to a place, search the text, or ask a question.</p><div class="fs-chips">' +
         picks.map(p => '<button type="button" class="fs-chip" data-q="' + esc(p) + '">' + esc(p) + '</button>').join('') + '</div>';
       options_ = []; setActive(-1);

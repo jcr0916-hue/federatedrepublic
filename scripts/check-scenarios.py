@@ -25,7 +25,7 @@ library = Path('_site/scenarios.html').read_text()
 data = json.loads(subprocess.check_output(['node', '--input-type=module', '-e',
     "import {loadScenarios} from './lib/scenarios.mjs'; console.log(JSON.stringify(loadScenarios()));"], text=True))
 entries = data['entries']
-visible = html.unescape(re.sub(r'<[^>]+>', '', re.sub(r'<span class="def-pop">.*?</span>', '', library, flags=re.S)))
+visible = html.unescape(re.sub(r'<[^>]+>', '', re.sub(r'<span class="def-pop"[^>]*>.*?</span>', '', library, flags=re.S)))
 catalog_pages = {p.name for p in pages if not re.search(r'^scenarioLibrary:\s*false\s*$', p.read_text(), re.M)}
 assert len(entries) == len(catalog_pages) == len({e['href'] for e in entries})
 assert {e['href'] for e in entries} == catalog_pages

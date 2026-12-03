@@ -89,7 +89,7 @@ test('actual Eleventy config includes front matter and data/templates but exclud
     write(source, fs.readFileSync(path.join(repo, source)));
   }
   // The real service worker references these offline pages.
-  for (const name of ['annotated','scenarios','glossary','diagrams','sources','constitutional-history','torenthia','quicksheets','atlas','survey','contact']) write(name + '.html', '<p>offline page</p>');
+  for (const name of ['annotated','scenarios','diagrams','sources','constitutional-history','torenthia','quicksheets','atlas','survey','contact']) write(name + '.html', '<p>offline page</p>');
   write('_data/assetProbe.json', '{"nested":{"image":"data-probe.png"}}');
   write('_includes/probe.njk', '<img src="{{ assetProbe.nested.image }}">');
   write('index.html', '---\nworldImage: front-probe.webp\n---\n{% include "probe.njk" %}');

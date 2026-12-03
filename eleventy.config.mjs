@@ -119,7 +119,7 @@ export default function (eleventyConfig) {
   // Assets Eleventy does not template — copy through untouched.
   // If any of these is missing from _site, every page that uses it 404s.
   const passthrough = [
-    "site.css", "links.css", "republic.css", "nav.js", "site-search.js", "discovery.js", "related-rail.js", "map-data.js", "search-index.js", "sw.js",
+    "site.css", "links.css", "republic.css", "nav.js", "glossary-pop.js", "glossary-pop.css", "site-search.js", "discovery.js", "related-rail.js", "map-data.js", "search-index.js", "sw.js",
     "favicon.ico", "favicon-32.png", "apple-touch-icon.png",
     "torenthia.css", "fonts/torenthia", "torenthia-favicon-32.png", "torenthia-apple-touch-icon.png", "torenthia-share.png",
     "verentum-four-founders-card.webp",
@@ -160,17 +160,20 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("*.txt");
 
   // ---- GLOSSARY AUTO-DEFINE ----------------------------------------------
-  // Wraps the FIRST occurrence of each glossary term on each page in a
-  // <span class="def"> so the definition pops on hover (desktop) or tap
-  // (mobile, via tabindex + :focus). Definitions live in _data/glossary.json;
-  // edit there once and every page updates on the next build.
+  // There is no separate glossary page: definitions appear in place. This
+  // transform wraps the FIRST occurrence of each glossary term on each page
+  // (on the Constitution, the first in each Article) in a <span class="def">
+  // with a gold underline. Hover previews it on desktop; tap or click opens it
+  // (glossary-pop.js keeps the box fully on screen, as a bottom panel on
+  // phones). Definitions live in _data/glossary.json; edit there once and
+  // every page updates on the next build. Only uncommon terms belong there.
   //
   // Deliberately conservative about WHERE it will match:
   //   - never inside a tag (attributes, hrefs, class names)
   //   - never inside <a>, <script>, <style>, <code>, or an existing .def
   //   - never inside headings (h1-h4) or the page <title>
-  //   - only terms with "autoMatch": true
-  //   - only the first occurrence per page, so long pages don't get littered
+  //   - only terms with "autoMatch": true (label or any of its "aliases")
+  //   - only the first occurrence per page (per Article on annotated.html)
   // Provision ↔ scenario ↔ quick sheet links, built from the same bridges the scenario pages show.
   let crossLinks;
   eleventyConfig.on('eleventy.before', () => { crossLinks = undefined; });
@@ -194,7 +197,7 @@ export default function (eleventyConfig) {
     // popups must not reinterpret State prose or the State constitutional text.
     // Territorial Compact pages carry their own text and are likewise left unannotated.
     // The federal print page likewise contains only canonical text.
-    if (/\/(?:glossary|constitution-print|state-constitution-[a-z]+|territory-[a-z]+-compact|torenthia-state-[a-z]+)\.html$/.test(this.page.inputPath || "")) return content;
+    if (/\/(?:constitution-print|state-constitution-[a-z]+|territory-[a-z]+-compact|torenthia-state-[a-z]+)\.html$/.test(this.page.inputPath || "")) return content;
 
     let glossary;
     try {
@@ -205,15 +208,23 @@ export default function (eleventyConfig) {
 
     const terms = Object.entries(glossary)
       .filter(([, v]) => v.autoMatch && v.popup)
-      .map(([slug, v]) => ({ slug, label: v.label, popup: v.popup, notAfter: v.notAfter || [] }))
+      .flatMap(([slug, v]) => [v.label, ...(v.aliases || [])].map((text) => ({
+        slug, text, label: v.label, popup: v.popup, ref: v.ref,
+        cite: (v.citation || [])[0], notAfter: v.notAfter || [],
+      })))
       // longest first, so "Acting Civic Consul" wins over "Civic Consul"
-      .sort((a, b) => b.label.length - a.label.length);
+      .sort((a, b) => b.text.length - a.text.length);
     if (!terms.length) return content;
 
     // Split into segments we may touch and segments we must not.
     // Also block provision/term name labels — a heading shouldn't define itself.
-    const BLOCKED = /<(script|style|code|a|h1|h2|h3|h4|title)\b[^>]*>[\s\S]*?<\/\1>|<span class="(prov-name|prov-num|term-name|sccard-title|article-headline)"[^>]*>[\s\S]*?<\/span>|<div class="(prov-label|scenario-title|article-headline|qs-scope)"[^>]*>[\s\S]*?<\/div>|<span class="def"[\s\S]*?<\/span>\s*<\/span>|<[^>]+>/gi;
+    const BLOCKED = /<(script|style|code|a|h1|h2|h3|h4|title|button|label|select|option|summary|textarea)\b[^>]*>[\s\S]*?<\/\1>|<span class="(prov-name|prov-num|term-name|sccard-title|article-headline)"[^>]*>[\s\S]*?<\/span>|<div class="(prov-label|scenario-title|article-headline|qs-scope|qs-title)"[^>]*>[\s\S]*?<\/div>|<span class="def"[\s\S]*?<\/span>\s*<\/span>|<[^>]+>/gi;
     const used = new Set();
+    const inserted = [];
+    // On the Constitution, readers jump straight to an Article, so each
+    // Article gets its own first occurrence.
+    const PROVISION = /^<div class="provision" id="s(\d+)-/;
+    let article = null;
 
     const pieces = [];
     let last = 0, m;
@@ -228,10 +239,18 @@ export default function (eleventyConfig) {
     const escAttr = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 
     for (const piece of pieces) {
-      if (!piece.safe) continue;
+      if (!piece.safe) {
+        const prov = PROVISION.exec(piece.text);
+        if (prov && prov[1] !== article) { article = prov[1]; used.clear(); }
+        continue;
+      }
+      // Text outside <body> (e.g. stray whitespace in <head>) is never prose.
+      if (!piece.text.trim()) continue;
       for (const term of terms) {
         if (used.has(term.slug)) continue;
-        const re = new RegExp(`\\b(${esc(term.label)})\\b`, "gi");
+        // Acronyms (NRS, JMC) match case-sensitively; names match any case.
+        const flags = /^[A-Z]{2,5}$/.test(term.text) ? "g" : "gi";
+        const re = new RegExp(`(?<![\\w-])(${esc(term.text)})(?![\\w-])`, flags);
         // Some labels also name State-level bodies ("Aldenmere State Assembly").
         // Skip a match whose preceding word marks it as State or Territory level.
         const qualified = term.notAfter.length
@@ -242,14 +261,29 @@ export default function (eleventyConfig) {
           if (done) return match;
           if (qualified && qualified.test(whole.slice(0, offset))) return match;
           done = true;
-          return `<span class="def" tabindex="0">${match}` +
-            `<span class="def-pop">${escAttr(term.popup)}</span></span>`;
+          const ref = term.ref
+            ? ` data-ref="/annotated.html#${escAttr(term.ref)}" data-cite="${escAttr(term.cite || "")}"`
+            : "";
+          // A placeholder for now, so later (shorter) terms never match inside
+          // this term's definition text; swapped for the markup below.
+          inserted.push(`<span class="def" tabindex="0" role="button" aria-expanded="false" data-term="${escAttr(term.label)}"${ref}>${match}` +
+            `<span class="def-pop" role="tooltip">${escAttr(term.popup)}</span></span>`);
+          return `\u0000${inserted.length - 1}\u0000`;
         });
         if (!done) continue;
         used.add(term.slug);
+        piece.defined = true;
       }
     }
-    return pieces.map((p) => p.text).join("");
+    if (!pieces.some((p) => p.defined)) return content;
+    let out = pieces.map((p) => p.text).join("").replace(/\u0000(\d+)\u0000/g, (_, i) => inserted[+i]);
+    if (!out.includes("glossary-pop.css")) {
+      out = out.replace(/<\/head>/i, '<link rel="stylesheet" href="/glossary-pop.css"></head>');
+    }
+    if (!out.includes("glossary-pop.js")) {
+      out = out.replace(/<\/body>(?![\s\S]*<\/body>)/i, '<script src="/glossary-pop.js" defer></script></body>');
+    }
+    return out;
   });
 
   // Accessibility: Quick Sheets are visually designed like one-page infographics.
