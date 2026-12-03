@@ -2016,5 +2016,106 @@
         "label": "Keep the Article II — The Dual Executive Quick Sheet"
       }
     ]
+  },
+  "scenario-the-recall": {
+    "summary": "Year 18. The Legat Consul closes a naval station that employs eight thousand people. It is lawful, and it is deeply unpopular. The Senate sends her to a recall referendum, and most voters vote to remove her. She stays. What a recall can reach, what it cannot, and why a majority on the ballot is not enough.",
+    "provisions": [
+      {
+        "ref": "§2.13",
+        "label": "Consular Removal"
+      },
+      {
+        "ref": "§7.3",
+        "label": "Electoral Supermajority Threshold"
+      },
+      {
+        "ref": "§2.1",
+        "label": "The Legat Consul — Domain and Term"
+      },
+      {
+        "ref": "§2.9",
+        "label": "Legat Consul Succession and Incapacity"
+      }
+    ],
+    "links": [
+      {
+        "url": "scenario-recalled-senator.html",
+        "label": "Compare: The Recalled Senator — recall under State law"
+      },
+      {
+        "url": "scenario-the-coalition.html",
+        "label": "Compare: The Coalition — replacing a Civic Consul"
+      },
+      {
+        "url": "quicksheet-recall-removal.html",
+        "label": "Keep the Recall and Removal Quick Sheet"
+      }
+    ]
+  },
+  "scenario-the-other-veto": {
+    "summary": "Year 13. The Legislature passes a bill requiring a Senate committee to approve the Legat Consul's larger intelligence operations in advance. The Legat Consul returns it with written grounds. The override fails and the bill lapses. Next session the Legislature passes it again, and this time there is no veto. What the security veto can stop, for how long, and who decides in the end.",
+    "provisions": [
+      {
+        "ref": "§2.3.a",
+        "label": "Legat Consul Legislative Veto"
+      },
+      {
+        "ref": "§2.3",
+        "label": "Consular Intelligence"
+      },
+      {
+        "ref": "§2.7",
+        "label": "Civic Consul Legislative Instruments"
+      },
+      {
+        "ref": "§4.5",
+        "label": "Judicial Review and Scope"
+      }
+    ],
+    "links": [
+      {
+        "url": "scenario-the-vote.html",
+        "label": "Compare: The Vote — the Civic Consul's veto"
+      },
+      {
+        "url": "quicksheet-article-2.html",
+        "label": "Keep the Article II — The Dual Executive Quick Sheet"
+      }
+    ]
+  },
+  "scenario-the-flood": {
+    "summary": "Year 16. Five weeks before a federal election, the Sallow River floods three States. The Civic Consul declares a domestic emergency and asks the Legat Consul for helicopters, engineers and field hospitals. Then she asks for soldiers to enforce evacuations, and the answer is no. The Legislature postpones the election in the flooded States and nowhere else.",
+    "provisions": [
+      {
+        "ref": "§2.5",
+        "label": "The Civic Consul — Domain and Term"
+      },
+      {
+        "ref": "§2.14.b",
+        "label": "Cross-Domain Assistance"
+      },
+      {
+        "ref": "§2.14.a",
+        "label": "Cross-Domain Emergency Lead"
+      },
+      {
+        "ref": "§7.2.a",
+        "label": "Special Elections and Postponements"
+      }
+    ],
+    "links": [
+      {
+        "url": "scenario-coordination-failure.html",
+        "label": "Compare: The Stalemate — when the Consuls disagree"
+      },
+      {
+        "url": "scenario-decapitation.html",
+        "label": "Compare: The Decapitation — when ordinary government cannot act"
+      },
+      {
+        "url": "quicksheet-article-2.html",
+        "label": "Keep the Article II — The Dual Executive Quick Sheet"
+      }
+    ]
   }
 }
