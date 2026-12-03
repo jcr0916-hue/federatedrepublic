@@ -304,7 +304,7 @@ test('Navigator deterministically attaches companion resources from controlling 
     [
       ['quicksheet','quicksheet-article-2.html'],
       ['diagram','diagrams.html#tab-dual'],
-      ['glossary','glossary.html#term-suspensive-veto'],
+      ['diagram','diagrams.html#tab-lifecycle'],
     ]
   );
 
@@ -315,7 +315,8 @@ test('Navigator deterministically attaches companion resources from controlling 
   const statehood = deterministicCompanionResources([byNum.get('§15.2')]);
   assert.equal(statehood[0].href, 'quicksheet-states.html');
   assert.ok(statehood.some(r => r.href === 'diagrams.html#tab-states-fed'));
-  assert.ok(statehood.some(r => r.href === 'glossary.html#term-provisional-membership-period'));
+  // The glossary page is gone (definitions are pop-ups in place), so no resource points at it.
+  assert.ok(!statehood.some(r => /glossary/.test(r.href)));
 });
 
 test('Navigator companion resource selection is bounded and contains no model-generated URLs', () => {
@@ -325,8 +326,8 @@ test('Navigator companion resource selection is bounded and contains no model-ge
 
   assert.ok(resources.length <= 3);
   for (const resource of resources) {
-    assert.match(resource.href, /^(?:quicksheet-|diagrams\.html#|glossary\.html#)/);
-    assert.ok(['quicksheet','diagram','glossary'].includes(resource.kind));
+    assert.match(resource.href, /^(?:quicksheet-|diagrams\.html#)/);
+    assert.ok(['quicksheet','diagram'].includes(resource.kind));
   }
 });
 

@@ -42,8 +42,13 @@ test('the existing site is unchanged', () => {
   assert.deepEqual(resolve('thefederatedrepublic.org', '/annotated.html'), { dest: '/annotated.html' });
   assert.deepEqual(resolve('thefederatedrepublic.org', '/annotated'), { dest: '/annotated.html' });
   assert.deepEqual(resolve('example.vercel.app', '/'), { dest: '/index.html' });
-  for (const page of ['/scenarios.html', '/glossary', '/quicksheet-fiscal.html', '/sources.html', '/constitution-current.pdf', '/site.css', '/images/x.png'])
+  for (const page of ['/scenarios.html', '/quicksheet-fiscal.html', '/sources.html', '/constitution-current.pdf', '/site.css', '/images/x.png'])
     assert.ok(resolve('thefederatedrepublic.org', page)?.dest, `${page} must still be served by the main site`);
+});
+
+test('the retired glossary page redirects to the Constitution, where definitions now pop up', () => {
+  for (const p of ['/glossary', '/glossary.html'])
+    assert.deepEqual(resolve('thefederatedrepublic.org', p), { redirect: '/annotated.html', status: 308 }, p);
 });
 
 test('moved Torenthia paths redirect from the main site to torenthia.org', () => {

@@ -37,8 +37,8 @@ test('every provision in the index is reachable by its own reference', () => {
   for (const p of provisions) assert.equal(first(p.num).href, 'annotated.html#' + p.id, p.num);
 });
 
-test('exact titles jump: glossary terms, scenarios, quick sheets', () => {
-  assert.equal(first('Civic Consul').href, 'glossary.html#term-civic-consul');
+test('exact titles jump: defined terms, scenarios, quick sheets', () => {
+  assert.equal(first('Civic Consul').href, 'annotated.html#s2-5');
   assert.equal(first('the vote').href, 'scenario-the-vote.html');
   assert.equal(first('Fiscal Architecture').href, 'quicksheet-fiscal.html');
 });

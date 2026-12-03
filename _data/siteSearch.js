@@ -2,7 +2,7 @@
 // site already publishes, so the search never drifts from the pages it points to:
 //   articles   → reading.json (annotated.html#artN)
 //   scenarios  → lib/scenarios.mjs (the same loader as the Scenario Library)
-//   quick sheets, diagrams, glossary → their own pages
+//   quick sheets, diagrams → their own pages; defined terms → their provision
 // Provisions are searched from search-index.js, which the annotated page already ships.
 import fs from 'node:fs';
 import {loadScenarios} from '../lib/scenarios.mjs';
@@ -35,11 +35,10 @@ export default function () {
     entries.push({kind: 'scenario', title: s.title, desc: s.desc, href: s.href, refs: s.refs.slice(0, 6), minutes: s.minutes});
   }
 
-  const glossaryHtml = read('glossary.html');
+  // Defined terms (the pop-up definitions) jump to the provision that defines them.
   const glossary = JSON.parse(read('_data/glossary.json'));
-  for (const [key, term] of Object.entries(glossary)) {
-    const anchored = glossaryHtml.includes(`id="term-${key}"`);
-    entries.push({kind: 'term', title: term.label, desc: term.popup, href: anchored ? `glossary.html#term-${key}` : 'glossary.html', refs: term.citation || []});
+  for (const term of Object.values(glossary)) {
+    entries.push({kind: 'term', title: term.label, desc: term.popup, href: term.ref ? `annotated.html#${term.ref}` : 'annotated.html', refs: term.citation || []});
   }
 
   const diagrams = read('diagrams.html');
@@ -52,7 +51,6 @@ export default function () {
     ['Scenario Library', 'scenarios.html', 'Every scenario, grouped by topic', 'stories cases examples'],
     ['Quick Sheets', 'quicksheets.html', 'One-page guides to how each part works', 'summaries reference cheat'],
     ['Diagrams', 'diagrams.html', 'Follow a bill, an appointment or an emergency step by step', 'flowchart process visual'],
-    ['Glossary', 'glossary.html', 'Every institution and term, defined in plain English', 'definitions terms dictionary'],
     ['Torenthia, our fictional world', 'torenthia.html', 'A country that runs on this Constitution', 'fiction country world news'],
     ['Design History & Change Log', 'constitutional-history.html', 'How the Constitution changed over time', 'history changes amendments log'],
     ['Download the Constitution (PDF)', 'constitution-current.pdf', 'The current text as a PDF', 'pdf download print'],

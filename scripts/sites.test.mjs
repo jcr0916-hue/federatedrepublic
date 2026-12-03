@@ -17,7 +17,7 @@ test('manifest assigns pages by what readers see', () => {
     'crossroads.html', 'dossier-korda.html', 'state-tests.html', 'state-constitution-varek.html', 'territory-solara.html',
     'state-tests/harren/test-1.html', 'State%20Constitutions/harren-state-constitution.md', '/torenthia-nrs-087.html#x'])
     assert.equal(siteOfPath(p), 'torenthia', p);
-  for (const p of ['index.html', 'annotated.html', 'glossary.html', 'scenario-the-first-twelve-years.html', 'quicksheet-states.html',
+  for (const p of ['index.html', 'annotated.html', 'diagrams.html', 'scenario-the-first-twelve-years.html', 'quicksheet-states.html',
     'constitutional-history.html', 'before-the-republic.html', 'torenthia-flag.html'.replace('torenthia-flag', 'scenarios')])
     assert.equal(siteOfPath(p), 'framework', p);
   assert.equal(siteOfPath('site.css'), null);
@@ -47,11 +47,11 @@ test('html: hrefs and canonicals follow the page that owns them', () => {
 test('prune removes only the other site, then empty directories; sitemap lists own pages', () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sites-'));
   const put = (rel) => { fs.mkdirSync(path.dirname(path.join(dir, rel)), { recursive: true }); fs.writeFileSync(path.join(dir, rel), 'x'); return path.join(dir, rel); };
-  const outs = ['glossary.html', 'atlas.html', 'state-tests/harren/a.html'].map(put);
+  const outs = ['diagrams.html', 'atlas.html', 'state-tests/harren/a.html'].map(put);
   put('State Constitutions/harren.md');
   const removed = pruneOtherSite(fs, path, dir, outs, SITES.framework);
   assert.deepEqual(removed.sort(), ['State Constitutions/', 'atlas.html', 'state-tests/harren/a.html']);
-  assert.ok(fs.existsSync(path.join(dir, 'glossary.html')));
+  assert.ok(fs.existsSync(path.join(dir, 'diagrams.html')));
   assert.ok(!fs.existsSync(path.join(dir, 'state-tests')));
   const xml = sitemapXml(SITES.torenthia, ['b.html', 'a.html']);
   assert.ok(xml.indexOf('a.html') < xml.indexOf('b.html'));
@@ -60,7 +60,7 @@ test('prune removes only the other site, then empty directories; sitemap lists o
 });
 
 test('moved paths for the cutover redirect list', () => {
-  assert.deepEqual(movedPaths(['glossary.html', 'torenthia.html', 'atlas.html']), ['atlas.html', 'torenthia.html']);
+  assert.deepEqual(movedPaths(['diagrams.html', 'torenthia.html', 'atlas.html']), ['atlas.html', 'torenthia.html']);
 });
 
 test('partitionProblems: a clean split passes; leaks, gaps and strays are named', () => {

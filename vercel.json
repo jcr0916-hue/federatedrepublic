@@ -198,6 +198,13 @@
       "dest": "/_torenthia/$1.html"
     },
     {
+      "src": "/glossary(?:\\.html)?",
+      "status": 308,
+      "headers": {
+        "Location": "/annotated.html"
+      }
+    },
+    {
       "src": "/(torenthia(?:-[^/.]+)?|atlas|republic-at-a-glance|crossroads|dossier-[^/.]+|state-tests|state-constitution-[^/.]+|territory-[^/.]+)(?:\\.html)?",
       "status": 308,
       "headers": {
