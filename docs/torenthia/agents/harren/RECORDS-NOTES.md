@@ -14,3 +14,11 @@ Editorial notes for the Harren records desk. The Central Editor records what was
 - **Edited:** Brindle: cut "as provided in the county code" (no county code is on record) and the "State or federal highways" claim was kept only as a non-effect statement.
 - **Returned:** the State Records Division "quarterly" reconciliation. NRS-Y14-0054 is already this quarter's return (312 volumes); a second quarterly return in the same Month 2 duplicates it. Come back to it next quarter.
 - **Next time:** pick a series that has something left open (the Town of Garth calibration, a Hadrin records office item) rather than restating an existing one.
+
+## 2026-12-03 — Y14 M2 routine batch (inbox `6709f48d`): 3 of 3 accepted (NRS 251–253)
+
+- **Accepted:** Northgate County grader cutting-edge fitting completion (NRS-Y14-0163, closes the 0055/0110 series), Brindle County Board source-table review return to the State administration (0164), Town of Garth water-sampling recalibration (0165).
+- **Edited:** Northgate: "winter cutting-edge fitting" now says what it is (new cutting edges on the two graders), and "a fitter's check at each yard" became a check on each grader (two graders, three yards); State section reference left out. Brindle: cut "as corrected" (the county checked and returned entries; it did not correct them), cut "the State administration has made no submission on this return" (a statement about the State's own filing, which no record establishes) and "ongoing compilation." The entry says the county files with the State administration and sends nothing to any federal body, as the 2026-11-19 note asked. Garth: kept; "Town of Garth" is already published (NRS-Y14-0056).
+- **Quiet thread accepted:** Brindle's one earlier-year entry set aside for rechecking against the paper register (0164). It decides nothing and implies no wrongdoing; continue only by small steps (a recheck result returned to the State administration), never a federal filing by the county.
+- **Triage flag cleared:** the Brindle entry is a return to the State administration, not a certification, finding or federal transmittal (NRS 128 invites States, not counties).
+- **Next time:** pick a series that has something left open (the Northgate end-of-season return belongs to a later month; a Hadrin records office item).

@@ -40,3 +40,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Worked:** the desk checked the editor's Round 3 wording against the published record and proposes no edits. Keeps the Territory Convention (§15.5.a) apart from the Territorial Assembly (§15.1), leaves SC-Y13-0119 out, and names what stays open. Agrees with the Korda background in `_data/territorialCompactsMeta.json` and the 28–5 / NRS 086 / 091 / 095 / 131 chain. No conflict.
 - **Recorded** in the Round log of `COMPACT-BACKGROUND.md`. Not published; the Korda page waits for John's Round 3 decision.
 - **Next time:** nothing further on the background until John decides. The Vell thread and the ratification clock stay with the desk as assigned.
+
+## 2026-12-03 — Korda records batch (inbox `691a930b`; RETURNED again, not staged)
+
+- **Worked:** the three returns are ordinary, drop the day-of-month references the 2026-11-26 note objected to, and add no schedule, boundary or settlement change. The pilings thread is small and the entries say the landing stays open.
+- **Why returned:** the same reason as 2026-11-26. Each entry still names "ordinary administrative records (Compact Article 10(2))" as its record system, and Compact Article 10(2) keeps ordinary internal Korda records local, with no Territorial publication system. News 145 kept the Administration's reply out of the NRS for the same reason. Staging them as National Record System entries would contradict the Compact; staging them as a Korda record system would invent one. John has not yet ruled on whether Korda's routine returns appear on the site at all, and as what; the question is in the Central Editor's summary to him.
+- **Also open:** the "Varenne Station landing office" is a proposed new office. If John says routine returns may appear, file the dock inspection under the Public Works Office (established in news 145) unless a landing office is approved.
+- **Next time:** keep Korda's records desk to filings the Compact places in the NRS (Territorial legislation, regulations, acts requiring publication) until John rules.

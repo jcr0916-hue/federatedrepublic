@@ -2,13 +2,13 @@
 
 Solara territorial and municipal bodies that have filed routine records, and their series. The name of Solara's own record system is **not established** in the published sources; Solara entries so far appear in the National Record System without naming one. The Central Editor updates this when records are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **201**, latest reference **NRS-Y14-0113** (Year 14, Month 2).
+Published frontier at last update: nrsSeq **255**, latest reference **NRS-Y14-0167** (Year 14, Month 2).
 
 ## Solara Territorial Authority, transport office
-- Winter Ostara–Westport ferry timetable: weekday sailings three to two, weekends and fares unchanged (NRS-Y14-0022); passenger-notice return (NRS-Y14-0042); winter maintenance return, starboard rail bracket patched and due for replacement at the spring inspection (NRS-Y14-0057). *The timetable's rationale is not established; do not imply one.*
+- Winter Ostara–Westport ferry timetable: weekday sailings three to two, weekends and fares unchanged (NRS-Y14-0022); passenger-notice return (NRS-Y14-0042); winter maintenance return, starboard rail bracket patched and due for replacement at the spring inspection (NRS-Y14-0057); spring inspection entered on the maintenance calendar, bracket listed for replacement subject to the engineer's condition report (NRS-Y14-0166). *The timetable's rationale is not established; do not imply one.*
 
 ## Solara Port Archive
-- Vessel register index reconciliation (NRS-Y14-0012); winter quarter vessel and cargo register reconciliation, with a standing extract to the transport office (NRS-Y14-0058); next extract in preparation under the same standing request (NRS-Y14-0112). *Recurring quarterly.*
+- Vessel register index reconciliation (NRS-Y14-0012); winter quarter vessel and cargo register reconciliation, with a standing extract to the transport office (NRS-Y14-0058); next extract in preparation under the same standing request (NRS-Y14-0112); winter storage condition return, no damage requiring treatment (NRS-Y14-0167). *Recurring quarterly.*
 
 ## Ostara Harbor Office (municipal)
 - Winter berth allocation and fuel-dock hours (NRS-Y14-0059); winter mooring and gangway inspection return (NRS-Y14-0113). *Seasonal.*
