@@ -71,7 +71,38 @@ async function readItem(fetchImpl, { inboxUrl, editorKey, key }) {
   return res.json().catch(() => null);
 }
 
-function buildTriageMessages({ status, items, slots, now }) {
+// The pieces John has already approved: bullets in a desk's ASSIGNMENTS.md "## Open" section that say
+// GO (the idea-board tap the Central Editor turns into an assignment). The desk editor once banked a GO'd
+// story for "no new step on the clock" (2026-11 and 2026-12-03); with this list it can tell them apart.
+const GO_ITEM_CHARS = 500;
+function openGoAssignments(text) {
+  const out = [];
+  let open = false;
+  let cur = null;
+  const flush = () => { if (cur && /\bGO\b/.test(cur)) out.push(cur.replace(/\s+/g, ' ').trim().slice(0, GO_ITEM_CHARS)); cur = null; };
+  for (const line of String(text || '').split('\n')) {
+    if (/^#{1,6}\s/.test(line)) { flush(); open = /^##\s+Open\b/i.test(line); continue; }
+    if (!open) continue;
+    if (/^\s*[-*]\s/.test(line)) { flush(); cur = line.replace(/^\s*[-*]\s+/, ''); } else if (cur !== null && line.trim()) cur += ' ' + line.trim();
+  }
+  flush();
+  return out;
+}
+
+// GO'd assignments for the desks whose canon filings are in today's set, from the roster's assignment files.
+async function loadGoList(fetchImpl, roster, items, ref) {
+  const desks = [...new Set(items.filter((it) => trackOf(it) === 'canon').map((it) => it.desk))];
+  const list = [];
+  for (const id of desks) {
+    const desk = (roster.desks || []).find((d) => (d.inboxDesk || d.id) === id);
+    if (!desk || !desk.assignmentsPath) continue;
+    const text = await core.loadOptional(fetchImpl, desk.assignmentsPath, undefined, ref);
+    for (const item of openGoAssignments(text)) list.push({ desk: id, item });
+  }
+  return list;
+}
+
+function buildTriageMessages({ status, items, slots, now, goList = [] }) {
   const system = [
     '# Torenthia newsroom: desk editor',
     'You are the desk editor of a newsroom covering the Federated Republic of Torenthia, a fictional constitutional democracy. Desks for each jurisdiction file work every day. You sort it; you never rewrite it and you never decide what becomes canon.',
@@ -88,9 +119,13 @@ function buildTriageMessages({ status, items, slots, now }) {
     '4. Route records to "records". Flag only what looks wrong at a glance: the wrong level of government filing, anything that decides a vote, finding, certification or appointment, or an invented date.',
     '5. Flag anything that touches reserved continuity (the Rehn and Corindal matters, any national figure\'s future) or an open constitutional clock, whatever its rank.',
     '6. New names are welcome; duplicates are not. A canon filing may invent people, places and bodies. Using the known-names list below, flag (do not return) a name that is one letter from a listed name, or a body or place that already exists under another word (a Port Authority beside a Harbor Authority), and say which listed name it resembles.',
+    '7. John has already approved some work: the "Assignments John marked GO" list below. A canon filing that carries out one of those assignments (same desk, same piece) is never banked or returned for having no new clock step, for being a scene rather than news, or for timing; John chose to run it. Send it to "editor" ahead of filings that are not GO\'d and set "go": true on its row. Still flag anything wrong in its text. Return it only for a concrete problem the desk must fix first, and name the problem. A filing that merely touches the same topic as a GO assignment is not GO\'d.',
     'You have the story status and the story clock below for what is going on now. You do not have the full canon and do not need it: do not fact-check details beyond what the story status shows.',
     '',
-    'Return only a JSON object: {"summary": "<two or three sentences on the day>", "items": [{"key": "<inbox key>", "desk": "...", "title": "...", "track": "canon|idea|record", "route": "editor|bank|return|idea-board|records", "rank": <1-based rank among canon filings, or null>, "flags": ["..."], "line": "<one line: what it is and why this route>"}]}. Include every filing exactly once.',
+    'Return only a JSON object: {"summary": "<two or three sentences on the day>", "items": [{"key": "<inbox key>", "desk": "...", "title": "...", "track": "canon|idea|record", "route": "editor|bank|return|idea-board|records", "rank": <1-based rank among canon filings, or null>, "flags": ["..."], "line": "<one line: what it is and why this route>", "go": <true only for a filing that carries out a GO assignment>}]}. Include every filing exactly once.',
+    '',
+    '## Assignments John marked GO (open)',
+    ...(goList.length ? goList.map((g) => `- ${g.desk}: ${g.item}`) : ['- None for the desks filing canon today.']),
     '',
     status,
   ].join('\n');
@@ -180,11 +215,14 @@ function renderTriage(result, items, now, direct = [], since = null, meta = {}) 
   for (const r of rows) {
     const it = items.find((i) => i.key === r.key);
     r.flags = [...(it && it.formFlag ? [it.formFlag] : []), ...(Array.isArray(r.flags) ? r.flags : [])];
+    r.go = r.go === true && r.track === 'canon';
+    // A GO'd piece is John's call already made: the bank is never its place. (A return keeps its reason.)
+    if (r.go && r.route === 'bank') { r.route = 'editor'; r.rank = null; r.flags.push('Marked GO by John; the desk editor had banked it, moved to editor'); }
   }
   for (const it of missing) rows.push(declaredRoute(it));
   for (const it of direct) rows.push({ key: it.key, desk: it.desk, title: it.title, track: trackOf(it), route: 'tracker', flags: [], line: String(it.summary || '').slice(0, 200) });
   const order = { tracker: -1, editor: 0, bank: 1, return: 2, 'idea-board': 3, records: 4, unsorted: 5 };
-  rows.sort((a, b) => (order[a.route] ?? 9) - (order[b.route] ?? 9) || (a.rank ?? 99) - (b.rank ?? 99));
+  rows.sort((a, b) => (order[a.route] ?? 9) - (order[b.route] ?? 9) || (b.go === true) - (a.go === true) || (a.rank ?? 99) - (b.rank ?? 99));
   const out = [`Desk editor triage for ${now.toISOString().slice(0, 10)}: ${items.length + direct.length} new filings${since ? ` since ${new Date(since).toISOString().slice(0, 16)}Z` : ''}.`, '', String(result && result.summary || '').trim(), ''];
   if (missing.length) {
     out.push(`Note: the desk editor sorted ${items.length - missing.length} of ${items.length} filings${meta.retried ? ' (after a second try)' : ''}; the other ${missing.length} follow the track their desk declared${missing.some((i) => trackOf(i) === 'canon') ? ', and canon filings stay unsorted for the Central Editor to rank' : ''}.${stray.length ? ` Keys it returned that matched no filing: ${stray.slice(0, 3).join(', ')}.` : ''}`, '');
@@ -195,7 +233,7 @@ function renderTriage(result, items, now, direct = [], since = null, meta = {}) 
     out.push(`## ${route}`);
     for (const r of group) {
       const flags = (r.flags || []).filter(Boolean);
-      out.push(`- ${r.rank ? `#${r.rank} ` : ''}**${r.desk}**: ${r.title} — ${r.line || ''}${flags.length ? ` ⚑ ${flags.join('; ')}` : ''}  \n  \`${r.key}\``);
+      out.push(`- ${r.rank ? `#${r.rank} ` : ''}${r.go ? 'GO · ' : ''}**${r.desk}**: ${r.title} — ${r.line || ''}${flags.length ? ` ⚑ ${flags.join('; ')}` : ''}  \n  \`${r.key}\``);
     }
     out.push('');
   }
@@ -245,8 +283,9 @@ async function runTriage({ env = process.env, fetchImpl = fetch, now = new Date(
     if (text) status += `${status ? '\n\n' : ''}## Source: ${path}\n${text}`;
   }
   status = status.slice(0, cfg.maxSourceChars || 120000);
-  const messages = buildTriageMessages({ status, items, slots: cfg.editorSlots || 3, now });
-  if (dryRun) return { status: 'dry-run', commit: ref, since: new Date(since).toISOString(), filings: items.length, tracker: direct.length, chars: messages.reduce((n, m) => n + m.content.length, 0) };
+  const goList = await loadGoList(fetchImpl, roster, items, ref);
+  const messages = buildTriageMessages({ status, items, slots: cfg.editorSlots || 3, now, goList });
+  if (dryRun) return { status: 'dry-run', commit: ref, since: new Date(since).toISOString(), filings: items.length, tracker: direct.length, go: goList.length, chars: messages.reduce((n, m) => n + m.content.length, 0) };
 
   let r = { usage: null };
   let retried = false;
@@ -280,4 +319,4 @@ async function runTriage({ env = process.env, fetchImpl = fetch, now = new Date(
   return { status: 'submitted', commit: ref, since: new Date(since).toISOString(), filings: items.length + direct.length, id: filed.id, key: filed.key, usage: r.usage || null };
 }
 
-module.exports = { runTriage, matchRows, declaredRoute, buildTriageMessages, renderTriage, listInbox, windowStart, newFilings, trackOf, isTest, TRIAGE_DESK };
+module.exports = { runTriage, openGoAssignments, loadGoList, matchRows, declaredRoute, buildTriageMessages, renderTriage, listInbox, windowStart, newFilings, trackOf, isTest, TRIAGE_DESK };
