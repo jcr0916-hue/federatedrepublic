@@ -19,6 +19,7 @@ const SCENARIOS = [
   {title:'Ordinary Law',file:'scenario-ordinary.html',kw:['assembly','budget','bill','formation','nrs','ordinary']},
   {title:'The Stalemate',file:'scenario-coordination-failure.html',kw:['lc','cc','domain','conflict','coordination','dual executive','executive','crisis']},
   {title:'The Alliance Clause',file:'scenario-alliance-clause.html',kw:['military','treaty','lc','deploy','alliance','defense','foreign']},
+  {title:'The Decapitation',file:'scenario-decapitation.html',kw:['decapitation','continuity','state emergency council','emergency designee','succession','strike','attack','reversion','2.9.a','15.7.a']},
   {title:'The Twenty-Four Hours',file:'scenario-the-twenty-four-hours.html',kw:['incapacity','council of ministers','restoration','succession','declination','acting','unable','2.16','executive incapacity','ministers']},
   {title:'The Objection',file:'scenario-the-objection.html',kw:['reconsideration','fiscal','objection','cc','budget','assembly']},
   {title:'The Direction',file:'scenario-the-direction.html',kw:['direction','cc','prosecution','solicitor','written']},

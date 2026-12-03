@@ -1981,5 +1981,40 @@
         "label": "Read §19.3.a in the annotated Constitution"
       }
     ]
+  },
+  "scenario-decapitation": {
+    "summary": "Year 11. A strike on the Assembly chamber kills both Consuls, both Speakers and most of the Legislature. The person who now holds the Legat Consul's office cannot be found. A State governor chosen by published lot takes military command, and a council of State heads holds the governor to account until the federal government is rebuilt.",
+    "provisions": [
+      {
+        "ref": "§2.9.a",
+        "label": "State Emergency Council"
+      },
+      {
+        "ref": "§2.11",
+        "label": "Emergency Governance"
+      },
+      {
+        "ref": "§15.7.a",
+        "label": "Reversion to the States and Territories"
+      },
+      {
+        "ref": "§2.9",
+        "label": "Legat Consul Succession and Incapacity"
+      }
+    ],
+    "links": [
+      {
+        "url": "scenario-the-twenty-four-hours.html",
+        "label": "Compare: The Twenty-Four Hours — when a Consul is unable to act"
+      },
+      {
+        "url": "scenario-second-declaration.html",
+        "label": "Read next: The Second Declaration"
+      },
+      {
+        "url": "quicksheet-article-2.html",
+        "label": "Keep the Article II — The Dual Executive Quick Sheet"
+      }
+    ]
   }
 }
