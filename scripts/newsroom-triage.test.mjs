@@ -249,3 +249,48 @@ test('a reply that is not JSON gets one retry, and a retry that throws keeps the
   assert.match(body, /not JSON; filings follow the track their desk declared/);
   assert.match(body, /## records\n- \*\*selvane-records\*\*/);
 });
+
+test('only open assignments that say GO are listed, bullets joined across lines', () => {
+  const text = [
+    '# Desk — assignments', '', '## Open', '',
+    '- **Piece A (kind `article`).** John marked your idea GO on the idea board',
+    '  (inbox `aaaa1111`).',
+    '- **Suggestion (not firm).** Name the candidates when you have room.',
+    '- **GOAL-free item** that says government, not the tap.',
+    '', '## Done', '',
+    '- Piece B: John marked it GO on 2026-11-20; published as news 140.',
+  ].join('\n');
+  assert.deepEqual(tri.openGoAssignments(text), ['**Piece A (kind `article`).** John marked your idea GO on the idea board (inbox `aaaa1111`).']);
+  assert.deepEqual(tri.openGoAssignments(''), []);
+});
+
+test("the desk editor is shown the filing desks' GO assignments", async () => {
+  const items = [
+    { key: 'submissions/federal/g.json', desk: 'federal', kind: 'article', title: 'Worksheet', summary: '[canon · normal] A counter scene.', submittedAt: '2026-11-19T16:09:00Z', status: 'PROPOSED' },
+    { key: 'submissions/harren-records/r.json', desk: 'harren-records', kind: 'nrs-proposal', title: 'Batch', summary: '[record · low] Routine.', submittedAt: '2026-11-19T16:10:00Z', status: 'PROPOSED' },
+  ];
+  const { impl, calls } = inbox(items);
+  await tri.runTriage({ env: { NEWSROOM_EDITOR_KEY: 'ed', NEWSROOM_RUNNER_KEY: 'run', AI_GATEWAY_API_KEY: 'gw' }, fetchImpl: impl, now: NOW });
+  const system = calls.gateway[0].messages[0].content;
+  const expected = tri.openGoAssignments(fs.readFileSync('docs/torenthia/agents/federal/ASSIGNMENTS.md', 'utf8'));
+  assert.ok(system.includes('## Assignments John marked GO (open)'));
+  for (const g of expected) assert.ok(system.includes(`- federal: ${g}`));
+  assert.match(system, /never banked or returned for having no new clock step/);
+});
+
+test('a GO\'d canon filing the model banked is moved to editor, flagged, and leads the group', () => {
+  const items = [
+    { key: 'submissions/federal/g.json', desk: 'federal', kind: 'article', title: 'Worksheet', summary: '[canon · normal] x' },
+    { key: 'submissions/korda/k.json', desk: 'korda', kind: 'article', title: 'Ferry', summary: '[canon · high] y' },
+    { key: 'submissions/solara-records/s.json', desk: 'solara-records', kind: 'nrs-proposal', title: 'Ferry log', summary: '[record · low] z' },
+  ];
+  const reply = { summary: 'Day.', items: [
+    { key: items[1].key, route: 'editor', rank: 1, flags: [], line: 'Moves the ferry thread.' },
+    { key: items[0].key, route: 'bank', rank: 2, flags: ['Check §8.2.'], line: 'No clock step.', go: true },
+    { key: items[2].key, route: 'records', rank: null, flags: [], line: 'Routine.', go: true },
+  ] };
+  const body = tri.renderTriage(reply, items, NOW);
+  assert.match(body, /## editor\n- GO · \*\*federal\*\*: Worksheet — No clock step\. ⚑ Check §8\.2\.; Marked GO by John; the desk editor had banked it, moved to editor[^\n]*\n[^\n]*\n- #1 \*\*korda\*\*/);
+  assert.doesNotMatch(body, /## bank/);
+  assert.match(body, /## records\n- \*\*solara-records\*\*/);
+});
