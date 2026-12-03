@@ -9,3 +9,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Treat as proposals, not canon:** the three blocs and their regional makeup, the contents of both Remediation Plans, "the State Senate map remained compliant," and the compactness/contiguity grounds. **Cut or confirm in Round 2:** "roughly 120 days," "public hearings," "Panel's published compliance guidance," and "an independent demographer," which are specifics no source supports.
 - **New names (proposed, historical only):** Brea Callen, Dannick Rove, Selda Wren. No collisions with the registry or published record. Not canon until John approves Round 3.
 - **Next time (Round 2):** read the Monitors' account in the joint file; say whether the State disputed findings formally or only in Senate debate, and reconcile your grounds with theirs. Do not file a publishable piece yet.
+
+## 2026-12-03 — Audit reconstruction, Round 2 (inbox `51383e61`; USE as working account, nothing staged)
+
+- **Recorded** in `CORINDAL-AUDIT-RECONSTRUCTION.md` next to the Monitors' Round 2. The desk accepts the Monitors' allocation of grounds and the "debate position, not formal challenge" framing, leaves the interim-map question open, labels the Executive Monitor point an inference, and withdraws the Round 1 specifics no source supports (120 days, hearings, Panel guidance, independent demographer).
+- **Worked:** a clean reconciliation that does not reach beyond Year 9 and keeps the three blocs and the names Brea Callen, Dannick Rove and Selda Wren parked rather than relying on them.
+- **Checked:** no withdrawn Round 1 specific leaked back; wording tracks the Monitors' Round 2 in the joint file; no date, outcome or name added.
+- **Next:** Round 3 is the editor's reconciled account for John (proposed in the joint file). The desk files nothing more until John approves.

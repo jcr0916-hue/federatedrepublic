@@ -11,3 +11,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **New canon:** Jace Talver (secretary of a dockworkers' local), Onna Brell (fish-processing plant worker, harbor town outside Calden), The Green Ebb (café near the Calden terminal).
 - **For John:** published NRS 105 names a "Calden Harbor Authority" (winter pilotage tariff), while the State constitution (§6.4) and this story use the Calden Port Authority. Resolved 2026-11-30 (editor): NRS 105 now names the Calden Port Authority.
 - **Next time:** Maddox has had two stories. Leave him until something changes in his race; try another Caldenmere subject (the House of Districts, the High Chancery, the Port Authority's own business).
+
+## 2026-12-03 — State test pitch round (inbox `53088cc0`; idea, held for the 2026-12-07 board)
+
+- **Routing:** an idea, not canon; the desk editor's triage did not list it, so it was sorted here.
+- **Checks:** the sections hold against the Caldenmere constitution: §3.7 Sovereign Recourse overrides a specific State Senate veto only (65% of votes cast; 15% signatures in 60 days per the desk), §§1.8, 1.11, 5.3 and 5.4 on the tidegate. Both case outcomes are the desk's proposals, not history.
+- **Watch on the board:** Test 02 leans on §3.9 (the veto's publication to the Registry), which published test 01 already used; the card should say Test 02 turns on §§3.3, 3.5, 3.7 and 7.3, not re-argue §3.9. Test 02's "registered electorate baseline" is the State Election Office's certified statewide roll; confirm in the text before any draft. No new names are proposed.
+- **Next time:** nothing until John decides on the board.
