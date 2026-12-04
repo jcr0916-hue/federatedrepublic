@@ -30,7 +30,8 @@
       "enabled": true,
       "days": [
         "mon",
-        "thu"
+        "wed",
+        "fri"
       ],
       "briefPath": "docs/torenthia/agents/federal/BRIEF.md",
       "assignmentsPath": "docs/torenthia/agents/federal/ASSIGNMENTS.md",
@@ -75,7 +76,7 @@
         "docs/torenthia/agents/korda/setup/04-KORDA-PUBLISHED-REFERENCES.md",
         "docs/torenthia/agents/COMPACT-BACKGROUND.md"
       ],
-      "everyWeeks": 1,
+      "everyWeeks": 2,
       "records": {
         "days": [
           "thu"
@@ -482,7 +483,8 @@
       "enabled": true,
       "timeoutMs": 200000,
       "days": [
-        "mon"
+        "mon",
+        "thu"
       ],
       "until": "2027-02-28",
       "briefPath": "docs/torenthia/agents/election-tracker/BRIEF.md",
@@ -571,7 +573,7 @@
       "days": [
         "tue"
       ],
-      "everyWeeks": 4,
+      "everyWeeks": 2,
       "weekOffset": 3,
       "briefPath": "docs/torenthia/agents/public-opinion/BRIEF.md",
       "assignmentsPath": "docs/torenthia/agents/public-opinion/ASSIGNMENTS.md",

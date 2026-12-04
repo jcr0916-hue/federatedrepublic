@@ -53,7 +53,7 @@ Registry pronouns: she. Portrait: `Dessa-Orin.png`.
 ## Monitors and judiciary
 
 ### Reya Solt — Executive Monitor
-Registry pronouns: not recorded. The portrait shows a woman. Portrait: `Reya-Solt.png`.
+Registry pronouns: she (locked 2026-12-04). The portrait shows a woman. Portrait: `Reya-Solt.png`.
 **Prompt block:** a woman who appears in her forties, dark shoulder-length wavy hair with warm highlights, brown eyes, calm direct expression, wearing a dark blazer over a white blouse, dark slate studio backdrop.
 
 ### Aldric Feyn — Legislative Monitor

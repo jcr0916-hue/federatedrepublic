@@ -186,7 +186,7 @@ Sollis’s recurring students: **Deva**, **Orren**, and **Tor**.
 
 ### Monitors
 
-- **Reya Solt** — Executive Monitor.
+- **Reya Solt** (she) — Executive Monitor; her ten-year non-renewable term began with the spring Year 4 federal electoral period and ends at the close of the spring Year 14 one. The founders aligned it so that the confirmation vote on her successor falls on the regular spring Year 14 Election Day, and the confirmed successor takes office at the moment her term concludes (§9.3). The exact day follows the Elections Panel's notice of Election Day. Decided by John on 2026-12-04; no published record states it yet.
 - **Aldric Feyn** — Legislative Monitor.
 - **Kessa Vray** — Judicial Monitor; dissented on the Korda remainder-viability finding.
 

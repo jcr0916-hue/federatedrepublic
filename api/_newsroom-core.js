@@ -332,7 +332,23 @@ async function runDesk(desk, { roster, env, fetchImpl, now, dryRun, ref = 'main'
       maxTokens: planner.maxOutputTokens || 3000, deskId: desk.id, timeoutMs: PLANNER_TIMEOUT_MS,
     });
     usage.planner = { model: planner.model, ...(r.usage || {}), ms: r.ms };
-    try { plan = extractJson(r.text); } catch { throw new Error(`planner reply was not JSON: ${r.text.slice(0, 200)}`); }
+    try { plan = extractJson(r.text); } catch {
+      // A planner reply that isn't valid JSON used to fail the desk outright (Rhovane, 2026-12-04).
+      // Ask once for the same plan as valid JSON, keeping enough of the run for the writer.
+      const left = RUN_BUDGET_MS - (Date.now() - startedMs);
+      if (left < 2 * WRITER_TIMEOUT_MIN_MS) throw new Error(`planner reply was not JSON: ${r.text.slice(0, 200)}`);
+      const planMessages = buildPlanMessages({ ...base, sharedSources: plannerSources });
+      const cut = r.finishReason === 'length';
+      const repair = [...planMessages, { role: 'assistant', content: r.text.slice(0, 40000) }, { role: 'user', content: cut
+        ? 'Your plan was cut off before the JSON object closed. Send the same plan again as one complete, valid JSON object with the same fields, shorter. JSON only.'
+        : 'Your plan could not be parsed as JSON. Send the same plan again as one valid JSON object with the same fields: escape every double quote and line break inside strings, no comments, no trailing commas. JSON only.' }];
+      const r2 = await callModel(fetchImpl, {
+        token, model: planner.model, messages: repair, maxTokens: planner.maxOutputTokens || 3000, deskId: desk.id,
+        timeoutMs: Math.min(PLANNER_TIMEOUT_MS, left - WRITER_TIMEOUT_MIN_MS),
+      });
+      usage.plannerRetry = { model: planner.model, ...(r2.usage || {}), ms: r2.ms };
+      try { plan = extractJson(r2.text); } catch { throw new Error(`planner reply was not JSON, twice: ${r2.text.slice(0, 200)}`); }
+    }
     if (plan && plan.skip) return { desk: desk.id, status: 'no-submission', reason: String(plan.reason || '').slice(0, 600), usage };
   }
   const model = desk.model || roster.defaultModel;
@@ -425,7 +441,7 @@ function renderRunReport(result, now) {
   for (const r of [...rows].sort((a, b) => String(a.desk).localeCompare(String(b.desk)))) {
     const why = String(r.reason || r.error || '').replace(/\s+/g, ' ').slice(0, 500);
     const tokens = r.usage ? Object.values(r.usage).reduce((n, u) => n + (u && (u.completion_tokens || 0)), 0) : 0;
-    const secs = r.usage ? ['planner', 'writer', 'writerRetry'].filter((k) => r.usage[k] && Number.isFinite(r.usage[k].ms)).map((k) => `${k} ${Math.round(r.usage[k].ms / 1000)} s`) : [];
+    const secs = r.usage ? ['planner', 'plannerRetry', 'writer', 'writerRetry'].filter((k) => r.usage[k] && Number.isFinite(r.usage[k].ms)).map((k) => `${k} ${Math.round(r.usage[k].ms / 1000)} s`) : [];
     const meta = [tokens ? `${tokens} output tokens` : '', ...secs].filter(Boolean).join(', ');
     lines.push(`- **${r.desk}**: ${r.status}${r.title ? ` — ${r.title}` : ''}${why ? ` — ${why}` : ''}${meta ? ` (${meta})` : ''}`);
   }

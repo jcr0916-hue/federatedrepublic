@@ -212,7 +212,7 @@ Working assumptions for later beats (planning, not canon): Hosk leans to Warrend
 
 Open before the next EM record:
 - **Fallback clock.** §9.3 starts the 60-day period at a "vacancy." For a scheduled succession the published record opens the window without a close date. Decide when the 60 days run (term expiry for the constitutional vacancy clock) before dating the JMC lottery fallback.
-- **Term-end date.** No published piece gives the date Solt's term concludes. Establish it together with the confirmation trigger named in the bundled-ballot guardrail above.
+- **Term-end date (decided by John, 2026-12-04; not yet published).** Solt's term began with the spring Year 4 federal electoral period and ends at the close of the spring Year 14 one. The founders aligned it so that the confirmation vote on her successor falls on the regular spring Year 14 Election Day; the confirmed successor takes office at the moment her term concludes (§9.3, scheduled succession). The confirmation trigger is therefore the spring Year 14 ballot itself. The exact day follows the Elections Panel's notice of Election Day. A published record (milestone M03) must state it before any story relies on it; until then no story gives a date.
 - **Thoss's office.** Elin Thoss took office as Civic Consul in Year 13, Month 9 (first Council of Ministers session with her ministers: NRS-Y13-0341). News 103, 104, 107 and 108 now call her Civic Consul, not "Assembly Speaker." Marit Hosk is the Assembly Speaker.
 
 ### Fiscal Equalization (§12.6) — LIVE, ACTIVE REVIEW

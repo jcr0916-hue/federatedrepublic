@@ -383,3 +383,38 @@ test('the writer call uses the desk timeout, and a slow model fails the desk wit
   } finally { globalThis.setTimeout = realSetTimeout; }
   assert.ok(seen.includes(tracker.timeoutMs));
 });
+
+function brokenFirstPlanner(secondOk = true) {
+  const f = fakeFetch({ planReply: plan, writeReply: draft });
+  let plans = 0;
+  const impl = async (url, init) => {
+    if (String(url).startsWith('https://ai-gateway.vercel.sh/') && JSON.parse(init.body).messages[1].content.includes('## Your task: plan, do not write')) {
+      plans += 1;
+      if (plans === 1 || !secondOk) {
+        f.calls.gateway.push(JSON.parse(init.body));
+        return Response.json({ choices: [{ message: { content: '{ "kind": "pitch", "angle": "Tests 02 and 03 "proposed"' }, finish_reason: 'stop' }], usage: { completion_tokens: 7 } });
+      }
+    }
+    return f.impl(url, init);
+  };
+  return { impl, calls: f.calls };
+}
+
+test('a planner reply that is not valid JSON gets one repair request, and the desk still files', async () => {
+  const { impl, calls } = brokenFirstPlanner();
+  const out = await core.runNewsroom({ env, fetchImpl: impl, now: MONDAY, only: 'federal' });
+  assert.equal(out.results[0].status, 'submitted');
+  assert.equal(calls.gateway.length, 3, 'planner, one planner repair, writer');
+  assert.match(calls.gateway[1].messages.at(-1).content, /plan could not be parsed as JSON/);
+  assert.ok(out.results[0].usage.plannerRetry);
+  assert.equal(calls.inbox.length, 1);
+});
+
+test('a planner that fails JSON twice fails the desk without a writer call', async () => {
+  const { impl, calls } = brokenFirstPlanner(false);
+  const out = await core.runNewsroom({ env, fetchImpl: impl, now: MONDAY, only: 'federal' });
+  assert.equal(out.results[0].status, 'failed');
+  assert.match(out.results[0].error, /not JSON, twice/);
+  assert.equal(calls.gateway.length, 2);
+  assert.equal(calls.inbox.length, 0);
+});

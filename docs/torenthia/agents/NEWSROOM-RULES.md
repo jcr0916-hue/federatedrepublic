@@ -74,6 +74,7 @@ Where constitutional permission exists but implementing law isn't established, s
 - Do not decide outcomes that are still open: votes, rulings, referendums, elections, appointments, or any running constitutional clock. Show people arguing, preparing and waiting.
 - Write about an action that hasn't happened as conditional, never as accomplished.
 - Do not advance the fictional date. Use the current month shown in the story status; real time passing doesn't move it.
+- **Milestone assignments are the one exception to the two rules above.** An item in your `ASSIGNMENTS.md` that starts `MILESTONE Mxx` carries a decision John has already made (a date, a count, an order, an outcome). File exactly that step, as decided there, and nothing beyond it: no later step, no extra date, no other outcome. Start your title with `MILESTONE Mxx:`. If the item still says `PENDING JOHN`, it is not ready: work your next open item instead.
 - Do not assign NRS numbers, record numbers or worldSeq values. The editor does that.
 - New people, places and organizations are welcome; list every one in your notes. Introduce them as the story needs them, not as rosters.
 - Never invent a governmental power, office, appointment mechanism or procedure to make a story work. Name constitutional silence or ambiguity instead of resolving it.
