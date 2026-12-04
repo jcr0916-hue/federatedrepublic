@@ -27,3 +27,4 @@ The draft is the inbox submission (its JSON, or the story text saved to a file).
 | news 148 · Kelvant · Who Can Say Yes for Kelvant? | 708 | 607 | 126 | 25 | 21 | 12% |
 | news 149 · Partisan Media · The Quiet Is the Problem | 734 | 740 | 65 | 71 | 28 | 9% |
 | news 150 · federal · A Worksheet With Four Names, and No Order | 464 | 374 | 126 | 36 | 29 | 19% |
+| news 151 · Korda · Waiting for the Other Shore to Name a Voice | 469 | 436 | 97 | 64 | 29 | 18% |
