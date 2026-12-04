@@ -2,7 +2,7 @@
 
 Federal bodies that have filed routine NRS records, and their series. The Central Editor updates this when records are published. Desks: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **250**, latest reference **NRS-Y14-0162** (Year 14, Month 2).
+Published frontier at last update: nrsSeq **264**, latest reference **NRS-Y14-0176** (Year 14, Month 2).
 
 ## NRS Panel
 - **Administration / Records Administration.** Records-storage cabinet order **RP-13-118** (24 cabinets): contract modification (NRS-Y13-0707), first consignment of 12 accepted (0715), final 12 accepted (0722), final payment authorized with warranty in force (0728), placement and inventory tagging (0735). *Series complete; warranty open.*
@@ -19,12 +19,12 @@ Published frontier at last update: nrsSeq **250**, latest reference **NRS-Y14-01
 - Minister **Tomas Verel**. Departmental records officer **Nera Pell**, appointed from the civil service (NRS-Y13-0708).
 - **Procurement Office.** Preventive maintenance award **DH-13-224** for six regional refrigerated-storage units (0713). First visits, two of six units (NRS-Y14-0051); third and fourth units (NRS-Y14-0062); fifth and sixth units (NRS-Y14-0084). Closing return: award accepted and closed, no work items outstanding (NRS-Y14-0099). *Award series complete.*
 - Regional drinking-water laboratory calibration: service award (0718), staggered work schedule (0723), first, second and third group completion returns (0726, 0730, 0734). Award closed, all scheduled groups complete (NRS-Y14-0114). *Series complete; do not file further returns under this award.*
-- Regional water laboratory sample-chain review (NRS-Y14-0006).
+- Regional water laboratory sample-chain review (NRS-Y14-0006); second round, nothing missing or inconsistent, no cadence set (NRS-Y14-0169). *Do not call it recurring; no cadence is established.*
 - Departmental records schedule reconciliation: regional health offices, procurement office and records office checked against the retention schedule, nothing overdue, nothing transferred or destroyed (NRS-Y14-0152). *New series; recurring reconciliation, no outstanding item.*
 
 ## Federal Environmental Laboratory Service
 - Regional water-sampling equipment calibration notice, rotating groups (NRS-Y13-0742); Month 2 group complete, no instrument removed from service (NRS-Y14-0085). *Recurring; the next group on the rotation remains.*
-- Calibration schedule notice for the next rotation group; no calibration done, no instrument removed from service (NRS-Y14-0151). *Recurring; the group's completion return is the next ordinary step.*
+- Calibration schedule notice for the next rotation group; no calibration done, no instrument removed from service (NRS-Y14-0151); completion return, all readings within tolerance, no instrument removed (NRS-Y14-0168). *Recurring; the next group on the rotation remains. Leave this group alone.*
 
 ## Ministry of Transport / Federal Transport Maintenance Service
 - Bridge deck and expansion-joint inspection award, western trunk route (0720).
@@ -50,7 +50,7 @@ Published frontier at last update: nrsSeq **250**, latest reference **NRS-Y14-01
 
 ## Office of the Civic Consul / Council of Ministers
 - Quarterly ministry reporting calendar under the executive transparency duty (NRS-Y14-0015). *Ministries file on that calendar.*
-- Council of Ministers session summary, Year 14 Month 2: informational budget-calendar review, no decision (NRS-Y14-0046); a further session summary, informational reporting-calendar review and a cross-domain coordination item, no decision (NRS-Y14-0087). *Summaries only; never record a decision, a lead designation or a dispute.*
+- Council of Ministers session summary, Year 14 Month 2: informational budget-calendar review, no decision (NRS-Y14-0046); a further session summary, informational reporting-calendar review and a cross-domain coordination item, no decision (NRS-Y14-0087). Informational review of scheduled maintenance and reporting items across ministries, no decision, lead or dispute (NRS-Y14-0170). *Summaries only; never record a decision, a lead designation or a dispute.*
 
 ## Quiet threads
 Details planted in routine records that might grow into storylines. The editor lists each accepted one here with the record that carries it. Continue an open thread only by small, ordinary steps.

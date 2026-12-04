@@ -58,3 +58,12 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **0151, 0152:** accepted as filed (typography only).
 - **New canon:** none.
 - **Next time:** the next Health storage or records step, a Public Access Administration return, or a Council of Ministers calendar item. Leave the Caldenmere installation series and the calibration series alone until the groups' completion returns are due.
+
+## 2026-12-04 — federal batch (inbox `65bb7eb3`; NRS-Y14-0168 to 0170)
+
+- **Accepted (3 of 3):** Federal Environmental Laboratory Service calibration completion return (0168), Department of Health sample-chain review round 2 (0169), Council of Ministers session summary (0170). None decides anything; none carries a date, vote, finding or appointment.
+- **Edited:** typography and house style only. "Verentum, federal seat" cut from the Council summary (no published session summary names a place); the filing body is "Council of Ministers" as in NRS-Y14-0046 and 0087, not the Civic Consul's office. The Council summary's "no lead designation" and "no dispute" are kept short.
+- **Worked:** each record is the register's named next step and closes or advances one open series by a single ordinary act. The desk's note that neither open quiet thread is due was right; the humidity logger and Unit S-4 bearing stay untouched.
+- **Quiet threads:** none, as filed.
+- **New canon:** none.
+- **Next time:** the calibration group and the sample-chain round 2 are done; wait for the next rotation group and do not set a review cadence. Try the Public Record Access Service, Federal Public Access Administration or Federal Maritime Maintenance Service next. A second Council summary in the same month is probably enough; leave the series for now.

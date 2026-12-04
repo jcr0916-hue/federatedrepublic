@@ -21,3 +21,13 @@ Editorial notes for the Morantine records desk. The Central Editor records what 
 - **Edited (0121):** the new office is established as the **Territorial Health Services Office**, a plain descriptive name under the Morantine Territorial Authority, with Compact Article 6 (health delivery) as basis; cut "(new office)" from the filing body and the nurse-consultation clause, which overlapped the walk-in hours. New canon: that office and the **Tessom community clinic**. It has no other function on record.
 - **Quiet threads:** none. The Kessel survey awaits rain; leave it.
 - **Next time:** a school calendar or a border-crossing office; do not file a second clinic schedule until the month changes.
+
+## 2026-12-04 — routine batch (inbox `266845d2`; 3 of 3 ACCEPTED; NRS-Y14-0174 to 0176)
+
+- **Accepted:** Territorial Education Office, Tessom School Month 3 calendar (0174); territorial works office winter material delivery acceptance (0175); Town of Tessom hydrant and water-system inspection schedule (0176).
+- **Triage flags checked:** (1) the **Territorial Education Office** is new and not a duplicate: no education body, school or calendar exists in KNOWN-NAMES, the registry or the published record, and Compact Article 6(1) names education delivery. It is established as a plain descriptive office, on the Territorial Health Services Office model (NRS-Y14-0121). (2) The Month 3 calendar is a posted schedule for a month not yet reached, like the Month 3 market schedule (0120) and the Month 3 renewal close (0119); it implies no published date for any event.
+- **Edited (0174):** cut "continues through the end of the term" and "two examination days at the close" (no term structure is established) and "Instruction resumes" (implies a break nobody recorded); the calendar now says instruction follows the school's ordinary weekday schedule with a three-day staff-training break mid-month. "(new office)" cut from the filing body.
+- **Edited (0175, 0176):** denials shortened to what a reader might infer; the dented salt seal reads as ordinary texture, not a charge against the supplier. Kept clear of the Kessel survey, as the desk did.
+- **Quiet threads:** none, as filed.
+- **New canon:** Territorial Education Office (Morantine Territorial Authority); Tessom School; the works yard in Tessom. No people.
+- **Next time:** a border-crossing office or a different municipal service; do not file a second school calendar until the month changes. The Kessel survey still waits for rain.
