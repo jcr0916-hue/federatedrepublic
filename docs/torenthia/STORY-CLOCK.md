@@ -2,12 +2,12 @@
 
 The Central Editor owns this page. It puts every storyline's in-world due date and the real-world calendar in one place, so John does not have to track them. `STORY-STATUS.md` and the structured dashboard in `_data/worldClocks.json` remain the source for published facts; this page adds sequencing and decisions. Everything marked **proposed** is a plan, not canon. A step has happened only when a published record says so.
 
-**Updated:** November 27, 2026 (published frontier: Year 14, Month 2 · worldSeq through 194 · nrsSeq through 209).
+**Updated:** December 4, 2026 (published frontier: Year 14, Month 2 · worldSeq through 197 · nrsSeq through 255).
 
 ## Frame
 
 - **Fictional date:** Year 14, Month 2. It moves only when a published record moves it.
-- **Real-world target (internal):** the election payoff lands in mid-January 2027, about eight weeks from today. The in-world election vote is planned for Year 14, Month 3. The election tracker runs through February 28, 2027.
+- **Real-world target (internal):** the election payoff lands in mid-January 2027, about six weeks from today. The in-world election vote is planned for Year 14, Month 3. The election tracker runs through February 28, 2027.
 - **Pace:** recent in-world months have taken about three real weeks each (approximate). At that pace Month 3 runs through December and results coverage falls in January.
 - **Capacity:** at most five post-worthy items a day, ideally three. Routine records do not count.
 
@@ -16,14 +16,14 @@ The Central Editor owns this page. It puts every storyline's in-world due date a
 | # | Thread | Where it stands | Next published step | Owner |
 |---|---|---|---|---|
 | 1 | **Fiscal equalization (§12.6)** | Correction window open (NRS 128); no estimates, formula, weights or bill. EM Year 13 certification found no failure; no ninety-day clock. | Window closes, staff estimates, committee recommendation, bill, votes. Passes as a qualified success before the vote; the EM audit is left for after. | Fiscal Tracker, Federal, Assembly and Senate desks |
-| 2 | **Election package** | Four Legat Consul candidates qualified. Spring Year 14 window; no date. Ballot-order lot unscheduled; no formal notice. | Elections Panel formal notice (moves the date to Month 3), ballot-order lot, date. Practice-ballot materials are already published (NRS 132). | Election Tracker, Federal |
-| 3 | **Executive Monitor succession** | Seven pool members eligible; Speakers' consultation notice (NRS 123); no nominee. Solt's term-end date is unpublished. | Establish the term-end date and the confirmation trigger, then nomination (or the 60-day fallback) and JM disclosure findings. | Federal, Monitors |
+| 2 | **Election package** | Four Legat Consul candidates qualified. Spring Year 14 window; no date. Ballot-order lot unscheduled; no formal notice. The Panel's counter worksheet shows the four qualified names with no order (news 150). | Elections Panel formal notice (moves the date to Month 3), ballot-order lot, date. Practice-ballot materials are already published (NRS 132); the formal notice remains the next published step. | Election Tracker, Federal |
+| 3 | **Executive Monitor succession** | Seven pool members eligible; Speakers' consultation notice (NRS 123); no nominee. Solt's term-end date is unpublished; news 149 is opinion only and establishes no nominee or clock. | Establish the term-end date and the confirmation trigger, then nomination (or the 60-day fallback) and JM disclosure findings. | Federal, Monitors |
 | 4 | **Lake Varda / Valedon accord** | Conference opened in Month 1; no agreed text; Sunderland silent. | Text agreed ad referendum, then Senate ratification (two-thirds). Planned for Month 3, with Carrow's record in the campaign. | Federal, Foreign |
 | 5 | **Argent Ridge** | Housing bill NRS 088 in committee, no disposition (latest action NRS 118). Norvane refused Trust consent; a Norvane citizen initiative is an open idea for its desk. Repeal signature period runs up to eight months from Month 9, Day 12; the calendar convention is unresolved. | Bill outcome and Thoss's reconsideration notice. Keep repeal and Trust protection separate. Background beats only. | Federal, Norvane, Varek |
 
 ## Running in the background (no election deadline)
 
-- **Korda ratification (after the election; a campaign issue before it):** electorate verification open (NRS 091 authenticated LC-N1 to LC-N3); no final electorate, ballot language or date; Kelvant consent, the joint Monitor assessment and Senate ratification still required.
+- **Korda ratification (after the election; a campaign issue before it):** electorate verification open (NRS 091 authenticated LC-N1 to LC-N3); no final electorate, ballot language or date; Kelvant consent, the joint Monitor assessment and Senate ratification still required. Kelvant's Constitution does not say which institution would approve a transfer (news 148).
 - **Corindal audit reconstruction:** Round 1 in progress. The Monitors desk files Sundays, the Corindal desk Thursdays. Rounds 2 and 3 follow. John approves the reconciled account.
 - **Elin Thoss:** working support stands at 266 (installation vote was 274). The election changes the arithmetic; only a named successor and an absolute Assembly majority removes her.
 - **Due dates already set:** MA State of the Economy report and the Judicial Pool quarterly return, both no later than Year 14, Month 5.

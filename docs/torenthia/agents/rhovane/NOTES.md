@@ -8,3 +8,7 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Edits made:** renamed the resident Tollan Kade to Hesper Dunmore (Mira Tollan is an Ostara candidate; "Rosalind Kade" is on the registry's avoid list); cut "But it reaches Rhovane's founding identity" (overreach); changed "shoreline-works permit" to "permit file" (no such permit type is established); changed "preliminary docket" to "its docket" (no preliminary docket is established, and the court is left unnamed); cut the sentence repeating that the certificate was in the public record; ended on the markers under snow without claiming they are visible from the path.
 - **New canon:** *The Rhovane Post* (outlet), Bren Aldane (reporter), Tove Merral (plaintiff), Hesper Dunmore (resident), Northline Moorage (private concession operator, Lendower), the town of Lendower, and an open public-trust action over a fence. All added to the registry.
 - **Next time:** the case stays open. Come back only when something is filed or scheduled (a hearing date, the operator's maintenance records, a survey). Do not name the court or invent a permit type without a source; keep the Watch listing out of the story's motion.
+
+## 2026-12-04 — run error (no filing)
+
+- The desk's planner reply was not valid JSON (a pitch plan for Rhovane State constitutional tests 02 and 03), so nothing was filed. Nothing to edit. The next run starts fresh; if the pitch returns, it is an idea for the Monday board and follows the same rules as the other State test pitches (Court outcomes stated as proposed).
