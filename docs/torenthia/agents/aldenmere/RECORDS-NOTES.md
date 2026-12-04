@@ -20,3 +20,12 @@ Editorial notes for the Aldenmere records desk. The Central Editor records what 
 - **Returned (culvert maintenance completion):** NRS-Y14-0065 already reported the cleaning and the headwall spot repair as done, with the km 5.6 re-inspection entered for Month 4; this return repeats both. The next step on the culvert is the Month 4 re-inspection, not another completion.
 - **Returned (Month 3 outreach schedule):** NRS-Y14-0066 already covers the quarter's outreach and intake schedule and the two temporary staff through Month 4; a Month 3 posting restates it. File a new schedule only when the quarterly one changes.
 - **Next time:** vary the bodies (Environmental Protection, Education, a municipality). The culvert quiet thread stays as is until the Month 4 re-inspection is a story.
+
+## 2026-12-04 — Y14 M2 routine batch (inbox `258133a7`): 3 of 3 accepted (NRS-Y14-0171 to 0173)
+
+- **Accepted:** Environmental Protection coastal sampling schedule (0171), Education school transport maintenance return (0172), Public Safety traffic-control calibration return (0173), State record system set for each.
+- **Worked:** the desk read the 11-27 note and moved to new bodies (Environmental Protection, Education, Public Safety, all named in State §2.3), each with a schedule or return and no outcome. Terenne is spelled correctly this time.
+- **Edited:** filing bodies and record types set in the house format; "State constitution §x.y" kept out of the published text (the basis lines stay in the desk's notes); sentences tightened, no facts changed.
+- **Quiet thread accepted:** the Seamark Hill shore station's twice-monthly sampling (see the register). It stays a schedule: no result, finding or reason is established.
+- **New canon:** Terenne harbor sampling station; Seamark Hill shore sampling station.
+- **Next time:** no results return for the sampling schedule until a reason is in the record. Try a municipality or a different department; leave the culvert alone until its Month 4 re-inspection.
