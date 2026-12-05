@@ -156,6 +156,8 @@ Torenthia is not a peninsula.
 
 ## Recurring voices and people
 
+The visitor-facing [Who's Who](../../torenthia-people.html) and its profile pages are built from each person's `chart` entry in `_data/worldRegistry.json` (place, group, a visitor-safe line, optional home State, portrait and story). When a person is added or changed here, update their registry entry and `chart` in the same piece of work; a person without `chart` does not appear. Profiles (a `chart.story`) also give the person a name pop-up in articles. Portraits use a 400 px square `-face.webp` derivative of the master in `images/`.
+
 ### Journalists / public voices
 
 | Name | Outlet / role | Durable register |
@@ -180,9 +182,17 @@ Sollis’s recurring students: **Deva**, **Orren**, and **Tor**.
   handling the Sunderland/Lake Varda file and campaigning to replace Rehn.
 - **Seren Mak** — Rhovane-based Assembly member; forceful and sometimes rhetorically ahead of the
   record.
-- **Tobias Vael** — Varek/Harren-northern sovereignty voice; terse, deliberately difficult to quote.
-- **Pell Sandris** — narrower ballot-access base but unusually substantive policy focus, especially Korda.
-- **Casimir Rehn** — outgoing/prior LC associated with the early Toren negotiations; not a current candidate.
+- **Tobias Vael** — Senator for Harren (published: "Senator Tobias Vael of Harren"); Varek/Harren-northern sovereignty voice; terse, deliberately difficult to quote.
+- **Seren Mak** home: Rhovane (second-term Assembly representative; Vardenmere town halls).
+- **Pell Sandris** — Aldenmere State Assembly member (Revenue and Infrastructure Committee); narrower ballot-access base but unusually substantive policy focus, especially Korda.
+- **Casimir Rehn** — outgoing/prior LC associated with the early Toren negotiations; not a current candidate. Former senator and Senate Foreign Affairs Committee chair; from Corindal and intends to return there (news 118).
+
+### Civic Consul and ministers
+
+- **Elin Thoss** (she) — Civic Consul since Year 13, Month 9; formerly Assembly member for Selvane's third district.
+- **Nadia Sorrel** (she) — Thoss's predecessor as Civic Consul; held the Aldenmere-9 Assembly seat before taking office; removed and replaced in one §2.6 vote, 274 to 198 (news 042). Not accused of any fault.
+- **Halden Rews** (he) — Minister for Territorial Infrastructure in the Thoss government; of Korda; ran the corridor authority that filed Korda's capacity requests for nine years (news 048).
+- **Renn Asdal** — RNN anchor (*The Asdal Report*); challenged Vael's Varek tributary speech on air.
 
 ### Monitors
 

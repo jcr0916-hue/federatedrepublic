@@ -56,3 +56,8 @@
   width:auto;max-height:55vh;font-size:.95rem;padding:.85rem 1rem 1rem;
 }
 @media print{.def-pop,.def-box{display:none!important}.def{text-decoration:none;position:static}}
+/* People of note: picture beside the name and line. */
+.def-box-img{float:left;width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 20%;margin:0 .8rem .3rem 0;border:1px solid rgba(201,168,76,.5)}
+.def-box-img[hidden]{display:none}
+.def-box-person .def-box-ref{clear:both}
+.def-box-person::after{content:"";display:block;clear:both}
