@@ -37,3 +37,18 @@ You may propose State official records for routine acts your State constitution 
 
 ## What makes good work from your desk
 A specific person, place, document or decision in your State, with the constitutional machinery visible through it: a bill and the people arguing over it, a court ruling, a county clerk's backlog, a column, a simulated poll. Ordinary life counts: a ferry timetable, a co-op board, a county clerk's backlog. Everything does not have to be a crisis.
+
+## Known and missing (your domain map)
+You are the steward of this State (see "Your domain" in the rules). This list says what the published record and your constitution already establish about how the State is run, and what nobody has filled in yet. This is an option, not a quota: you still write stories. When a run has no milestone or GO assignment and domain work is the best thing you have, work down the missing list with `DOMAIN:` builds, `HISTORY:` pieces and `PROFILE:` filings. The Central Editor moves an item up to Established once John approves it. (List started 2026-12-05.)
+
+**Established**
+- No single general executive: authority sits with the unicameral Varek Assembly, three representatives per County (§3.1), and with protected Counties under County Councils (§5.1). Direct democracy (Article IV); an administration and public service (Article VI); a Varek Monitor (Article XI).
+- Kellor is the capital. Published Counties: Hollowmere, Sellen, Toren and Hollow; Tessin Ford is a published place. Published people: Sellen County's Renn Alder, Edric Marn and Talia Serr. Tobias Vael is Varek's sovereignty voice. Varek likely leans GRA (planning, not a result).
+- No Assembly presiding officer or Varek Monitor is named.
+
+**Missing: fill these, labeled as proposed**
+- How the Assembly is led and organized in practice without a governor: its presiding officer and committees.
+- The Varek Monitor.
+- More Counties and their Councils, and the river-country communities along the Toren.
+- How the GRA lean shows in real people, and who in Varek disagrees with it.
+- Anything else you find missing in your realm: name it in your notes as a gap, then fill it.

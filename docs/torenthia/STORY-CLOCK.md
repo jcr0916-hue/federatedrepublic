@@ -36,7 +36,7 @@ The dated plan John approved on December 4, 2026. **Target:** results payoff 202
 
 **Campaign stretch (January 4 to 17):** a candidate or contest piece every two to three days (Carrow, Mak, Vael, Sandris; Ostara, Dorven, Maddox in Caldenmere; the Selvane Senate seat), from the Election Tracker, Partisan Media and State desks. **Fallback:** if M02 slips more than a week, the vote moves to the week of January 25 and results to about January 29, which spends the buffer; there is no slack after that.
 
-**Paused until results publish (M15):** State constitutional-test pitches, Corindal Industrial Partners (already held) and new Argent Ridge beats. Korda runs every other week; its vote comes after the election.
+**Paused until results publish (M15):** State constitutional-test pitches, Corindal Industrial Partners (already held) and new Argent Ridge beats. The State desks' test-pitch rounds sit under `## Paused` in their ASSIGNMENTS.md; a run with no story worth filing may go to domain work instead (DOMAIN:, HISTORY: and PROFILE: filings, an option on any run), which goes to the idea board and never takes an editor slot (John, 2026-12-05). Korda runs every other week; its vote comes after the election.
 
 ## What must be finished before the election vote (proposed order)
 

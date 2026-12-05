@@ -20,6 +20,7 @@ function isTest(item) {
 }
 
 function trackOf(item) {
+  if (core.domainType(item.title)) return 'idea'; // DOMAIN:, HISTORY: and PROFILE: filings are always for John's board
   const m = String(item.summary || '').match(/^\[(canon|idea|record)\b/);
   if (m) return m[1];
   return item.kind === 'nrs-proposal' ? 'record' : ['pitch', 'character', 'other', 'design'].includes(item.kind) ? 'idea' : 'canon';
@@ -110,13 +111,13 @@ function buildTriageMessages({ status, items, slots, now, goList = [], milestone
     '',
     'Each filing declares its track and attention in a tag at the start of its summary, for example "[canon · high · timely · touches: federal authority]".',
     '- canon: meant for publication. These compete for the Central Editor\'s ' + slots + ' daily slots.',
-    '- idea: pitches, storylines, characters, reactions. They go to John\'s weekly idea board.',
+    '- idea: pitches, storylines, characters, reactions. They go to John\'s weekly idea board. This includes domain work: a title starting "DOMAIN:" (a desk filling in how its realm is built), "HISTORY:" (background history) or "PROFILE:" (people for the registry). Domain work is always an idea, never canon.',
     '- record: routine records that run in the background.',
     '',
     'Your job:',
     `1. Rank every canon filing. Send the best ${slots} to the editor ("editor"); route the rest to "bank" (good, can wait) or "return" (not ready: say why in one line). Desks tend to rate their own work high, so judge importance yourself against what is going on now: does it move a live storyline, react to something recent, or bring a new viewpoint? A recap of something already published, with no development, is "return". Rank a filing higher when it adds the next ordinary step to a thread the story clock lists (and say which thread in the line); a filing that retells an open question without a new step ranks low.`,
     '2. Check that each filing\'s declared track fits it: an "idea" that states new facts as settled, or a "canon" piece with no notes ledger, gets a flag. (Length and article form of ideas is checked in code; you need not.) You read each canon filing in full: flag what the text actually says, such as an invented office, a new outlet or a person not in the story status, never that the text was cut short.',
-    '3. Route each idea to "idea-board" with one plain line on what it proposes.',
+    '3. Route each idea to "idea-board" with one plain line on what it proposes. For DOMAIN:, HISTORY: and PROFILE: filings, flag a proposed office, power or body the desk\'s constitution does not establish, and a name that collides with the known-names list.',
     '4. Route records to "records". Flag only what looks wrong at a glance: the wrong level of government filing, anything that decides a vote, finding, certification or appointment, or an invented date.',
     '5. Flag anything that touches reserved continuity (the Rehn and Corindal matters, any national figure\'s future) or an open constitutional clock, whatever its rank.',
     '6. New names are welcome; duplicates are not. A canon filing may invent people, places and bodies. Using the known-names list below, flag (do not return) a name that is one letter from a listed name, or a body or place that already exists under another word (a Port Authority beside a Harbor Authority), and say which listed name it resembles.',
@@ -206,7 +207,7 @@ function declaredRoute(it) {
   const track = trackOf(it);
   const line = String(it.summary || '').replace(/^\[[^\]]*\]\s*/, '').slice(0, 200);
   return {
-    key: it.key, desk: it.desk, title: it.title, track, route: FALLBACK_ROUTE[track] || 'unsorted', rank: null,
+    key: it.key, desk: it.desk, title: it.title, track, route: FALLBACK_ROUTE[track] || 'unsorted', rank: null, domain: core.domainType(it.title),
     flags: [...(it.formFlag ? [it.formFlag] : []), track === 'canon' ? 'desk editor did not rank this canon filing' : 'desk editor did not sort this filing; routed by the track its desk declared'],
     line,
   };
@@ -222,6 +223,11 @@ function renderTriage(result, items, now, direct = [], since = null, meta = {}) 
     const it = items.find((i) => i.key === r.key);
     r.flags = [...(it && it.formFlag ? [it.formFlag] : []), ...(Array.isArray(r.flags) ? r.flags : [])];
     r.go = r.go === true && r.track === 'canon';
+    // Domain work goes to John's board, never to an editor slot (John, 2026-12-05).
+    if (it && core.domainType(it.title)) {
+      r.domain = core.domainType(it.title);
+      if (r.route !== 'idea-board') { r.flags.push(`Domain work (${r.domain}); the desk editor had routed it to ${r.route}, moved to idea-board`); r.route = 'idea-board'; r.rank = null; }
+    }
     // A GO'd piece is John's call already made: the bank is never its place. (A return keeps its reason.)
     if (r.go && r.route === 'bank') { r.route = 'editor'; r.rank = null; r.flags.push('Marked GO by John; the desk editor had banked it, moved to editor'); }
     // An election milestone is named in the filing itself, so code finds it whatever the model said.
@@ -251,7 +257,7 @@ function renderTriage(result, items, now, direct = [], since = null, meta = {}) 
     out.push(`## ${route}`);
     for (const r of group) {
       const flags = (r.flags || []).filter(Boolean);
-      out.push(`- ${r.rank ? `#${r.rank} ` : ''}${r.milestone ? `MILESTONE ${r.milestone} · ` : ''}${r.go ? 'GO · ' : ''}**${r.desk}**: ${r.title} — ${r.line || ''}${flags.length ? ` ⚑ ${flags.join('; ')}` : ''}  \n  \`${r.key}\``);
+      out.push(`- ${r.rank ? `#${r.rank} ` : ''}${r.milestone ? `MILESTONE ${r.milestone} · ` : ''}${r.go ? 'GO · ' : ''}${r.domain ? `${r.domain.toUpperCase()} · ` : ''}**${r.desk}**: ${r.title} — ${r.line || ''}${flags.length ? ` ⚑ ${flags.join('; ')}` : ''}  \n  \`${r.key}\``);
     }
     out.push('');
   }

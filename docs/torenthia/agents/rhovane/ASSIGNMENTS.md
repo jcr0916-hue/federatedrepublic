@@ -4,6 +4,10 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
+## Paused until the election results publish
+
+State constitutional-test pitches are paused until the spring Year 14 results publish (target 2027-01-22; see the Story Clock). Do not work these until the Central Editor moves them back under Open. In the meantime, keep writing stories as usual; domain work is also open to you on any run (see "Your domain" in the rules and "Known and missing" in your brief).
+
 - **State test pitch round (kind `pitch`, track `idea`).** John wants each State to show three to five constitutional tests across the Republic's first twelve years: the State wrote its constitution, and the record shows it meeting pressure over time. Rhovane has 1 published; pitch **2** more (they would be tests 02, 03). Pitches only: draft no article.
   - **Already published (do not repeat these provisions or cases):** test 01 "The Harbor That Could Not Close" (Year 8, Month 04; §§1.14, 4.1, 4.2, 6.1, 6.2, 6.3).
   - **For each pitch give:** a working title; a date as Year and Month between Year 1 and Year 12 (a backdated historical test, not a Year 14 event); the Rhovane constitution sections it puts under strain, checked against the full text; and two sentences on what happened and how the provision settled it.

@@ -47,6 +47,14 @@ Desks report even when nothing is planned for them: a desk may react to events e
 
 Cadence follows the story: the Federal desk reports regularly, desks with a heated storyline report more often, and quiet desks drop to every few weeks.
 
+## Desks as domain stewards
+
+John's decision (2026-12-05): each desk is the steward of its domain, not only a writer of news. Besides stories and records, a desk may file **domain builds** (`DOMAIN:` titles), **histories** (`HISTORY:` titles) and **profiles** (`PROFILE:` titles) that fill in how its realm is run and who runs it, and may end any filing with a `Desk view:` opinion. The rules are under "Your domain" in [`agents/NEWSROOM-RULES.md`](agents/NEWSROOM-RULES.md). Each State desk's brief has a **Known and missing** list of the gaps to fill, which the Central Editor updates as John approves work.
+
+- **Priority:** milestones, then GO assignments, then other open assignments; with none of those open, a desk chooses freely each run between a story, a record, a pitch and domain work (an option, not a quota). Code treats any `DOMAIN:`, `HISTORY:` or `PROFILE:` title as an idea (`domainType` in `api/_newsroom-core.js`), and the triage moves it to the idea board if the model routed it anywhere else, so it never takes one of the editor's daily slots.
+- **Approval:** these filings reach John as World-building, History and Profile cards on the [idea board](IDEA-BOARD.md). GO there means "make it canon": the Central Editor writes it in, updating every tracker in the same PR. Approved people feed the Who's Who through the registry's `chart` entries.
+- **Cadence:** no extra runs. The State desks' constitutional-test rounds are parked under `## Paused` in their ASSIGNMENTS.md until the election results publish (2027-01-22), so a State desk with no other open item runs on its normal every-other-week cadence and spends that run on domain work.
+
 ## Continuity: registry, coverage and trackers
 
 Four pieces keep the cast and the storylines consistent without the Central Editor checking by hand.

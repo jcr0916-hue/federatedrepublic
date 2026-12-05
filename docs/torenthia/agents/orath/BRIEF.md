@@ -26,3 +26,19 @@ The Dorven Ledger, edited by Corwin Hale.
 
 ## Your official records
 You may propose Grange proceedings, the Steward's notices and lawful actions, county and municipal proceedings, Water Board reports and determinations, cooperative-related filings where law requires them, labor arbitration notices within confidentiality rules, election administration, budgets and infrastructure records. Routine ones are welcome: road maintenance, consultations, water-management updates, rural-service schedules.
+
+## Known and missing (your domain map)
+You are the steward of this State (see "Your domain" in the rules). This list says what the published record and your constitution already establish about how the State is run, and what nobody has filled in yet. This is an option, not a quota: you still write stories. When a run has no milestone or GO assignment and domain work is the best thing you have, work down the missing list with `DOMAIN:` builds, `HISTORY:` pieces and `PROFILE:` filings. The Central Editor moves an item up to Established once John approves it. (List started 2026-12-05.)
+
+**Established**
+- A unicameral General Assembly of 75 to 105 members, called the Grange in speech (§2.1, §2.2); a Steward elected by the Assembly from its members (Article III); counties and municipalities with protected status (§5.1); a Toren Tributary Water Board (§10.2); a Comptroller (§9.2); an independent Orath Elections Office; immigration sponsorship and labor (Article VI).
+- Dorven is in Orath. Published bodies include the Dorven Municipal Council, the Linden County Assembly and the Office of Sponsorship and Labor Integration. Eastmoor and Linden Counties are published. Corwin Hale edits The Dorven Ledger.
+- No sitting Steward, Comptroller or Assembly leader is named.
+
+**Missing: fill these, labeled as proposed**
+- The sitting Steward, the coalition that elected them in the Grange, and who runs the executive offices under them (the constitution names no cabinet, so say what law would set up).
+- The Grange's party balance and its farm, co-op and town blocs.
+- The Toren Tributary Water Board's members.
+- The co-op movement today: its leaders and its rivals.
+- The State capital: not yet named in the published record.
+- Anything else you find missing in your realm: name it in your notes as a gap, then fill it.
