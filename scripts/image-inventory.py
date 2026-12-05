@@ -112,10 +112,13 @@ def main():
         card = f"{os.path.dirname(p)}/{stem}-card.webp".lstrip("/")
         r["cardDerivative"] = card if card in {x["path"] for x in rows} and not stem.endswith("-card") else None
         r["sparkleMark"] = p in SPARKLE_MARK
-        r["isDerivative"] = stem.endswith("-card")
+        face = f"{os.path.dirname(p)}/{stem}-face.webp".lstrip("/")
+        r["faceDerivative"] = face if face in {x["path"] for x in rows} and not stem.endswith(("-card", "-face")) else None
+        suffix = next((s for s in ("-card", "-face") if stem.endswith(s)), None)
+        r["isDerivative"] = bool(suffix)
         r["master"] = None
-        if r["isDerivative"]:
-            m = [x["path"] for x in rows if x["path"].rsplit(".", 1)[0] == p.rsplit("-card.", 1)[0] and x["path"] != p and not x["path"].endswith("-card.webp")]
+        if suffix:
+            m = [x["path"] for x in rows if x["path"].rsplit(".", 1)[0] == p.rsplit(suffix + ".", 1)[0] and x["path"] != p and not x["path"].endswith(("-card.webp", "-face.webp"))]
             r["master"] = m[0] if m else None
         pat = re.compile(r"(?<![\w.\-])" + re.escape(base) + r"(?![\w\-])", re.I)
         dep, pages = {}, {}
@@ -155,6 +158,7 @@ def md(rows):
         if r["caseCollision"]: notes.append("name differs only in case from " + ", ".join(f"`{q}`" for q in r["caseCollision"]))
         if r["sparkleMark"]: notes.append("**sparkle mark**")
         if r["cardDerivative"]: notes.append("has `-card.webp`")
+        if r.get("faceDerivative"): notes.append("has `-face.webp` (Who's Who portrait)")
         if r["isDerivative"]: notes.append("derivative of " + (f"`{r['master']}`" if r["master"] else "(no master found)"))
         px = f"{r['width']}x{r['height']}" if r["width"] else "?"
         L.append(f"| `{r['path']}` | {px} | {r['bytes']/1048576:.2f} | {d} | {pg} | {len(r['sourceRefs'])} | {'; '.join(notes)} |")

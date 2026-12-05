@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Who&rsquo;s Who — Federated Republic of Torenthia</title>
+  <meta name="description" content="The people in Torenthia's record: officeholders, candidates, judges, reporters and residents, listed for the Republic as a whole and for each State and Territory.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Jost:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+  <style>
+    .ww-hero{background:var(--navy2);padding:calc(56px + 2rem) 2rem 2rem;border-bottom:3px solid var(--gold)}
+    .ww-hero-inner{max-width:980px;margin:0 auto}
+    .ww-eye{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
+    .ww-title{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:300;color:#f0ead8;margin-bottom:.5rem}
+    .ww-sub{font-family:'Jost',sans-serif;font-size:.88rem;color:#8a9aaa;line-height:1.6;max-width:680px}
+
+    main{max-width:980px;margin:0 auto;padding:2rem 2rem 5rem}
+
+    .ww-tools{display:flex;flex-wrap:wrap;gap:.75rem 1rem;align-items:center;margin-bottom:1.5rem}
+    .ww-tools label{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+    .ww-tools input{font-family:'Jost',sans-serif;font-size:.95rem;padding:.55rem .8rem;border:1px solid var(--border);background:var(--white);min-width:min(320px,100%);border-radius:2px}
+    .ww-count{font-family:'Jost',sans-serif;font-size:.8rem;color:var(--muted)}
+
+    .ww-jump{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 2rem;padding:0;list-style:none}
+    .ww-jump a{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--navy);border:1px solid var(--border);padding:.35rem .6rem;border-radius:2px;background:var(--white)}
+    .ww-jump a:hover{border-color:var(--gold);color:var(--gold2)}
+    .ww-jump a.is-empty{color:var(--muted);opacity:.65}
+    .ww-jump .ww-jump-sep{flex-basis:100%;height:0}
+
+    .ww-place{margin:0 0 2.75rem;scroll-margin-top:72px}
+    .ww-place-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-bottom:2px solid var(--navy);padding-bottom:.4rem;margin-bottom:1rem}
+    .ww-place-head h2{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:600;color:var(--navy);margin:0}
+    .ww-place-head .ww-kind{font-family:'JetBrains Mono',monospace;font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold2);margin-left:.6rem}
+    .ww-place-head a{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold2);text-decoration:none;white-space:nowrap}
+    .ww-place-head a:hover{color:var(--navy)}
+    .ww-group h3{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:1.25rem 0 .6rem;font-weight:500}
+    .ww-empty{font-family:'Jost',sans-serif;font-size:.85rem;color:var(--muted);font-style:italic;margin:0}
+
+    .ww-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:.75rem;list-style:none;margin:0;padding:0}
+    .ww-person{display:flex;gap:.8rem;align-items:flex-start;background:var(--white);border:1px solid var(--border);padding:.7rem;border-radius:2px}
+    .ww-face{flex-shrink:0;width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:50% 20%;background:var(--cream2);border:1px solid var(--border)}
+    .ww-initials{display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:600;color:var(--navy);background:var(--cream2)}
+    .ww-name{font-family:'Cormorant Garamond',serif;font-size:1.12rem;font-weight:600;color:var(--navy);line-height:1.2;margin:0 0 .2rem}
+    .ww-line{font-family:'Jost',sans-serif;font-size:.82rem;color:var(--text);line-height:1.45;margin:0}
+
+    .ww-name a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(201,168,76,.6)}
+    .ww-name a:hover{color:var(--gold2)}
+    .ww-home{font-family:'JetBrains Mono',monospace;font-size:.56rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold2);margin:.35rem 0 0}
+    .ww-more{display:inline-block;margin-top:.35rem;font-family:'JetBrains Mono',monospace;font-size:.56rem;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);text-decoration:none}
+    .ww-more:hover{color:var(--gold2)}
+    .ww-note{font-family:'Jost',sans-serif;font-size:.8rem;color:var(--muted);line-height:1.6;border-top:1px solid var(--border);padding-top:1rem;margin-top:3rem}
+    @media(max-width:820px){
+      main{padding:1.5rem 1rem 4rem}
+      .ww-hero{padding:calc(56px + 1.25rem) 1rem 1.25rem}
+      .ww-place-head{flex-wrap:wrap}
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-nav">Skip to main content</a>
+  {% include "nav.njk" %}
+
+  <div class="ww-hero">
+    <div class="ww-hero-inner">
+      <div class="ww-eye">The Living World · Through {{ collections.world | worldNewest | worldDateLabel }}</div>
+      <h1 class="ww-title">Who&rsquo;s Who</h1>
+      <p class="ww-sub">The people you meet in Torenthia&rsquo;s record. National figures come first, then everyone else by the State or Territory they come from. Senators are listed under the State they represent. Names in gold have a full profile, and the same names open a short card when you tap them in a story.</p>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <div class="ww-tools">
+      <label for="wwFilter">Find a name</label>
+      <input type="search" id="wwFilter" placeholder="Name, office or outlet" autocomplete="off">
+      <span class="ww-count" id="wwCount" role="status">{{ whoswho.total }} people</span>
+    </div>
+
+    {% set places = [whoswho.republic].concat(whoswho.states).concat(whoswho.territories) %}
+    <div role="navigation" aria-label="Jump to a place">
+      <ul class="ww-jump">
+        <li><a href="#republic">The Republic</a></li>
+        <li class="ww-jump-sep" aria-hidden="true"></li>
+        {% for s in whoswho.states %}<li><a href="#{{ s.id }}"{% if not s.count %} class="is-empty"{% endif %}>{{ s.name }}</a></li>{% endfor %}
+        <li class="ww-jump-sep" aria-hidden="true"></li>
+        {% for s in whoswho.territories %}<li><a href="#{{ s.id }}"{% if not s.count %} class="is-empty"{% endif %}>{{ s.name }}</a></li>{% endfor %}
+      </ul>
+    </div>
+
+    {% for s in places %}
+    <section class="ww-place" id="{{ s.id }}" data-place>
+      <div class="ww-place-head">
+        <h2>{% if s.kind == 'republic' %}The Republic as a whole{% else %}{{ s.name }}<span class="ww-kind">{{ 'State' if s.kind == 'state' else 'Territory' }}</span>{% endif %}</h2>
+        {% if s.url %}<a href="{{ s.url }}">About {{ s.name }} &rarr;</a>{% endif %}
+      </div>
+      {% for g in s.groups %}
+      <div class="ww-group" data-group>
+        <h3>{{ 'In the federal Senate' if g.name == 'Senate' else g.name }}</h3>
+        <ul class="ww-grid">
+          {% for p in g.people %}
+          <li class="ww-person" id="person-{{ p.id }}" data-person data-search="{{ (p.name + ' ' + p.line + ' ' + g.name + ' ' + s.name + ' ' + (p.home or '')) | lower }}">
+            {% if p.portrait %}<img class="ww-face" src="{{ p.portrait }}" alt="" width="56" height="56" loading="lazy" decoding="async">{% else %}<span class="ww-face ww-initials" aria-hidden="true">{{ p.initials }}</span>{% endif %}
+            <div><p class="ww-name">{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</p><p class="ww-line">{{ p.line }}</p>{% if p.home and s.kind == 'republic' %}<p class="ww-home">From {{ p.home }}</p>{% endif %}{% if p.url %}<a class="ww-more" href="{{ p.url }}" aria-label="Profile of {{ p.name }}">Profile &rarr;</a>{% endif %}</div>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% else %}
+      <p class="ww-empty">No one from {{ s.name }} has appeared in the record yet.</p>
+      {% endfor %}
+    </section>
+    {% endfor %}
+
+    <p id="wwNone" class="ww-empty" hidden>No one matches that search.</p>
+    <p class="ww-note">Torenthia is a fictional country. This list grows as the record does: a person is added once they appear in a published story or record.</p>
+  </main>
+
+  {% include "footer.njk" %}
+  <script src="nav.js"></script>
+  <script>
+  (function(){
+    var input=document.getElementById('wwFilter'),count=document.getElementById('wwCount'),none=document.getElementById('wwNone');
+    var people=[].slice.call(document.querySelectorAll('[data-person]'));
+    var total=people.length;
+    input.addEventListener('input',function(){
+      var q=input.value.trim().toLowerCase(),shown=0;
+      people.forEach(function(p){var hit=!q||p.getAttribute('data-search').indexOf(q)>-1;p.hidden=!hit;if(hit)shown++;});
+      [].forEach.call(document.querySelectorAll('[data-group]'),function(g){g.hidden=!!q&&!g.querySelector('[data-person]:not([hidden])');});
+      [].forEach.call(document.querySelectorAll('[data-place]'),function(s){s.hidden=!!q&&!s.querySelector('[data-person]:not([hidden])');});
+      count.textContent=q?shown+' of '+total+' people':total+' people';
+      none.hidden=shown>0;
+    });
+  })();
+  </script>
+</body>
+</html>

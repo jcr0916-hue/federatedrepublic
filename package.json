@@ -24,7 +24,7 @@
     "check:scenarios": "python3 scripts/check-scenarios.py",
     "check:world-meta": "node scripts/check-world-metadata.mjs",
     "check:world-registry": "node scripts/check-world-registry.mjs",
-    "test:world-registry": "node --test scripts/world-registry.test.mjs scripts/world-coverage.test.mjs",
+    "test:world-registry": "node --test scripts/world-registry.test.mjs scripts/people.test.mjs scripts/world-coverage.test.mjs",
     "world:coverage": "node scripts/world-coverage.mjs",
     "world:names": "node scripts/world-names.mjs",
     "test:world-names": "node --test scripts/world-names.test.mjs",

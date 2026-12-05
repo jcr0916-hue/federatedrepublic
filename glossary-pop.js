@@ -1,9 +1,11 @@
-/* Glossary pop-ups.
+/* Glossary and people pop-ups.
    The build (glossaryDefine in eleventy.config.mjs) marks the first use of each
    uncommon term with <span class="def"> and a gold underline. Without this
    script the definition still shows on hover or focus. With it, a tap or click
    opens one shared box that always stays fully on screen: a panel along the
-   bottom on phones, a bubble beside the term on wider screens. */
+   bottom on phones, a bubble beside the term on wider screens.
+   People of note (personAnnotate in eleventy.config.mjs) use the same box, with
+   data-img for their picture and data-link for their profile. */
 (function () {
   if (window.__glossaryPop) return;
   window.__glossaryPop = true;
@@ -15,12 +17,13 @@
   box.setAttribute('role', 'dialog');
   box.setAttribute('aria-modal', 'false');
   box.hidden = true;
-  box.innerHTML = '<div class="def-box-head"><span class="def-box-term"></span>' +
+  box.innerHTML = '<img class="def-box-img" alt="" width="64" height="64" hidden><div class="def-box-head"><span class="def-box-term"></span>' +
     '<button type="button" class="def-box-close" aria-label="Close definition">&times;</button></div>' +
     '<p class="def-box-text"></p><a class="def-box-ref" hidden></a>';
   var termEl = box.querySelector('.def-box-term');
   var textEl = box.querySelector('.def-box-text');
   var refEl = box.querySelector('.def-box-ref');
+  var imgEl = box.querySelector('.def-box-img');
   var current = null;
 
   function attach() { if (!box.isConnected) document.body.appendChild(box); }
@@ -51,8 +54,16 @@
     var pop = def.querySelector('.def-pop');
     termEl.textContent = def.getAttribute('data-term') || def.firstChild.textContent;
     textEl.textContent = pop ? pop.textContent : '';
+    var img = def.getAttribute('data-img');
+    if (img) { imgEl.src = img; imgEl.hidden = false; } else { imgEl.hidden = true; imgEl.removeAttribute('src'); }
+    box.classList.toggle('def-box-person', !!def.getAttribute('data-link'));
     var ref = def.getAttribute('data-ref');
-    if (ref) {
+    var link = def.getAttribute('data-link');
+    if (link) {
+      refEl.href = link;
+      refEl.textContent = 'Read their profile →';
+      refEl.hidden = false;
+    } else if (ref) {
       refEl.href = ref;
       refEl.textContent = 'Read ' + (def.getAttribute('data-cite') || 'the provision') + ' in the Constitution →';
       refEl.hidden = false;

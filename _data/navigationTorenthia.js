@@ -8,6 +8,7 @@ const files = JSON.parse(fs.readFileSync('_data/currentFiles.json', 'utf8'));
 export default [
   { label: 'The Republic Now', url: 'torenthia.html' },
   { label: 'The Record', url: 'torenthia-record.html' },
+  { label: "Who's Who", url: 'torenthia-people.html' },
   { label: 'Places', links: [
     ['States and Territories', 'republic-at-a-glance.html'],
     ['Atlas', 'atlas.html'],
