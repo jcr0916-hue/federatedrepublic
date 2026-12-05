@@ -110,7 +110,7 @@ function skipLine(ctx) {
 function buildPlanMessages(ctx) {
   const parts = contextParts(ctx);
   parts.push('', '## Your task: plan, do not write',
-    'If an open assignment exists, plan the first one. Otherwise choose one item of your own: a story, an official record proposal, a pitch, or domain work (a DOMAIN: build or PROFILE: filing; see "Your domain" in the rules).',
+    'If an open assignment exists, plan the first one. Otherwise choose one item of your own: a story, an official record proposal, a pitch, or domain work (a DOMAIN:, HISTORY: or PROFILE: filing; see "Your domain" in the rules). Stories remain your main work; domain work is an option on any run, not a requirement.',
     skipLine(ctx),
     `Otherwise return only a JSON object with keys: "kind" (one of ${KINDS.join(', ')}), "workingTitle", "angle" (why this matters now, 2–3 sentences), "outline" (array of beats), "facts" (array of established facts to rely on, each with its source path), "newElements" (any new names, places or figures you propose), "cautions" (open clocks and things the writer must not decide), "track" (one of ${TRACKS.join(', ')}).`);
   return [{ role: 'system', content: systemPrompt(ctx) }, { role: 'user', content: parts.join('\n') }];
@@ -126,7 +126,7 @@ function buildMessages(ctx) {
       'Write the item described in the plan. Follow its outline and cautions, check every fact against the sources above, and drop anything the sources do not support.');
   } else {
     parts.push('', '## Your task',
-      'If an open assignment exists, complete the first one. Otherwise propose one item of your own choosing: a story, an official record proposal, a pitch, or domain work (a DOMAIN: build or PROFILE: filing; see "Your domain" in the rules).',
+      'If an open assignment exists, complete the first one. Otherwise propose one item of your own choosing: a story, an official record proposal, a pitch, or domain work (a DOMAIN:, HISTORY: or PROFILE: filing; see "Your domain" in the rules). Stories remain your main work; domain work is an option on any run, not a requirement.',
       skipLine(ctx));
   }
   parts.push(
@@ -148,12 +148,12 @@ function extractJson(text) {
 // The desk's own declaration of what it is submitting and how much attention it needs,
 // carried as a short tag at the start of the summary so the inbox list shows it:
 // "[canon · high · timely · touches: federal authority]".
-// Domain work (John, 2026-12-05): a DOMAIN: build or PROFILE: filing is always an idea for John's board,
+// Domain work (John, 2026-12-05): a DOMAIN: build, HISTORY: piece or PROFILE: filing is always an idea for John's board,
 // whatever track the model declared, so it can never take an editor slot from a milestone or GO piece.
-const DOMAIN_TITLE = /^\s*(DOMAIN|PROFILE)\s*:/i;
+const DOMAIN_TITLE = /^\s*(DOMAIN|HISTORY|PROFILE)\s*:/i;
 function domainType(title) {
   const m = String(title || '').match(DOMAIN_TITLE);
-  return m ? (m[1].toUpperCase() === 'DOMAIN' ? 'world-building' : 'profile') : null;
+  return m ? ({ DOMAIN: 'world-building', HISTORY: 'history', PROFILE: 'profile' })[m[1].toUpperCase()] : null;
 }
 
 function attentionTag(kind, p) {

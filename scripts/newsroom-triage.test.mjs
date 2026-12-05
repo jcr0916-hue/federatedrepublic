@@ -301,6 +301,7 @@ test('domain work (DOMAIN: and PROFILE:) is always an idea and always goes to th
   assert.match(p.summary, /^\[idea · high\]/);
   assert.equal(core.domainType('PROFILE: Two Arvane officers'), 'profile');
   assert.equal(core.domainType('Domain: the Assembly'), 'world-building');
+  assert.equal(core.domainType('HISTORY: The Westport free-port charter'), 'history');
   assert.equal(core.domainType('A story about domains'), null);
   const items = [
     { key: 'submissions/arvane/d.json', desk: 'arvane', kind: 'other', title: 'DOMAIN: Who runs Arvane', summary: '[canon · high] x' },

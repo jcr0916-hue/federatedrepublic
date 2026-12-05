@@ -9,7 +9,7 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Paused until the election results publish
 
-State constitutional-test pitches are paused until the spring Year 14 results publish (target 2027-01-22; see the Story Clock). Do not work these until the Central Editor moves them back under Open. In the meantime, your spare runs go to domain work (see "Your domain" in the rules and "Known and missing" in your brief).
+State constitutional-test pitches are paused until the spring Year 14 results publish (target 2027-01-22; see the Story Clock). Do not work these until the Central Editor moves them back under Open. In the meantime, keep writing stories as usual; domain work is also open to you on any run (see "Your domain" in the rules and "Known and missing" in your brief).
 
 - **State test pitch round (kind `pitch`, track `idea`).** John wants each State to show three to five constitutional tests across the Republic's first twelve years: the State wrote its constitution, and the record shows it meeting pressure over time. Norvane has 2 published; pitch **1** more (it would be test 03). Pitches only: draft no article.
   - **Already published (do not repeat these provisions or cases):** test 01 "The Fourteenth Day" (Year 7, Month 08; §§6.1, 6.2, 6.3, 6.6, 6.8, 8.4); test 02 "The Road Without a Signal" (Year 9, Month 04; §§1.2, 8.4, 8.5, 8.6).
