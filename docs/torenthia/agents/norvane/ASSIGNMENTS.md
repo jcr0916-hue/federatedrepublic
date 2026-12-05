@@ -3,8 +3,6 @@
 The Central Editor and John add assignments here. Work on the first open one. When it is accepted, the editor moves it to Done.
 
 ## Open
-- **The equalization ledger at the shore (kind `article`, track `canon`).** John marked this idea GO on the idea board (inbox `537f671b`, 2026-11-28). Work from your filed draft as canon: the Ostel Bay reception coordinator's ledger of arrival costs, one councillor who wants Argent Ridge named, others who do not, and no vote. Check the §12.6 and equalization language against `FISCAL-TRACKER.md`: nothing there is a published step, so keep the ledger a draft paper and set no estimate, formula or funding figure. Keep Argent Ridge consent (§18.4) separate. (Assigned by the Central Editor.)
-
 - **Idea from John (optional; take it only if it fits Norvane and the record):** a citizen initiative at State level on the Argent Ridge Trust consent question, since designation needs the host State's consent (§18.4) and Norvane refused for stated housing-capacity reasons (NRS-Y13-0664). The mechanism has to come from Norvane's own constitutional process, which the record has not established; check the State constitution before proposing it. A slow, ordinary beat (a filing, a signature count) is enough. Keep repeal and Trust protection separate. Offered 2026-11-21; the desk judges.
 
 ## Paused until the election results publish
@@ -18,3 +16,5 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
   - **Hold the line:** no new officeholders named as current, no federal or Territory consequences, no sequence numbers, and the fictional date stays at Year 14, Month 2. If your constitution cannot support a distinct fresh test, pitch fewer and say which section is the limit. (Assigned by the Central Editor, 2026-11-27, on John's yes; the choices are yours to judge.)
 
 ## Done
+
+- **The equalization ledger at the shore.** Done: news 152, *The Ledger and the Ridge, Kept Apart at Ostel Bay* (staged 2026-12-05).

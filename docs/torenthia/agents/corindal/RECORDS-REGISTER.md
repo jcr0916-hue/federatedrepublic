@@ -2,7 +2,7 @@
 
 Corindal bodies that have filed routine entries to the Corindal Register (State constitution §8.1), and their series. The Corindal Register and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **216**, latest reference **NRS-Y14-0128** (Year 14, Month 2).
+Published frontier at last update: nrsSeq **271**, latest reference **NRS-Y14-0183** (Year 14, Month 2).
 
 ## Town of Ardwell (State constitution §6.2)
 - Seasonal readiness checklist at the public works yard; no purchase, service or ordinance change (NRS-Y14-0125). *Seasonal.*
@@ -18,7 +18,18 @@ Published frontier at last update: nrsSeq **216**, latest reference **NRS-Y14-01
 - Records imaging equipment acceptance: three workstations, two scanners, for imaging historical project files (NRS-Y14-0078).
 - Records room public hours (weekdays 8:30 to 4:30, Fridays by appointment) and second batch of scanned files indexed; no file access or development decision (NRS-Y14-0127).
 
+## Corindal Register office (State constitution §8.1)
+- Monthly index update; public search index current through month end; staffed reading-room assistance weekdays 9:00 to 5:00; no prior entry changed (NRS-Y14-0180). *Recurring monthly.*
+
+## State Auditor's office (State constitution §5.4(b))
+- Audit calendar: the audit of the Corindal Development Commission's accounts is scheduled to begin at the start of the coming month; no examination begun, no finding; date administrative (NRS-Y14-0181). *Scheduling only; keep it free of findings.* Named "State Auditor's office" to avoid a near-twin with Aldenmere's Office of the State Auditor.
+
+## Ardwell County School District (proposed local body; the State constitution does not establish school districts)
+- Winter bus-servicing schedule; no route or service change (NRS-Y14-0182). *Seasonal.*
+- Early-grade enrollment summary; early grades above last year, upper grades close to it, no action taken (NRS-Y14-0183). *Annual.*
+
 ## Quiet threads
 Details planted in routine records that might grow into storylines. The editor lists each accepted one here with the entry that carries it. Continue an open thread only by small, ordinary steps.
 
 - **Route 17, mile 6.2 culvert complaint** (NRS-Y14-0076). A drainage complaint stays on file after a re-inspection found no change. Could grow into a small local dispute over drainage or upkeep. Nothing about the culvert's condition or the complaint's merit is established.
+- **Early-grade enrollment** (NRS-Y14-0183). Early grades stand above the prior year. Could grow into a small school-capacity or local-funding story. No cause, shortfall or decision is established; keep it ordinary and apart from the audit reconstruction, the Commission audit and the spring election.

@@ -20,3 +20,11 @@ Editorial notes for the Caldenmere records desk. The Central Editor records what
 - **Quiet thread accepted:** the eight spare shore-power reels (see the register).
 - **Watch:** published NRS 105 uses "Calden Harbor Authority." Resolved 2026-11-30: NRS 105 was changed to "Calden Port Authority"; use that name.
 - **Next time:** try the House of Districts' clerk, the High Chancery's registry office, or a municipality; one quiet thread at most.
+
+## 2026-12-05 — Y14 M2 routine batch (inbox `0b3d06c8`): 3 of 3 accepted (NRS 265–267, NRS-Y14-0177 to 0179)
+
+- **Accepted:** Calden Port Authority quarterly stores inventory (0177, related NRS-Y14-0075), High Chancery filing-office hours and calendar notice (0178), Salthaven town council jetty and cleat return (0179). All three go out as Caldenmere Registry entries.
+- **Edited:** (1) the High Chancery notice no longer says that corrections to published entries are entered as new records "consistent with §8.2": that is the Registry's rule (Article VIII), not something a court filing office announces, and it added nothing to an hours notice. (2) State sections are cited in words ("Section 6.4 of the State constitution"), as the release check requires. (3) Dropped the High Chancery "seat not named" line from the record text.
+- **New canon:** Salthaven (small coastal fishing town; no near-name in the registry or KNOWN-NAMES); the High Chancery's filing office as a filing body (the court is established, §4.3).
+- **Quiet thread continued:** the eight spare shore-power reels (see the register). One thread only, per the rule.
+- **Next time:** a body outside the port, the Ministry and Treasury (a county or another municipality). Do not extend the reels thread beyond an ordinary count.
