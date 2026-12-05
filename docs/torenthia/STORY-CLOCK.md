@@ -18,8 +18,8 @@ The dated plan John approved on December 4, 2026. **Target:** results payoff 202
 
 | ID | Publish by | Milestone | Files | John decides | Status |
 |---|---|---|---|---|---|
-| M01 | 2026-12-09 | Joint Committee closes the source-table correction window (fiscal ladder step 1) | federal | Close date (in-world) and which States and Territories sent tables | open |
-| M02 | 2026-12-11 | Elections Panel first formal notice: opens Month 3, sets Election Day, lists the contests, schedules the ballot-order lot | federal, election-tracker | In-world Election Day; which Senate seats are due | open |
+| M01 | 2026-12-09 | Joint Committee closes the source-table correction window (fiscal ladder step 1) | federal | Decided 2026-12-05: closes with the record itself, end of Month 2 | open |
+| M02 | 2026-12-11 | Elections Panel first formal notice: opens Month 3, sets Election Day, lists the contests, schedules the ballot-order lot | federal, election-tracker | Decided 2026-12-05: Election Day Month 3, Day 24; the Year 15 Senate class, Corindal's seat uncontested | open |
 | M03 | 2026-12-11 | Record stating Reya Solt's term end (close of the spring Year 14 electoral period) and that her successor's confirmation is on the spring ballot | monitors, federal | — (decided December 4; see below) | open |
 | M04 | 2026-12-15 | Staff publish the comparable illustrations NRS 127 directed (fiscal ladder step 2) | federal, fiscal-tracker | — | open |
 | M05 | 2026-12-18 | Ballot-order lot held and recorded | federal | Resulting order (or a recorded random draw) | open |
@@ -67,7 +67,13 @@ The dated plan John approved on December 4, 2026. **Target:** results payoff 202
 
 1. **Schedule:** the milestones above. Results by January 22, 2027; early February is the latest the payoff can go.
 2. **Reya Solt's term:** her ten-year term began with the spring Year 4 federal electoral period and ends at the close of the spring Year 14 one. The founders aligned it so that the confirmation vote on her successor falls on the regular spring Year 14 Election Day; the confirmed successor takes office at the moment her term concludes (§9.3, scheduled succession). The exact day follows the Panel's notice of Election Day. Recorded in the Story Bible, STORY-STATUS and the cast registry; a published record (M03) must state it before any story relies on it.
-3. **Pending John's confirmation:** the correction-window close date, the in-world Election Day and the Senate seats due (recommendations sent December 4).
+## Decided by John (December 5, 2026)
+
+1. **Correction window (M01):** closes with the Joint Committee's closing record itself, at the end of Month 2; no separate future close date.
+2. **Election Day (M02):** Year 14, Month 3, Day 24. The Panel's first formal notice sets it and opens Month 3.
+3. **Senate seats due:** the Senate class whose six-year terms end in Year 15 (about a third of the seats; §3.5 gives each State two senators in staggered classes, so not every State has a seat in it), including Selvane's seat. Corindal's seat in that class is not contested, as its Year 11 seat went unfilled.
+
+All three are recorded in STORY-STATUS (and the Corindal line in the Story Bible); each enters canon in print only when its milestone record publishes.
 
 ## Slips and watch items
 

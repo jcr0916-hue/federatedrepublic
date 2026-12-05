@@ -38,7 +38,7 @@ Put John's December 4, 2026 election pacing plan in place. The plan sets results
 - The pacing check is code rather than a model desk: it's cheap and deterministic. The Friday Story Clock desk keeps the judgment calls.
 
 ## Open follow-ups
-- John has still to confirm three decisions: the correction-window close, the in-world Election Day, and the Senate seats due. The Central Editor then fills M01 and M02 and removes PENDING JOHN.
+- John confirmed the other three decisions on 2026-12-05 (window closes with its record at the end of Month 2; Election Day Year 14, Month 3, Day 24; the Year 15 Senate class with Corindal's seat uncontested). They are recorded in STORY-STATUS, the Story Bible's Corindal line, the Story Clock, DESK-CLOCK, both trackers and the Federal M01/M02 assignments. Each enters canon in print with its milestone record.
 - Later MILESTONE items (M05 onward) go into assignments as John makes each call.
 
 ## Preservation and branch disposition

@@ -41,7 +41,7 @@ John's direction: fiscal equalization should be settled in the story before the 
 
 ### The ladder (proposals; each step needs its own published record)
 
-1. Correction window closes (NRS 128 opened it; no close date is published).
+1. Correction window closes (NRS 128 opened it; no close date is published). John decided on 2026-12-05 that it closes with the Joint Committee's closing record itself, at the end of Month 2 (milestone M01).
 2. Staff publish the comparable illustrations NRS 127 directed.
 3. The Committee debates, narrows to a recommendation and holds markup.
 4. Statutory text is introduced.
