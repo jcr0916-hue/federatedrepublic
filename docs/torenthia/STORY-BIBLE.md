@@ -113,7 +113,7 @@ Torenthia is not a peninsula.
 | **Caldenmere** | Southwestern coast; Calden is its port/finance city. |
 | **Aldenmere** | Southwest coastal capital region; **Terenne**, on the coast, is its State capital; **Verentum** is the federal seat within the State. |
 | **Selvane** | Central heartland; Elin Thoss’s home State. |
-| **Corindal** | Southern border with Valedon; self-governing Provisional State since Year 9 after failed biennial audits in Years 5, 7, and 9 arising from electoral district-map noncompliance and a State Senate redistricting deadlock. One federal Senate term ended unfilled in Year 11; the second ends Year 15. |
+| **Corindal** | Southern border with Valedon; self-governing Provisional State since Year 9 after failed biennial audits in Years 5, 7, and 9 arising from electoral district-map noncompliance and a State Senate redistricting deadlock. One federal Senate term ended unfilled in Year 11; the second ends Year 15, and that seat is not contested on the spring Year 14 ballot (John, 2026-12-05; not yet in a published record). |
 
 ### Territories
 
@@ -186,7 +186,7 @@ Sollis’s recurring students: **Deva**, **Orren**, and **Tor**.
 
 ### Monitors
 
-- **Reya Solt** — Executive Monitor.
+- **Reya Solt** (she) — Executive Monitor; her ten-year non-renewable term began with the spring Year 4 federal electoral period and ends at the close of the spring Year 14 one. The founders aligned it so that the confirmation vote on her successor falls on the regular spring Year 14 Election Day, and the confirmed successor takes office at the moment her term concludes (§9.3). The exact day follows the Elections Panel's notice of Election Day. Decided by John on 2026-12-04; no published record states it yet.
 - **Aldric Feyn** — Legislative Monitor.
 - **Kessa Vray** — Judicial Monitor; dissented on the Korda remainder-viability finding.
 

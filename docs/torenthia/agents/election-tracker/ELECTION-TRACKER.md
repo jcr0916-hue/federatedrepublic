@@ -1,6 +1,6 @@
 # Election tracker
 
-The living file for the Republic's election package. It records **only what has been published**, with the record that established each fact. The Election Tracker desk reads it, recommends corrections and beats each Monday, and the Central Editor edits it in the notes PR. Story numbers are file numbers (`torenthia-news-123.html` is "news 123"); `COVERAGE.md` counts in worldSeq, the running order of all World records.
+The living file for the Republic's election package. It records **only what has been published**, with the record that established each fact. The Election Tracker desk reads it, recommends corrections and beats each Monday and Thursday, and the Central Editor edits it in the notes PR. Story numbers are file numbers (`torenthia-news-123.html` is "news 123"); `COVERAGE.md` counts in worldSeq, the running order of all World records.
 
 **Seeded:** November 19, 2026, from the published record through worldSeq 189 (news 142, NRS 141). **Updated:** November 30, 2026, through worldSeq 194 (news 147, NRS 216; Pree's second Dispatch is entry 2 on its page and takes no new worldSeq).
 
@@ -32,21 +32,22 @@ The intended package (STORY-STATUS, bundled-ballot guardrail) is Assembly electi
 
 - **Assembly:** 500 seats. Halsey Maddox (he), a Port of Calden gantry operator and first-time candidate for the federal Assembly in Caldenmere, has received the equal initial §8.4 allocation (news 120, news 143); no district roll, date or ballot order is published for Caldenmere. Published qualification rolls: Orath's Dorven seat (NRS 104: Renna Ostrow, incumbent; Dev Marrick; Fenwick Lund) and Solara's Ostara district, three seats by proportional ranked-choice voting (NRS 109, news 119: Ilka Saremi, incumbent; Anse Dorvallo; Mira Tollan; Joss Brenner; Teo Varrin). Solara has nine Assembly seats. The Panel explained counting methods (NRS 129).
 - **Civic Consul:** Elin Thoss took office in Year 13 Month 9 and is not on the ballot; there is no general-election reset (news 122). Installation vote 274; reported working support 266.
-- **Executive Monitor:** the seven-member candidate pool passed a roster-compliance audit (NRS 122). The Speakers recorded separate consultations and no joint nominee (NRS 123). Reya Solt's term-end date and the confirmation trigger are not established; the 60-day lottery fallback starts only on a vacancy.
-- **Senate:** which class is due is not established. Do not imply every Senate seat is being elected. Both Ottoline Pree Dispatch entries (Weller County, Selvane) say one Selvane Senate seat is on the spring window and that no ballot date has been set; her office sets no election dates.
+- **Executive Monitor:** the seven-member candidate pool passed a roster-compliance audit (NRS 122). The Speakers recorded separate consultations and no joint nominee (NRS 123). Reya Solt's term end is not yet in a published record; the 60-day lottery fallback starts only on a vacancy. (Editorial decision, not yet canon in print: John set on 2026-12-04 that her term ends at the close of the spring Year 14 electoral period, aligned by the founders so her successor's confirmation vote falls on the regular Election Day. Milestone M03 publishes it.)
+- **Senate:** which class is due is not established. Do not imply every Senate seat is being elected. Both Ottoline Pree Dispatch entries (Weller County, Selvane) say one Selvane Senate seat is on the spring window and that no ballot date has been set; her office sets no election dates. (Editorial decision, not yet canon in print: John set on 2026-12-05 that the contests are the Senate class whose six-year terms end in Year 15 (about a third of the seats; §3.5 gives each State two senators in staggered classes, so not every State has a seat in it), including Selvane's seat. Corindal's seat in that class is not contested, as its Year 11 seat went unfilled. The Panel's notice, milestone M02, publishes it.)
 - **Money and process:** the Panel's contribution-record intake and publication-readiness review is complete (NRS 135). Registrar training on ranked-choice tabulation was scheduled by Selvane (NRS 106).
 
 ## Open questions that block the full ballot
 
 1. Schedules for the other contests (§7.2 gives different office cycles and leaves timing to statute).
-2. The Executive Monitor confirmation trigger and Solt's term-end date.
-3. Which Senate class is due.
-4. The Elections Panel's formal notice: the window, the calendar and the ballot-order lot.
+2. The Executive Monitor confirmation trigger and Solt's term-end date (decided by John 2026-12-04; awaiting the published record, milestone M03).
+3. Which Senate class is due (decided 2026-12-05: the Year 15 class, Corindal's seat uncontested; awaiting M02).
+4. The Elections Panel's formal notice: the window, the calendar and the ballot-order lot (Election Day decided 2026-12-05: Year 14, Month 3, Day 24; awaiting M02, which also schedules the lot).
 
 ## Editorial plan (internal; not canon, not known to any character or institution)
 
-- **Real-world target:** the payoff in mid-January 2027, set on November 19, 2026 after the October 29 target (last week of November or early December) was overtaken by the newsroom build. The buildup has several weeks of staged coverage ahead of it.
-- **Story calendar:** the vote falls in Year 14 Month 3 under this plan. Months last as long as the story needs; Month 4 stays available if the buildup runs long. Nothing is published as a date until the Panel's notice.
+- **Real-world target:** results by January 22, 2027 (set December 4, 2026); **early February is John's hard limit**. The dated milestones are the table in `STORY-CLOCK.md` (M02 notice December 11, M05 lot December 18, M14 election-day coverage January 20, M15 results January 22). The October 29 target (late November or early December) and the November 19 mid-January target were overtaken.
+- **Story calendar:** the vote falls in Year 14 Month 3, which the Panel's notice (M02) opens. Month 4 is the fallback only if M02 slips more than a week. Nothing is published as a date until the Panel's notice.
+- **Campaign stretch (January 4 to 17):** a candidate or contest piece every two to three days. The Election Tracker desk files one each run from December 14.
 - **Do not** declare a winner early, advance the fictional date to suit the calendar, or delay a binding in-world deadline for editorial reasons.
 
 ## Held for after the election (internal; not canon, not a buildup topic)

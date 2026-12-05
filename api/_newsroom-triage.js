@@ -5,6 +5,7 @@
 // few daily slots. It decides nothing and discards nothing.
 
 const core = require('./_newsroom-core.js');
+const pacing = require('./_newsroom-pacing.js');
 
 const WINDOW_MS = 26 * 3600 * 1000; // first-run fallback only
 const MAX_LOOKBACK_MS = 7 * 24 * 3600 * 1000; // after missed days, never reach further back than a week
@@ -102,7 +103,7 @@ async function loadGoList(fetchImpl, roster, items, ref) {
   return list;
 }
 
-function buildTriageMessages({ status, items, slots, now, goList = [] }) {
+function buildTriageMessages({ status, items, slots, now, goList = [], milestones = [] }) {
   const system = [
     '# Torenthia newsroom: desk editor',
     'You are the desk editor of a newsroom covering the Federated Republic of Torenthia, a fictional constitutional democracy. Desks for each jurisdiction file work every day. You sort it; you never rewrite it and you never decide what becomes canon.',
@@ -120,9 +121,13 @@ function buildTriageMessages({ status, items, slots, now, goList = [] }) {
     '5. Flag anything that touches reserved continuity (the Rehn and Corindal matters, any national figure\'s future) or an open constitutional clock, whatever its rank.',
     '6. New names are welcome; duplicates are not. A canon filing may invent people, places and bodies. Using the known-names list below, flag (do not return) a name that is one letter from a listed name, or a body or place that already exists under another word (a Port Authority beside a Harbor Authority), and say which listed name it resembles.',
     '7. John has already approved some work: the "Assignments John marked GO" list below. A canon filing that carries out one of those assignments (same desk, same piece) is never banked or returned for having no new clock step, for being a scene rather than news, or for timing; John chose to run it. Send it to "editor" ahead of filings that are not GO\'d and set "go": true on its row. Still flag anything wrong in its text. Return it only for a concrete problem the desk must fix first, and name the problem. A filing that merely touches the same topic as a GO assignment is not GO\'d.',
+    '8. Some filings carry out an election milestone: the title names it ("MILESTONE M02"). The election schedule depends on them. Send every milestone filing to "editor" first, ahead of GO and other canon, and set "milestone": "<id>" on its row. Never bank one; return it only for a concrete problem the desk must fix first, and name the problem. Open milestones are listed below.',
     'You have the story status and the story clock below for what is going on now. You do not have the full canon and do not need it: do not fact-check details beyond what the story status shows.',
     '',
-    'Return only a JSON object: {"summary": "<two or three sentences on the day>", "items": [{"key": "<inbox key>", "desk": "...", "title": "...", "track": "canon|idea|record", "route": "editor|bank|return|idea-board|records", "rank": <1-based rank among canon filings, or null>, "flags": ["..."], "line": "<one line: what it is and why this route>", "go": <true only for a filing that carries out a GO assignment>}]}. Include every filing exactly once.',
+    'Return only a JSON object: {"summary": "<two or three sentences on the day>", "items": [{"key": "<inbox key>", "desk": "...", "title": "...", "track": "canon|idea|record", "route": "editor|bank|return|idea-board|records", "rank": <1-based rank among canon filings, or null>, "flags": ["..."], "line": "<one line: what it is and why this route>", "go": <true only for a filing that carries out a GO assignment>, "milestone": <"Mxx" only for a filing that names a milestone, else null>}]}. Include every filing exactly once.',
+    '',
+    '## Open election milestones',
+    ...(milestones.length ? milestones.map((m) => `- ${m.id}: ${m.step} (${m.owner.join(', ')})`) : ['- None.']),
     '',
     '## Assignments John marked GO (open)',
     ...(goList.length ? goList.map((g) => `- ${g.desk}: ${g.item}`) : ['- None for the desks filing canon today.']),
@@ -212,18 +217,31 @@ function declaredRoute(it) {
 // appear first in the triage as route "tracker".
 function renderTriage(result, items, now, direct = [], since = null, meta = {}) {
   const { rows, missing, stray } = matchRows(result, items);
+  const pace = meta.pace || null;
   for (const r of rows) {
     const it = items.find((i) => i.key === r.key);
     r.flags = [...(it && it.formFlag ? [it.formFlag] : []), ...(Array.isArray(r.flags) ? r.flags : [])];
     r.go = r.go === true && r.track === 'canon';
     // A GO'd piece is John's call already made: the bank is never its place. (A return keeps its reason.)
     if (r.go && r.route === 'bank') { r.route = 'editor'; r.rank = null; r.flags.push('Marked GO by John; the desk editor had banked it, moved to editor'); }
+    // An election milestone is named in the filing itself, so code finds it whatever the model said.
+    r.milestone = r.track === 'canon' || r.track === 'record' ? (it && pacing.milestoneOf(it)) || null : null;
+    if (r.milestone && (r.route === 'bank' || r.route === 'records')) { r.flags.push(`Election milestone ${r.milestone}; the desk editor had routed it to ${r.route}, moved to editor`); r.route = 'editor'; r.rank = null; }
+  }
+  // While a milestone is overdue, the editor's slots go to milestone and GO work: at most one other canon piece.
+  if (pace && pace.overdue.length) {
+    let others = 0;
+    for (const r of rows.filter((x) => x.route === 'editor' && !x.milestone && !x.go).sort((a, b) => (a.rank ?? 99) - (b.rank ?? 99))) {
+      if (++others > 1) { r.route = 'bank'; r.flags = [...(r.flags || []), `Banked by the pacing rule: ${pace.overdue.map((o) => o.id).join(', ')} overdue, so one non-milestone piece a day`]; }
+    }
   }
   for (const it of missing) rows.push(declaredRoute(it));
   for (const it of direct) rows.push({ key: it.key, desk: it.desk, title: it.title, track: trackOf(it), route: 'tracker', flags: [], line: String(it.summary || '').slice(0, 200) });
   const order = { tracker: -1, editor: 0, bank: 1, return: 2, 'idea-board': 3, records: 4, unsorted: 5 };
-  rows.sort((a, b) => (order[a.route] ?? 9) - (order[b.route] ?? 9) || (b.go === true) - (a.go === true) || (a.rank ?? 99) - (b.rank ?? 99));
-  const out = [`Desk editor triage for ${now.toISOString().slice(0, 10)}: ${items.length + direct.length} new filings${since ? ` since ${new Date(since).toISOString().slice(0, 16)}Z` : ''}.`, '', String(result && result.summary || '').trim(), ''];
+  rows.sort((a, b) => (order[a.route] ?? 9) - (order[b.route] ?? 9) || (!!b.milestone - !!a.milestone) || (b.go === true) - (a.go === true) || (a.rank ?? 99) - (b.rank ?? 99));
+  const out = [`Desk editor triage for ${now.toISOString().slice(0, 10)}: ${items.length + direct.length} new filings${since ? ` since ${new Date(since).toISOString().slice(0, 16)}Z` : ''}.`, ''];
+  if (pace) out.push(pacing.renderPacing(pace), '');
+  out.push(String(result && result.summary || '').trim(), '');
   if (missing.length) {
     out.push(`Note: the desk editor sorted ${items.length - missing.length} of ${items.length} filings${meta.retried ? ' (after a second try)' : ''}; the other ${missing.length} follow the track their desk declared${missing.some((i) => trackOf(i) === 'canon') ? ', and canon filings stay unsorted for the Central Editor to rank' : ''}.${stray.length ? ` Keys it returned that matched no filing: ${stray.slice(0, 3).join(', ')}.` : ''}`, '');
   }
@@ -233,7 +251,7 @@ function renderTriage(result, items, now, direct = [], since = null, meta = {}) 
     out.push(`## ${route}`);
     for (const r of group) {
       const flags = (r.flags || []).filter(Boolean);
-      out.push(`- ${r.rank ? `#${r.rank} ` : ''}${r.go ? 'GO · ' : ''}**${r.desk}**: ${r.title} — ${r.line || ''}${flags.length ? ` ⚑ ${flags.join('; ')}` : ''}  \n  \`${r.key}\``);
+      out.push(`- ${r.rank ? `#${r.rank} ` : ''}${r.milestone ? `MILESTONE ${r.milestone} · ` : ''}${r.go ? 'GO · ' : ''}**${r.desk}**: ${r.title} — ${r.line || ''}${flags.length ? ` ⚑ ${flags.join('; ')}` : ''}  \n  \`${r.key}\``);
     }
     out.push('');
   }
@@ -262,7 +280,12 @@ async function runTriage({ env = process.env, fetchImpl = fetch, now = new Date(
   const goesDirect = (it) => pass.includes(it.desk) || (it.kind === 'report' && passReports.includes(it.desk));
   const direct = all.filter(goesDirect);
   const items = all.filter((it) => !goesDirect(it));
-  if (!items.length && !direct.length) return { status: 'nothing-new', commit: ref };
+  // The pacing report rides on every triage, even a quiet day's when a milestone is overdue.
+  let pace = null;
+  const clock = await core.loadOptional(fetchImpl, pacing.MILESTONES_PATH, undefined, ref);
+  const plan = clock ? pacing.parseClock(clock) : null;
+  if (plan && plan.milestones && plan.milestones.length) pace = pacing.pacingStatus(plan, now);
+  if (!items.length && !direct.length && !(pace && pace.overdue.length)) return { status: 'nothing-new', commit: ref };
 
   // Canon filings are read whole, so the desk editor judges the piece and not a stub. Ideas are read
   // only to measure them: a "pitch" that runs as long as an article is flagged by code, not by the model.
@@ -284,8 +307,9 @@ async function runTriage({ env = process.env, fetchImpl = fetch, now = new Date(
   }
   status = status.slice(0, cfg.maxSourceChars || 120000);
   const goList = await loadGoList(fetchImpl, roster, items, ref);
-  const messages = buildTriageMessages({ status, items, slots: cfg.editorSlots || 3, now, goList });
-  if (dryRun) return { status: 'dry-run', commit: ref, since: new Date(since).toISOString(), filings: items.length, tracker: direct.length, go: goList.length, chars: messages.reduce((n, m) => n + m.content.length, 0) };
+  const openMilestones = pace ? pace.rows.filter((r) => r.state !== 'done' && r.state !== 'dropped') : [];
+  const messages = buildTriageMessages({ status, items, slots: cfg.editorSlots || 3, now, goList, milestones: openMilestones });
+  if (dryRun) return { status: 'dry-run', commit: ref, since: new Date(since).toISOString(), filings: items.length, tracker: direct.length, go: goList.length, pacing: pace ? pace.verdict : null, chars: messages.reduce((n, m) => n + m.content.length, 0) };
 
   let r = { usage: null };
   let retried = false;
@@ -307,11 +331,11 @@ async function runTriage({ env = process.env, fetchImpl = fetch, now = new Date(
       } catch { /* keep the first reply */ }
     }
   }
-  const body = renderTriage(result, items, now, direct, since, { retried });
+  const body = renderTriage(result, items, now, direct, since, { retried, pace });
   const proposal = {
     kind: 'report',
     title: `Desk editor triage — ${now.toISOString().slice(0, 10)}`,
-    summary: `[triage] ${items.length + direct.length} filings sorted for the Central Editor. [through ${now.toISOString()}]`,
+    summary: `[triage] ${items.length + direct.length} filings sorted for the Central Editor.${pace ? ` Pacing: ${pace.verdict}.` : ''} [through ${now.toISOString()}]`,
     body: body.slice(0, 40000),
     sourceRefs: [`commit:${ref}`, ...(cfg.sources || ['docs/torenthia/STORY-STATUS.md'])],
   };

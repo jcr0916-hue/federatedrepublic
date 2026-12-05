@@ -41,14 +41,14 @@ John's direction: fiscal equalization should be settled in the story before the 
 
 ### The ladder (proposals; each step needs its own published record)
 
-1. Correction window closes (NRS 128 opened it; no close date is published).
+1. Correction window closes (NRS 128 opened it; no close date is published). John decided on 2026-12-05 that it closes with the Joint Committee's closing record itself, at the end of Month 2 (milestone M01).
 2. Staff publish the comparable illustrations NRS 127 directed.
 3. The Committee debates, narrows to a recommendation and holds markup.
 4. Statutory text is introduced.
 5. Assembly and Senate votes. Qualified success: it passes, with a visible price.
 6. Executive Monitor audit of the new mechanism (after the election).
 
-Rungs 3 to 5 can fit inside the planned in-world vote window (Year 14, Month 3) only if the earlier rungs publish soon. The desk flags if the sequence looks too crowded to be believable.
+Dated milestones (real-world publish-by, from `STORY-CLOCK.md`; internal, never given to a desk as a date): rung 1 is M01 (December 9), rung 2 M04 (December 15), rung 3 M07 (December 22), rung 4 M10 (December 30), rung 5 M12 (January 13). Rungs 3 to 5 fit inside the planned in-world vote window (Year 14, Month 3) only if the earlier rungs publish on time. The desk flags if the sequence looks too crowded to be believable.
 
 ## Coverage notes
 

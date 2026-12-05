@@ -2,14 +2,41 @@
 
 The Central Editor owns this page. It puts every storyline's in-world due date and the real-world calendar in one place, so John does not have to track them. `STORY-STATUS.md` and the structured dashboard in `_data/worldClocks.json` remain the source for published facts; this page adds sequencing and decisions. Everything marked **proposed** is a plan, not canon. A step has happened only when a published record says so.
 
-**Updated:** December 4, 2026 (published frontier: Year 14, Month 2 · worldSeq through 197 · nrsSeq through 255).
+**Updated:** December 4, 2026, milestones added (published frontier: Year 14, Month 2 · worldSeq through 197 · nrsSeq through 255).
 
 ## Frame
 
 - **Fictional date:** Year 14, Month 2. It moves only when a published record moves it.
-- **Real-world target (internal):** the election payoff lands in mid-January 2027, about six weeks from today. The in-world election vote is planned for Year 14, Month 3. The election tracker runs through February 28, 2027.
-- **Pace:** recent in-world months have taken about three real weeks each (approximate). At that pace Month 3 runs through December and results coverage falls in January.
+- **Real-world target (internal):** results and certification publish by **January 22, 2027**. **Early February (February 5, 2027) is John's hard limit** (decided December 4, 2026); after it the newsroom moves on to other storylines. The in-world election vote is planned for Year 14, Month 3. The election tracker runs through February 28, 2027.
+- **Pace:** Month 2 has run since October 27, about five and a half real weeks, against a plan of about three. Month 3 opens with the Elections Panel's formal notice (milestone M02, December 11) and runs to the vote; the dated milestones below set the tempo, and the daily pacing check reports against them.
+- **Who keeps pace:** the coordinator owns pacing for John (hitting the milestones with the right stories at the right tempo). The desks write, the Central Editor edits and publishes, and the Story Clock desk advises on Fridays.
 - **Capacity:** at most five post-worthy items a day, ideally three. Routine records do not count.
+
+## Milestones
+
+The dated plan John approved on December 4, 2026. **Target:** results payoff 2027-01-22; hard limit 2027-02-05. "Publish by" is the real-world date by which a published record should meet the milestone. The owner desks file against a `MILESTONE Mxx` assignment in their `ASSIGNMENTS.md`, and a filing that carries one out names it in its title ("MILESTONE M02"); the desk editor never banks it. The Central Editor sets Status to `done: <record path>` when the record publishes. `npm run newsroom:pacing` prints the status, and the desk editor's daily triage opens with it. Desks never see these dates: `agents/DESK-CLOCK.md` carries only the in-world order.
+
+| ID | Publish by | Milestone | Files | John decides | Status |
+|---|---|---|---|---|---|
+| M01 | 2026-12-09 | Joint Committee closes the source-table correction window (fiscal ladder step 1) | federal | Decided 2026-12-05: closes with the record itself, end of Month 2 | open |
+| M02 | 2026-12-11 | Elections Panel first formal notice: opens Month 3, sets Election Day, lists the contests, schedules the ballot-order lot | federal, election-tracker | Decided 2026-12-05: Election Day Month 3, Day 24; the Year 15 Senate class, Corindal's seat uncontested | open |
+| M03 | 2026-12-11 | Record stating Reya Solt's term end (close of the spring Year 14 electoral period) and that her successor's confirmation is on the spring ballot | monitors, federal | — (decided December 4; see below) | open |
+| M04 | 2026-12-15 | Staff publish the comparable illustrations NRS 127 directed (fiscal ladder step 2) | federal, fiscal-tracker | — | open |
+| M05 | 2026-12-18 | Ballot-order lot held and recorded | federal | Resulting order (or a recorded random draw) | open |
+| M06 | 2026-12-18 | Lake Varda conference session record or delegation working paper | federal | — | open |
+| M07 | 2026-12-22 | Committee recommendation and markup (fiscal ladder step 3) | federal | Shape of the deal: the price, who loses ground, the funding envelope | open |
+| M08 | 2026-12-30 | Speakers' joint Executive Monitor nomination, or a record that the lottery fallback has begun | federal | Nominee (or the fallback) | open |
+| M09 | 2026-12-30 | Lake Varda text agreed ad referendum (or a recorded stall) | federal | Agree or stall (the plan says agree) | open |
+| M10 | 2026-12-30 | Equalization bill introduced (fiscal ladder step 4) | federal | — | open |
+| M11 | 2027-01-08 | Judicial Monitor disclosure findings on the Executive Monitor nominee | monitors | Findings (clean or qualified) | open |
+| M12 | 2027-01-13 | Assembly and Senate votes on equalization (fiscal ladder step 5) | federal | Vote margins | open |
+| M13 | 2027-01-13 | Senate ratification vote on the Lake Varda text (two-thirds) | federal | Vote margin | open |
+| M14 | 2027-01-20 | Election-day coverage | federal, election-tracker | — | open |
+| M15 | 2027-01-22 | Results and certification | federal | Winners and Assembly composition | open |
+
+**Campaign stretch (January 4 to 17):** a candidate or contest piece every two to three days (Carrow, Mak, Vael, Sandris; Ostara, Dorven, Maddox in Caldenmere; the Selvane Senate seat), from the Election Tracker, Partisan Media and State desks. **Fallback:** if M02 slips more than a week, the vote moves to the week of January 25 and results to about January 29, which spends the buffer; there is no slack after that.
+
+**Paused until results publish (M15):** State constitutional-test pitches, Corindal Industrial Partners (already held) and new Argent Ridge beats. Korda runs every other week; its vote comes after the election.
 
 ## What must be finished before the election vote (proposed order)
 
@@ -17,7 +44,7 @@ The Central Editor owns this page. It puts every storyline's in-world due date a
 |---|---|---|---|---|
 | 1 | **Fiscal equalization (§12.6)** | Correction window open (NRS 128); no estimates, formula, weights or bill. EM Year 13 certification found no failure; no ninety-day clock. | Window closes, staff estimates, committee recommendation, bill, votes. Passes as a qualified success before the vote; the EM audit is left for after. | Fiscal Tracker, Federal, Assembly and Senate desks |
 | 2 | **Election package** | Four Legat Consul candidates qualified. Spring Year 14 window; no date. Ballot-order lot unscheduled; no formal notice. The Panel's counter worksheet shows the four qualified names with no order (news 150). | Elections Panel formal notice (moves the date to Month 3), ballot-order lot, date. Practice-ballot materials are already published (NRS 132); the formal notice remains the next published step. | Election Tracker, Federal |
-| 3 | **Executive Monitor succession** | Seven pool members eligible; Speakers' consultation notice (NRS 123); no nominee. Solt's term-end date is unpublished; news 149 is opinion only and establishes no nominee or clock. | Establish the term-end date and the confirmation trigger, then nomination (or the 60-day fallback) and JM disclosure findings. | Federal, Monitors |
+| 3 | **Executive Monitor succession** | Seven pool members eligible; Speakers' consultation notice (NRS 123); no nominee. Solt's term end is decided (below) but not yet in a published record; news 149 is opinion only and establishes no nominee or clock. | A record stating the term end and the spring-ballot confirmation (M03), then nomination (M08) and JM disclosure findings (M11). | Federal, Monitors |
 | 4 | **Lake Varda / Valedon accord** | Conference opened in Month 1; no agreed text; Sunderland silent. | Text agreed ad referendum, then Senate ratification (two-thirds). Planned for Month 3, with Carrow's record in the campaign. | Federal, Foreign |
 | 5 | **Argent Ridge** | Housing bill NRS 088 in committee, no disposition (latest action NRS 118). Norvane refused Trust consent; a Norvane citizen initiative is an open idea for its desk. Repeal signature period runs up to eight months from Month 9, Day 12; the calendar convention is unresolved. | Bill outcome and Thoss's reconsideration notice. Keep repeal and Trust protection separate. Background beats only. | Federal, Norvane, Varek |
 
@@ -36,13 +63,25 @@ The Central Editor owns this page. It puts every storyline's in-world due date a
 2. **Executive Monitor confirmation:** it must fit the constitutional timeline. §9.3 sends the nominee to a **national popular vote** at the next federal electoral period (timing set by statute), not to a legislative vote. The legislative part is the nomination: the Assembly and Senate Speakers nominate jointly, in the current session, with the 60-day lottery fallback, and the Judicial Monitor's disclosure findings are published before the vote. Plan: nomination in the current session, confirmation on the bundled ballot.
 3. **Argent Ridge:** Varek consented and Norvane refused. John likes a citizen initiative, possibly at State level, as a Norvane storyline, since designation needs the host State's consent (§18.4). The Norvane desk judges whether and how; the mechanism must come from Norvane's own constitutional process, which the record has not established. No repeal endpoint date until after the election.
 
+## Decided by John (December 4, 2026)
+
+1. **Schedule:** the milestones above. Results by January 22, 2027; early February is the latest the payoff can go.
+2. **Reya Solt's term:** her ten-year term began with the spring Year 4 federal electoral period and ends at the close of the spring Year 14 one. The founders aligned it so that the confirmation vote on her successor falls on the regular spring Year 14 Election Day; the confirmed successor takes office at the moment her term concludes (§9.3, scheduled succession). The exact day follows the Panel's notice of Election Day. Recorded in the Story Bible, STORY-STATUS and the cast registry; a published record (M03) must state it before any story relies on it.
+## Decided by John (December 5, 2026)
+
+1. **Correction window (M01):** closes with the Joint Committee's closing record itself, at the end of Month 2; no separate future close date.
+2. **Election Day (M02):** Year 14, Month 3, Day 24. The Panel's first formal notice sets it and opens Month 3.
+3. **Senate seats due:** the Senate class whose six-year terms end in Year 15 (about a third of the seats; §3.5 gives each State two senators in staggered classes, so not every State has a seat in it), including Selvane's seat. Corindal's seat in that class is not contested, as its Year 11 seat went unfilled.
+
+All three are recorded in STORY-STATUS (and the Corindal line in the Story Bible); each enters canon in print only when its milestone record publishes.
+
 ## Slips and watch items
 
 - The older storyline plan is behind the published record on the housing bill (planned to pass in Month 1; still in committee). Treat `STORYLINES-Y14.md` as a menu, not a schedule.
-- No exact election date, ballot-order lot, EM term-end date or Korda referendum date exists yet. Any of these can move the fictional date to Month 3, so each is set by a published record, never by a desk.
+- No exact election date, ballot-order lot, published EM term-end record or Korda referendum date exists yet. Any of these can move the fictional date to Month 3, so each is set by a published record, never by a desk.
 
 ## How this page is kept
 
 The Story Clock desk (Fridays) compares every thread with the calendar and advises; the Central Editor folds its report into these pages. The desk-facing version is `docs/torenthia/agents/DESK-CLOCK.md`, which every desk reads each run (it is in the roster's shared sources). It carries in-world timing windows only: no real-world dates, no planned outcomes. The Central Editor keeps the two pages in step. The desks choose how a thread moves; the clock sets when it must reach a decision point.
 
-The daily review reads this page and updates it in the day's notes PR when a published record moves a thread. The review mentions the clock to John only when a thread slips or a decision above is needed.
+The daily review reads this page and updates it in the day's notes PR when a published record moves a thread, including the Status column of the milestone table. The desk editor's daily triage opens with the pacing report computed from that table (overdue, due soon, and the decisions John owes), so a slip shows up the day it happens. The review mentions the clock to John only when a milestone slips or a decision above is needed.

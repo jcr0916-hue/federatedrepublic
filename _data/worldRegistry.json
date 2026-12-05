@@ -59,7 +59,7 @@
     { "id": "pell-sandris", "name": "Pell Sandris", "aliases": ["Sandris"], "role": "Legat Consul candidate; narrower ballot-access base, substantive policy focus, especially Korda", "pronouns": "he", "pronounsLocked": true, "pronounEvidence": "scan: he x27, she x3" },
     { "id": "casimir-rehn", "name": "Casimir Rehn", "aliases": ["Rehn"], "role": "Outgoing Legat Consul; early Toren negotiations; not a candidate", "pronouns": "he", "pronounsLocked": true, "pronounEvidence": "scan: he x16, she x1" },
 
-    { "id": "reya-solt", "name": "Reya Solt", "role": "Executive Monitor" },
+    { "id": "reya-solt", "name": "Reya Solt", "aliases": ["Solt"], "role": "Executive Monitor; ten-year term from the spring Year 4 electoral period to the close of the spring Year 14 one, aligned so her successor's confirmation vote falls on the regular spring Year 14 Election Day (no published record states it yet; give no date)", "pronouns": "she", "pronounsLocked": true, "pronounEvidence": "scan: she x3, her x1 (news 126, 149, NRS 123)" },
     { "id": "aldric-feyn", "name": "Aldric Feyn", "role": "Legislative Monitor" },
     { "id": "kessa-vray", "name": "Kessa Vray", "role": "Judicial Monitor; dissented on the Korda remainder-viability finding", "pronouns": "she", "pronounsLocked": true, "pronounEvidence": "scan: she x3" },
 
