@@ -38,3 +38,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **New canon:** none (Ilsa Varn and *The Common Interest* are in the registry).
 - **Next:** the Executive Monitor thread has now had two columns (news 135, 149) and no record move since NRS 087 and 122–124. Do not file a third column or retell the pool and Speakers until a published record moves (a term-end date, a joint nominee, a Speaker statement). The worksheet-reaction assignment still waits on the Federal desk.
 
+## 2026-12-05 — "A Ballot Should Not Carry a Résumé" (ACCEPTED with edits, staged as news 153; inbox `2119e3c0`)
+
+- **Worked:** the GO'd worksheet reaction, filed after news 150 as the assignment asked. It argues one open question as opinion, labels itself as opinion, states what the record does and does not say (no published rule on printing offices; practice ballots are instruction), and attributes nothing to the Panel. The notes ledger flagged the Sandris question honestly.
+- **Edits made:** (1) "Tobias Vael and Pell Sandris sit in the Senate" became "Tobias Vael sits in the Senate, and Pell Sandris holds public office as well." News 123 and 150 say Sandris sits in the Senate; the STORY-BIBLE lists him as an Aldenmere State Assembly member. The column does not need his body, so it no longer repeats either. **Unresolved for John:** which office Sandris holds; the registry role says only "Legat Consul candidate." (2) Cut "The people who built this system did not need the ballot to carry office-holding into the voting booth": it attributes intent to the framers, and no source gives it. (3) Dropped the stray "Opinion" line (the section label carries it) and gave §8.2 a parenthesis. (4) Kept the author's choice to leave news 150 unmentioned.
+- **Checked:** Ilsa Varn and The Common Interest are registered; §8.2 is cited as news 123 summarizes it (federal officeholder-resources rule); "same initial public financing allocation" is NRS 116; no candidate pledge, poll or Panel step is claimed.
+- **New canon:** none.
+- **Next:** the ballot-order and sitting-office questions are now columnized; do not file another column on them until the Panel's first formal notice or a ballot-label rule is published. The standing "column on something already published" prompt is spent.
+

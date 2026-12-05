@@ -29,3 +29,4 @@ The draft is the inbox submission (its JSON, or the story text saved to a file).
 | news 150 · federal · A Worksheet With Four Names, and No Order | 464 | 374 | 126 | 36 | 29 | 19% |
 | news 151 · Korda · Waiting for the Other Shore to Name a Voice | 469 | 436 | 97 | 64 | 29 | 18% |
 | news 152 · Norvane · The Ledger and the Ridge, Kept Apart at Ostel Bay | 482 | 426 | 140 | 84 | 44 | 25% |
+| news 153 · Partisan Media · A Ballot Should Not Carry a Résumé | 712 | 694 | 27 | 9 | 4 | 3% |
