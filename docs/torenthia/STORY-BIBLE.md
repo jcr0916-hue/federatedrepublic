@@ -113,7 +113,7 @@ Torenthia is not a peninsula.
 | **Caldenmere** | Southwestern coast; Calden is its port/finance city. |
 | **Aldenmere** | Southwest coastal capital region; **Terenne**, on the coast, is its State capital; **Verentum** is the federal seat within the State. |
 | **Selvane** | Central heartland; Elin Thoss’s home State. |
-| **Corindal** | Southern border with Valedon; self-governing Provisional State since Year 9 after failed biennial audits in Years 5, 7, and 9 arising from electoral district-map noncompliance and a State Senate redistricting deadlock. One federal Senate term ended unfilled in Year 11; the second ends Year 15, and that seat is not contested on the spring Year 14 ballot (John, 2026-12-05; not yet in a published record). |
+| **Corindal** | Southern border with Valedon; self-governing Provisional State since Year 9 after failed biennial audits in Years 5, 7, and 9 arising from electoral district-map noncompliance and a State Senate redistricting deadlock. **Audit cause (approved by John 2026-12-05; published on the Corindal profile):** the defect each time was the State's federal Assembly district law, not the State Senate commission map or the courts. Year 5 failed on population deviation and a §1.6 vote-dilution concern; after a partial revision, compactness and contiguity became central. The Legislative Monitor found material failures and the Elections Panel determined non-compliance (§3.3); the Judicial Monitor found none; no Executive Monitor finding is in the record; whether the Panel drew an interim map is not established. The State Senate never reached 26 of 51 votes because three good-faith blocs held through Years 5–9: compliance-first (northern industrial counties; Sen. Dannick Rove, Halvard County), community-boundary (southern farm and timber counties; Sen. Brea Callen, Thornwood County) and phased-transition (border manufacturing towns; Sen. Selda Wren, Brackett County). Remediation Plan after Year 5, revised plan after Year 7; the State disputed the Panel's compactness reading and the materiality of local-boundary deviations in debate only, never by formal challenge. Year 9: §15.3(2) submission and Provisional status. Post-Year 9 audit results remain undecided. Halvard, Thornwood and Brackett are existing counties (no apportionment change). One federal Senate term ended unfilled in Year 11; the second ends Year 15, and that seat is not contested on the spring Year 14 ballot (John, 2026-12-05; not yet in a published record). |
 
 ### Territories
 
@@ -156,6 +156,8 @@ Torenthia is not a peninsula.
 
 ## Recurring voices and people
 
+The visitor-facing [Who's Who](../../torenthia-people.html) and its profile pages are built from each person's `chart` entry in `_data/worldRegistry.json` (place, group, a visitor-safe line, optional home State, portrait and story). When a person is added or changed here, update their registry entry and `chart` in the same piece of work; a person without `chart` does not appear. Profiles (a `chart.story`) also give the person a name pop-up in articles. Portraits use a 400 px square `-face.webp` derivative of the master in `images/`.
+
 ### Journalists / public voices
 
 | Name | Outlet / role | Durable register |
@@ -180,9 +182,17 @@ Sollis’s recurring students: **Deva**, **Orren**, and **Tor**.
   handling the Sunderland/Lake Varda file and campaigning to replace Rehn.
 - **Seren Mak** — Rhovane-based Assembly member; forceful and sometimes rhetorically ahead of the
   record.
-- **Tobias Vael** — Varek/Harren-northern sovereignty voice; terse, deliberately difficult to quote.
-- **Pell Sandris** — narrower ballot-access base but unusually substantive policy focus, especially Korda.
-- **Casimir Rehn** — outgoing/prior LC associated with the early Toren negotiations; not a current candidate.
+- **Tobias Vael** — Senator for Harren (published: "Senator Tobias Vael of Harren"); Varek/Harren-northern sovereignty voice; terse, deliberately difficult to quote.
+- **Seren Mak** home: Rhovane (second-term Assembly representative; Vardenmere town halls).
+- **Pell Sandris** — Aldenmere State Assembly member (Revenue and Infrastructure Committee); narrower ballot-access base but unusually substantive policy focus, especially Korda.
+- **Casimir Rehn** — outgoing/prior LC associated with the early Toren negotiations; not a current candidate. Former senator and Senate Foreign Affairs Committee chair; from Corindal and intends to return there (news 118).
+
+### Civic Consul and ministers
+
+- **Elin Thoss** (she) — Civic Consul since Year 13, Month 9; formerly Assembly member for Selvane's third district.
+- **Nadia Sorrel** (she) — Thoss's predecessor as Civic Consul; held the Aldenmere-9 Assembly seat before taking office; removed and replaced in one §2.6 vote, 274 to 198 (news 042). Not accused of any fault.
+- **Halden Rews** (he) — Minister for Territorial Infrastructure in the Thoss government; of Korda; ran the corridor authority that filed Korda's capacity requests for nine years (news 048).
+- **Renn Asdal** — RNN anchor (*The Asdal Report*); challenged Vael's Varek tributary speech on air.
 
 ### Monitors
 

@@ -8,6 +8,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 1024,
   "isDerivative": false,
@@ -45,6 +46,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 1024,
   "isDerivative": false,
@@ -82,6 +84,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 941,
   "isDerivative": false,
@@ -112,6 +115,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 1024,
   "isDerivative": false,
@@ -149,6 +153,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "ico",
   "height": 48,
   "isDerivative": false,
@@ -157,7 +162,7 @@
   "publicUrl": "/favicon.ico",
   "renderedRefs": {
    "framework": {
-    "count": 78,
+    "count": 81,
     "examples": [
      "404.html",
      "annotated.html",
@@ -182,6 +187,41 @@
   "width": 48
  },
  {
+  "bytes": 8786,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Aldous-Fenn.png",
+  "path": "images/Aldous-Fenn-face.webp",
+  "publicUrl": "/Aldous-Fenn-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 8,
+    "examples": [
+     "torenthia-news-045.html",
+     "torenthia-news-046.html",
+     "torenthia-news-048.html"
+    ]
+   }
+  },
+  "sha": "756452dca3d0",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
   "bytes": 1917618,
   "cardDerivative": null,
   "caseCollision": [],
@@ -190,6 +230,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Aldous-Fenn-face.webp",
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -207,9 +248,46 @@
    }
   },
   "sha": "a516fe4e7d80",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1254
+ },
+ {
+  "bytes": 7466,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Aldric-Feyn.png",
+  "path": "images/Aldric-Feyn-face.webp",
+  "publicUrl": "/Aldric-Feyn-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 4,
+    "examples": [
+     "torenthia-news-052.html",
+     "torenthia-nrs-021.html",
+     "torenthia-people.html"
+    ]
+   }
+  },
+  "sha": "b95f31229d30",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1856054,
@@ -220,6 +298,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Aldric-Feyn-face.webp",
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -237,9 +316,46 @@
    }
   },
   "sha": "58b08f39f744",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1254
+ },
+ {
+  "bytes": 12916,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Corwin-Hale.png",
+  "path": "images/Corwin-Hale-face.webp",
+  "publicUrl": "/Corwin-Hale-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 11,
+    "examples": [
+     "torenthia-news-034.html",
+     "torenthia-news-037.html",
+     "torenthia-news-039.html"
+    ]
+   }
+  },
+  "sha": "d5c084075b41",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1523985,
@@ -250,6 +366,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Corwin-Hale-face.webp",
   "format": "png",
   "height": 1376,
   "isDerivative": false,
@@ -267,9 +384,46 @@
    }
   },
   "sha": "0f5a37e36b28",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 768
+ },
+ {
+  "bytes": 10464,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Dara-Voss.png",
+  "path": "images/Dara-Voss-face.webp",
+  "publicUrl": "/Dara-Voss-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 16,
+    "examples": [
+     "torenthia-news-026.html",
+     "torenthia-news-028.html",
+     "torenthia-news-031.html"
+    ]
+   }
+  },
+  "sha": "b86957730ffd",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1881552,
@@ -280,6 +434,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Dara-Voss-face.webp",
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -297,9 +452,46 @@
    }
   },
   "sha": "38b01286037a",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1254
+ },
+ {
+  "bytes": 13186,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Desmond-Careth.png",
+  "path": "images/Desmond-Careth-face.webp",
+  "publicUrl": "/Desmond-Careth-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 5,
+    "examples": [
+     "torenthia-news-065.html",
+     "torenthia-people.html",
+     "torenthia-person-desmond-careth.html"
+    ]
+   }
+  },
+  "sha": "253c2465e477",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1464935,
@@ -310,6 +502,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Desmond-Careth-face.webp",
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -327,9 +520,46 @@
    }
   },
   "sha": "06add0452fc4",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1024
+ },
+ {
+  "bytes": 9382,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Dessa-Orin.png",
+  "path": "images/Dessa-Orin-face.webp",
+  "publicUrl": "/Dessa-Orin-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 40,
+    "examples": [
+     "dossier-korda.html",
+     "torenthia-news-033.html",
+     "torenthia-news-035.html"
+    ]
+   }
+  },
+  "sha": "ea91827d6d52",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1402662,
@@ -340,6 +570,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Dessa-Orin-face.webp",
   "format": "png",
   "height": 1376,
   "isDerivative": false,
@@ -357,7 +588,9 @@
    }
   },
   "sha": "8fc6bf38d924",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 768
  },
@@ -370,6 +603,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 420,
   "isDerivative": true,
@@ -406,6 +640,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -440,6 +675,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 420,
   "isDerivative": true,
@@ -469,6 +705,41 @@
   "width": 560
  },
  {
+  "bytes": 16198,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Elin-Thoss.png",
+  "path": "images/Elin-Thoss-face.webp",
+  "publicUrl": "/Elin-Thoss-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 74,
+    "examples": [
+     "dossier-korda.html",
+     "torenthia-news-026.html",
+     "torenthia-news-027.html"
+    ]
+   }
+  },
+  "sha": "05b84cb21f34",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
   "bytes": 1595321,
   "cardDerivative": "images/Elin-Thoss-card.webp",
   "caseCollision": [],
@@ -477,6 +748,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Elin-Thoss-face.webp",
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -499,6 +771,7 @@
   },
   "sha": "c2ab2081a8e0",
   "sourceRefs": [
+   "_data/worldRegistry.json",
    "torenthia/news/torenthia-news-027.html",
    "torenthia/news/torenthia-news-029.html",
    "torenthia/news/torenthia-news-033.html",
@@ -517,6 +790,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 420,
   "isDerivative": true,
@@ -542,6 +816,41 @@
   "width": 560
  },
  {
+  "bytes": 8824,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Herbert-Sole.png",
+  "path": "images/Herbert-Sole-face.webp",
+  "publicUrl": "/Herbert-Sole-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 4,
+    "examples": [
+     "torenthia-news-047.html",
+     "torenthia-nrs-037.html",
+     "torenthia-people.html"
+    ]
+   }
+  },
+  "sha": "8400681e1029",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
   "bytes": 1983354,
   "cardDerivative": null,
   "caseCollision": [],
@@ -550,6 +859,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Herbert-Sole-face.webp",
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -567,9 +877,46 @@
    }
   },
   "sha": "4b465f633cdf",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1254
+ },
+ {
+  "bytes": 9602,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Idris-Mevra.png",
+  "path": "images/Idris-Mevra-face.webp",
+  "publicUrl": "/Idris-Mevra-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 5,
+    "examples": [
+     "torenthia-news-065.html",
+     "torenthia-people.html",
+     "torenthia-person-idris-mevra.html"
+    ]
+   }
+  },
+  "sha": "6c7695c9dac3",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1335397,
@@ -580,6 +927,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Idris-Mevra-face.webp",
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -597,7 +945,9 @@
    }
   },
   "sha": "12d04e691944",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1024
  },
@@ -610,6 +960,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 420,
   "isDerivative": true,
@@ -636,6 +987,41 @@
   "width": 560
  },
  {
+  "bytes": 7670,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Ines-Carrow.png",
+  "path": "images/Ines-Carrow-face.webp",
+  "publicUrl": "/Ines-Carrow-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 79,
+    "examples": [
+     "dossier-lake-varda.html",
+     "torenthia-dispatch-sollis.html",
+     "torenthia-news-001.html"
+    ]
+   }
+  },
+  "sha": "bc2593c72a59",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
   "bytes": 1119385,
   "cardDerivative": "images/Ines-Carrow-card.webp",
   "caseCollision": [],
@@ -644,6 +1030,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Ines-Carrow-face.webp",
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -666,12 +1053,48 @@
   },
   "sha": "99f09a9f13b4",
   "sourceRefs": [
+   "_data/worldRegistry.json",
    "torenthia/news/torenthia-news-002.html",
    "torenthia/news/torenthia-news-006.html",
    "torenthia/news/torenthia-news-028.html"
   ],
   "sparkleMark": false,
   "width": 1024
+ },
+ {
+  "bytes": 8722,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Kessa-Vray.png",
+  "path": "images/Kessa-Vray-face.webp",
+  "publicUrl": "/Kessa-Vray-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 8,
+    "examples": [
+     "torenthia-news-052.html",
+     "torenthia-news-053.html",
+     "torenthia-news-054.html"
+    ]
+   }
+  },
+  "sha": "a58765b3f9a6",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1832199,
@@ -682,6 +1105,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Kessa-Vray-face.webp",
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -699,9 +1123,46 @@
    }
   },
   "sha": "553492189085",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1254
+ },
+ {
+  "bytes": 8090,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Lenne-Akar.png",
+  "path": "images/Lenne-Akar-face.webp",
+  "publicUrl": "/Lenne-Akar-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 14,
+    "examples": [
+     "torenthia-news-009.html",
+     "torenthia-news-010.html",
+     "torenthia-news-044.html"
+    ]
+   }
+  },
+  "sha": "c46f757cc6da",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1963099,
@@ -712,6 +1173,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Lenne-Akar-face.webp",
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -729,9 +1191,46 @@
    }
   },
   "sha": "9fb0fb3cb08e",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1254
+ },
+ {
+  "bytes": 10052,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Maren-Sollis.png",
+  "path": "images/Maren-Sollis-face.webp",
+  "publicUrl": "/Maren-Sollis-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 11,
+    "examples": [
+     "torenthia-news-050.html",
+     "torenthia-news-057.html",
+     "torenthia-news-118.html"
+    ]
+   }
+  },
+  "sha": "8ed45f30b1f5",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1492297,
@@ -742,6 +1241,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Maren-Sollis-face.webp",
   "format": "png",
   "height": 1376,
   "isDerivative": false,
@@ -759,9 +1259,46 @@
    }
   },
   "sha": "02c296c14947",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 768
+ },
+ {
+  "bytes": 10084,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Matthis-Aldren.png",
+  "path": "images/Matthis-Aldren-face.webp",
+  "publicUrl": "/Matthis-Aldren-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 5,
+    "examples": [
+     "torenthia-news-065.html",
+     "torenthia-people.html",
+     "torenthia-person-matthis-aldren.html"
+    ]
+   }
+  },
+  "sha": "fd1f2cbf79f0",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1417624,
@@ -772,6 +1309,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Matthis-Aldren-face.webp",
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -789,9 +1327,46 @@
    }
   },
   "sha": "f55e1947e210",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1024
+ },
+ {
+  "bytes": 8828,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Noor-Imen.png",
+  "path": "images/Noor-Imen-face.webp",
+  "publicUrl": "/Noor-Imen-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 5,
+    "examples": [
+     "torenthia-news-065.html",
+     "torenthia-people.html",
+     "torenthia-person-noor-imen.html"
+    ]
+   }
+  },
+  "sha": "300387785980",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1345172,
@@ -802,6 +1377,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Noor-Imen-face.webp",
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -819,9 +1395,46 @@
    }
   },
   "sha": "b6bcbc82e851",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1024
+ },
+ {
+  "bytes": 11148,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Ola-Vrentis.png",
+  "path": "images/Ola-Vrentis-face.webp",
+  "publicUrl": "/Ola-Vrentis-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 10,
+    "examples": [
+     "torenthia-news-065.html",
+     "torenthia-people.html",
+     "torenthia-person-idris-mevra.html"
+    ]
+   }
+  },
+  "sha": "65c7884ee154",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1378041,
@@ -832,6 +1445,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Ola-Vrentis-face.webp",
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -849,9 +1463,46 @@
    }
   },
   "sha": "fbda97b2a2e1",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1024
+ },
+ {
+  "bytes": 9670,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Pael-Doran.png",
+  "path": "images/Pael-Doran-face.webp",
+  "publicUrl": "/Pael-Doran-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 6,
+    "examples": [
+     "torenthia-news-065.html",
+     "torenthia-people.html",
+     "torenthia-person-desmond-careth.html"
+    ]
+   }
+  },
+  "sha": "d9150de5dfff",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1422086,
@@ -862,6 +1513,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Pael-Doran-face.webp",
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -879,9 +1531,46 @@
    }
   },
   "sha": "28255fc79289",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1024
+ },
+ {
+  "bytes": 7218,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Pell-Sandris.png",
+  "path": "images/Pell-Sandris-face.webp",
+  "publicUrl": "/Pell-Sandris-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 47,
+    "examples": [
+     "torenthia-dispatch-sollis.html",
+     "torenthia-news-013.html",
+     "torenthia-news-014.html"
+    ]
+   }
+  },
+  "sha": "053a0f1e04ee",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1904092,
@@ -892,6 +1581,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Pell-Sandris-face.webp",
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -909,9 +1599,46 @@
    }
   },
   "sha": "8d5f1a63410e",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1254
+ },
+ {
+  "bytes": 12440,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Petra-Vend.png",
+  "path": "images/Petra-Vend-face.webp",
+  "publicUrl": "/Petra-Vend-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 55,
+    "examples": [
+     "torenthia-news-001.html",
+     "torenthia-news-002.html",
+     "torenthia-news-004.html"
+    ]
+   }
+  },
+  "sha": "0e274e7d10e4",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1219767,
@@ -922,6 +1649,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Petra-Vend-face.webp",
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -939,9 +1667,46 @@
    }
   },
   "sha": "f80791e3d729",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1024
+ },
+ {
+  "bytes": 11264,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Rafe-Halvath.png",
+  "path": "images/Rafe-Halvath-face.webp",
+  "publicUrl": "/Rafe-Halvath-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 5,
+    "examples": [
+     "torenthia-news-065.html",
+     "torenthia-people.html",
+     "torenthia-person-rafe-halvath.html"
+    ]
+   }
+  },
+  "sha": "d6c51f2c41d9",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1549424,
@@ -952,6 +1717,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Rafe-Halvath-face.webp",
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -969,9 +1735,46 @@
    }
   },
   "sha": "4b4766b2e60d",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1024
+ },
+ {
+  "bytes": 8136,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Reya-Solt.png",
+  "path": "images/Reya-Solt-face.webp",
+  "publicUrl": "/Reya-Solt-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 11,
+    "examples": [
+     "torenthia-news-049.html",
+     "torenthia-news-093.html",
+     "torenthia-news-126.html"
+    ]
+   }
+  },
+  "sha": "a383e72823c3",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 2049656,
@@ -982,6 +1785,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Reya-Solt-face.webp",
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -999,9 +1803,46 @@
    }
   },
   "sha": "1499df2ea511",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1254
+ },
+ {
+  "bytes": 13712,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Sabine-Corse.png",
+  "path": "images/Sabine-Corse-face.webp",
+  "publicUrl": "/Sabine-Corse-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 5,
+    "examples": [
+     "torenthia-news-065.html",
+     "torenthia-people.html",
+     "torenthia-person-sabine-corse.html"
+    ]
+   }
+  },
+  "sha": "37acad35d1ba",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1584274,
@@ -1012,6 +1853,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Sabine-Corse-face.webp",
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -1029,7 +1871,9 @@
    }
   },
   "sha": "497bc27a8ce3",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1024
  },
@@ -1042,6 +1886,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 420,
   "isDerivative": true,
@@ -1067,6 +1912,41 @@
   "width": 560
  },
  {
+  "bytes": 7756,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Seren-Mak.png",
+  "path": "images/Seren-Mak-face.webp",
+  "publicUrl": "/Seren-Mak-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 62,
+    "examples": [
+     "torenthia-dispatch-sollis.html",
+     "torenthia-news-001.html",
+     "torenthia-news-002.html"
+    ]
+   }
+  },
+  "sha": "5495479512c5",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
   "bytes": 965198,
   "cardDerivative": "images/Seren-Mak-card.webp",
   "caseCollision": [],
@@ -1075,6 +1955,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Seren-Mak-face.webp",
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -1097,6 +1978,7 @@
   },
   "sha": "106660d45d4d",
   "sourceRefs": [
+   "_data/worldRegistry.json",
    "torenthia/news/torenthia-news-005.html",
    "torenthia/news/torenthia-news-015.html",
    "torenthia/news/torenthia-news-019.html"
@@ -1113,6 +1995,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -1143,6 +2026,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -1173,6 +2057,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -1199,6 +2084,41 @@
   "width": 1254
  },
  {
+  "bytes": 11336,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Thea-Norven.png",
+  "path": "images/Thea-Norven-face.webp",
+  "publicUrl": "/Thea-Norven-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 5,
+    "examples": [
+     "torenthia-news-065.html",
+     "torenthia-people.html",
+     "torenthia-person-thea-norven.html"
+    ]
+   }
+  },
+  "sha": "7fd1ae4a4bc3",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
   "bytes": 1431148,
   "cardDerivative": null,
   "caseCollision": [],
@@ -1207,6 +2127,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Thea-Norven-face.webp",
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -1224,7 +2145,9 @@
    }
   },
   "sha": "6afb697a91bb",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1024
  },
@@ -1237,6 +2160,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 420,
   "isDerivative": true,
@@ -1264,6 +2188,41 @@
   "width": 560
  },
  {
+  "bytes": 15366,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Tobias-Vael.png",
+  "path": "images/Tobias-Vael-face.webp",
+  "publicUrl": "/Tobias-Vael-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 66,
+    "examples": [
+     "torenthia-dispatch-sollis.html",
+     "torenthia-news-001.html",
+     "torenthia-news-002.html"
+    ]
+   }
+  },
+  "sha": "b9400d74bbd7",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
   "bytes": 1573292,
   "cardDerivative": "images/Tobias-Vael-card.webp",
   "caseCollision": [],
@@ -1272,6 +2231,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Tobias-Vael-face.webp",
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -1294,15 +2254,50 @@
   },
   "sha": "f2752dae38f2",
   "sourceRefs": [
+   "_data/worldRegistry.json",
    "torenthia/news/torenthia-news-001.html",
    "torenthia/news/torenthia-news-010.html",
    "torenthia/news/torenthia-news-011.html",
    "torenthia/news/torenthia-news-012.html",
-   "torenthia/news/torenthia-news-023.html",
-   "torenthia/news/torenthia-news-030.html"
+   "torenthia/news/torenthia-news-023.html"
   ],
   "sparkleMark": false,
   "width": 1024
+ },
+ {
+  "bytes": 16230,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Yelka-Sarn.png",
+  "path": "images/Yelka-Sarn-face.webp",
+  "publicUrl": "/Yelka-Sarn-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 5,
+    "examples": [
+     "torenthia-dispatch-sarn.html",
+     "torenthia-news-142.html",
+     "torenthia-nrs-120.html"
+    ]
+   }
+  },
+  "sha": "3be5cc9b637b",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
  },
  {
   "bytes": 1589785,
@@ -1313,6 +2308,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/Yelka-Sarn-face.webp",
   "format": "png",
   "height": 1200,
   "isDerivative": false,
@@ -1330,7 +2326,9 @@
    }
   },
   "sha": "51653914bddb",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 896
  },
@@ -1343,6 +2341,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 180,
   "isDerivative": false,
@@ -1351,7 +2350,7 @@
   "publicUrl": "/apple-touch-icon.png",
   "renderedRefs": {
    "framework": {
-    "count": 77,
+    "count": 80,
     "examples": [
      "404.html",
      "annotated.html",
@@ -1384,6 +2383,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -1414,6 +2414,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -1444,6 +2445,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -1478,6 +2480,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -1514,6 +2517,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -1536,6 +2540,41 @@
   "width": 1254
  },
  {
+  "bytes": 8480,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/casimir-rehn.png",
+  "path": "images/casimir-rehn-face.webp",
+  "publicUrl": "/casimir-rehn-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 32,
+    "examples": [
+     "torenthia-news-001.html",
+     "torenthia-news-002.html",
+     "torenthia-news-003.html"
+    ]
+   }
+  },
+  "sha": "155a21e32ef0",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
   "bytes": 1986534,
   "cardDerivative": null,
   "caseCollision": [],
@@ -1544,6 +2583,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": "images/casimir-rehn-face.webp",
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -1561,7 +2601,9 @@
    }
   },
   "sha": "41a284cdec7f",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1254
  },
@@ -1574,6 +2616,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -1604,6 +2647,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -1638,6 +2682,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 32,
   "isDerivative": false,
@@ -1646,7 +2691,7 @@
   "publicUrl": "/favicon-32.png",
   "renderedRefs": {
    "framework": {
-    "count": 77,
+    "count": 80,
     "examples": [
      "404.html",
      "annotated.html",
@@ -1679,6 +2724,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 896,
   "isDerivative": false,
@@ -1711,6 +2757,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 96,
   "isDerivative": false,
@@ -1745,6 +2792,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 96,
   "isDerivative": false,
@@ -1779,6 +2827,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 96,
   "isDerivative": false,
@@ -1813,6 +2862,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 600,
   "isDerivative": false,
@@ -1827,7 +2877,7 @@
     ]
    },
    "torenthia": {
-    "count": 450,
+    "count": 512,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",
@@ -1856,6 +2906,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -1892,6 +2943,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -1928,6 +2980,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -1965,6 +3018,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1179,
   "isDerivative": false,
@@ -1995,6 +3049,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "jpg",
   "height": 1024,
   "isDerivative": false,
@@ -2027,6 +3082,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -2057,6 +3113,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -2093,6 +3150,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 420,
   "isDerivative": true,
@@ -2129,6 +3187,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 420,
   "isDerivative": true,
@@ -2159,6 +3218,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1195,
   "isDerivative": false,
@@ -2189,6 +3249,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 420,
   "isDerivative": true,
@@ -2219,6 +3280,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1188,
   "isDerivative": false,
@@ -2249,6 +3311,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1188,
   "isDerivative": false,
@@ -2279,6 +3342,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1186,
   "isDerivative": false,
@@ -2309,6 +3373,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 1024,
   "isDerivative": false,
@@ -2341,6 +3406,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 1024,
   "isDerivative": false,
@@ -2377,6 +3443,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -2412,6 +3479,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 821,
   "isDerivative": false,
@@ -2442,6 +3510,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -2472,6 +3541,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 420,
   "isDerivative": true,
@@ -2505,6 +3575,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 941,
   "isDerivative": false,
@@ -2535,6 +3606,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 420,
   "isDerivative": true,
@@ -2567,6 +3639,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -2600,6 +3673,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -2608,7 +3682,7 @@
   "publicUrl": "/seal.png",
   "renderedRefs": {
    "framework": {
-    "count": 80,
+    "count": 83,
     "examples": [
      "404.html",
      "ai-features.html",
@@ -2643,6 +3717,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 500,
   "isDerivative": false,
@@ -2675,6 +3750,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -2711,6 +3787,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -2741,6 +3818,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -2771,6 +3849,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -2801,6 +3880,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 512,
   "isDerivative": false,
@@ -2835,6 +3915,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -2865,6 +3946,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1024,
   "isDerivative": false,
@@ -2904,6 +3986,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 1254,
   "isDerivative": false,
@@ -2939,6 +4022,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 420,
   "isDerivative": true,
@@ -2973,6 +4057,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 420,
   "isDerivative": true,
@@ -3003,6 +4088,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 941,
   "isDerivative": false,
@@ -3033,6 +4119,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 315,
   "isDerivative": true,
@@ -3072,6 +4159,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "jpg",
   "height": 941,
   "isDerivative": false,
@@ -3107,6 +4195,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 941,
   "isDerivative": false,
@@ -3142,6 +4231,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 420,
   "isDerivative": false,
@@ -3176,6 +4266,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 420,
   "isDerivative": false,
@@ -3210,6 +4301,7 @@
    "torenthia": false
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 420,
   "isDerivative": false,
@@ -3240,6 +4332,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 420,
   "isDerivative": false,
@@ -3274,6 +4367,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 420,
   "isDerivative": false,
@@ -3308,6 +4402,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 420,
   "isDerivative": false,
@@ -3342,6 +4437,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 420,
   "isDerivative": false,
@@ -3376,6 +4472,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 1024,
   "isDerivative": false,
@@ -3413,6 +4510,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 1024,
   "isDerivative": false,
@@ -3450,6 +4548,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "svg",
   "height": 1024,
   "isDerivative": false,
@@ -3487,6 +4586,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 180,
   "isDerivative": false,
@@ -3499,7 +4599,7 @@
     "examples": []
    },
    "torenthia": {
-    "count": 451,
+    "count": 513,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",
@@ -3524,6 +4624,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 32,
   "isDerivative": false,
@@ -3536,7 +4637,7 @@
     "examples": []
    },
    "torenthia": {
-    "count": 451,
+    "count": 513,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",
@@ -3561,6 +4662,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "png",
   "height": 630,
   "isDerivative": false,
@@ -3573,7 +4675,7 @@
     "examples": []
    },
    "torenthia": {
-    "count": 451,
+    "count": 513,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",
@@ -3599,6 +4701,7 @@
    "torenthia": true
   },
   "duplicateOf": [],
+  "faceDerivative": null,
   "format": "webp",
   "height": 788,
   "isDerivative": true,

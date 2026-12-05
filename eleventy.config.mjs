@@ -14,6 +14,7 @@ import {withPolls} from './lib/polls.mjs';
 import {mapOverlaySvg} from './lib/map-overlay.mjs';
 import {buildCrossLinks, injectProvisionScenarios, injectSheetScenarios} from './lib/cross-links.mjs';
 import {loadScenarios} from './lib/scenarios.mjs';
+import {personRecords, annotatePeople, clearPeopleCache} from './lib/people.mjs';
 import {validateWorld, chronology, relatedWorld, dossierRecords, validateDossiers, worldNewest, narrativeWorld, nrsRecords, streamRecords} from './lib/world.mjs';
 
 export default function (eleventyConfig) {
@@ -68,6 +69,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("streamRecords", streamRecords);
   eleventyConfig.addFilter("relatedWorld", relatedWorld);
   eleventyConfig.addFilter("dossierRecords", dossierRecords);
+  // People of note (Who's Who profiles and name pop-ups); see lib/people.mjs.
+  eleventyConfig.on('eleventy.before', () => clearPeopleCache());
+  eleventyConfig.addFilter("personRecords", personRecords);
 
   // One entry per State and Territory with its three newest non-routine records and their real
   // publication times (_data/worldPublished.json). The States map lights a place client-side
@@ -284,6 +288,18 @@ export default function (eleventyConfig) {
       out = out.replace(/<\/body>(?![\s\S]*<\/body>)/i, '<script src="/glossary-pop.js" defer></script></body>');
     }
     return out;
+  });
+
+  // Name pop-ups for people of note, on World records, dossiers and profiles. Runs after the
+  // glossary so a term's pop-up is never split; both share glossary-pop.js and its box.
+  eleventyConfig.addTransform("personAnnotate", async function (content) {
+    const input = (this.page.inputPath || "").replace(/^\.\//, "");
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    const profilePage = input === "torenthia-person.html";
+    if (!(input.startsWith("torenthia/") || /^dossier-[a-z0-9-]+\.html$/.test(input) || profilePage)) return content;
+    const { default: whoswho } = await import("./_data/whoswho.js");
+    const self = profilePage ? (/torenthia-person-([a-z0-9-]+)\.html$/.exec(this.page.outputPath) || [])[1] : null;
+    return annotatePeople(content, whoswho.profiles, self);
   });
 
   // Accessibility: Quick Sheets are visually designed like one-page infographics.
