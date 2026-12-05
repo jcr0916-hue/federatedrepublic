@@ -28,7 +28,7 @@ John (2026-12-05) asked for a visitor-facing character chart, by State and for t
 - Portrait thumbnails use small webp crops, not the 1–2 MB masters.
 
 ## Open follow-ups
-- Corindal State senators Rove, Callen, Wren (PR #481) need `chart` entries (Corindal, Government) once that merges.
+- Corindal State senators Rove, Callen, Wren (PR #481) added to the chart under Corindal, Government, after #481 merged.
 - Many published minor names are still unregistered (for example ministers named in news 043); add them with `chart` as they recur.
 - Portraits wanted for profiled people shown with initials: Mara Iset, Jalen Mire, Tomas Rell, Aleth Fenn.
 
