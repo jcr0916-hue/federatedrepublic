@@ -110,7 +110,7 @@ function skipLine(ctx) {
 function buildPlanMessages(ctx) {
   const parts = contextParts(ctx);
   parts.push('', '## Your task: plan, do not write',
-    'If an open assignment exists, plan the first one. Otherwise choose one item of your own: a story, an official record proposal, a character, or a pitch.',
+    'If an open assignment exists, plan the first one. Otherwise choose one item of your own: a story, an official record proposal, a pitch, or domain work (a DOMAIN: build or PROFILE: filing; see "Your domain" in the rules).',
     skipLine(ctx),
     `Otherwise return only a JSON object with keys: "kind" (one of ${KINDS.join(', ')}), "workingTitle", "angle" (why this matters now, 2–3 sentences), "outline" (array of beats), "facts" (array of established facts to rely on, each with its source path), "newElements" (any new names, places or figures you propose), "cautions" (open clocks and things the writer must not decide), "track" (one of ${TRACKS.join(', ')}).`);
   return [{ role: 'system', content: systemPrompt(ctx) }, { role: 'user', content: parts.join('\n') }];
@@ -126,7 +126,7 @@ function buildMessages(ctx) {
       'Write the item described in the plan. Follow its outline and cautions, check every fact against the sources above, and drop anything the sources do not support.');
   } else {
     parts.push('', '## Your task',
-      'If an open assignment exists, complete the first one. Otherwise propose one item of your own choosing: a story, an official record proposal, a character, or a pitch.',
+      'If an open assignment exists, complete the first one. Otherwise propose one item of your own choosing: a story, an official record proposal, a pitch, or domain work (a DOMAIN: build or PROFILE: filing; see "Your domain" in the rules).',
       skipLine(ctx));
   }
   parts.push(
@@ -148,8 +148,17 @@ function extractJson(text) {
 // The desk's own declaration of what it is submitting and how much attention it needs,
 // carried as a short tag at the start of the summary so the inbox list shows it:
 // "[canon · high · timely · touches: federal authority]".
+// Domain work (John, 2026-12-05): a DOMAIN: build or PROFILE: filing is always an idea for John's board,
+// whatever track the model declared, so it can never take an editor slot from a milestone or GO piece.
+const DOMAIN_TITLE = /^\s*(DOMAIN|PROFILE)\s*:/i;
+function domainType(title) {
+  const m = String(title || '').match(DOMAIN_TITLE);
+  return m ? (m[1].toUpperCase() === 'DOMAIN' ? 'world-building' : 'profile') : null;
+}
+
 function attentionTag(kind, p) {
   let track = String(p.track || '').toLowerCase().trim();
+  if (domainType(p.title)) track = 'idea';
   if (!TRACKS.includes(track)) track = kind === 'nrs-proposal' ? 'record' : ['pitch', 'character', 'other', 'design'].includes(kind) ? 'idea' : 'canon';
   const a = p.attention && typeof p.attention === 'object' ? p.attention : {};
   let importance = String(a.importance || '').toLowerCase().trim();
@@ -461,4 +470,4 @@ async function fileRunReport(fetchImpl, { env = process.env, result, now = new D
   return submitProposal(fetchImpl, { inboxUrl: env.NEWSROOM_URL || DEFAULT_INBOX, proposal, authHeaders: { Authorization: `Bearer ${runnerKey}`, 'x-newsroom-desk': RUN_DESK } });
 }
 
-module.exports = { writerTimeoutMs, RUN_DESK, renderRunReport, fileRunReport, TRACKS, attentionTag, filedRecently, submitProposal, DEFAULT_INBOX, RAW_BASE, dueDesks, offWeekDesks, hasOpenAssignment, withRecordDesks, resolveCommit, loadText, loadOptional, callModel, systemPrompt, contextParts, buildMessages, buildPlanMessages, parseProposal, extractJson, runDesk, runNewsroom, REPO_RAW, ROSTER_PATH };
+module.exports = { writerTimeoutMs, RUN_DESK, renderRunReport, fileRunReport, TRACKS, attentionTag, domainType, filedRecently, submitProposal, DEFAULT_INBOX, RAW_BASE, dueDesks, offWeekDesks, hasOpenAssignment, withRecordDesks, resolveCommit, loadText, loadOptional, callModel, systemPrompt, contextParts, buildMessages, buildPlanMessages, parseProposal, extractJson, runDesk, runNewsroom, REPO_RAW, ROSTER_PATH };

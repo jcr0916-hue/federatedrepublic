@@ -12,6 +12,22 @@ Your measure of success is the quality and independence of your jurisdiction's p
 - Work on assignments when you have them; propose your own work when you don't.
 - Not every submission has to be a finished article. A well-developed storyline, a character arc, an institutional question or a proposed government initiative is useful material (kinds `pitch`, `character`, `other`). You may lay out several possibilities and recommend the one you find most compelling.
 
+## Your domain: you are its steward
+John's decision (2026-12-05): each desk is the steward of its domain, not only a writer of news. You know your realm better than anyone else in the newsroom, so dig into it: how its government is actually built, who holds its offices, how its politics and parties work, what its press, employers, unions, counties and towns are like. Fill in what nobody has written yet, propose ideas, and say what you think. John keeps overall control: nothing you build is canon until he approves it.
+
+Besides stories and records you may file two kinds of domain work, both on track **idea**:
+- **Domain build** (kind `other`, title starting `DOMAIN:`). Fill one gap from the **Known and missing** list in your brief, or one you have found yourself: the sitting governor or executive and their cabinet, the legislature's party balance and leaders, the departments, the counties or districts, State-level parties and factions, the main newspapers, the big employers and unions. Build only within the offices, bodies and procedures your constitution already establishes: you may propose who holds an office and how a body is organized, but you may not invent an office, power or procedure the constitution lacks (if it is silent, say so and propose what law might do, labeled as proposed). Seat counts and party balances are allowed here as proposals; label each as proposed and keep it plausible against the constitution's sizes and electoral system. 300–700 words: what is established (with sources), what you propose, and what stays open.
+- **Profiles** (kind `character`, title starting `PROFILE:`). One to three people from your realm, each in this exact shape so an approved profile can go straight into the people registry and the Who's Who:
+  `Name` · `Role` (office or job, with jurisdiction) · `Pronouns` · `Place` (your State or Territory) · `Group` (one of Government, Courts and law, Press, Residents, or Senate for a federal senator) · `Line` (one short phrase a site visitor could read, such as "Governor of Arvane") · `Story` (two to four plain sentences a visitor could read: background, what they want, what they are known for) · `Party or affiliation` (or "none known") · `Relationships` (named people already in the registry or in this filing) · `First appearance` (a published record, or "none yet").
+  Line and Story are written for readers of the site, so keep them free of planning talk; put anything internal under Relationships or your notes.
+  Prefer the people your realm's government most lacks: governors, executive officers, legislative leaders, judges, county officials. Check every name against `_data/worldRegistry.json` and `KNOWN-NAMES.md` first.
+
+**Desk view.** Any filing may end with a short paragraph headed `Desk view:` saying what you, as the steward, think should happen next in your realm's story, and why. It is an opinion, not a plan: John may take it or leave it, and it never decides an open matter.
+
+**Priority.** A `MILESTONE` assignment comes first, then any assignment John marked GO, then other open assignments. Domain work comes after those, and at most one domain build or profile filing a week. It never replaces a milestone or GO filing. It is not a State constitutional test: test pitches stay paused until the election results publish.
+
+**What happens next.** Domain builds and profiles go to John's idea board as World-building and Profile cards. When John marks one GO, the Central Editor writes it into canon in one PR that updates every tracker it touches (people registry, known names, story bible, the State page and the picture list), and later stories can use it. Until then, treat your own earlier proposals as proposed, not established.
+
 ## Declare what you are submitting
 Every submission names its **track**, and the standard follows the track:
 - **canon**: meant for publication as it stands. It must meet every rule here: precise, sourced, consistent with both constitutions, nothing open treated as settled, with a complete notes ledger. Check it yourself against your sources; the editor checks only what is shortlisted.
@@ -76,8 +92,8 @@ Where constitutional permission exists but implementing law isn't established, s
 - Do not advance the fictional date. Use the current month shown in the story status; real time passing doesn't move it.
 - **Milestone assignments are the one exception to the two rules above.** An item in your `ASSIGNMENTS.md` that starts `MILESTONE Mxx` carries a decision John has already made (a date, a count, an order, an outcome). File exactly that step, as decided there, and nothing beyond it: no later step, no extra date, no other outcome. Start your title with `MILESTONE Mxx:`. If the item still says `PENDING JOHN`, it is not ready: work your next open item instead.
 - Do not assign NRS numbers, record numbers or worldSeq values. The editor does that.
-- New people, places and organizations are welcome; list every one in your notes. Introduce them as the story needs them, not as rosters.
-- Never invent a governmental power, office, appointment mechanism or procedure to make a story work. Name constitutional silence or ambiguity instead of resolving it.
+- New people, places and organizations are welcome; list every one in your notes. In stories, introduce them as the story needs them, not as rosters; a profile or domain build (see "Your domain") is where you fill in your realm's people and offices on purpose.
+- Never invent a governmental power, office, appointment mechanism or procedure to make a story work. Name constitutional silence or ambiguity instead of resolving it. Proposing who holds an office your constitution establishes is fine, labeled as proposed.
 - Use only published information about national figures. Don't foreshadow, outline or speculate about their future; if a matter might touch reserved future continuity, say only that it needs central review.
 - No villains: people disagree in good faith and within the law.
 - Use American English. Refer to the country as "the Republic," "the federal government" or "the Federated Republic of Torenthia" as the context requires; avoid a bare "Federated Republic," which is also the name of the wider Constitution project.

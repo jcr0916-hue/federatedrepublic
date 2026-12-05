@@ -294,3 +294,25 @@ test('a GO\'d canon filing the model banked is moved to editor, flagged, and lea
   assert.doesNotMatch(body, /## bank/);
   assert.match(body, /## records\n- \*\*solara-records\*\*/);
 });
+
+test('domain work (DOMAIN: and PROFILE:) is always an idea and always goes to the idea board', () => {
+  // The desk declared canon; the title makes it domain work, so the tag says idea.
+  const p = core.parseProposal(JSON.stringify({ kind: 'other', title: 'DOMAIN: Who runs Arvane', body: 'B', track: 'canon', attention: { importance: 'high' } }));
+  assert.match(p.summary, /^\[idea · high\]/);
+  assert.equal(core.domainType('PROFILE: Two Arvane officers'), 'profile');
+  assert.equal(core.domainType('Domain: the Assembly'), 'world-building');
+  assert.equal(core.domainType('A story about domains'), null);
+  const items = [
+    { key: 'submissions/arvane/d.json', desk: 'arvane', kind: 'other', title: 'DOMAIN: Who runs Arvane', summary: '[canon · high] x' },
+    { key: 'submissions/merath/p.json', desk: 'merath', kind: 'character', title: 'PROFILE: The five Councillors', summary: '[idea · normal] y' },
+    { key: 'submissions/korda/k.json', desk: 'korda', kind: 'article', title: 'Ferry', summary: '[canon · high] z' },
+  ];
+  const reply = { summary: 'Day.', items: [
+    { key: items[0].key, route: 'editor', rank: 1, flags: [], line: 'Arvane government.' },
+    { key: items[2].key, route: 'editor', rank: 2, flags: [], line: 'Moves the ferry thread.' },
+  ] };
+  const body = tri.renderTriage(reply, items, NOW);
+  assert.match(body, /## editor\n- #2 \*\*korda\*\*/);
+  assert.match(body, /## idea-board\n- WORLD-BUILDING · \*\*arvane\*\*: DOMAIN: Who runs Arvane — Arvane government\. ⚑ Domain work \(world-building\); the desk editor had routed it to editor, moved to idea-board/);
+  assert.match(body, /- PROFILE · \*\*merath\*\*: PROFILE: The five Councillors/);
+});
