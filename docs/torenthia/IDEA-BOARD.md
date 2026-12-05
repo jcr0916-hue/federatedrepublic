@@ -32,6 +32,8 @@ Document fields: `week` (the Monday, `YYYY-MM-DD`), `order` (number within the w
 
 Decisions and assignments, newest first, one line each: date, desk, idea, decision, what was assigned.
 
+- 2026-12-05 · No new GO ideas on the board; nothing new decided there today (it is Saturday: no Monday board). Fulfilled GO items: Norvane's ledger (news 152, PR #484) and the Partisan Media worksheet reaction (news 153, PR #485). The Arvane harbor-shuttle test (`w20261130-arvane-1`) was filed as a proposed Year 4 test and is banked for John's approval.
+
 - 2026-12-04 · Varek desk · State tests 02 and 03, "The First Interim Winter" (Year 3, Month 10) and "The Winter Roads Coordinator" (Year 9, Month 1) (inbox `a80f8c81`) · held for the Monday board. Both hold against the State constitution (§§1.3, 2.4, 5.3, 5.7, 6.1, 9.2, 9.3(b), 9.6); the Court outcomes are the desk's proposals, and the Finance Committee's "interim schedule" is the desk's proposal (§9.3(b) says the formula is set by law). No GO ideas were waiting for assignment.
 
 - 2026-12-03 · Caldenmere desk · State tests 02 and 03, "The Harbor Access Bill and the Sixty-Day Clock" (Year 4, Month 6) and "The Tidegate That Was Not Only Local" (Year 11, Month 3) (inbox `53088cc0`) · held for the Monday board. Both hold against the State constitution (§§3.3, 3.5, 3.7, 7.3; §§1.8, 1.11, 4.3, 5.1, 5.3, 5.4); the case outcomes are the desk's proposals, and Test 02 should not re-argue §3.9, which published test 01 used. No GO ideas were waiting for assignment.

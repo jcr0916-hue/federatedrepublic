@@ -3,8 +3,6 @@
 The Central Editor and John add assignments here. Work on the first open one. When it is accepted, the editor moves it to Done.
 
 ## Open
-- **The State-Operated Harbor Shuttle (kind `pitch`/`other`, track `idea`; backdated State test).** John marked your idea GO on the idea board (inbox `1eef6496`, board card `w20261130-arvane-1`). Write the full proposed test as a historical Year 4 case, labelled as a proposal. Keep §7.9 and the courts' reading as the desk's proposal, not settled history: say what the Commercial Court and Supreme Court would hold if John approves it, and keep every outcome conditional. No current officeholders, no federal or Territory consequences, no sequence numbers; the fictional date stays at Year 14, Month 2.
-
 ## Paused until the election results publish
 
 State constitutional-test pitches are paused until the spring Year 14 results publish (target 2027-01-22; see the Story Clock). Do not work these until the Central Editor moves them back under Open. In the meantime, keep writing stories as usual; domain work is also open to you on any run (see "Your domain" in the rules and "Known and missing" in your brief).
@@ -16,3 +14,5 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
   - **Hold the line:** no new officeholders named as current, no federal or Territory consequences, no sequence numbers, and the fictional date stays at Year 14, Month 2. If your constitution cannot support a distinct fresh test, pitch fewer and say which section is the limit. (Assigned by the Central Editor, 2026-11-27, on John's yes; the choices are yours to judge.)
 
 ## Done
+
+- **The State-Operated Harbor Shuttle** (idea board GO, 2026-11-30): filed 2026-12-05 as a proposed Year 4 test (inbox `8926964c`); banked for John's approval, not staged.
