@@ -21,3 +21,13 @@ Editorial notes for the Corindal records desk. The Central Editor records what w
 - **New canon:** Ardwell County, its Public Works Department and Water Works, County Route 17, the West Branch crossing, the High Street pump station.
 - **Quiet thread accepted:** the Route 17 culvert complaint (see the register). Two other States already have culvert threads (Aldenmere's Seamark Hill Road, Morantine's Kessel), so leave this one quiet for a while.
 - **Next time:** a different body (a municipality, the Corindal Register office itself, a school district) and something other than infrastructure.
+
+## 2026-12-05 — Y14 M2 routine batch (inbox `e72915c6`): 4 of 4 accepted (NRS 268–271, NRS-Y14-0180 to 0183)
+
+- **Accepted:** Register office index and assistance schedule (0180), State Auditor's audit calendar (0181), Ardwell County School District bus-servicing schedule (0182) and enrollment summary (0183).
+- **Name check:** "State Auditor's office" is the Corindal office of §5.4(b). KNOWN-NAMES lists only Aldenmere's "Office of the State Auditor", a different State's body, so there is no collision; keep Corindal's wording distinct.
+- **Edited:** the audit entry dropped "annual" and "as §5.4(b) requires": §5.4(b) says the Commission's accounts are subject to audit by the State Auditor and does not set an annual cycle or a start date. It now cites §5.4(b) only for the audit's existence and says the date is administrative. State sections are cited in words in the record text.
+- **School district:** the State constitution does not establish school districts (it is silent on schools). The district is a proposed local body with no stated powers; the entries are ordinary maintenance and an informational count, and the register names it as proposed. For John's awareness only; nothing here depends on it. Do not give the district a board, officer, levy or authority without a source.
+- **New canon:** Ardwell County School District (proposed), the Register reading room, the district office.
+- **Quiet thread accepted:** early-grade enrollment above last year (see the register); kept apart from the audit reconstruction, the Commission and the election.
+- **Next time:** a body not yet in the register (a municipality other than Ardwell, or a court clerk), and nothing about the Commission audit until a published record moves it.
