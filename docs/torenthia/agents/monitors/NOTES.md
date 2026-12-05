@@ -2,6 +2,11 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-05 — Audit reconstruction, Round 3 approved (editor)
+
+- **Approved by John.** The reconciled account is canon and now on the Corindal profile, with the three blocs and senators Dannick Rove (Halvard County), Brea Callen (Thornwood County) and Selda Wren (Brackett County). The profile's "Elections Monitor" now reads Elections Panel and "Early Warning" now reads Remediation Plan.
+- **Next:** no filing on this matter until John picks the publishable form. Interim maps and post-Year 9 results stay open.
+
 ## 2026-11-22 — Corindal audit reconstruction, Round 1 (received; inbox `5191ae44`; internal report, not for publication)
 
 - **Received as the Monitors' Round 1 filing** under the joint assignment. The desk editor's triage routed it to the idea board; it is an assigned report, so it stays off the board and goes into the reconstruction instead.

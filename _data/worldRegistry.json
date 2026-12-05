@@ -96,7 +96,10 @@
     { "id": "mael-tarrow", "name": "Mael Tarrow", "role": "Kelvant State Senator, lakeshore border district (news 148)", "tier": "minor" },
     { "id": "olenna-orrow", "name": "Olenna Orrow", "role": "Lawyer in the Kelvant Governor's office (news 148)", "tier": "minor" },
     { "id": "tannis-cobb", "name": "Tannis Cobb", "role": "Lawyer who advises the Kelvant State Assembly (news 148)", "tier": "minor" },
-    { "id": "sora-iver", "name": "Sora Iver", "role": "County counsel, Lorvale County, Kelvant (news 148)", "tier": "minor" }
+    { "id": "sora-iver", "name": "Sora Iver", "role": "County counsel, Lorvale County, Kelvant (news 148)", "tier": "minor" },
+    { "id": "dannick-rove", "name": "Dannick Rove", "role": "Historical Corindal State senator, Halvard County; led the compliance-first bloc in the Year 5-9 redistricting deadlock (Corindal profile; audit account approved by John 2026-12-05)", "tier": "minor" },
+    { "id": "brea-callen", "name": "Brea Callen", "role": "Historical Corindal State senator, Thornwood County; led the community-boundary bloc in the Year 5-9 redistricting deadlock (Corindal profile; audit account approved by John 2026-12-05)", "tier": "minor" },
+    { "id": "selda-wren", "name": "Selda Wren", "role": "Historical Corindal State senator, Brackett County; led the phased-transition bloc in the Year 5-9 redistricting deadlock (Corindal profile; audit account approved by John 2026-12-05)", "tier": "minor" }
   ],
   "avoid": [
     { "pattern": "Jorin Sandris", "reason": "Corrected continuity slip: the candidate is Pell Sandris." },
@@ -105,7 +108,8 @@
     { "pattern": "Governor of Varek|Varek's governor|Varek governor", "reason": "Varek has no governor or general executive." }
   ],
   "collisions": [
-    { "names": ["Aldous Fenn", "Aleth Fenn"], "note": "Unrelated. Use full names when one piece touches both." }
+    { "names": ["Aldous Fenn", "Aleth Fenn"], "note": "Unrelated. Use full names when one piece touches both." },
+    { "names": ["Brea Callen", "Calden"], "note": "Brea Callen is a historical Corindal State senator; Calden is the Caldenmere port. Unrelated. Spell Callen with two l's." }
   ],
   "threads": [
     {
