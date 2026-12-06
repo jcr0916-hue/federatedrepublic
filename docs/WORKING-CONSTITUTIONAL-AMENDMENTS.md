@@ -342,6 +342,22 @@ Article IX:
 - **Check:** §11.1(2) already gives the Elections Panel the pools, registries and lotteries; §10.1(2) already publishes every finding. Meaning unchanged.
 - **Checked, no change:** §11.1.a(1)'s "Pool records are publicly accessible through the NRS" and §11.1.a(2)'s published deficiency cover records that §10.1(2)'s list does not name.
 
+## Proposed amendment 20 — Language review: Article XII
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-12-261206`.
+
+**Scope (old → new):**
+1. §12.1.a: "confirmed by two-thirds of the Senate" → "confirmed by 2/3 of the Senate".
+2. §12.2: subsection "(6)" renumbered "(5)"; there was no (5).
+3. §12.2.a: "to the Speaker of the Assembly" → "to the Assembly Speaker".
+4. §12.3: "reviews their compliance with constitutional and statutory requirements, and publishes its findings to the NRS." → "and reviews their compliance with constitutional and statutory requirements."
+5. §12.4: typographic apostrophe in "Republic's" made straight.
+6. §12.6: "Social State obligations" → "social state obligations"; "must audit and review the mechanism's compliance with constitutional requirements, publish its findings to the NRS, and submit them to the Speakers of both legislative chambers" → "must audit and review the mechanism's compliance with constitutional requirements and submit its findings to the Speakers of both chambers".
+
+### Rationale
+- **Check:** §9.5 and §10.1(2) already publish every Monitor finding; §12.2 skipped from (4) to (6); "social state" is lower case everywhere else. Meaning unchanged.
+- **Checked, no change:** §12.1's statute sentence sets adequacy standards and a non-impairment rule, so it is not §3.10's default restated. §12.2(1)'s publication "upon submission" sets a timing for a record §10.1(2) does not list. §12.4's "enacted through the ordinary legislative process" was left, because it may be read to exclude other routes, which would be a change of meaning. "MA" and "Monetary Authority" both appear, as "SC" and "Supreme Court" do.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.
