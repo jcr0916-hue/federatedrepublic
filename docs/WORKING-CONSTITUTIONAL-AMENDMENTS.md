@@ -218,6 +218,22 @@ While operations under this section continue, the Legat Consul must brief the Se
 - **Check:** the Republic acts only through its agents and officers, so §1.3 reaches the same actors; §1.4's duties are imposed by statute.
 - **Kept on purpose:** §1.16.a's discrimination list (editor's decision, 6 December 2026). It is the only restatement of §1.6 in the document, and citing §1.6 would add disability, age and economic status to an absolute emergency bar. The rest of Article I has no repetition that a citation would remove.
 
+## Proposed amendment 11 — Language review: Article II
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-2-261206`.
+
+**Scope (old → new):**
+1. §2.2: delete "Operations beyond immediate defensive authority require an authorizing law supported by a proposed plan of action and budget."
+2. §2.2: "submit to the Speaker of the Assembly" → "submit to the Assembly Speaker".
+3. §2.6.a(6): the unnumbered paragraph "If no candidate is elected, the nomination and election process repeats." joins subsection (6).
+4. §2.12: "Group amnesty requires legislation." → "Group amnesty requires a statute."
+5. §2.16(1): "ties resolved by age" → "ties are resolved by age".
+
+### Rationale
+- **Check:** §2.2's first paragraph already requires legislative authorization under Article XIV for anything beyond defense, and §14.2 already requires the Legat Consul's plan of action and budget. "Senate Speaker" has no "Speaker of the Senate" counterpart in the text, so the short form is the standard. The stray §2.6.a sentence belongs to (6). Meaning unchanged.
+- **Put to the editor:** whether §2.2's last paragraph (the Legat Consul "exercises military command and determines strategy, tactics, and methods ...") restates §2.1 and §14.2 and should go.
+- **Kept on purpose:** §2.2's "legislative authorization under Article XIV", which covers both a statute under §14.2 and a declaration of war under §14.2.a (PR #493); §2.9(5), which separates succession from acting service under §2.16(8).
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.

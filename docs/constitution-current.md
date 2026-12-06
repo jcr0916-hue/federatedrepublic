@@ -111,7 +111,7 @@ To hold the office of Legat Consul, a person must have been a citizen for at lea
 
 The Legat Consul may conduct military operations necessary to repel or prevent an active or imminent attack on the Republic's territory, citizens abroad, or treaty allies, including defensive operations beyond the Republic's borders where necessary to that purpose. Military operations pursuing other objectives require legislative authorization under Article XIV.
 
-Upon initiating military action, the Legat Consul must notify the Civic Consul and the Speakers of both chambers, stating its purposes and grounds. The Civic Consul receives notice for the exercise of domestic responsibilities and does not thereby acquire authority to direct military operations. Following notification, the Legat Consul must submit to the Speaker of the Assembly the proposed operational timeline and budget for planned action. Operations beyond immediate defensive authority require an authorizing law supported by a proposed plan of action and budget.
+Upon initiating military action, the Legat Consul must notify the Civic Consul and the Speakers of both chambers, stating its purposes and grounds. The Civic Consul receives notice for the exercise of domestic responsibilities and does not thereby acquire authority to direct military operations. Following notification, the Legat Consul must submit to the Assembly Speaker the proposed operational timeline and budget for planned action.
 
 While operations under this section continue, the Legat Consul must brief the Senate on them in the manner the Legat Consul and the Senate determine, which may include regular briefings to a Senate committee. The Senate may, by majority vote, direct that defensive military operations return to an alert posture where continued active operations are no longer justified by an active or imminent threat. Such a determination terminates authority for continued active defensive operations but does not restrict the Legat Consul's authority to respond immediately to a new or renewed active or imminent attack.
 
@@ -169,9 +169,7 @@ The Legat Consul may appoint domain officers to exercise defined authority. Offi
 
 (5) The Elections Panel administers a national election within the statutory period (constitutional default: 45 days; absolute maximum: 90 days from the nominating ballot). Where more than one candidate advances, the election uses ranked-choice voting; where only one candidate advances, voters confirm or reject that candidate by a yes-or-no vote.
 
-(6) The winner becomes Civic Consul; acting service ends upon installation.
-
-If no candidate is elected, the nomination and election process repeats.
+(6) The winner becomes Civic Consul; acting service ends upon installation. If no candidate is elected, the nomination and election process repeats.
 
 (7) Before the national election begins, the Assembly may elect a Civic Consul by absolute majority, terminating the fallback. Once the national election begins, it proceeds to conclusion.
 
@@ -225,7 +223,7 @@ Declarations lapse after 30 days unless renewed by the same process. Any member 
 
 Each Consul may grant clemency only within their domain: the Legat Consul for military and national-security offenses, the Civic Consul for domestic federal offenses. Self-clemency is void.
 
-Every grant must state its reasons. Clemency does not bar any constitutional, political, civil, or criminal remedy for misconduct connected with its exercise. Group amnesty requires legislation.
+Every grant must state its reasons. Clemency does not bar any constitutional, political, civil, or criminal remedy for misconduct connected with its exercise. Group amnesty requires a statute.
 
 ### §2.13 — Consular Removal
 
@@ -251,7 +249,7 @@ The Civic Consul is responsible for enforcement of federal law and may set gener
 
 ### §2.16 — Executive Incapacity
 
-(1) A Consul is temporarily unable to exercise authority upon their declaration or a determination by a majority of the Council of Ministers (at least five participating). Acting authority vests immediately in the Speaker of the Consul's chamber, then in statutory successors, then in the most senior chamber member by continuous service; ties resolved by age.
+(1) A Consul is temporarily unable to exercise authority upon their declaration or a determination by a majority of the Council of Ministers (at least five participating). Acting authority vests immediately in the Speaker of the Consul's chamber, then in statutory successors, then in the most senior chamber member by continuous service; ties are resolved by age.
 
 (2) The Consul may declare the incapacity ended, restoring authority 24 hours after publication. If incapacity is determined again on substantially the same grounds within 90 days, the renewed determination requires 2/3 of the deciding body. Following that determination, authority may be restored by majority approval of that body.
 

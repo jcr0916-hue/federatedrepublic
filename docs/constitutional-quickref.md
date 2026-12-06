@@ -283,7 +283,7 @@ The Civic Consul is responsible for enforcement of federal law and may set gener
 
 ### §2.16 — Executive Incapacity
 
-(1) A Consul is temporarily unable to exercise authority upon their declaration or a determination by a majority of the Council of Ministers (at least five participating). Acting authority vests immediately in the Speaker of the Consul's chamber, then in statutory successors, then in the most senior chamber member by continuous service; ties resolved by age.
+(1) A Consul is temporarily unable to exercise authority upon their declaration or a determination by a majority of the Council of Ministers (at least five participating). Acting authority vests immediately in the Speaker of the Consul's chamber, then in statutory successors, then in the most senior chamber member by continuous service; ties are resolved by age.
 
 - **Thresholds:**
   - If incapacity is determined again on substantially the same grounds within 90 days, the renewed determination requires 2/3 of the deciding body
