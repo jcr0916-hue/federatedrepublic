@@ -317,6 +317,18 @@ Article IX:
 - **Article VIII, checked, no change:** §8.1's NRS sentence carries the aggregate-privacy rule, which §10.1(3) does not; the statute references set what statute must do.
 - **Checked, no change in IX:** "Ties in pool tenure are resolved in favor of the older eligible member" (§9.1.d) names the direction, so it stays. Publication duties for dissents (§9.7), suspension findings (§9.7.a), removal grounds (§9.9(1)) and the JM disclosure audit before the vote (§9.3) add a record or a timeline that §10.1(2) does not.
 
+## Proposed amendment 18 — Language review: Article X
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-10-261206`.
+
+**Scope (old → new):**
+1. §10.1(8): delete "The Legislature defines technical standards for both systems by statute."
+2. §10.2: "the EM assesses whether it meets the applicable standard and publishes its finding to the NRS." → "the EM assesses whether it meets the applicable standard."
+
+### Rationale
+- **Check:** §3.10 already fulfils every constitutionally required federal standard by statute unless the text says otherwise (as for §5.1.b in amendment 14). §9.5 and §10.1(2) already publish every Monitor finding. Meaning unchanged.
+- **Checked, no change:** §10.2's standards "published to the NRS before the classification" set a timing; the justification goes to the EM, not the NRS.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.
