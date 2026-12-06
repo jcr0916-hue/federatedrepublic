@@ -459,7 +459,7 @@ Every citizen is a voting citizen of exactly one State or Territory, determined 
 
 ### §5.1.b — Civic and Constitutional Proficiency
 
-The Republic must maintain a civic and constitutional proficiency assessment administered by an independent agency under §3.9. The assessment must comply with §1.6 and may not evaluate political opinion or cultural loyalty. Its content and administration are governed by statute.
+The Republic must maintain a civic and constitutional proficiency assessment administered by an independent agency under §3.9. The assessment must comply with §1.6 and may not evaluate political opinion or cultural loyalty.
 
 ### §5.2 — Legal Resident Rights
 

@@ -259,6 +259,17 @@ While operations under this section continue, the Legat Consul must brief the Se
 - **Check:** numbered units are "subsections" under the review's conventions. Meaning unchanged.
 - **Checked, no change:** §4.2(3) and §4.3.a state the same legislative removal rule for two different offices; citing one from the other would not shorten either. §4.5(4)'s guarantee of a judicial forum for every category of legal injury differs from §1.1's personal right to a remedy. "SC" and "Supreme Court" both appear in the text; that is left as it is.
 
+## Proposed amendment 14 — Language review: Article V
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-5-261206`.
+
+**Scope (old → new):**
+1. §5.1.b: delete "Its content and administration are governed by statute."
+
+### Rationale
+- **Check:** §3.10 already provides that where this Constitution directs that a federal function be established, the obligation is fulfilled by statute unless otherwise specified, and §3.9 gives statute an independent agency's organization. Meaning unchanged.
+- **Checked, no change:** §5.1.a's "No law may leave a citizen without a State or Territory" binds State law too, so "law" stays.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.
