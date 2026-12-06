@@ -1,7 +1,7 @@
 # Working Constitutional Amendments — Unadopted
 
 **Updated:** 6 December 2026  
-**Status:** Amendments 1–8 are adopted into the Constitution. This file keeps their rationale for the Constitutional History page and collects future proposals between review and formal amendment.  
+**Status:** Amendments 1–9 are adopted into the Constitution. This file keeps their rationale for the Constitutional History page and collects future proposals between review and formal amendment.  
 **Authority:** The adopted Constitution remains the sole authoritative text. This file collects proposals between review and formal amendment. Add future settled proposals here at reasonable intervals, preserving concise rationale notes for the Constitutional History page.
 
 ## Proposed amendment 1 — Fiscal sustainability and independent reporting
@@ -184,6 +184,26 @@ While operations under this section continue, the Legat Consul must brief the Se
   - Accepted, with the editor told: resource seizure or a long occupation short of annexation is not barred, and is left to the political checks. A purpose that is stated but vague passes, as long as some purpose is stated. Restoring a friendly state's own government in its own territory is not "installing a government in another state". Annexation dressed as voluntary incorporation runs into §15.6(3), which forbids any constitutional officer to induce or coerce it.
 - **Editor's decisions on the stress test (6 December 2026):** no further limits. Resource seizure and long occupation are left to the voters and the courts; the Constitution should not specify which operations a government may choose, and elected representatives are trusted with that. The Senate's majority stop vote stays without Civic Consul approval: requiring it was considered and rejected because it would mix the two executive domains.
 - **Downstream updates at release:** `constitution_data.json`, `docs/constitution-current.md`, `docs/constitutional-quickref.md`, `annotated.html`, `annotations.json` (§2.2, §14.1 and §14.2.a edited; §2.3, §14.2, §14.4, §14.5 and §19.3.a re-hashed), `search-index.js`, the PDF, `quicksheet-article-2.html` and its PDF, `diagrams.html`, `api/_navigator-topics.js`, `scenario-the-declared-war.html`, `_data/scenarioBridges.json`, and a Constitutional History entry.
+
+## Proposed amendment 9 — Trim the war-power additions
+
+**Status (6 December 2026):** Adopted at the editor's request of 6 December 2026; Constitutional History entry `declaration-redundant-sentence-261206`.
+
+**Scope (old → new):**
+1. §14.2.a(2): delete "Operations against any other adversary or for any other purpose require their own authorization."
+2. §14.2.a(1): "The declaration must state its purpose, which need not be one of those in §14.1, and is an authorization" → "The declaration must state its purpose and is an authorization".
+3. §14.2.a(2): "determines the scope, theater, and conduct of operations without further authorization by law" → "determines the scope of operations without further legislative authorization".
+4. §14.2.a(3): delete "The reporting, review, audit, and appropriation requirements of §14.2 continue to apply."
+5. §14.2.a(4): "It ends earlier upon repeal, upon a majority vote of the Senate terminating it, or upon" → "It ends earlier upon a majority vote of the Senate terminating it or upon".
+6. §14.2.a(4): delete "When it ends, §14.2 governs withdrawal and existing obligations, and the Legat Consul retains authority under §2.2."
+7. §14.2: "except as §14.2.a provides for a declaration of war." → "except as §14.2.a provides."
+8. §2.2: "require authorization by law within the purposes permitted by §14.1 or by a declaration of war under §14.2.a." → "require legislative authorization under Article XIV."
+9. §14.2.a(1): "The Legislature may by law declare war" → "The Legislature may by statute declare war"; §14.2.a(4): "renewed by law" → "renewed by statute".
+
+### Rationale
+- **Editor:** "The authorization requires a purpose with a stated adversary, full stop. We should avoid unnecessary language." Then: check the new additions as a whole for similar language, and keep the document's language conventions.
+- **Check:** §14.2.a(1) makes the stated purpose and the named adversary the declaration's purposes and scope under §14.2, which requires further legislative authorization beyond them; §14.1 opens with the declaration exception; §14.2's withdrawal rule applies to the end of any authorization; Repeal is ordinary lawmaking. The Constitution says "by statute" 83 times and "by law" 10 times; "further legislative authorization" is §14.2's existing phrase. Meaning unchanged.
+- **Kept on purpose:** the (3) sentence that a declaration does not itself derogate any right, impose conscription, extend any term or postpone any election (the editor kept it as an explicit guard); the void sentence in (1), matching §14.1; "under this section" in §14.1; "without further legislative authorization" in (2), which marks the difference from §14.2; "by statute" in (1), because the document distinguishes statutes from chamber resolutions and the declaration's hurdle is both chambers plus the Consuls' veto.
 
 ## Future entries
 

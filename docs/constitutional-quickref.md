@@ -160,9 +160,8 @@ To hold the office of Legat Consul, a person must have been a citizen for at lea
 
 ### §2.2 — Military Authorization Framework
 
-The Legat Consul may conduct military operations necessary to repel or prevent an active or imminent attack on the Republic's territory, citizens abroad, or treaty allies, including defensive operations beyond the Republic's borders where necessary to that purpose. Military operations pursuing other objectives require authorization by law within the purposes permitted by §14.1 or by a declaration of war under…
+The Legat Consul may conduct military operations necessary to repel or prevent an active or imminent attack on the Republic's territory, citizens abroad, or treaty allies, including defensive operations beyond the Republic's borders where necessary to that purpose. Military operations pursuing other objectives require legislative authorization under Article XIV.
 
-- **Cross-refs:** §14.1, §14.2.a
 
 ### §2.3 — Consular Intelligence
 
@@ -874,9 +873,9 @@ A law authorizing military operations must establish their purposes and scope an
 
 ### §14.2.a — Declaration of War
 
-(1) The Legislature may by law declare war against a named state or a specifically identified organized armed force. The declaration must state its purpose, which need not be one of those in §14.1, and is an authorization of military operations under §14.2, whose purposes and scope are that purpose and the named adversary.
+(1) The Legislature may by statute declare war against a named state or a specifically identified organized armed force. The declaration must state its purpose and is an authorization of military operations under §14.2, whose purposes and scope are that purpose and the named adversary.
 
-- **Cross-refs:** §14.1, §14.2, §2.2
+- **Cross-refs:** §14.2
 
 ### §14.4 — Treaty-Based Military Authorization
 
