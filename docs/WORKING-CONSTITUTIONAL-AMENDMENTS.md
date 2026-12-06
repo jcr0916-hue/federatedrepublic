@@ -270,7 +270,7 @@ While operations under this section continue, the Legat Consul must brief the Se
 - **Check:** §3.10 already provides that where this Constitution directs that a federal function be established, the obligation is fulfilled by statute unless otherwise specified, and §3.9 gives statute an independent agency's organization. Meaning unchanged.
 - **Checked, no change:** §5.1.a's "No law may leave a citizen without a State or Territory" binds State law too, so "law" stays.
 
-## Proposed amendment 15 — Language review: Article VI
+## Proposed amendment 15 — Language review: §6.3(5)
 
 **Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-6-261206`.
 
@@ -279,7 +279,7 @@ While operations under this section continue, the Legat Consul must brief the Se
 
 ### Rationale
 - **Check:** "unless this Constitution provides otherwise" is the form §3.7 and §3.9 use. Meaning unchanged.
-- **Put to the editor:** whether §6.3(5)'s "The Legislature must provide for their jurisdiction and proceedings by statute" restates §3.10 and §4.1.
+- **Put to the editor:** whether §6.3(5)'s "The Legislature must provide for their jurisdiction and proceedings by statute" restates §3.10 and §4.1. The editor cut it; applied with amendment 25.
 - **Checked, no change:** §6.2(3) and §6.3(4) both give appointed counsel, but for different proceedings (removal and challenges under §6.2; asylum under §6.3). §6.3(6)'s "full §1.18 protection from the moment of contact" fixes when protection starts for unaccompanied minors.
 
 ## Proposed amendment 16 — Language review: Article VII
@@ -430,6 +430,16 @@ Article XX:
 ### Rationale
 - **Check:** since amendment 9, §2.2 sends all non-defensive operations to legislative authorization under Article XIV, so §19.3.a(6) cites Article XIV directly. §12.1.a already governs how the Monetary Authority is constituted. The rest are the review's threshold and citation forms and a grammar fix. Meaning unchanged.
 - **Checked, no change:** judicial review of the Seat of Government arrangement (§18.2) is kept, because the hosting arrangement is between governments. §19.8's "operates consistently with Article I" is kept for now, to be settled with §14.5's "Such forces are subject to Article I" in the Article XIV decision. The joint Monitor panel's publication duty (§19.3(3)) is what §19.3.a(5) refers back to, so it stays.
+
+## Proposed amendment 25 — Language review: §6.3(5)
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-6-asylum-261206`.
+
+**Scope (old → new):**
+1. §6.3(5): delete "The Legislature must provide for their jurisdiction and proceedings by statute."
+
+### Rationale
+- **Editor:** cut (decision card, 6 December 2026). §3.10 already fulfils every required federal function by statute, §4.1 gives the Legislature the jurisdiction of inferior courts, and §6.3(4) already refers to "the asylum proceedings statute". Meaning unchanged.
 
 ## Future entries
 

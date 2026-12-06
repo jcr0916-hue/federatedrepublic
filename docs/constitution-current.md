@@ -495,7 +495,7 @@ Legal residency requires sponsorship under the applicable State or federal frame
 
 (4) Asylum proceedings must provide a qualified adjudicator; interpreter access; the right to present evidence and witnesses; the right to legal representation with appointed counsel at public expense where the applicant cannot afford representation; a written decision with grounds; and a right of appeal. The asylum proceedings statute must ensure accessibility to persons in Territories and geographically remote areas.
 
-(5) Asylum claims must be adjudicated by independent courts within the judicial branch. The Legislature must provide for their jurisdiction and proceedings by statute.
+(5) Asylum claims must be adjudicated by independent courts within the judicial branch.
 
 (6) An unaccompanied minor arriving in the Republic holds full §1.18 protection from the moment of contact. A federal legal guardian must be appointed by an independent federal court with jurisdiction over the point of contact within 72 hours.
 
