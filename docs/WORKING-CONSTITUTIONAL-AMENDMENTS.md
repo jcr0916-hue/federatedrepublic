@@ -358,6 +358,19 @@ Article IX:
 - **Check:** §9.5 and §10.1(2) already publish every Monitor finding; §12.2 skipped from (4) to (6); "social state" is lower case everywhere else. Meaning unchanged.
 - **Checked, no change:** §12.1's statute sentence sets adequacy standards and a non-impairment rule, so it is not §3.10's default restated. §12.2(1)'s publication "upon submission" sets a timing for a record §10.1(2) does not list. §12.4's "enacted through the ordinary legislative process" was left, because it may be read to exclude other routes, which would be a change of meaning. "MA" and "Monetary Authority" both appear, as "SC" and "Supreme Court" do.
 
+## Proposed amendment 21 — Language review: Article XIII
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-13-261206`.
+
+**Scope (old → new):**
+1. §13.1(1): "subject to §13.1(8)" → "subject to subsection (8)".
+2. §13.1(4): the unnumbered paragraph joins (4), and "Citizens may repeal legislation through an optional referendum, including legislation containing appropriations. A referendum may not amend" → "Legislation containing appropriations is subject to optional referendum, but a referendum may not amend".
+3. §13.2(3): delete "Disputes concerning an initiative's constitutional validity are subject to judicial review on petition of any person with standing."
+
+### Rationale
+- **Check:** §13.1(1) already lets citizens repeal enacted legislation; only the appropriations point was new. §13.2(3) already makes an enacted initiative "subject to this Constitution as any statute is", so §4.5's judicial review and standing rules apply to it. A section cites its own units as subsections. Meaning unchanged.
+- **Checked, no change:** "publish its reasons to the NRS" in §13.1(5) and §13.2(1) adds a duty to give reasons, which §10.1(2) does not.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.

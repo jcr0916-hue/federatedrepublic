@@ -891,15 +891,13 @@ The Executive Monitor must audit and review the mechanism's compliance with cons
 
 ### §13.1 — Optional Referendum
 
-(1) Citizens may initiate a national referendum to repeal enacted legislation. A petition must be filed with the Elections Panel within 90 days of enactment and proceeds in two phases, each authenticated through the NVS. The period for completing both phases is established by statute, subject to §13.1(8).
+(1) Citizens may initiate a national referendum to repeal enacted legislation. A petition must be filed with the Elections Panel within 90 days of enactment and proceeds in two phases, each authenticated through the NVS. The period for completing both phases is established by statute, subject to subsection (8).
 
 (2) Phase One requires signatures from citizens equal to a percentage of eligible voters, defined by statute at not less than 0.5% nor more than 3%, in each of at least one-third of all States and Territories.
 
 (3) Phase Two begins on completion of Phase One and requires signatures from 5% of eligible voters nationally; signatures gathered in Phase One carry over and count toward this threshold.
 
-(4) Legislation is not exempt from optional referendum solely because it expands a constitutional right or implements a constitutional obligation. The repeal of legislation does not extinguish, suspend, or diminish any right or obligation established by this Constitution.
-
-Citizens may repeal legislation through an optional referendum, including legislation containing appropriations. A referendum may not amend an appropriation or substitute a different amount. Repeal of legislation terminates the authority it establishes, subject to existing lawful obligations and the constitutional requirements for continuity of government.
+(4) Legislation is not exempt from optional referendum solely because it expands a constitutional right or implements a constitutional obligation. The repeal of legislation does not extinguish, suspend, or diminish any right or obligation established by this Constitution. Legislation containing appropriations is subject to optional referendum, but a referendum may not amend an appropriation or substitute a different amount. Repeal of legislation terminates the authority it establishes, subject to existing lawful obligations and the constitutional requirements for continuity of government.
 
 (5) The Elections Panel must determine eligibility for optional referendum upon filing and publish its reasons to the NRS. Its determination is subject to timely judicial review under procedures established by statute.
 
@@ -915,7 +913,7 @@ Citizens may repeal legislation through an optional referendum, including legisl
 
 (2) Upon verification of the required petition signatures, the Legislature has 90 days to enact the proposed legislation. If the Legislature does not enact the proposal within that period, the Elections Panel must administer a national referendum on the proposal within the following 90 days. The proposal becomes law upon certification of approval by 60% of votes cast.
 
-(3) An initiative enacted under this section is subject to this Constitution as any statute is, and may not narrow a right under Article I, directly appropriate public funds, or impose or alter taxes, duties, or tariffs. The need for legislative appropriations to implement an initiative does not make it ineligible. Disputes concerning an initiative's constitutional validity are subject to judicial review on petition of any person with standing.
+(3) An initiative enacted under this section is subject to this Constitution as any statute is, and may not narrow a right under Article I, directly appropriate public funds, or impose or alter taxes, duties, or tariffs. The need for legislative appropriations to implement an initiative does not make it ineligible.
 
 ---
 
