@@ -282,6 +282,18 @@ While operations under this section continue, the Legat Consul must brief the Se
 - **Put to the editor:** whether §6.3(5)'s "The Legislature must provide for their jurisdiction and proceedings by statute" restates §3.10 and §4.1.
 - **Checked, no change:** §6.2(3) and §6.3(4) both give appointed counsel, but for different proceedings (removal and challenges under §6.2; asylum under §6.3). §6.3(6)'s "full §1.18 protection from the moment of contact" fixes when protection starts for unaccompanied minors.
 
+## Proposed amendment 16 — Language review: Article VII
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-7-261206`.
+
+**Scope (old → new):**
+1. §7.2.a: "by a two-thirds vote of each chamber of the Legislature" → "by 2/3 of each chamber".
+2. §7.9(2): "for purposes of paragraph (1)" → "for purposes of subsection (1)".
+
+### Rationale
+- **Check:** the text writes thresholds as "2/3" (19 times against 12 for "two-thirds"), and §3.7 already counts higher thresholds from full seated membership, so "vote of" and "of the Legislature" add nothing. Numbered units are subsections. Meaning unchanged.
+- **Checked, no change:** §7.2.a's "Special elections are conducted under procedures established by statute" is §7.2.a's only special-election sentence and names its subject. §7.15's "recorded to the NRS as soon as practicable" sets a different timing from §10.1(4)'s "as soon as possible", so it stays. §7.10(2) and (4) publish disclosures, which §10.1(2)'s list does not name.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.

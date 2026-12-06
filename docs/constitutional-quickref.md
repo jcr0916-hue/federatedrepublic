@@ -535,8 +535,10 @@ A person whose removal cannot be executed remains at liberty, subject to all app
 
 ### §7.2.a — Special Elections and Postponements
 
-Special elections are conducted under procedures established by statute. A federal election may be postponed due to a natural disaster by a two-thirds vote of each chamber of the Legislature.
+Special elections are conducted under procedures established by statute. A federal election may be postponed due to a natural disaster by 2/3 of each chamber.
 
+- **Thresholds:**
+  - A federal election may be postponed due to a natural disaster by 2/3 of each chamber
 
 ### §7.3 — Electoral Supermajority Threshold
 
@@ -1239,6 +1241,7 @@ Selected short clauses extracted verbatim. This index is not exhaustive; consult
 | §4.2 | Judicial Appointments and Independence | (3) The Legislature may remove an inferior court judge by 2/3 of both chambers for serious misconduct, abuse of office, or permanent incapacity |
 | §4.3 | The Supreme Court | Altering the number of seats requires 2/3 of both chambers |
 | §4.3.a | Supreme Court Justice Removal | A Supreme Court justice may be removed by 2/3 of both chambers for serious misconduct, abuse of office, or permanent incapacity |
+| §7.2.a | Special Elections and Postponements | A federal election may be postponed due to a natural disaster by 2/3 of each chamber |
 | §9.3 | Monitor General Selection | All Monitor General confirmations follow the same process: the nominated or lottery-selected candidate is confirmed by national popular vote at the next federal electoral period by simple majority |
 | §15.4 | Voluntary Devolution and Merger | Upon approval, the State and the Legislature negotiate a restructuring agreement, which takes effect upon ratification by 2/3 of the full seated Senate |
 | §15.6 | Voluntary Incorporation | The petition requires a resolution adopted by the entity's own legislature by 2/3 majority, confirmed by a citizen referendum achieving a simple majority on at least 50% participation |

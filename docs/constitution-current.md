@@ -539,7 +539,7 @@ A person whose removal cannot be executed remains at liberty, subject to all app
 
 Special elections are conducted under procedures established by statute.
 
-A federal election may be postponed due to a natural disaster by a two-thirds vote of each chamber of the Legislature. A postponed election must be held as soon as practicable. The mandates of affected officeholders continue until certification of the postponed election.
+A federal election may be postponed due to a natural disaster by 2/3 of each chamber. A postponed election must be held as soon as practicable. The mandates of affected officeholders continue until certification of the postponed election.
 
 ### §7.3 — Electoral Supermajority Threshold
 
@@ -579,7 +579,7 @@ No person may simultaneously hold office in more than one branch of government, 
 
 (1) An elected constitutional mandate may not be shortened, suspended, or terminated except through a mechanism expressly provided or authorized by this Constitution.
 
-(2) Where this Constitution fixes the length of a term and requires the terms of an office to be staggered or spaced, as for Supreme Court justices under §4.3 and Monitor Generals under §9.3, each term belongs to the seat and begins and ends on its scheduled date. A term that concludes before a successor takes office is followed at that moment by the next term; any temporary or acting officer serves within it, and the successor serves its remainder. A term so shortened is shortened by this Constitution for purposes of paragraph (1).
+(2) Where this Constitution fixes the length of a term and requires the terms of an office to be staggered or spaced, as for Supreme Court justices under §4.3 and Monitor Generals under §9.3, each term belongs to the seat and begins and ends on its scheduled date. A term that concludes before a successor takes office is followed at that moment by the next term; any temporary or acting officer serves within it, and the successor serves its remainder. A term so shortened is shortened by this Constitution for purposes of subsection (1).
 
 ### §7.10 — Ethics and Financial Disclosure
 
