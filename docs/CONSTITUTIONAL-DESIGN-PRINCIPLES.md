@@ -438,11 +438,14 @@ Settled with the editor for the article-by-article language review. Apply them t
   "equal before the law", "within the law", "criminal law", "applicable law", "international law",
   "rule of law". "By statute" also marks the difference from a chamber resolution or vote.
 - **Chambers.** "The Legislature" for the two chambers acting together by statute; "the Assembly"
-  and "the Senate" by name; "both chambers", "either chamber", "each chamber"; "the Speaker of the
-  Assembly", "the Speakers of both chambers". Not "houses" or "Parliament".
+  and "the Senate" by name; "both chambers", "either chamber", "each chamber"; "the Assembly
+  Speaker" and "the Senate Speaker" (not "Speaker of the Assembly"), "the Speakers of both chambers",
+  "either Speaker". Not "houses" or "Parliament".
 - **Citation.** Sections as "§14.2", lettered sections as "§14.2.a", numbered units as
   "§14.2.a(3)", articles as "Article XIV". Within a section, a numbered unit is "subsection (3)",
   not "paragraph (3)", and "this subsection" / "this section" / "this Article" refer back.
+- **Small forms.** "Ties are resolved by age"; a statute, not "legislation", where an act is
+  required.
 - **Obligation words.** "Must" for a duty, "may" for a power, "may not" or "no ... may" for a
   prohibition. Not "shall".
 - **Same actor, same phrase.** Where two provisions reach the same actors, use one wording: "by the
