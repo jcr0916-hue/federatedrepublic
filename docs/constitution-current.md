@@ -1251,13 +1251,13 @@ Designation requires the consent of the State in which the land is situated and 
 
 Management may be exercised by the State, the Republic, or jointly, under arrangements established in accordance with law.
 
-Land remains protected by the National Trust until its designation is removed under §18.4(2).
+Land remains protected by the National Trust until its designation is removed under subsection (2).
 
-(2) Designation of land to the National Trust requires approval by two-thirds of both legislative chambers and the consent of the host State, except that territorial participation is governed by §18.5.
+(2) Designation of land to the National Trust requires approval by 2/3 of both chambers and the consent of the host State, except that territorial participation is governed by §18.5.
 
-Removal of land from the National Trust requires approval by two-thirds of both legislative chambers and ratification by 60% of votes cast in a national referendum administered by the Elections Panel.
+Removal of land from the National Trust requires approval by 2/3 of both chambers and ratification by 60% of votes cast in a national referendum administered by the Elections Panel.
 
-Where land is subject to an international conservation agreement, withdrawal from that agreement requires approval by two-thirds of the Senate before the removal process proceeds.
+Where land is subject to an international conservation agreement, withdrawal from that agreement requires approval by 2/3 of the Senate before the removal process proceeds.
 
 (3) Land designated to the National Trust must be maintained for its designated public purposes, preserving ecological integrity and public accessibility.
 
@@ -1333,7 +1333,7 @@ Operational information may be classified only in accordance with Article X.
 
 The joint Monitor panel has access to records necessary to assess compliance with this section and must report its findings in accordance with §19.3(3).
 
-(6) A military operation commenced under caretaker authority may continue under its transitional authorization for no more than 60 days after the Legislature becomes constitutionally capable of exercising its authority, unless the Legislature authorizes its continuation under §2.2 or directs its cessation.
+(6) A military operation commenced under caretaker authority may continue under its transitional authorization for no more than 60 days after the Legislature becomes constitutionally capable of exercising its authority, unless the Legislature authorizes its continuation under Article XIV or directs its cessation.
 
 Within 14 days of assuming office, the Legat Consul must submit such an operation for legislative authorization or begin its orderly cessation.
 
@@ -1387,11 +1387,9 @@ The compilation is ministerial and does not alter the recognition or standing of
 
 (3) Until the Monetary Authority becomes constitutionally capable of exercising its functions, a lawful temporary institution may perform the certification functions necessary to preserve monetary continuity.
 
-The Monetary Authority must be constituted in accordance with §12.1.a.
-
 ### §19.8 — Transitional Accountability Mechanism
 
-Where documented violations by a predecessor government warrant transitional accountability, the Legislature may establish a temporary, non-criminal Transitional Accountability Mechanism by a two-thirds vote of both chambers.
+Where documented violations by a predecessor government warrant transitional accountability, the Legislature may establish a temporary, non-criminal Transitional Accountability Mechanism by 2/3 of both chambers.
 
 The establishing statute must define the mechanism's jurisdiction, powers, procedures, and duration. Any expansion of its jurisdiction or powers requires the same legislative approval.
 
@@ -1433,7 +1431,7 @@ The Republic may not require an Associated Community to adopt a particular form 
 
 (1) No compact may be entered or ratified with an entity whose governance practices include, authorize, or systematically permit violations of the non-derogable rights in §1.16.a against any person within its jurisdiction.
 
-(2) Allegations of violations of §1.16.a arising under an association compact is subject to review through the compact's independent arbitration mechanism.
+(2) Allegations of violations of §1.16.a arising under an association compact are subject to review through the compact's independent arbitration mechanism.
 
 The compact may be suspended upon a preliminary determination by that mechanism that the violations meet the standard established in subsection (1).
 

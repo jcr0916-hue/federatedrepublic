@@ -1108,7 +1108,11 @@ The federal government must publish notice of termination to the NRS in accordan
 
 (1) Land designated to the National Trust is held for the permanent benefit and use of the people of the Republic. Designation requires the consent of the State in which the land is situated and does not alter that State's territorial sovereignty.
 
-- **Cross-refs:** §18.4, §18.5
+- **Thresholds:**
+  - (2) Designation of land to the National Trust requires approval by 2/3 of both chambers and the consent of the host State, except that territorial participation is governed by §18
+  - Removal of land from the National Trust requires approval by 2/3 of both chambers and ratification by 60% of votes cast in a national referendum administered by the Elections Panel
+  - Where land is subject to an international conservation agreement, withdrawal from that agreement requires approval by 2/3 of the Senate before the removal process proceeds
+- **Cross-refs:** §18.5
 
 ### §18.5 — National Trust Land in Territories
 
@@ -1142,7 +1146,7 @@ This Constitution takes effect upon interim Elections Panel certification that t
 
 - **Time limits:**
   - Within 14 days of assuming office, the Legat Consul must submit such an operation for legislative authorization or begin its orderly cessation
-- **Cross-refs:** §14.5, §19.3, §19.5, §2.2
+- **Cross-refs:** §14.5, §19.3, §19.5
 
 ### §19.4 — Pre-Constitutional Classified Documents
 
@@ -1164,11 +1168,10 @@ Predecessor classified material is subject to Article X from Day Zero. The Legis
 
 (1) The interim Elections Panel must prepare the initial Candidate Registers in accordance with the applicable constitutional eligibility requirements. (2) The founding register of recognized Indigenous nations is established from the authoritative predecessor records and published to the NRS.
 
-- **Cross-refs:** §12.1.a
 
 ### §19.8 — Transitional Accountability Mechanism
 
-Where documented violations by a predecessor government warrant transitional accountability, the Legislature may establish a temporary, non-criminal Transitional Accountability Mechanism by a two-thirds vote of both chambers. The establishing statute must define the mechanism's jurisdiction, powers, procedures, and duration.
+Where documented violations by a predecessor government warrant transitional accountability, the Legislature may establish a temporary, non-criminal Transitional Accountability Mechanism by 2/3 of both chambers. The establishing statute must define the mechanism's jurisdiction, powers, procedures, and duration.
 
 
 ### §19.9 — Required Institutions and Temporary Continuity
@@ -1198,7 +1201,7 @@ The Republic and an Associated Community are equal sovereign parties to their co
 
 ### §20.3 — Compact Conditions and Compliance
 
-(1) No compact may be entered or ratified with an entity whose governance practices include, authorize, or systematically permit violations of the non-derogable rights in §1.16.a against any person within its jurisdiction. (2) Allegations of violations of §1.16.a arising under an association compact is subject to review through the compact's independent arbitration mechanism.
+(1) No compact may be entered or ratified with an entity whose governance practices include, authorize, or systematically permit violations of the non-derogable rights in §1.16.a against any person within its jurisdiction. (2) Allegations of violations of §1.16.a arising under an association compact are subject to review through the compact's independent arbitration mechanism.
 
 - **Cross-refs:** §1.16.a
 
@@ -1265,4 +1268,7 @@ Selected short clauses extracted verbatim. This index is not exhaustive; consult
 | §17.1 | Amendment Paths | (2) A parliamentary amendment requires approval by 2/3 of both chambers |
 | §17.1 | Amendment Paths | State Ratification requires approval by 2/3 of the States |
 | §17.1 | Amendment Paths | Popular Ratification requires approval by 2/3 of votes cast in a national referendum |
+| §18.4 | The National Trust | (2) Designation of land to the National Trust requires approval by 2/3 of both chambers and the consent of the host State, except that territorial participation is governed by §18 |
+| §18.4 | The National Trust | Removal of land from the National Trust requires approval by 2/3 of both chambers and ratification by 60% of votes cast in a national referendum administered by the Elections Panel |
+| §18.4 | The National Trust | Where land is subject to an international conservation agreement, withdrawal from that agreement requires approval by 2/3 of the Senate before the removal process proceeds |
 
