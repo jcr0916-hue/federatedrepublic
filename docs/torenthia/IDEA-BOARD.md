@@ -32,6 +32,7 @@ Document fields: `week` (the Monday, `YYYY-MM-DD`), `order` (number within the w
 
 Decisions and assignments, newest first, one line each: date, desk, idea, decision, what was assigned.
 
+- 2026-12-06 · Selvane desk · World-building: Selvane's sitting Governor, Deputy Governor and Chief Administrator (inbox `b45613a0`) · held for the Monday board. The constitutional anchors hold (State §§25–29); the Year 10 names come from a State test page, not a sitting-officer record, and Adela Renn sits one letter from Adel Weyland. No GO ideas were waiting for assignment; nothing new was decided on the board today.
 - 2026-12-05 · No new GO ideas on the board; nothing new decided there today (it is Saturday: no Monday board). Fulfilled GO items: Norvane's ledger (news 152, PR #484) and the Partisan Media worksheet reaction (news 153, PR #485). The Arvane harbor-shuttle test (`w20261130-arvane-1`) was filed as a proposed Year 4 test and is banked for John's approval.
 
 - 2026-12-04 · Varek desk · State tests 02 and 03, "The First Interim Winter" (Year 3, Month 10) and "The Winter Roads Coordinator" (Year 9, Month 1) (inbox `a80f8c81`) · held for the Monday board. Both hold against the State constitution (§§1.3, 2.4, 5.3, 5.7, 6.1, 9.2, 9.3(b), 9.6); the Court outcomes are the desk's proposals, and the Finance Committee's "interim schedule" is the desk's proposal (§9.3(b) says the formula is set by law). No GO ideas were waiting for assignment.

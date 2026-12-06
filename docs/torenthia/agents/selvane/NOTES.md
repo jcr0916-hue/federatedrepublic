@@ -15,3 +15,9 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Worked:** dry, procedural voice; exact-answer counter scene; says plainly that the window is not a date; one unnamed voter, no new names.
 - **Election check:** no date, ballot order, qualification or notice implied. Elections Panel not described as acting. Passes ELECTION-TRACKER.md (Selvane seat remains "one seat, class not documented").
 - **For the desk:** vignette premise is now used twice (11-22 draft, this one). Next filing should bring a new step (a posted Panel notice, a record the counter can finally read from) or a different Selvane subject, such as the State test pitches still open.
+
+## 2026-12-06 — DOMAIN: Selvane's sitting Governor, Deputy Governor and Chief Administrator (inbox `b45613a0`): to the idea board (Monday 2026-12-07)
+
+- **Routed:** idea-board as World-building; not edited. The constitutional anchors check out (State §25 Governor and Deputy Governor, §26 election, §27 political direction and professional administration, §28 Chief Administrator, §29 removal). The desk proposes Adela Renn (Governor) and Leren Voss (Chief Administrator) from the Year 10, Month 3 appointment case and Farren Kells (Deputy Governor) as new.
+- **For John at the card:** the two Year 10 names come from the Selvane State test page (a historical proposal, not a published record of sitting officers), so continuing them to Year 14 is the desk's proposal and not a continuity fact. The registry near-name check turns up two neighbors: Adela Renn is one letter from Adel Weyland (news 141), and the surname Voss is shared with Dara Voss (RNN). Both are unrelated people; if John says GO, either keep the first names as they are or move one of them. Use the existing "Office of the Chief Administrator" listing, not a parallel body. Nothing about party, term start or election is asserted.
+
