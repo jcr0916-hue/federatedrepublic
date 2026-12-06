@@ -873,7 +873,7 @@ A law authorizing military operations must establish their purposes and scope an
 
 ### §14.2.a — Declaration of War
 
-(1) The Legislature may by law declare war against a named state or organized armed force. The declaration must state which purpose under §14.1 it serves and is an authorization of military operations under §14.2.
+(1) The Legislature may by law declare war against a named state or a specifically identified organized armed force. The declaration must state which purpose under §14.1 it serves and is an authorization of military operations under §14.2, whose purposes and scope are that purpose and the named adversary.
 
 - **Cross-refs:** §14.1, §14.2, §2.2
 

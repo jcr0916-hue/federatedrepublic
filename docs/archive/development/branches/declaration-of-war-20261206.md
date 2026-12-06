@@ -22,10 +22,21 @@ After the Unpopular War scenario (PR #488), the editor asked whether the Constit
 - §14.2.a, not §14.3: §14.3 was used twice in earlier editions (Military Intelligence Operations, later the Transition and Reconstruction Plan), so the number was not reused.
 - Ordinary-law threshold. The safeguards are the easy exits instead: a Senate simple majority (matching §2.2's alert-posture vote), a two-year lapse with renewals of no more than two years, repeal by law or §13.1 referendum, and a Legat Consul determination that hostilities have ended.
 - The declaration unlocks nothing at home (subsection (3)).
-- Rejected: only broadening §14.2; a declaration shielded from referendum.
+- Rejected: only broadening §14.2; a declaration shielded from referendum; reusing the §14.3 number.
+
+## Stress test (editor asked for it before merge, 2026-12-06)
+The draft was tested against the design principles (`docs/CONSTITUTIONAL-DESIGN-PRINCIPLES.md`). Three drafting fixes were applied in this PR:
+- **(3) blocked home-soil fighting.** "Confers no authority within the Republic" would have barred fighting the named adversary on the Republic's own territory under the declaration. It now reads "no authority over persons, property, or institutions within the Republic beyond the conduct of military operations against the named adversary", and the list says "does not itself".
+- **Conflict with §14.2.** §14.2 requires an authorizing law to establish purposes and scope. (1) now says those are the declared purpose and the named adversary (a conflict between two provisions, which statute cannot fix).
+- **Open-ended adversary (Bad-Faith Test).** "A named state or organized armed force" could be satisfied by a class ("any group that…"). It now requires a "specifically identified" force, and a declaration naming no specific adversary is void, as §14.1 voids an authorization stating no purpose.
+Accepted as designed, not changed: a Senate simple majority of members voting can end a war (same as §2.2 alert posture); legislative deadlock ends a war at lapse (the default is peace); the Legat Consul can end a declaration alone; the Legat Consul's §2.3.a veto cannot block the Senate's termination vote, which is a resolution, not a bill; each renewal reopens the §13.1 window.
+
+## Scenario test
+- `scenario-the-declared-war.html` (dual executive, order 67, Year 21): an occupied valley, a declaration, deep strikes and a blockade with no new votes, a neutral country's camps refused as a different adversary, internment by nationality refused (§14.2.a(3), §1.16.a), a failed Senate termination, renewal after an Assembly election with a narrowed scope, a referendum petition that fails Phase One, and an end by the Legat Consul's determination with §2.2 surviving. Added to `_data/scenarioBridges.json` and `api/navigator.js`.
+- One open question it raised: whether a separate force fighting under the adversary's command is part of "its armed forces". Left to judgment and the courts; the editor may want wording.
 
 ## Open follow-ups
-- No scenario yet exercises §14.2.a. It could be a future scenario or a later turn in an existing one.
+- Editor decision on the co-belligerent question above.
 
 ## Preservation and branch disposition
 - Results live on `main` once merged.

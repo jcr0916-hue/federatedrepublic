@@ -947,11 +947,11 @@ Expiration or withdrawal of authorization or appropriations for a military opera
 
 ### §14.2.a — Declaration of War
 
-(1) The Legislature may by law declare war against a named state or organized armed force. The declaration must state which purpose under §14.1 it serves and is an authorization of military operations under §14.2.
+(1) The Legislature may by law declare war against a named state or a specifically identified organized armed force. The declaration must state which purpose under §14.1 it serves and is an authorization of military operations under §14.2, whose purposes and scope are that purpose and the named adversary. A declaration that names no specific adversary is void.
 
 (2) Within the declared purpose and against the named adversary, the Legat Consul determines the scope, theater, and conduct of operations without further authorization by law. Operations against any other adversary or for any other purpose require their own authorization.
 
-(3) A declaration confers no authority within the Republic. It does not derogate any right, impose conscription, extend any term, or postpone any election. The reporting, review, audit, and appropriation requirements of §14.2 continue to apply.
+(3) A declaration confers no authority over persons, property, or institutions within the Republic beyond the conduct of military operations against the named adversary. It does not itself derogate any right, impose conscription, extend any term, or postpone any election. The reporting, review, audit, and appropriation requirements of §14.2 continue to apply.
 
 (4) A declaration lapses two years after enactment unless renewed by law for a further period of no more than two years. It ends earlier upon repeal, upon a majority vote of the Senate terminating it, or upon the Legat Consul's published determination that hostilities with the named adversary have ended. When it ends, §14.2 governs withdrawal and existing obligations, and the Legat Consul retains authority under §2.2.
 
