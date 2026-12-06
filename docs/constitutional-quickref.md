@@ -852,7 +852,6 @@ The Legislature must establish by statute a fiscal equalization mechanism ensuri
 - **Time limits:**
   - A petition must be filed with the Elections Panel within 90 days of enactment and proceeds in two phases, each authenticated through the NVS
   - (6) Upon verification of the required petition signatures, the Elections Panel must administer the referendum within 90 days
-- **Cross-refs:** §13.1
 
 ### §13.2 — Citizen Legislative Initiative
 
