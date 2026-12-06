@@ -139,7 +139,7 @@ const TOPICS = [
       'military authority',
       'military command',
     ],
-    answer: "The Legat Consul commands operations necessary against an active or imminent attack, including necessary defense beyond the border. Other objectives require authorization by law within §14.1 purposes; a ratified treaty may supply authority for action its terms require. The Senate may require an alert posture when active defensive operations are no longer justified. Operational review, scope, appropriations and withdrawal duties remain governed by §§2.2 and 14.2.",
+    answer: "The Legat Consul commands operations necessary against an active or imminent attack, including necessary defense beyond the border. Other objectives require authorization by law within §14.1 purposes; a ratified treaty may supply authority for action its terms require. While defensive operations continue the Legat Consul briefs the Senate in a manner they agree, which may be a Senate committee. The Senate may require an alert posture when active defensive operations are no longer justified. Operational review, scope, appropriations and withdrawal duties remain governed by §§2.2 and 14.2.",
     sections: [["§2.2", "Immediate defense, notice, Senate alert-posture direction and command"], ["§14.1", "Permitted military purposes"], ["§14.2", "Authorization, operational review, appropriations and withdrawal"], ["§14.4", "Treaty authority within its terms"]],
   },
   {
