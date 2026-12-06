@@ -205,6 +205,19 @@ While operations under this section continue, the Legat Consul must brief the Se
 - **Check:** §14.2.a(1) makes the stated purpose and the named adversary the declaration's purposes and scope under §14.2, which requires further legislative authorization beyond them; §14.1 opens with the declaration exception; §14.2's withdrawal rule applies to the end of any authorization; Repeal is ordinary lawmaking. The Constitution says "by statute" 83 times and "by law" 10 times; "further legislative authorization" is §14.2's existing phrase. Meaning unchanged.
 - **Kept on purpose:** the (3) sentence that a declaration does not itself derogate any right, impose conscription, extend any term or postpone any election (the editor kept it as an explicit guard); the void sentence in (1), matching §14.1; "under this section" in §14.1; "without further legislative authorization" in (2), which marks the difference from §14.2; "by statute" in (1), because the document distinguishes statutes from chamber resolutions and the declaration's hurdle is both chambers plus the Consuls' veto.
 
+## Proposed amendment 10 — Language review: Article I
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-1-261206`. The review's conventions are in `docs/CONSTITUTIONAL-DESIGN-PRINCIPLES.md` ("Language conventions").
+
+**Scope (old → new):**
+1. §1.3: "by an agent or officer of the Republic, nor by any person acting at the direction or with the acquiescence of the Republic." → "by the Republic or by anyone acting at its direction or with its acquiescence." (§1.18's wording for the same actors.)
+2. §1.4: "civil emergency duties required by law" → "civil emergency duties required by statute".
+
+### Rationale
+- **Editor:** avoid repeating language unless necessary, cite defining provisions instead of restating them, keep the document's conventions, and change no meaning.
+- **Check:** the Republic acts only through its agents and officers, so §1.3 reaches the same actors; §1.4's duties are imposed by statute.
+- **Kept on purpose:** §1.16.a's discrimination list (editor's decision, 6 December 2026). It is the only restatement of §1.6 in the document, and citing §1.6 would add disability, age and economic status to an absolute emergency bar. The rest of Article I has no repetition that a citation would remove.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.
