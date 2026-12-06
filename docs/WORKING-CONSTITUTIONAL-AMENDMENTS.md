@@ -194,17 +194,16 @@ While operations under this section continue, the Legat Consul must brief the Se
 2. §14.2.a(1): "The declaration must state its purpose, which need not be one of those in §14.1, and is an authorization" → "The declaration must state its purpose and is an authorization".
 3. §14.2.a(2): "determines the scope, theater, and conduct of operations without further authorization by law" → "determines the scope of operations without further legislative authorization".
 4. §14.2.a(3): delete "The reporting, review, audit, and appropriation requirements of §14.2 continue to apply."
-5. §14.2.a(3): delete "It does not itself derogate any right, impose conscription, extend any term, or postpone any election."
-6. §14.2.a(4): "It ends earlier upon repeal, upon a majority vote of the Senate terminating it, or upon" → "It ends earlier upon a majority vote of the Senate terminating it or upon".
-7. §14.2.a(4): delete "When it ends, §14.2 governs withdrawal and existing obligations, and the Legat Consul retains authority under §2.2."
-8. §14.2: "except as §14.2.a provides for a declaration of war." → "except as §14.2.a provides."
-9. §2.2: "require authorization by law within the purposes permitted by §14.1 or by a declaration of war under §14.2.a." → "require legislative authorization under Article XIV."
-10. §14.2.a(1): "The Legislature may by law declare war" → "The Legislature may by statute declare war"; §14.2.a(4): "renewed by law" → "renewed by statute".
+5. §14.2.a(4): "It ends earlier upon repeal, upon a majority vote of the Senate terminating it, or upon" → "It ends earlier upon a majority vote of the Senate terminating it or upon".
+6. §14.2.a(4): delete "When it ends, §14.2 governs withdrawal and existing obligations, and the Legat Consul retains authority under §2.2."
+7. §14.2: "except as §14.2.a provides for a declaration of war." → "except as §14.2.a provides."
+8. §2.2: "require authorization by law within the purposes permitted by §14.1 or by a declaration of war under §14.2.a." → "require legislative authorization under Article XIV."
+9. §14.2.a(1): "The Legislature may by law declare war" → "The Legislature may by statute declare war"; §14.2.a(4): "renewed by law" → "renewed by statute".
 
 ### Rationale
 - **Editor:** "The authorization requires a purpose with a stated adversary, full stop. We should avoid unnecessary language." Then: check the new additions as a whole for similar language, and keep the document's language conventions.
-- **Check:** §14.2.a(1) makes the stated purpose and the named adversary the declaration's purposes and scope under §14.2, which requires further legislative authorization beyond them; §14.1 opens with the declaration exception; §14.2's withdrawal rule applies to the end of any authorization; §1.16 governs derogation, and nothing in §14.2.a grants conscription, term extensions or postponed elections, so (3)'s limit already excludes them. Repeal is ordinary lawmaking. The Constitution says "by statute" 83 times and "by law" 10 times; "further legislative authorization" is §14.2's existing phrase. Meaning unchanged.
-- **Kept on purpose:** the void sentence in (1), matching §14.1; "under this section" in §14.1; "without further legislative authorization" in (2), which marks the difference from §14.2; "by statute" in (1), because the document distinguishes statutes from chamber resolutions and the declaration's hurdle is both chambers plus the Consuls' veto.
+- **Check:** §14.2.a(1) makes the stated purpose and the named adversary the declaration's purposes and scope under §14.2, which requires further legislative authorization beyond them; §14.1 opens with the declaration exception; §14.2's withdrawal rule applies to the end of any authorization; Repeal is ordinary lawmaking. The Constitution says "by statute" 83 times and "by law" 10 times; "further legislative authorization" is §14.2's existing phrase. Meaning unchanged.
+- **Kept on purpose:** the (3) sentence that a declaration does not itself derogate any right, impose conscription, extend any term or postpone any election (the editor kept it as an explicit guard); the void sentence in (1), matching §14.1; "under this section" in §14.1; "without further legislative authorization" in (2), which marks the difference from §14.2; "by statute" in (1), because the document distinguishes statutes from chamber resolutions and the declaration's hurdle is both chambers plus the Consuls' veto.
 
 ## Future entries
 

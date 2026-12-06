@@ -951,7 +951,7 @@ Expiration or withdrawal of authorization or appropriations for a military opera
 
 (2) Within the declared purpose and against the named adversary, the Legat Consul determines the scope of operations without further legislative authorization. No declaration may authorize the Republic to annex territory or to install a government in another state.
 
-(3) A declaration confers no authority over persons, property, or institutions within the Republic beyond the conduct of military operations against the named adversary.
+(3) A declaration confers no authority over persons, property, or institutions within the Republic beyond the conduct of military operations against the named adversary. It does not itself derogate any right, impose conscription, extend any term, or postpone any election.
 
 (4) A declaration lapses two years after enactment unless renewed by statute for a further period of no more than two years. It ends earlier upon a majority vote of the Senate terminating it or upon the Legat Consul's published determination that hostilities with the named adversary have ended.
 
