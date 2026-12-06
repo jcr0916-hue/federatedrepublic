@@ -1448,6 +1448,49 @@
       }
     ]
   },
+  "scenario-the-unpopular-war": {
+    "summary": "Year 13. The Legat Consul strikes missile launchers across a strait on intelligence the public cannot see. Most of the country thinks the war is a mistake. The Senate, the Assembly, the courts, a State and the voters each get their turn. What one office can start alone, and what it cannot keep going without everyone else.",
+    "provisions": [
+      {
+        "ref": "§2.2",
+        "label": "Military Authorization Framework"
+      },
+      {
+        "ref": "§14.2",
+        "label": "Defense Authorization and Allocation"
+      },
+      {
+        "ref": "§13.1",
+        "label": "Optional Referendum"
+      },
+      {
+        "ref": "§14.5",
+        "label": "State Forces"
+      },
+      {
+        "ref": "§10.2",
+        "label": "Classification Criteria"
+      },
+      {
+        "ref": "§4.5",
+        "label": "Judicial Review and Scope"
+      }
+    ],
+    "links": [
+      {
+        "url": "scenario-the-second-renewal.html",
+        "label": "Compare: The Changed Mission — expanding an authorized operation"
+      },
+      {
+        "url": "scenario-the-recall.html",
+        "label": "Compare: The Recall — when the Senate does refer"
+      },
+      {
+        "url": "scenario-organized-third.html",
+        "label": "Compare: The Organized Third — the optional referendum petition"
+      }
+    ]
+  },
   "scenario-the-severed-clause": {
     "summary": "Year 14. A citizen initiative wins sixty-four percent. A property owner challenges its warrantless-entry clause. The courts preserve the lawful regulatory provisions while removing the conflict with Article I.",
     "provisions": [
