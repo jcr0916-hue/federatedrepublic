@@ -32,11 +32,11 @@ The draft was tested against the design principles (`docs/CONSTITUTIONAL-DESIGN-
 Accepted as designed, not changed: a Senate simple majority of members voting can end a war (same as §2.2 alert posture); legislative deadlock ends a war at lapse (the default is peace); the Legat Consul can end a declaration alone; the Legat Consul's §2.3.a veto cannot block the Senate's termination vote, which is a resolution, not a bill; each renewal reopens the §13.1 window.
 
 ## Scenario test
-- `scenario-the-declared-war.html` (dual executive, order 67, Year 21): an occupied valley, a declaration, deep strikes and a blockade with no new votes, a neutral country's camps refused as a different adversary, internment by nationality refused (§14.2.a(3), §1.16.a), a failed Senate termination, renewal after an Assembly election with a narrowed scope, a referendum petition that fails Phase One, and an end by the Legat Consul's determination with §2.2 surviving. Added to `_data/scenarioBridges.json` and `api/navigator.js`.
-- One open question it raised: whether a separate force fighting under the adversary's command is part of "its armed forces". Left to judgment and the courts; the editor may want wording.
+- `scenario-the-declared-war.html` (dual executive, order 67, Year 17), the sequel to The Unpopular War the editor asked for. Teskara seizes the Havel Islands, held by Ostrel, a friend but not an ally. §14.1 does not allow defending a non-ally's territory, so the declaration states protection of citizens and a response to crimes against humanity, with grounds. Within it the Legat Consul strikes, blockades and lands with no new votes. She refuses strikes on ministries and a post-war garrison as outside the purpose. Internment and seizure by nationality are refused (§14.2.a(3), §1.16.a). The Senate terminates the declaration 22–17 once the purposes are met, withdrawal runs under §14.2, and a later attack is answered under §2.2. Year 18: the Senate ratifies a defence treaty with Ostrel. The Unpopular War now links forward to it. Bridges and navigator updated.
+- Finding the scenario surfaced (no change proposed): a declaration cannot make the Republic defend a friendly non-ally's territory; only a treaty (§3.6, 2/3 of the Senate) does that.
 
 ## Open follow-ups
-- Editor decision on the co-belligerent question above.
+- Open question from the stress test: whether a separate force fighting under the adversary's command is part of "its armed forces". Left to judgment and the courts; the editor may want wording.
 
 ## Preservation and branch disposition
 - Results live on `main` once merged.
