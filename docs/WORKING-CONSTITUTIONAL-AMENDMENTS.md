@@ -410,6 +410,27 @@ Article XVII:
 - **Check:** §3.10 already sets procedure by statute unless the text says otherwise (as in amendments 14 and 18); §9.5 and §10.1(2) publish every Monitor and JMC finding; §3.7 counts 2/3 of a chamber from full seated membership. Meaning unchanged.
 - **Checked, no change:** §16.5(1)'s judicial review of predecessor arrangements is kept, because the arrangements are with sovereign nations and the line removes doubt about whether they can be heard. §16.4(2)'s published reasons and §17.1(1)'s published member votes cover records §10.1(2) does not list. The unnumbered continuation paragraphs inside numbered subsections in Articles XVI and XVII are left as they are.
 
+## Proposed amendment 24 — Language review: Articles XVIII to XX
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-18-261206`.
+
+**Scope (old → new):**
+Article XVIII:
+1. §18.4(1): "removed under §18.4(2)" → "removed under subsection (2)".
+2. §18.4(2): "two-thirds of both legislative chambers" → "2/3 of both chambers" (twice); "two-thirds of the Senate" → "2/3 of the Senate".
+
+Article XIX:
+3. §19.3.a(6): "authorizes its continuation under §2.2" → "authorizes its continuation under Article XIV".
+4. §19.7(3): delete "The Monetary Authority must be constituted in accordance with §12.1.a."
+5. §19.8: "by a two-thirds vote of both chambers" → "by 2/3 of both chambers".
+
+Article XX:
+6. §20.3(2): "Allegations of violations ... is subject to review" → "are subject to review".
+
+### Rationale
+- **Check:** since amendment 9, §2.2 sends all non-defensive operations to legislative authorization under Article XIV, so §19.3.a(6) cites Article XIV directly. §12.1.a already governs how the Monetary Authority is constituted. The rest are the review's threshold and citation forms and a grammar fix. Meaning unchanged.
+- **Checked, no change:** judicial review of the Seat of Government arrangement (§18.2) is kept, because the hosting arrangement is between governments. §19.8's "operates consistently with Article I" is kept for now, to be settled with §14.5's "Such forces are subject to Article I" in the Article XIV decision. The joint Monitor panel's publication duty (§19.3(3)) is what §19.3.a(5) refers back to, so it stays.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.
