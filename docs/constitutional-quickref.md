@@ -768,7 +768,7 @@ Government records may be classified only where required to protect national sec
 
 ### §11.1.a — Constitutional Pool Framework
 
-(1) The Elections Panel maintains constitutional candidate pools and registries and administers constitutional selection lotteries under applicable constitutional and statutory requirements. The Joint Monitor Council audits compliance with those requirements.
+(1) The Joint Monitor Council audits the Elections Panel's compliance with the constitutional and statutory requirements for candidate pools, registries, and selection lotteries. Pool records are publicly accessible through the NRS.
 
 - **Cross-refs:** §7.10
 
@@ -779,7 +779,7 @@ The National Voting System must maintain three constitutionally required propert
 
 ### §11.3 — State Election Non-Compliance
 
-Where the Elections Panel finds through audit that a State's election administration materially fails to meet the federal election standards under §11.1 or the requirements of §11.2, it publishes the finding to the NRS and notifies the State formally. The State has the period defined by statute to cure the identified failures.
+Where the Elections Panel finds through audit that a State's election administration materially fails to meet the federal election standards under §11.1 or the requirements of §11.2, it notifies the State formally. The State has the period defined by statute to cure the identified failures.
 
 - **Cross-refs:** §11.1, §11.2, §7.2.a
 

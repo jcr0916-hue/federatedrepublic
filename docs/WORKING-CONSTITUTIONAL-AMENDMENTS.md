@@ -329,6 +329,19 @@ Article IX:
 - **Check:** §3.10 already fulfils every constitutionally required federal standard by statute unless the text says otherwise (as for §5.1.b in amendment 14). §9.5 and §10.1(2) already publish every Monitor finding. Meaning unchanged.
 - **Checked, no change:** §10.2's standards "published to the NRS before the classification" set a timing; the justification goes to the EM, not the NRS.
 
+## Proposed amendment 19 — Language review: Article XI
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-11-261206`.
+
+**Scope (old → new):**
+1. §11.1.a(1): "The Elections Panel maintains constitutional candidate pools and registries and administers constitutional selection lotteries under applicable constitutional and statutory requirements. The Joint Monitor Council audits compliance with those requirements." → "The Joint Monitor Council audits the Elections Panel's compliance with the constitutional and statutory requirements for candidate pools, registries, and selection lotteries."
+2. §11.1(6): "Panel" → "panel" in "either panel", "that panel" and "the panel's", as in §11.1(1)–(5).
+3. §11.3: "it publishes the finding to the NRS and notifies the State formally." → "it notifies the State formally."
+
+### Rationale
+- **Check:** §11.1(2) already gives the Elections Panel the pools, registries and lotteries; §10.1(2) already publishes every finding. Meaning unchanged.
+- **Checked, no change:** §11.1.a(1)'s "Pool records are publicly accessible through the NRS" and §11.1.a(2)'s published deficiency cover records that §10.1(2)'s list does not name.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.
