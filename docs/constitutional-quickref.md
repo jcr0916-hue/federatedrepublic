@@ -357,11 +357,12 @@ Treaties and compact agreements require ratification by 2/3 of the full seated S
 
 ### §3.7 — Legislative Process and Passage
 
-Legislation requires an absolute majority of the full seated membership of both chambers unless this Constitution provides otherwise. Higher thresholds are counted from the full seated membership of the chamber or chambers specified.
+Legislation requires an absolute majority of the full seated membership of both chambers unless this Constitution provides otherwise. This applies to a statute authorizing military operations (§14.2) and to a declaration of war (§14.2.a).
 
 - **Thresholds:**
   - Legislation requires an absolute majority of the full seated membership of both chambers unless this Constitution provides otherwise
   - Where this Constitution requires a simple majority of a chamber, it means a majority of members voting, a quorum being present
+- **Cross-refs:** §14.2, §14.2.a
 
 ### §3.8 — Legislative Oversight
 
