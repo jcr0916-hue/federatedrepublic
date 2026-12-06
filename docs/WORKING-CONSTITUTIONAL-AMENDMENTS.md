@@ -294,6 +294,29 @@ While operations under this section continue, the Legat Consul must brief the Se
 - **Check:** the text writes thresholds as "2/3" (19 times against 12 for "two-thirds"), and §3.7 already counts higher thresholds from full seated membership, so "vote of" and "of the Legislature" add nothing. Numbered units are subsections. Meaning unchanged.
 - **Checked, no change:** §7.2.a's "Special elections are conducted under procedures established by statute" is §7.2.a's only special-election sentence and names its subject. §7.15's "recorded to the NRS as soon as practicable" sets a different timing from §10.1(4)'s "as soon as possible", so it stays. §7.10(2) and (4) publish disclosures, which §10.1(2)'s list does not name.
 
+## Proposed amendment 17 — Language review: Article IX
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-9-261206`.
+
+**Scope (old → new):**
+Article VIII: reviewed, no change.
+
+Article IX:
+1. §9.1.d: "The designation is recorded to the NRS and both executives notified." → "Both executives are notified of the designation."
+2. §9.1.e: delete "During temporary incapacity, the Acting Monitor General assumes authority under §9.1.d. Temporary incapacity does not vacate the office or interrupt its term."
+3. §9.5.a: "Monitors must publish their audit findings to the NRS and submit them to the constitutional institution" → "Monitors must submit their audit findings to the constitutional institution".
+4. §9.7.a: "the Speakers of both legislative chambers" → "the Speakers of both chambers"; delete "During suspension, acting authority operates under §9.1.d."
+5. §9.9(1): "either legislative chamber" → "either chamber" (twice).
+6. §9.9(4): "to the Speaker of the Assembly" → "to the Assembly Speaker"; "two-thirds of each chamber of the Legislature" → "2/3 of each chamber".
+7. §9.9(5): "one-third of either legislative chamber" → "one-third of either chamber"; "a concurrent vote of two-thirds of the full seated membership of each chamber" → "2/3 of each chamber".
+8. §9.9(6): "paragraph (5)" → "subsection (5)".
+9. §9.3: typographic apostrophe in "nominee's" made straight.
+
+### Rationale
+- **Check:** §10.1(2) already publishes every designation; §9.5 already publishes all Monitor findings permanently; §9.1.d already gives acting authority during incapacity and suspension and says neither vacates the office or interrupts its term. §3.7 counts higher thresholds from full seated membership, and "chamber" alone means a legislative chamber. Meaning unchanged.
+- **Article VIII, checked, no change:** §8.1's NRS sentence carries the aggregate-privacy rule, which §10.1(3) does not; the statute references set what statute must do.
+- **Checked, no change in IX:** "Ties in pool tenure are resolved in favor of the older eligible member" (§9.1.d) names the direction, so it stays. Publication duties for dissents (§9.7), suspension findings (§9.7.a), removal grounds (§9.9(1)) and the JM disclosure audit before the vote (§9.3) add a record or a timeline that §10.1(2) does not.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.

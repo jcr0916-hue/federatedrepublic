@@ -663,7 +663,7 @@ A Monitor General's constitutional authority terminates automatically upon expir
 
 A Monitor General may declare themselves temporarily unable to exercise the duties of office. Where the Monitor General is unable to make such a declaration, the constitutional authority responsible for suspension under §9.7.a may determine temporary incapacity on stated functional grounds.
 
-- **Cross-refs:** §9.1.d, §9.7.a, §9.9
+- **Cross-refs:** §9.7.a, §9.9
 
 ### §9.2 — Selection and Independence
 
@@ -695,7 +695,7 @@ Monitor findings and assessments must be published permanently to the NRS, subje
 
 ### §9.5.a — Compliance Standards and Findings
 
-Monitors must publish their audit findings to the NRS and submit them to the constitutional institution responsible for the matter under review. Where this Constitution requires a determination of compliance based on an audit, that institution must make the determination under the applicable constitutional and statutory procedures.
+Monitors must submit their audit findings to the constitutional institution responsible for the matter under review. Where this Constitution requires a determination of compliance based on an audit, that institution must make the determination under the applicable constitutional and statutory procedures.
 
 
 ### §9.5.b — Agency Accountability
@@ -710,16 +710,19 @@ The three Monitor Generals constitute the Joint Monitor Council, which coordinat
 
 ### §9.7.a — Institutional Compromise Protocol
 
-Where two Monitor Generals find evidence that the third has engaged in serious misconduct or abuse of office, they may recommend suspension by publishing their findings to the NRS. Suspension requires approval by a majority of the Supreme Court for the Legislative Monitor General, jointly by the Speakers of both legislative chambers for the Executive Monitor General, or jointly by both executives for the Judicial…
+Where two Monitor Generals find evidence that the third has engaged in serious misconduct or abuse of office, they may recommend suspension by publishing their findings to the NRS. Suspension requires approval by a majority of the Supreme Court for the Legislative Monitor General, jointly by the Speakers of both chambers for the Executive Monitor General, or jointly by both executives for the Judicial Monitor…
 
 - **Time limits:**
   - A suspension may continue for no more than 90 days unless removal proceedings have been initiated under §9
-- **Cross-refs:** §9.1.d, §9.9
+- **Cross-refs:** §9.9
 
 ### §9.9 — Constitutional Officer Removal
 
-(1) A proceeding to remove a Monitor General for serious misconduct or abuse of office may be initiated by an institution outside the Monitor's audit mandate: for the Legislative Monitor General, by either Consul; for the Executive Monitor General, by either legislative chamber; for the Judicial Monitor General, by either legislative chamber or either Consul. The initiating authority must publish stated grounds…
+(1) A proceeding to remove a Monitor General for serious misconduct or abuse of office may be initiated by an institution outside the Monitor's audit mandate: for the Legislative Monitor General, by either Consul; for the Executive Monitor General, by either chamber; for the Judicial Monitor General, by either chamber or either Consul. The initiating authority must publish stated grounds to the NRS.
 
+- **Thresholds:**
+  - Removal for permanent incapacity requires approval by 2/3 of each chamber and by both Consuls
+  - Removal requires 2/3 of each chamber, on grounds established by statute
 - **Time limits:**
   - (2) The Elections Panel must administer a national removal referendum within 90 days of initiation, or at the next regularly scheduled federal election, whichever occurs first
 - **Cross-refs:** §7.3
@@ -1243,6 +1246,8 @@ Selected short clauses extracted verbatim. This index is not exhaustive; consult
 | §4.3.a | Supreme Court Justice Removal | A Supreme Court justice may be removed by 2/3 of both chambers for serious misconduct, abuse of office, or permanent incapacity |
 | §7.2.a | Special Elections and Postponements | A federal election may be postponed due to a natural disaster by 2/3 of each chamber |
 | §9.3 | Monitor General Selection | All Monitor General confirmations follow the same process: the nominated or lottery-selected candidate is confirmed by national popular vote at the next federal electoral period by simple majority |
+| §9.9 | Constitutional Officer Removal | Removal for permanent incapacity requires approval by 2/3 of each chamber and by both Consuls |
+| §9.9 | Constitutional Officer Removal | Removal requires 2/3 of each chamber, on grounds established by statute |
 | §15.4 | Voluntary Devolution and Merger | Upon approval, the State and the Legislature negotiate a restructuring agreement, which takes effect upon ratification by 2/3 of the full seated Senate |
 | §15.6 | Voluntary Incorporation | The petition requires a resolution adopted by the entity's own legislature by 2/3 majority, confirmed by a citizen referendum achieving a simple majority on at least 50% participation |
 | §15.6 | Voluntary Incorporation | Upon confirmation, the entity and the Legislature negotiate an incorporation agreement specifying a transition period not exceeding 48 months, which the Legislature ratifies by 2/3 of both chambers |
