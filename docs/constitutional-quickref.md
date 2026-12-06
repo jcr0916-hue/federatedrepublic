@@ -50,12 +50,12 @@ Every person possesses an inviolable sphere of personal sovereignty over their o
 
 ### §1.3 — Prohibition of Torture and Cruel Treatment
 
-Torture and cruel, inhuman, or degrading treatment are absolutely prohibited. No person, wherever located, may be subjected to such treatment by an agent or officer of the Republic, nor by any person acting at the direction or with the acquiescence of the Republic.
+Torture and cruel, inhuman, or degrading treatment are absolutely prohibited. No person, wherever located, may be subjected to such treatment by the Republic or by anyone acting at its direction or with its acquiescence.
 
 
 ### §1.4 — Prohibition of Slavery and Forced Labor
 
-Slavery, involuntary servitude, and forced labor are absolutely prohibited. Lawful criminal sentences, jury service, military conscription, and civil emergency duties required by law do not constitute forced labor.
+Slavery, involuntary servitude, and forced labor are absolutely prohibited. Lawful criminal sentences, jury service, military conscription, and civil emergency duties required by statute do not constitute forced labor.
 
 
 ### §1.5 — Civil and Political Liberties

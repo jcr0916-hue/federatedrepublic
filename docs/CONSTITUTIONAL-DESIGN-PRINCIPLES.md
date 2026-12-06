@@ -425,6 +425,34 @@ Before adding constitutional detail, ask: **Is it necessary to make a constituti
 
 *Working example (20.10, proposed only): fiscal sustainability replaces prescribed debt-brake formulas, deadlines, and correction accounts; Article II's office-formation and succession procedures remain necessarily specific.*
 
+### Language conventions (language review, 6 December 2026)
+
+Settled with the editor for the article-by-article language review. Apply them to new text too.
+
+- **No restatement.** Say a rule once, in the provision that owns it, and cite that provision
+  elsewhere (One Home Rule at the level of wording). Keep a restatement only where it changes scope:
+  §1.16.a's shorter discrimination list stays (editor, 6 December 2026), because citing §1.6 would
+  void age- and disability-based emergency measures.
+- **Statute, not law.** A legislative act is a "statute": "by statute", "established by statute",
+  "a statute authorizing". Keep "law" where it does not mean a single enactment: "becomes law",
+  "equal before the law", "within the law", "criminal law", "applicable law", "international law",
+  "rule of law". "By statute" also marks the difference from a chamber resolution or vote.
+- **Chambers.** "The Legislature" for the two chambers acting together by statute; "the Assembly"
+  and "the Senate" by name; "both chambers", "either chamber", "each chamber"; "the Speaker of the
+  Assembly", "the Speakers of both chambers". Not "houses" or "Parliament".
+- **Citation.** Sections as "§14.2", lettered sections as "§14.2.a", numbered units as
+  "§14.2.a(3)", articles as "Article XIV". Within a section, a numbered unit is "subsection (3)",
+  not "paragraph (3)", and "this subsection" / "this section" / "this Article" refer back.
+- **Obligation words.** "Must" for a duty, "may" for a power, "may not" or "no ... may" for a
+  prohibition. Not "shall".
+- **Same actor, same phrase.** Where two provisions reach the same actors, use one wording: "by the
+  Republic or by anyone acting at its direction or with its acquiescence" (§1.3, §1.18).
+- **War powers.** "Legislative authorization" or "a statute authorizing military operations" (§14.2)
+  and "a declaration of war" (§14.2.a) are different instruments. Name the one meant, and cite
+  §14.2.a wherever a rule turns on a declaration.
+- **Meaning first.** A language edit changes no meaning. Anything that would goes to the editor as
+  a question.
+
 ---
 
 ## USING THIS IN REVIEW
