@@ -5,7 +5,7 @@
 > To change anything here, change `constitution_data.json` and re-run the script.
 > This is the complete text; nothing is truncated or summarized.
 >
-> **20 articles · 177 provisions**
+> **20 articles · 178 provisions**
 
 thefederatedrepublic.org
 
@@ -937,13 +937,23 @@ Military force may be used only for two purposes: protection of the Republic’s
 
 A law authorizing military operations must establish their purposes and scope and provide for the orderly withdrawal of deployed personnel and fulfillment of obligations arising from the operation. The Legat Consul must provide a proposed plan of action and budget, including provision for those responsibilities. The Assembly must appropriate funds for military operations under Article XII. Within the authorized purposes and appropriations, the Legat Consul exercises military command.
 
-The Legat Consul must conduct authorized operations within the law and report material changes in their conduct or circumstances to the Senate. The Senate may require an updated operational plan for review. Operations requiring expansion of the purposes or scope established by law must be submitted for further legislative authorization.
+The Legat Consul must conduct authorized operations within the law and report material changes in their conduct or circumstances to the Senate. The Senate may require an updated operational plan for review. Operations requiring expansion of the purposes or scope established by law must be submitted for further legislative authorization, except as §14.2.a provides for a declaration of war.
 
 The Legat Consul must report to the Senate on the conduct, progress, and continuing objectives of operations authorized by law. The Senate must review those operations against their legislative authorization and may require additional reporting and explanations. The Assembly must review military expenditures against the appropriations authorized for those operations.
 
 The Legat Consul must keep the Civic Consul informed of military expenditure and its domestic budgetary implications through the Council of Ministers under §2.14. The Executive Monitor independently audits military expenditure, including intelligence activities supporting those operations, and publishes its findings to the NRS.
 
 Expiration or withdrawal of authorization or appropriations for a military operation terminates authority to pursue its objectives. The Legat Consul retains authority to conduct an orderly withdrawal, protect personnel during withdrawal, and fulfill existing lawful obligations, subject to the Legislature's appropriation authority.
+
+### §14.2.a — Declaration of War
+
+(1) The Legislature may by law declare war against a named state or organized armed force. The declaration must state which purpose under §14.1 it serves and is an authorization of military operations under §14.2.
+
+(2) Within the declared purpose and against the named adversary, the Legat Consul determines the scope, theater, and conduct of operations without further authorization by law. Operations against any other adversary or for any other purpose require their own authorization.
+
+(3) A declaration confers no authority within the Republic. It does not derogate any right, impose conscription, extend any term, or postpone any election. The reporting, review, audit, and appropriation requirements of §14.2 continue to apply.
+
+(4) A declaration lapses two years after enactment unless renewed by law for a further period of no more than two years. It ends earlier upon repeal, upon a majority vote of the Senate terminating it, or upon the Legat Consul's published determination that hostilities with the named adversary have ended. When it ends, §14.2 governs withdrawal and existing obligations, and the Legat Consul retains authority under §2.2.
 
 ### §14.4 — Treaty-Based Military Authorization
 

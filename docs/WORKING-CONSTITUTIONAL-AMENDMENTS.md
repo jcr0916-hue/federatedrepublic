@@ -1,7 +1,7 @@
 # Working Constitutional Amendments — Unadopted
 
 **Updated:** 6 December 2026  
-**Status:** Amendments 1–6 are adopted into the Constitution. This file keeps their rationale for the Constitutional History page and collects future proposals between review and formal amendment.  
+**Status:** Amendments 1–7 are adopted into the Constitution. This file keeps their rationale for the Constitutional History page and collects future proposals between review and formal amendment.  
 **Authority:** The adopted Constitution remains the sole authoritative text. This file collects proposals between review and formal amendment. Add future settled proposals here at reasonable intervals, preserving concise rationale notes for the Constitutional History page.
 
 ## Proposed amendment 1 — Fiscal sustainability and independent reporting
@@ -137,6 +137,32 @@ While operations under this section continue, the Legat Consul must brief the Se
 - **Process Symmetry:** follows §2.3's existing "in the manner the Legat Consul and the Senate determine."
 - **Failure state:** the duty binds even if the two sides never settle a form; only the form is left to agreement, and the Senate sets its own procedures (§3.5(3)). No default form was added (Graceful Degradation limit: no fallback for a fallback).
 - **Downstream updates at release:** `constitution_data.json`, `docs/constitution-current.md`, `annotated.html`, `annotations.json` (§2.2 edited; §2.3, §14.4, §19.3.a re-hashed), `search-index.js`, the PDF, `quicksheet-article-2.html` and its PDF, `diagrams.html`, `api/_navigator-topics.js`, the Unpopular War scenario, and a Constitutional History entry.
+
+## Proposed amendment 7 — Declaration of war
+
+**Status (6 December 2026):** Adopted by the editor's decision of 6 December 2026 (decision card: "Declared war, Senate can end it"); Constitutional History entry `declaration-of-war-261206`. Retained here for its rationale notes.
+
+**Scope:** Add §14.2.a after §14.2. In §14.2, the sentence on expanded purposes or scope gains "except as §14.2.a provides for a declaration of war." Preserve the rest of §14.2, §2.2, §14.1, §14.4 and §14.5.
+
+### Proposed §14.2.a — Declaration of War
+
+(1) The Legislature may by law declare war against a named state or organized armed force. The declaration must state which purpose under §14.1 it serves and is an authorization of military operations under §14.2.
+
+(2) Within the declared purpose and against the named adversary, the Legat Consul determines the scope, theater, and conduct of operations without further authorization by law. Operations against any other adversary or for any other purpose require their own authorization.
+
+(3) A declaration confers no authority within the Republic. It does not derogate any right, impose conscription, extend any term, or postpone any election. The reporting, review, audit, and appropriation requirements of §14.2 continue to apply.
+
+(4) A declaration lapses two years after enactment unless renewed by law for a further period of no more than two years. It ends earlier upon repeal, upon a majority vote of the Senate terminating it, or upon the Legat Consul's published determination that hostilities with the named adversary have ended. When it ends, §14.2 governs withdrawal and existing obligations, and the Legat Consul retains authority under §2.2.
+
+### Rationale and testing notes for future Constitutional History entry
+
+- **Question (editor, 6 December 2026):** should there be a general declaration of war for long-term operations, with more freedom of action, perhaps ended by a Senate majority? Raised after the scenario `scenario-the-unpopular-war.html`.
+- **Options set aside:** (1) Only broaden §14.2 so a law may cover operations against a named adversary. This is the smallest change, but it gives no new way to end a war. (2) A declaration shielded from the §13.1 optional referendum. It is steadier in a long war but removes the voters' direct check, which the Unpopular War scenario shows working.
+- **Freedom traded for tenure:** scope is set by the Legat Consul within the purpose and adversary; in exchange, a two-year lapse with renewals of no more than two years, a Senate simple-majority stop (same as the §2.2 alert-posture direction), and a Legat Consul determination that hostilities have ended.
+- **Bad-Faith Test:** subsection (3) keeps "war" from unlocking domestic power. Derogation stays under §1.16 and §1.16.a, conscription under §1.4 and separate statute, and postponement only under §7.2.a.
+- **Threshold:** an ordinary law (§3.7 absolute majorities). A supermajority was not chosen: the easy exit and the short lapse carry the safeguard.
+- **Not changed:** §2.2 defensive authority survives the end of a declaration. Treaty authority (§14.4) and State forces (§14.5) are unchanged; a declaration may authorize the federal employment of State forces only if it says so, as any law may under §14.5.
+- **Downstream updates at release:** `constitution_data.json`, `docs/constitution-current.md`, `docs/constitutional-quickref.md`, `annotated.html`, `annotations.json` (§14.2 edited; §14.2.a written; §12.2, §14.1, §14.4, §14.5 re-hashed), `search-index.js`, the PDF, `quicksheet-article-2.html` and its PDF, `diagrams.html`, `api/_navigator-topics.js`, `scripts/annotator.test.cjs` (178 provisions), and a Constitutional History entry.
 
 ## Future entries
 
