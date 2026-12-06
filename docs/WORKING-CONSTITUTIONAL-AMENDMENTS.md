@@ -1,7 +1,7 @@
 # Working Constitutional Amendments — Unadopted
 
-**Updated:** 2 December 2026  
-**Status:** Amendments 1–5 are adopted into the Constitution. This file keeps their rationale for the Constitutional History page and collects future proposals between review and formal amendment.  
+**Updated:** 6 December 2026  
+**Status:** Amendments 1–6 are adopted into the Constitution. This file keeps their rationale for the Constitutional History page and collects future proposals between review and formal amendment.  
 **Authority:** The adopted Constitution remains the sole authoritative text. This file collects proposals between review and formal amendment. Add future settled proposals here at reasonable intervals, preserving concise rationale notes for the Constitutional History page.
 
 ## Proposed amendment 1 — Fiscal sustainability and independent reporting
@@ -119,6 +119,24 @@ Where a term concludes before a successor is confirmed, the next term begins und
 - **Founding:** §19's founding lots already set the Court's first classes at four, eight and twelve years, so every seat has a schedule from the start.
 - **Alternatives set aside:** (1) A full term from confirmation. It reads more naturally against §7.9(1) but lets every delay move the calendar, and the spacing rules would then need their own fix. (2) A Monitor-only sentence in §9.3, the first draft; it left the same gap open for the Court. (3) Covering the Monetary Authority; its terms are statutory.
 - **Downstream updates at release:** `constitution_data.json`, `docs/constitution-current.md`, `docs/constitutional-quickref.md`, `annotated.html`, `annotations.json` (§7.9, §4.4, §9.3 edited; neighbors re-hashed), `search-index.js`, the PDF, `quicksheet-monitors.html`, `quicksheet-judiciary.html` and their PDFs, `_data/glossary.json` (§7.9 entry), `_data/worldClocks.json` (Supreme Court seat cycle), the Deadlock and Long Count scenarios, and a Constitutional History entry.
+
+## Proposed amendment 6 — Senate briefing on defensive operations
+
+**Status (6 December 2026):** Adopted by the editor's decision of 6 December 2026 and applied to the Constitution in the same pull request; Constitutional History entry `defensive-operations-briefing-261206`. Retained here for its rationale notes.
+
+**Scope:** Add one sentence at the start of the third paragraph of §2.2, before "The Senate may, by majority vote, direct that defensive military operations return to an alert posture…". Preserve the rest of §2.2, §2.3 and Article XIV.
+
+### Proposed §2.2, added sentence
+
+While operations under this section continue, the Legat Consul must brief the Senate on them in the manner the Legat Consul and the Senate determine, which may include regular briefings to a Senate committee.
+
+### Rationale and testing notes for future Constitutional History entry
+
+- **Gap:** The Senate holds the alert-posture brake on defensive operations the Legat Consul starts alone, but had no right to the evidence. §14.2 reporting covers only operations authorized by law; §2.3 briefings concern intelligence operations. Found by the scenario `scenario-the-unpopular-war.html` (Actor Test: a check with no information is a weak check).
+- **Editor's wording (6 December 2026):** the Legat Consul "must brief the Senate in whatever fashion the two parties establish," not confined to a whole-Senate briefing; a Senate committee may handle day-to-day briefings.
+- **Process Symmetry:** follows §2.3's existing "in the manner the Legat Consul and the Senate determine."
+- **Failure state:** the duty binds even if the two sides never settle a form; only the form is left to agreement, and the Senate sets its own procedures (§3.5(3)). No default form was added (Graceful Degradation limit: no fallback for a fallback).
+- **Downstream updates at release:** `constitution_data.json`, `docs/constitution-current.md`, `annotated.html`, `annotations.json` (§2.2 edited; §2.3, §14.4, §19.3.a re-hashed), `search-index.js`, the PDF, `quicksheet-article-2.html` and its PDF, `diagrams.html`, `api/_navigator-topics.js`, the Unpopular War scenario, and a Constitutional History entry.
 
 ## Future entries
 

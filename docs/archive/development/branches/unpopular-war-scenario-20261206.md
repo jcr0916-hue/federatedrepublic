@@ -15,16 +15,17 @@ The editor asked for a scenario he felt was missing: the Republic goes into a wa
 - Uses the standard test conditions (500-seat Assembly: majority 251; 40-seat Senate: majority 21; 20 States and 4 Territories). Names were checked against the repository and avoid Torenthia canon.
 
 ## Results and verification
-- `npm run test:scenarios`, `npm run build`, `python3 scripts/check-scenarios.py` (60 scenarios), `npm run check:discovery`, `scripts/check-constitutional-site.py` and `scripts/check-consistency.py` passed locally. The full `world:publish-check` was not run.
+- `npm run test:scenarios`, `npm run build`, `python3 scripts/check-scenarios.py` (60 scenarios), `npm run check:discovery`, `scripts/check-constitutional-site.py` and `scripts/check-consistency.py` passed locally. After the §2.2 change, `npm run world:publish-check` and `scripts/check-constitution-pdf.py` (177 provisions) passed.
 - Visual check at 1280px and 390px. The page's 390px horizontal overflow comes from hidden glossary pop-ups and the related rail, and The Recall has the same overflow, so it predates this page.
 
 ## Decisions and lessons
 - The scenario keeps the existing military scenarios' reading: §2.2 covers immediate defence only; a sustained campaign needs a law (as in The Changed Mission); the Senate's alert-posture vote is a simple majority of senators voting (§3.7).
 - Optional referendum can repeal an authorizing law and its appropriation, but cannot touch the constitutional §2.2 authority.
-- Finding raised for the editor, not changed here: the Senate's alert-posture power has no express right to the evidence. §14.2's reporting duties cover only operations authorized by law, and §2.3 briefings are by agreement.
+- The scenario found that the Senate's alert-posture power had no express right to the evidence. The editor decided on 2026-12-06 to add a duty to brief the Senate in a form the two sides agree, such as a committee. The change was applied to §2.2 in this PR as working amendment 6 (Constitutional History `defensive-operations-briefing-261206`). The scenario now shows the agreed committee and full-Senate briefings.
+- Constitution change files: `constitution_data.json`, derivatives regenerated with `npm run sync` (previous pair preserved as `docs/archive/constitution/Constitution-261206.*`), `annotations.json` (§2.2 edited and §2.3, §14.4, §19.3.a re-hashed, 177 fresh), the PDF, `quicksheet-article-2.html` and its PDF, `diagrams.html`, `api/_navigator-topics.js`, `constitutional-history.html`, and `docs/WORKING-CONSTITUTIONAL-AMENDMENTS.md`.
 
 ## Open follow-ups
-- Editor decision pending on whether §2.2 should carry a Senate reporting duty.
+- None.
 
 ## Preservation and branch disposition
 - Results live on `main` once merged.
