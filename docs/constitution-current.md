@@ -109,7 +109,7 @@ To hold the office of Legat Consul, a person must have been a citizen for at lea
 
 ### §2.2 — Military Authorization Framework
 
-The Legat Consul may conduct military operations necessary to repel or prevent an active or imminent attack on the Republic's territory, citizens abroad, or treaty allies, including defensive operations beyond the Republic's borders where necessary to that purpose. Military operations pursuing other objectives require authorization by law within the purposes permitted by §14.1.
+The Legat Consul may conduct military operations necessary to repel or prevent an active or imminent attack on the Republic's territory, citizens abroad, or treaty allies, including defensive operations beyond the Republic's borders where necessary to that purpose. Military operations pursuing other objectives require authorization by law within the purposes permitted by §14.1 or by a declaration of war under §14.2.a.
 
 Upon initiating military action, the Legat Consul must notify the Civic Consul and the Speakers of both chambers, stating its purposes and grounds. The Civic Consul receives notice for the exercise of domestic responsibilities and does not thereby acquire authority to direct military operations. Following notification, the Legat Consul must submit to the Speaker of the Assembly the proposed operational timeline and budget for planned action. Operations beyond immediate defensive authority require an authorizing law supported by a proposed plan of action and budget.
 
@@ -931,7 +931,7 @@ Citizens may repeal legislation through an optional referendum, including legisl
 
 ### §14.1 — Authorized Purposes for Military Force
 
-Military force may be used only for two purposes: protection of the Republic’s territory, citizens, and treaty allies; and, with legislative authorization stating the specific grounds, response to crimes against humanity as defined under international law. The Legislature applies that definition directly in each authorization; no prior international recognition or finding is required. Legislative authorization must state which purpose it serves; an authorization that states neither is void.
+Except under a declaration of war (§14.2.a), military force may be used only for two purposes: protection of the Republic’s territory, citizens, and treaty allies; and, with legislative authorization stating the specific grounds, response to crimes against humanity as defined under international law. The Legislature applies that definition directly in each authorization; no prior international recognition or finding is required. Legislative authorization under this section must state which purpose it serves; an authorization that states neither is void.
 
 ### §14.2 — Defense Authorization and Allocation
 
@@ -947,9 +947,9 @@ Expiration or withdrawal of authorization or appropriations for a military opera
 
 ### §14.2.a — Declaration of War
 
-(1) The Legislature may by law declare war against a named state or a specifically identified organized armed force. The declaration must state which purpose under §14.1 it serves and is an authorization of military operations under §14.2, whose purposes and scope are that purpose and the named adversary. A declaration that names no specific adversary is void.
+(1) The Legislature may by law declare war against a named state or a specifically identified organized armed force. The declaration must state its purpose, which need not be one of those in §14.1, and is an authorization of military operations under §14.2, whose purposes and scope are that purpose and the named adversary. A declaration that names no specific adversary or states no purpose is void.
 
-(2) Within the declared purpose and against the named adversary, the Legat Consul determines the scope, theater, and conduct of operations without further authorization by law. Operations against any other adversary or for any other purpose require their own authorization.
+(2) Within the declared purpose and against the named adversary, the Legat Consul determines the scope, theater, and conduct of operations without further authorization by law. Operations against any other adversary or for any other purpose require their own authorization. No declaration may authorize the Republic to annex territory or to install a government in another state.
 
 (3) A declaration confers no authority over persons, property, or institutions within the Republic beyond the conduct of military operations against the named adversary. It does not itself derogate any right, impose conscription, extend any term, or postpone any election. The reporting, review, audit, and appropriation requirements of §14.2 continue to apply.
 

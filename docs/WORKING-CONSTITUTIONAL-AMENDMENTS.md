@@ -1,7 +1,7 @@
 # Working Constitutional Amendments — Unadopted
 
 **Updated:** 6 December 2026  
-**Status:** Amendments 1–7 are adopted into the Constitution. This file keeps their rationale for the Constitutional History page and collects future proposals between review and formal amendment.  
+**Status:** Amendments 1–8 are adopted into the Constitution. This file keeps their rationale for the Constitutional History page and collects future proposals between review and formal amendment.  
 **Authority:** The adopted Constitution remains the sole authoritative text. This file collects proposals between review and formal amendment. Add future settled proposals here at reasonable intervals, preserving concise rationale notes for the Constitutional History page.
 
 ## Proposed amendment 1 — Fiscal sustainability and independent reporting
@@ -163,6 +163,26 @@ While operations under this section continue, the Legat Consul must brief the Se
 - **Threshold:** an ordinary law (§3.7 absolute majorities). A supermajority was not chosen: the easy exit and the short lapse carry the safeguard.
 - **Not changed:** §2.2 defensive authority survives the end of a declaration. Treaty authority (§14.4) and State forces (§14.5) are unchanged; a declaration may authorize the federal employment of State forces only if it says so, as any law may under §14.5.
 - **Downstream updates at release:** `constitution_data.json`, `docs/constitution-current.md`, `docs/constitutional-quickref.md`, `annotated.html`, `annotations.json` (§14.2 edited; §14.2.a written; §12.2, §14.1, §14.4, §14.5 re-hashed), `search-index.js`, the PDF, `quicksheet-article-2.html` and its PDF, `diagrams.html`, `api/_navigator-topics.js`, `scripts/annotator.test.cjs` (178 provisions), and a Constitutional History entry.
+
+## Proposed amendment 8 — A declaration of war states its own purpose
+
+**Status (6 December 2026):** Adopted by the editor's decision of 6 December 2026 (decision card: "Own justification, with a floor"). Applied in the PR that adds this entry; Constitutional History entry `declaration-own-purpose-261206`. Retained here for its rationale notes.
+
+**Scope:**
+- §14.2.a(1): "The declaration must state which purpose under §14.1 it serves" becomes "The declaration must state its purpose, which need not be one of those in §14.1". "A declaration that names no specific adversary is void" becomes "…no specific adversary or states no purpose is void."
+- §14.2.a(2): add "No declaration may authorize the Republic to annex territory or to install a government in another state."
+- §14.1: begin "Except under a declaration of war (§14.2.a), military force may be used only for two purposes…", and change "Legislative authorization must state…" to "Legislative authorization under this section must state…".
+- §2.2: "within the purposes permitted by §14.1" becomes "within the purposes permitted by §14.1 or by a declaration of war under §14.2.a."
+- §14.4 is unchanged; treaty authority stays within §14.1.
+
+### Rationale and testing notes for future Constitutional History entry
+
+- **Editor's view (6 December 2026):** a declaration of war differs from defensive or ordinary operations. It passes both chambers and is subject to both Consuls' vetoes, so the justification is what the law says it is. Political checks remedy an unpopular war: the Senate's majority stop vote and the Assembly's funding. Tying declarations to §14.1 would only push the Legislature to invent a pretext that fits it. Keeping §14.1 as a strict limit on defensive and executive-initiated operations, without a formal declaration, gives it real teeth and keeps its legitimacy.
+- **Floor:** annexation and installing a government are barred because no later Senate vote or funding cut can undo them. An earlier session removed a §14.1 prohibited-purposes list (installing a government, resource extraction, ideological imposition) as redundant. Declarations are now the one route without a fixed purpose, so two of those limits return, on declarations only.
+- **Stress test results:**
+  - Conflict found and fixed: §2.2 required every non-defensive operation to be "within the purposes permitted by §14.1".
+  - Accepted, with the editor told: resource seizure or a long occupation short of annexation is not barred, and is left to the political checks. A purpose that is stated but vague passes, as long as some purpose is stated. Restoring a friendly state's own government in its own territory is not "installing a government in another state". Annexation dressed as voluntary incorporation runs into §15.6(3), which forbids any constitutional officer to induce or coerce it.
+- **Downstream updates at release:** `constitution_data.json`, `docs/constitution-current.md`, `docs/constitutional-quickref.md`, `annotated.html`, `annotations.json` (§2.2, §14.1 and §14.2.a edited; §2.3, §14.2, §14.4, §14.5 and §19.3.a re-hashed), `search-index.js`, the PDF, `quicksheet-article-2.html` and its PDF, `diagrams.html`, `api/_navigator-topics.js`, `scenario-the-declared-war.html`, `_data/scenarioBridges.json`, and a Constitutional History entry.
 
 ## Future entries
 
