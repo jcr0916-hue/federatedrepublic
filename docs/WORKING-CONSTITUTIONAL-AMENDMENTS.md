@@ -231,8 +231,22 @@ While operations under this section continue, the Legat Consul must brief the Se
 
 ### Rationale
 - **Check:** §2.2's first paragraph already requires legislative authorization under Article XIV for anything beyond defense, and §14.2 already requires the Legat Consul's plan of action and budget. "Senate Speaker" has no "Speaker of the Senate" counterpart in the text, so the short form is the standard. The stray §2.6.a sentence belongs to (6). Meaning unchanged.
-- **Put to the editor:** whether §2.2's last paragraph (the Legat Consul "exercises military command and determines strategy, tactics, and methods ...") restates §2.1 and §14.2 and should go.
+- **Put to the editor:** whether §2.2's last paragraph (the Legat Consul "exercises military command and determines strategy, tactics, and methods ...") restates §2.1 and §14.2. The editor cut it; applied with amendment 12.
 - **Kept on purpose:** §2.2's "legislative authorization under Article XIV", which covers both a statute under §14.2 and a declaration of war under §14.2.a (PR #493); §2.9(5), which separates succession from acting service under §2.16(8).
+
+## Proposed amendment 12 — Language review: Article III, and §2.2's command paragraph
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review, with the editor's decisions on §2.2 and §3.7; Constitutional History entry `language-review-article-3-261206`.
+
+**Scope (old → new):**
+1. §2.2: delete the last paragraph, "The Legat Consul exercises military command and determines strategy, tactics, and methods within constitutionally permitted defensive purposes or the purposes and scope authorized by law, subject to Article XIV."
+2. §3.5(3): "The Senate defines its own internal procedures." → "The Senate establishes its own internal procedures." (§3.2(3)'s verb.)
+3. §3.7: add after the first sentence, "This applies to a statute authorizing military operations (§14.2) and to a declaration of war (§14.2.a)."
+
+### Rationale
+- **Editor:** §2.2's last paragraph is a restatement (decision card, "Cut it"). §2.1 gives the Legat Consul military command and operational decisions; the purpose limits are §2.2's first paragraph and §14.1–§14.2.
+- **Editor:** Article III should cite the declaration of war, kept distinct from legislative authorization (decision card, "One line in §3.7"). Both instruments already pass under §3.7's default rule, so the line adds a citation, not a rule.
+- **Checked, no change:** §3.10's "federal law prevails" stays "law", because delegated measures under §3.11 are federal law too; "statute" would narrow it. The repeated special-election wording in §3.2(5) and §3.5(1) governs two different chambers.
 
 ## Future entries
 

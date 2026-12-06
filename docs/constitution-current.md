@@ -115,8 +115,6 @@ Upon initiating military action, the Legat Consul must notify the Civic Consul a
 
 While operations under this section continue, the Legat Consul must brief the Senate on them in the manner the Legat Consul and the Senate determine, which may include regular briefings to a Senate committee. The Senate may, by majority vote, direct that defensive military operations return to an alert posture where continued active operations are no longer justified by an active or imminent threat. Such a determination terminates authority for continued active defensive operations but does not restrict the Legat Consul's authority to respond immediately to a new or renewed active or imminent attack.
 
-The Legat Consul exercises military command and determines strategy, tactics, and methods within constitutionally permitted defensive purposes or the purposes and scope authorized by law, subject to Article XIV.
-
 ### §2.3 — Consular Intelligence
 
 The Legat Consul directs external intelligence. No intelligence operation against Republic citizens, wherever located, may be conducted on the Legat Consul's authority; such operations require independent judicial authorization. The Legat Consul briefs the Senate on intelligence operations against foreign nationals outside Republic territory in the manner the Legat Consul and the Senate determine.
@@ -313,7 +311,7 @@ The Legislature must maintain an ethics process capable of sanctioning and refer
 
 (2) No person may serve more than two terms in the Senate.
 
-(3) Senators elect the Senate Speaker. The Senate defines its own internal procedures.
+(3) Senators elect the Senate Speaker. The Senate establishes its own internal procedures.
 
 ### §3.6 — Treaties and Trade Agreements
 
@@ -323,7 +321,7 @@ The Legat Consul may initiate treaty withdrawal by notice. Withdrawal requires a
 
 ### §3.7 — Legislative Process and Passage
 
-Legislation requires an absolute majority of the full seated membership of both chambers unless this Constitution provides otherwise. Higher thresholds are counted from the full seated membership of the chamber or chambers specified. Where this Constitution requires a simple majority of a chamber, it means a majority of members voting, a quorum being present.
+Legislation requires an absolute majority of the full seated membership of both chambers unless this Constitution provides otherwise. This applies to a statute authorizing military operations (§14.2) and to a declaration of war (§14.2.a). Higher thresholds are counted from the full seated membership of the chamber or chambers specified. Where this Constitution requires a simple majority of a chamber, it means a majority of members voting, a quorum being present.
 
 ### §3.8 — Legislative Oversight
 
