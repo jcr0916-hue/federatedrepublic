@@ -151,7 +151,7 @@ No person, wherever located, may be returned, expelled, or extradited by the Rep
 
 ### §2.1 — The Legat Consul — Domain and Term
 
-To hold the office of Legat Consul, a person must have been a citizen for at least 7 years at the time of taking office. The Legat Consul holds authority over military command, force employment, foreign affairs, external intelligence (§2.3), trade agreements (§2.4), and indigenous nation relations (Article XVI).
+To hold the office of Legat Consul, a person must have been a citizen for at least 7 years at the time of taking office. The Legat Consul holds authority over military command, force employment, foreign affairs, external intelligence (§2.3), trade agreements (§2.4), and Indigenous nation relations (Article XVI).
 
 - **Time limits:**
   - To hold the office of Legat Consul, a person must have been a citizen for at least 7 years at the time of taking office
@@ -177,7 +177,7 @@ The Legat Consul may veto legislation raising a genuine constitutional concern w
 
 ### §2.4 — Legat Consul International Agreements
 
-The Legat Consul negotiates and concludes treaties and trade agreements, subject to §3.6. The Legat Consul must consult the Civic Consul on trade and indigenous agreements bearing on domestic interests; the Civic Consul's response is advisory.
+The Legat Consul negotiates and concludes treaties and trade agreements, subject to §3.6. The Legat Consul must consult the Civic Consul on trade and Indigenous agreements bearing on domestic interests; the Civic Consul's response is advisory.
 
 - **Cross-refs:** §3.6
 
@@ -1028,6 +1028,8 @@ Indigenous nations hold sovereignty that precedes the Republic. This sovereignty
 
 (1) At ratification, the Republic formally notifies every nation on the founding register of its rights under this section. (2) During the founding admission period established by the ratified founding arrangements, each recognized Indigenous nation may elect the founding status options provided by this section through its own lawful democratic or traditional governance process.
 
+- **Thresholds:**
+  - the nation and Legislature must negotiate an incorporation agreement ratified by 2/3 of both chambers
 - **Cross-refs:** §15.6, §20.3
 
 ### §16.3 — Treaty Supremacy and Continuity
@@ -1038,7 +1040,7 @@ Indigenous nations hold sovereignty that precedes the Republic. This sovereignty
 
 ### §16.4 — Post-Founding Recognition
 
-(1) A people asserting sovereignty preceding the Republic may petition for recognition under this section. The JMC must investigate the claim against the recognition criteria established in §16.1 and publish its findings to the NRS.
+(1) A people asserting sovereignty preceding the Republic may petition for recognition under this section. The JMC must investigate the claim against the recognition criteria established in §16.1.
 
 - **Cross-refs:** §16.1, §16.3
 
@@ -1055,6 +1057,10 @@ Indigenous nations hold sovereignty that precedes the Republic. This sovereignty
 
 (1) This Constitution may be amended through the parliamentary path or through citizen initiative. Every member's vote on any amendment is published to the NRS.
 
+- **Thresholds:**
+  - (2) A parliamentary amendment requires approval by 2/3 of both chambers
+  - State Ratification requires approval by 2/3 of the States
+  - Popular Ratification requires approval by 2/3 of votes cast in a national referendum
 - **Time limits:**
   - Upon verification of the required signatures, the Elections Panel must administer a national referendum within 180 days
 - **Cross-refs:** §1.16.a, §10.1, §11.1, §13.1, §15.7.a, §17.3, §3.10, §9.1, §9.2, §9.4
@@ -1070,7 +1076,7 @@ No Consul signature or veto applies to an amendment. An amendment takes effect u
 
 - **Time limits:**
   - The JM has 30 days following parliamentary approval or verification of a citizen initiative's required petition signatures to publish its findings
-- **Cross-refs:** §1.16.a, §17.3
+- **Cross-refs:** §1.16.a
 
 ### §17.4 — Supremacy of This Constitution
 
@@ -1255,4 +1261,8 @@ Selected short clauses extracted verbatim. This index is not exhaustive; consult
 | §15.6 | Voluntary Incorporation | Upon confirmation, the entity and the Legislature negotiate an incorporation agreement specifying a transition period not exceeding 48 months, which the Legislature ratifies by 2/3 of both chambers |
 | §15.9 | Voluntary State Independence | Stage One requires the State legislature to resolve by 2/3 majority to submit the independence question to the State's eligible voters |
 | §15.9 | Voluntary State Independence | If either chamber fails to achieve 2/3 or fails to vote within 90 days, the petition lapses |
+| §16.2 | Founding Status Election | the nation and Legislature must negotiate an incorporation agreement ratified by 2/3 of both chambers |
+| §17.1 | Amendment Paths | (2) A parliamentary amendment requires approval by 2/3 of both chambers |
+| §17.1 | Amendment Paths | State Ratification requires approval by 2/3 of the States |
+| §17.1 | Amendment Paths | Popular Ratification requires approval by 2/3 of votes cast in a national referendum |
 

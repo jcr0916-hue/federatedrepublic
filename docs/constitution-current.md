@@ -105,7 +105,7 @@ No person, wherever located, may be returned, expelled, or extradited by the Rep
 
 ### §2.1 — The Legat Consul — Domain and Term
 
-To hold the office of Legat Consul, a person must have been a citizen for at least 7 years at the time of taking office. The Legat Consul holds authority over military command, force employment, foreign affairs, external intelligence (§2.3), trade agreements (§2.4), and indigenous nation relations (Article XVI). Operational decisions within this domain belong to the Legat Consul. The Legat Consul serves a four-year term. No person may serve more than 12 years as Legat Consul. A person who serves any portion of a term, by election or succession, may not seek election at the next election for that office. Upon term expiration, all authority transfers immediately to the incoming Legat Consul.
+To hold the office of Legat Consul, a person must have been a citizen for at least 7 years at the time of taking office. The Legat Consul holds authority over military command, force employment, foreign affairs, external intelligence (§2.3), trade agreements (§2.4), and Indigenous nation relations (Article XVI). Operational decisions within this domain belong to the Legat Consul. The Legat Consul serves a four-year term. No person may serve more than 12 years as Legat Consul. A person who serves any portion of a term, by election or succession, may not seek election at the next election for that office. Upon term expiration, all authority transfers immediately to the incoming Legat Consul.
 
 ### §2.2 — Military Authorization Framework
 
@@ -125,7 +125,7 @@ The Legat Consul may veto legislation raising a genuine constitutional concern w
 
 ### §2.4 — Legat Consul International Agreements
 
-The Legat Consul negotiates and concludes treaties and trade agreements, subject to §3.6. The Legat Consul must consult the Civic Consul on trade and indigenous agreements bearing on domestic interests; the Civic Consul's response is advisory.
+The Legat Consul negotiates and concludes treaties and trade agreements, subject to §3.6. The Legat Consul must consult the Civic Consul on trade and Indigenous agreements bearing on domestic interests; the Civic Consul's response is advisory.
 
 ### §2.4.a — Domain Officers
 
@@ -317,7 +317,7 @@ The Legislature must maintain an ethics process capable of sanctioning and refer
 
 Treaties and compact agreements require ratification by 2/3 of the full seated Senate. Trade agreements concluded by the Legat Consul take effect upon approval by an absolute majority of the full seated membership of both chambers. Neither chamber may amend the terms of a concluded international agreement. If the Senate disputes the Legat Consul's classification of an instrument as a trade agreement, it is treated as a treaty pending resolution, and the Senate or Legat Consul may seek expedited SC determination.
 
-The Legat Consul may initiate treaty withdrawal by notice. Withdrawal requires affirmation by 2/3 of the full seated Senate within the period defined by statute, not exceeding 90 days of the notice; absent affirmation, the notice lapses. Treaties with recognized indigenous nations under Article XVI may not be unilaterally withdrawn.
+The Legat Consul may initiate treaty withdrawal by notice. Withdrawal requires affirmation by 2/3 of the full seated Senate within the period defined by statute, not exceeding 90 days of the notice; absent affirmation, the notice lapses. Treaties with recognized Indigenous nations under Article XVI may not be unilaterally withdrawn.
 
 ### §3.7 — Legislative Process and Passage
 
@@ -1097,7 +1097,7 @@ Where a State's constitutional government has become incapable of exercising gov
 
 ### §16.1 — Acknowledgment of Prior Sovereignty and Recognition
 
-Indigenous nations hold sovereignty that precedes the Republic. This sovereignty is acknowledged, not granted, and the Republic may not extinguish it. The Republic deals with recognized indigenous nations as sovereign nations. A recognized indigenous nation, wherever that term appears in this Constitution, means a nation that, as of Day Zero, held a treaty with, a compact with, or formal recognition from a predecessor government, or a nation recognized under §16.4. A nation omitted from the founding register may appeal to the SC within the period defined by statute on the sole ground that the predecessor record was misapplied. Recognition confers no territorial rights of itself.
+Indigenous nations hold sovereignty that precedes the Republic. This sovereignty is acknowledged, not granted, and the Republic may not extinguish it. The Republic deals with recognized Indigenous nations as sovereign nations. A recognized Indigenous nation, wherever that term appears in this Constitution, means a nation that, as of Day Zero, held a treaty with, a compact with, or formal recognition from a predecessor government, or a nation recognized under §16.4. A nation omitted from the founding register may appeal to the SC within the period defined by statute on the sole ground that the predecessor record was misapplied. Recognition confers no territorial rights of itself.
 
 Indigenous nation membership and Republic citizenship are compatible and independent statuses.
 
@@ -1107,7 +1107,7 @@ Indigenous nation membership and Republic citizenship are compatible and indepen
 
 (2) During the founding admission period established by the ratified founding arrangements, each recognized Indigenous nation may elect the founding status options provided by this section through its own lawful democratic or traditional governance process.
 
-The nation may elect Associated Community status, remaining a fully sovereign political community in a consensual compact relationship under Article XX, or Territorial Integration under Article XV with the ordinary Statehood pathway available. An election for Territorial Integration constitutes the petition and confirmation otherwise required by §15.6; the nation and Legislature must negotiate an incorporation agreement ratified by two-thirds of both chambers. A nation independently qualifying for direct founding-State entry under Article XIX may pursue that route during the founding admission period.
+The nation may elect Associated Community status, remaining a fully sovereign political community in a consensual compact relationship under Article XX, or Territorial Integration under Article XV with the ordinary Statehood pathway available. An election for Territorial Integration constitutes the petition and confirmation otherwise required by §15.6; the nation and Legislature must negotiate an incorporation agreement ratified by 2/3 of both chambers. A nation independently qualifying for direct founding-State entry under Article XIX may pursue that route during the founding admission period.
 
 (3) A recognized Indigenous nation that does not elect integration during the founding admission period remains a sovereign independent nation, treated as an Associated Community pending conclusion or confirmation of a compact under Article XX. That default relationship does not constitute consent to terms the nation has not agreed to. After the founding admission period, the nation may seek admission under procedures available to independent nations.
 
@@ -1129,17 +1129,17 @@ A community that subsequently becomes an independent sovereign nation may establ
 
 The Legat Consul and the Indigenous nation must determine an appropriate successor arrangement through mutual agreement.
 
-(3) The EM must audit and report on the Republic's compliance with its treaty obligations under this section. The frequency and procedures of such audits are established by statute.
+(3) The EM must audit and report on the Republic's compliance with its treaty obligations under this section.
 
 ### §16.4 — Post-Founding Recognition
 
 (1) A people asserting sovereignty preceding the Republic may petition for recognition under this section.
 
-The JMC must investigate the claim against the recognition criteria established in §16.1 and publish its findings to the NRS.
+The JMC must investigate the claim against the recognition criteria established in §16.1.
 
 (2) Upon receipt of a petition supported by the JMC's findings, the Legat Consul must determine whether recognition is granted and publish the decision and its reasons to the NRS.
 
-A declined claim may be reconsidered upon presentation of material new evidence. Procedures and deadlines for recognition decisions are established by statute.
+A declined claim may be reconsidered upon presentation of material new evidence.
 
 (3) Recognition under this section establishes the nation as a recognized sovereign legal person and activates the Republic's applicable obligations under §16.3.
 
@@ -1153,8 +1153,6 @@ Disputes arising under those arrangements are subject to judicial review under A
 
 (2) The Republic must undertake compact negotiations with a recognized Indigenous nation holding Associated Community status and must conduct those negotiations in good faith.
 
-Procedures for initiating negotiations are established by statute.
-
 ---
 
 ## Article XVII — Constitutional Amendments
@@ -1163,11 +1161,11 @@ Procedures for initiating negotiations are established by statute.
 
 (1) This Constitution may be amended through the parliamentary path or through citizen initiative. Every member's vote on any amendment is published to the NRS.
 
-(2) A parliamentary amendment requires approval by two-thirds of the full seated membership of both legislative chambers.
+(2) A parliamentary amendment requires approval by 2/3 of both chambers.
 
 The proposing body must specify whether the amendment proceeds through State Ratification or Popular Ratification and establish a definite period for ratification in accordance with statute.
 
-State Ratification requires approval by two-thirds of the States. Popular Ratification requires approval by two-thirds of votes cast in a national referendum.
+State Ratification requires approval by 2/3 of the States. Popular Ratification requires approval by 2/3 of votes cast in a national referendum.
 
 The ratification period established for an amendment remains fixed throughout its consideration.
 
@@ -1177,7 +1175,7 @@ Upon verification of the required signatures, the Elections Panel must administe
 
 An amendment rejected by the voters may not be reinitiated in substantially the same form within five years, unless materially changed.
 
-(4) Amendment of the following provisions requires Popular Ratification regardless of the amendment's origin: the Monitor selection mechanisms and independence protections (§9.2–§9.4), the Monitor information-only mandate and non-dependency principle (§9.1), the sufficiency-of-resources protection for the Monitors under §3.10, the NRS architecture and permanence requirements (§10.1), the Elections Panel and NRS Panel independence (§11.1), the designation of non-derogable rights (§1.16.a) and the limit on amendments extinguishing them (§17.3(3)), the reversion of authority to the States and Territories (§15.7.a), and this subsection. A Citizen Initiative Amendment satisfies this requirement through its own referendum under paragraph (3).
+(4) Amendment of the following provisions requires Popular Ratification regardless of the amendment's origin: the Monitor selection mechanisms and independence protections (§9.2–§9.4), the Monitor information-only mandate and non-dependency principle (§9.1), the sufficiency-of-resources protection for the Monitors under §3.10, the NRS architecture and permanence requirements (§10.1), the Elections Panel and NRS Panel independence (§11.1), the designation of non-derogable rights (§1.16.a) and the limit on amendments extinguishing them (§17.3(3)), the reversion of authority to the States and Territories (§15.7.a), and this subsection. A Citizen Initiative Amendment satisfies this requirement through its own referendum under subsection (3).
 
 An amendment that modifies the substance or legal effect of a provision protected under this subsection requires Popular Ratification, regardless of where the amendment is placed in this Constitution.
 
@@ -1189,9 +1187,9 @@ No Consul signature or veto applies to an amendment. An amendment takes effect u
 
 (1) A proposed constitutional amendment must identify the provisions it repeals or modifies.
 
-An amendment ratified in accordance with this Constitution is interpreted consistently with existing provisions wherever reasonably possible. Where an irreconcilable conflict exists, the later amendment governs to the extent of the conflict, subject to the protections established by §17.3(3).
+An amendment ratified in accordance with this Constitution is interpreted consistently with existing provisions wherever reasonably possible. Where an irreconcilable conflict exists, the later amendment governs to the extent of the conflict, subject to the protections established by subsection (3).
 
-(2) The JM must examine each proposed constitutional amendment for consistency with this Constitution and publish its findings to the NRS.
+(2) The JM must examine each proposed constitutional amendment for consistency with this Constitution.
 
 The JM has 30 days following parliamentary approval or verification of a citizen initiative's required petition signatures to publish its findings.
 

@@ -387,6 +387,29 @@ Article IX:
 - **Check:** §9.5 and §10.1(2) publish every Monitor finding and assessment and every determination. §15.2.a(2) already sets the full-seated majority for Provisional status, and §15.2.a(1) and (4) already give the Senate the decision and move it to the Assembly on inaction. Meaning unchanged.
 - **Checked, no change:** publication that sets a timing or an effect stays (§15.3(2) takes effect on publication; §15.5.a(2)'s deadline; §15.9(2) starts the Stage Two clock). §15.2.a(5)'s "All determinations remain subject to judicial review" covers Territory determinations that §15.2(7) and §15.3(3) do not.
 
+## Proposed amendment 23 — Language review: Articles XVI and XVII
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-16-261206`.
+
+**Scope (old → new):**
+Article XVI:
+1. "indigenous" → "Indigenous" throughout the Constitution (§2.1, §2.4, §3.6, §16.1; the text already used "Indigenous" 14 times).
+2. §16.2(2): "ratified by two-thirds of both chambers" → "ratified by 2/3 of both chambers".
+3. §16.3(3): delete "The frequency and procedures of such audits are established by statute."
+4. §16.4(1): "against the recognition criteria established in §16.1 and publish its findings to the NRS." → "against the recognition criteria established in §16.1."
+5. §16.4(2): delete "Procedures and deadlines for recognition decisions are established by statute."
+6. §16.5(2): delete "Procedures for initiating negotiations are established by statute."
+
+Article XVII:
+7. §17.1(2): "two-thirds of the full seated membership of both legislative chambers" → "2/3 of both chambers"; "two-thirds of the States" → "2/3 of the States"; "two-thirds of votes cast" → "2/3 of votes cast".
+8. §17.1(4): "under paragraph (3)" → "under subsection (3)".
+9. §17.3(1): "subject to the protections established by §17.3(3)" → "by subsection (3)".
+10. §17.3(2): "for consistency with this Constitution and publish its findings to the NRS." → "for consistency with this Constitution." (the 30-day publication rule that follows is kept).
+
+### Rationale
+- **Check:** §3.10 already sets procedure by statute unless the text says otherwise (as in amendments 14 and 18); §9.5 and §10.1(2) publish every Monitor and JMC finding; §3.7 counts 2/3 of a chamber from full seated membership. Meaning unchanged.
+- **Checked, no change:** §16.5(1)'s judicial review of predecessor arrangements is kept, because the arrangements are with sovereign nations and the line removes doubt about whether they can be heard. §16.4(2)'s published reasons and §17.1(1)'s published member votes cover records §10.1(2) does not list. The unnumbered continuation paragraphs inside numbered subsections in Articles XVI and XVII are left as they are.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.

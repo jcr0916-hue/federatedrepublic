@@ -153,7 +153,7 @@ const TOPICS = [
       'constitutional amendment process',
       'amendment process',
     ],
-    answer: 'The Constitution has two amendment paths. A parliamentary amendment requires two-thirds of the full seated membership of both chambers and then either State Ratification or Popular Ratification as specified by the proposing body. A citizen-initiative amendment uses the two-phase petition process in §17.1 and then goes directly to a national referendum under the higher constitutional thresholds stated there.',
+    answer: 'The Constitution has two amendment paths. A parliamentary amendment requires 2/3 of both chambers and then either State Ratification or Popular Ratification as specified by the proposing body. A citizen-initiative amendment uses the two-phase petition process in §17.1 and then goes directly to a national referendum under the higher constitutional thresholds stated there.',
     sections: [
       ['§17.1', 'Parliamentary and citizen-initiative amendment paths'],
     ],
