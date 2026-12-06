@@ -7,7 +7,7 @@
 > because the hand-written version drifted 25% out of sync and invented a threshold that
 > does not exist in the constitution.
 >
-> **20 articles · 177 provisions**
+> **20 articles · 178 provisions**
 
 ---
 
@@ -26,7 +26,7 @@
 - **Article XI — NRS Panel and Elections Panel**  ·  §11.1–§11.3  (4 provisions)
 - **Article XII — Social State and Economic Rights**  ·  §12.1–§12.6  (9 provisions)
 - **Article XIII — Direct Democracy**  ·  §13.1–§13.2  (2 provisions)
-- **Article XIV — Military Authorization and Accountability**  ·  §14.1–§14.5  (4 provisions)
+- **Article XIV — Military Authorization and Accountability**  ·  §14.1–§14.5  (5 provisions)
 - **Article XV — Territorial Structure and Statehood**  ·  §15.1–§15.10  (15 provisions)
 - **Article XVI — Indigenous Sovereignty**  ·  §16.1–§16.5  (5 provisions)
 - **Article XVII — Constitutional Amendments**  ·  §17.1–§17.4  (4 provisions)
@@ -869,7 +869,13 @@ Military force may be used only for two purposes: protection of the Republic’s
 
 A law authorizing military operations must establish their purposes and scope and provide for the orderly withdrawal of deployed personnel and fulfillment of obligations arising from the operation. The Legat Consul must provide a proposed plan of action and budget, including provision for those responsibilities.
 
-- **Cross-refs:** §2.14
+- **Cross-refs:** §14.2.a, §2.14
+
+### §14.2.a — Declaration of War
+
+(1) The Legislature may by law declare war against a named state or a specifically identified organized armed force. The declaration must state which purpose under §14.1 it serves and is an authorization of military operations under §14.2, whose purposes and scope are that purpose and the named adversary.
+
+- **Cross-refs:** §14.1, §14.2, §2.2
 
 ### §14.4 — Treaty-Based Military Authorization
 

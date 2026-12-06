@@ -1478,6 +1478,10 @@
     ],
     "links": [
       {
+        "url": "scenario-the-declared-war.html",
+        "label": "Continues in: The Declared War — the Legislature declares war"
+      },
+      {
         "url": "scenario-the-second-renewal.html",
         "label": "Compare: The Changed Mission — expanding an authorized operation"
       },
@@ -1488,6 +1492,49 @@
       {
         "url": "scenario-organized-third.html",
         "label": "Compare: The Organized Third — the optional referendum petition"
+      }
+    ]
+  },
+  "scenario-the-declared-war": {
+    "summary": "Year 17, four years after The Unpopular War. Teskara seizes islands held by Ostrel, an old friend of the Republic but not an ally, and begins driving out the islanders. The Legislature declares war. What a declaration lets the Legat Consul do, what it cannot make the war about, and how the Senate ends it.",
+    "provisions": [
+      {
+        "ref": "§14.2.a",
+        "label": "Declaration of War"
+      },
+      {
+        "ref": "§14.1",
+        "label": "Authorized Purposes for Military Force"
+      },
+      {
+        "ref": "§2.2",
+        "label": "Military Authorization Framework"
+      },
+      {
+        "ref": "§14.2",
+        "label": "Defense Authorization and Allocation"
+      },
+      {
+        "ref": "§1.16.a",
+        "label": "Non-Derogable Rights"
+      },
+      {
+        "ref": "§3.6",
+        "label": "Treaties and Trade Agreements"
+      }
+    ],
+    "links": [
+      {
+        "url": "scenario-the-unpopular-war.html",
+        "label": "Before this: The Unpopular War — a war started alone under §2.2"
+      },
+      {
+        "url": "scenario-the-second-renewal.html",
+        "label": "Compare: The Changed Mission — scope fixed by an ordinary authorization"
+      },
+      {
+        "url": "quicksheet-article-2.html",
+        "label": "Keep the Article II — The Dual Executive Quick Sheet"
       }
     ]
   },
