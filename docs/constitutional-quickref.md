@@ -496,7 +496,7 @@ Where removal of a parent or guardian would deprive a child of their primary car
 
 ### §6.1 — The Two-Stage Immigration System
 
-Legal residency requires sponsorship under the applicable State or federal framework, followed by federal certification, except as otherwise provided by this Constitution. States retain discretion over whom they sponsor but may not apply sponsorship criteria that violate §1.6.
+Legal residency requires sponsorship under the applicable State or federal framework, followed by federal certification, unless this Constitution provides otherwise. States retain discretion over whom they sponsor but may not apply sponsorship criteria that violate §1.6.
 
 - **Cross-refs:** §1.17, §1.6
 

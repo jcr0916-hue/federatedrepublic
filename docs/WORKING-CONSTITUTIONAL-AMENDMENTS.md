@@ -270,6 +270,18 @@ While operations under this section continue, the Legat Consul must brief the Se
 - **Check:** §3.10 already provides that where this Constitution directs that a federal function be established, the obligation is fulfilled by statute unless otherwise specified, and §3.9 gives statute an independent agency's organization. Meaning unchanged.
 - **Checked, no change:** §5.1.a's "No law may leave a citizen without a State or Territory" binds State law too, so "law" stays.
 
+## Proposed amendment 15 — Language review: Article VI
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-6-261206`.
+
+**Scope (old → new):**
+1. §6.1: "followed by federal certification, except as otherwise provided by this Constitution." → "followed by federal certification, unless this Constitution provides otherwise."
+
+### Rationale
+- **Check:** "unless this Constitution provides otherwise" is the form §3.7 and §3.9 use. Meaning unchanged.
+- **Put to the editor:** whether §6.3(5)'s "The Legislature must provide for their jurisdiction and proceedings by statute" restates §3.10 and §4.1.
+- **Checked, no change:** §6.2(3) and §6.3(4) both give appointed counsel, but for different proceedings (removal and challenges under §6.2; asylum under §6.3). §6.3(6)'s "full §1.18 protection from the moment of contact" fixes when protection starts for unaccompanied minors.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.
