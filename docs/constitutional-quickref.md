@@ -796,6 +796,8 @@ The Republic is a social state. Every Inhabitant, meaning every person present w
 
 The Monetary Authority is a constitutionally mandated independent agency under §3.9.a, governed by §3.9 except as this section provides. It is responsible for monetary policy, currency issuance, fiscal integrity certification, and the National Endowment functions assigned by this Article.
 
+- **Thresholds:**
+  - Principal decision-makers exercising the Monetary Authority's constitutional authority must be selected through an independent candidate process and confirmed by 2/3 of the Senate
 - **Cross-refs:** §3.9, §3.9.a
 
 ### §12.1.b — Monetary Authority Reporting
@@ -813,7 +815,7 @@ The Monetary Authority publishes a State of the Economy report to the NRS, the A
 
 ### §12.2.a — Extraordinary Defensive Expenditure
 
-Where an active or imminent attack requires immediate defensive expenditure beyond available appropriations, and the Assembly is unable to act, the Legat Consul may authorize expenditure necessary for the immediate defense of the Republic. The Legat Consul must report such expenditure to the Speaker of the Assembly without undue delay.
+Where an active or imminent attack requires immediate defensive expenditure beyond available appropriations, and the Assembly is unable to act, the Legat Consul may authorize expenditure necessary for the immediate defense of the Republic. The Legat Consul must report such expenditure to the Assembly Speaker without undue delay.
 
 
 ### §12.3 — Taxing Power and National Revenue Fund
@@ -824,7 +826,7 @@ The Legislature has exclusive authority to levy taxes, duties, and tariffs by st
 
 ### §12.4 — National Endowment
 
-The National Endowment is a constitutionally established reserve fund that backstops the Republic’s social state obligations under §12.1 during a Severe Revenue Contraction — a decline in national revenue that meets a threshold the Monetary Authority defines and publishes to the NRS before applying it, as certified by the Monetary Authority. The Endowment operates independently of the annual budget process and is…
+The National Endowment is a constitutionally established reserve fund that backstops the Republic's social state obligations under §12.1 during a Severe Revenue Contraction — a decline in national revenue that meets a threshold the Monetary Authority defines and publishes to the NRS before applying it, as certified by the Monetary Authority. The Endowment operates independently of the annual budget process and is…
 
 - **Cross-refs:** §12.1
 
@@ -835,7 +837,7 @@ No State or Territory may impose requirements on goods, services, or economic ac
 
 ### §12.6 — Fiscal Equalization
 
-The Legislature must establish by statute a fiscal equalization mechanism ensuring that every State and Territory has fiscal capacity reasonably sufficient to fulfill the Social State obligations under §12.1 and the rights guaranteed under Article I. The Executive Monitor must audit and review the mechanism's compliance with constitutional requirements, publish its findings to the NRS, and submit them to the…
+The Legislature must establish by statute a fiscal equalization mechanism ensuring that every State and Territory has fiscal capacity reasonably sufficient to fulfill the social state obligations under §12.1 and the rights guaranteed under Article I. The Executive Monitor must audit and review the mechanism's compliance with constitutional requirements and submit its findings to the Speakers of both chambers and…
 
 - **Cross-refs:** §12.1
 
@@ -1248,6 +1250,7 @@ Selected short clauses extracted verbatim. This index is not exhaustive; consult
 | §9.3 | Monitor General Selection | All Monitor General confirmations follow the same process: the nominated or lottery-selected candidate is confirmed by national popular vote at the next federal electoral period by simple majority |
 | §9.9 | Constitutional Officer Removal | Removal for permanent incapacity requires approval by 2/3 of each chamber and by both Consuls |
 | §9.9 | Constitutional Officer Removal | Removal requires 2/3 of each chamber, on grounds established by statute |
+| §12.1.a | The Monetary Authority | Principal decision-makers exercising the Monetary Authority's constitutional authority must be selected through an independent candidate process and confirmed by 2/3 of the Senate |
 | §15.4 | Voluntary Devolution and Merger | Upon approval, the State and the Legislature negotiate a restructuring agreement, which takes effect upon ratification by 2/3 of the full seated Senate |
 | §15.6 | Voluntary Incorporation | The petition requires a resolution adopted by the entity's own legislature by 2/3 majority, confirmed by a citizen referendum achieving a simple majority on at least 50% participation |
 | §15.6 | Voluntary Incorporation | Upon confirmation, the entity and the Legislature negotiate an incorporation agreement specifying a transition period not exceeding 48 months, which the Legislature ratifies by 2/3 of both chambers |
