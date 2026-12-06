@@ -791,11 +791,11 @@ Government records may be classified only where required to protect national sec
 
 (5) Each panel may adopt temporary technical measures in response to imminent security threats or system failures within its domain, under any procedure statute establishes or, absent statute, by majority vote of its seated members. Such measures may not change electoral rules, timelines, or NRS record permanence, and expire after 72 hours. A panel may adopt a further measure only on a fresh published determination of an imminent threat.
 
-(6) Where either Panel falls below the five-member floor, the remaining members may by majority vote designate qualified civil servants employed by that Panel as Acting members for the period defined by statute, not to exceed 180 days. Where the remaining members are unable to designate, the Civic Consul designates from the same group. Acting members designated by the Civic Consul may not at any time constitute a majority of the Panel's seated membership. An Acting member exercises all authorities of a full member during the designation.
+(6) Where either panel falls below the five-member floor, the remaining members may by majority vote designate qualified civil servants employed by that panel as Acting members for the period defined by statute, not to exceed 180 days. Where the remaining members are unable to designate, the Civic Consul designates from the same group. Acting members designated by the Civic Consul may not at any time constitute a majority of the panel's seated membership. An Acting member exercises all authorities of a full member during the designation.
 
 ### §11.1.a — Constitutional Pool Framework
 
-(1) The Elections Panel maintains constitutional candidate pools and registries and administers constitutional selection lotteries under applicable constitutional and statutory requirements. The Joint Monitor Council audits compliance with those requirements. Pool records are publicly accessible through the NRS.
+(1) The Joint Monitor Council audits the Elections Panel's compliance with the constitutional and statutory requirements for candidate pools, registries, and selection lotteries. Pool records are publicly accessible through the NRS.
 
 (2) Each constitutional candidate pool must contain at least five eligible members. A deficiency must be published to the NRS, and the Elections Panel must take action to restore the pool under procedures established by statute.
 
@@ -811,7 +811,7 @@ The National Voting System must maintain three constitutionally required propert
 
 ### §11.3 — State Election Non-Compliance
 
-Where the Elections Panel finds through audit that a State's election administration materially fails to meet the federal election standards under §11.1 or the requirements of §11.2, it publishes the finding to the NRS and notifies the State formally. The State has the period defined by statute to cure the identified failures. Where the finding is made before an election, the Panel may withhold result certification for affected districts pending compliance or a special election under §7.2.a. Where the State does not cure within the cure period, the Elections Panel administers the relevant federal election directly within that State for that electoral period only; State administration then resumes automatically. Neither a finding of non-compliance nor withholding of certification affects the validity of votes cast.
+Where the Elections Panel finds through audit that a State's election administration materially fails to meet the federal election standards under §11.1 or the requirements of §11.2, it notifies the State formally. The State has the period defined by statute to cure the identified failures. Where the finding is made before an election, the Panel may withhold result certification for affected districts pending compliance or a special election under §7.2.a. Where the State does not cure within the cure period, the Elections Panel administers the relevant federal election directly within that State for that electoral period only; State administration then resumes automatically. Neither a finding of non-compliance nor withholding of certification affects the validity of votes cast.
 
 ---
 
