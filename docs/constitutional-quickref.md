@@ -954,10 +954,10 @@ A Territory resulting from devolution is deemed to have requested a Statehood Au
 
 ### §15.5.a — Remainder Viability
 
-(1) Where two or more petitions under §15.4 or §15.2 affecting different defined portions of the same Territory are certified within 90 days of one another, they are addressed together under paragraph (4). (2) Where paragraph (1) does not apply, the Joint Monitor Council must assess whether the remaining portion of a Territory could independently satisfy the constitutional requirements for Statehood and publish…
+(1) Where two or more petitions under §15.4 or §15.2 affecting different defined portions of the same Territory are certified within 90 days of one another, they are addressed together under subsection (4). (2) Where subsection (1) does not apply, the Joint Monitor Council must assess whether the remaining portion of a Territory could independently satisfy the constitutional requirements for Statehood and publish…
 
 - **Time limits:**
-  - 2 affecting different defined portions of the same Territory are certified within 90 days of one another, they are addressed together under paragraph (4)
+  - 2 affecting different defined portions of the same Territory are certified within 90 days of one another, they are addressed together under subsection (4)
   - The Assembly must make its determination within the period established by statute, not exceeding 90 days
 - **Cross-refs:** §15.2, §15.2.a, §15.4
 

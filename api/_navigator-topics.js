@@ -72,7 +72,7 @@ const TOPICS = [
       'statehood process',
       'territory to state',
     ],
-    answer: "A Territory starts by resolution or a qualifying citizen petition. All three Monitor findings complete an audit; the responsible legislative chamber determines compliance. Two qualifying audits must be completed within the two-year windows and receive affirmative determinations under §§15.2 and 15.2.a. A timely completed audit remains eligible for decision afterward. The second affirmative determination creates Statehood immediately, subject to subdivision viability where applicable; no separate admission act follows.",
+    answer: "A Territory starts by resolution or a qualifying citizen petition. All three Monitor findings complete an audit; the responsible chamber determines compliance. Two qualifying audits must be completed within the two-year windows and receive affirmative determinations under §§15.2 and 15.2.a. A timely completed audit remains eligible for decision afterward. The second affirmative determination creates Statehood immediately, subject to subdivision viability where applicable; no separate admission act follows.",
     sections: [["§15.2", "Initiation, completed audit records, qualification periods and Statehood"], ["§15.2.a", "Affirmative legislative decisions, exclusive transfer on delay and judicial enforcement"]],
   },
   {

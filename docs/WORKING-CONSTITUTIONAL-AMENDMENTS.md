@@ -371,6 +371,22 @@ Article IX:
 - **Check:** §13.1(1) already lets citizens repeal enacted legislation; only the appropriations point was new. §13.2(3) already makes an enacted initiative "subject to this Constitution as any statute is", so §4.5's judicial review and standing rules apply to it. A section cites its own units as subsections. Meaning unchanged.
 - **Checked, no change:** "publish its reasons to the NRS" in §13.1(5) and §13.2(1) adds a duty to give reasons, which §10.1(2) does not.
 
+## Proposed amendment 22 — Language review: Article XV
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-15-261206`.
+
+**Scope (old → new):**
+1. §15.2(2): "within its constitutional mandate and publish its findings to the NRS." → "within its constitutional mandate."; "The responsible legislative chamber" → "The responsible chamber".
+2. §15.2(7): "supported by the required majority and published to the NRS." → "supported by the required majority."
+3. §15.3(2): "The Senate must determine whether" → "The Senate must determine under §15.2.a whether"; "Entry into Provisional status requires a majority of the full seated membership of the deciding chamber and takes effect upon publication" → "Entry into Provisional status takes effect upon publication"; delete "The Senate must decide under §15.2.a; on Senate inaction authority transfers to the Assembly under that section."
+4. §15.4(3): "published to the NRS and considered by the Senate" → "considered by the Senate".
+5. §15.5.a: "paragraph (1)", "paragraph (4)" and "this paragraph" → "subsection" (five places); "Speakers of both legislative chambers" → "Speakers of both chambers"; "the responsible legislative chamber" → "the responsible chamber".
+6. §15.9(7): "ratified by the Senate by 2/3 of full seated membership" → "ratified by 2/3 of the full seated Senate".
+
+### Rationale
+- **Check:** §9.5 and §10.1(2) publish every Monitor finding and assessment and every determination. §15.2.a(2) already sets the full-seated majority for Provisional status, and §15.2.a(1) and (4) already give the Senate the decision and move it to the Assembly on inaction. Meaning unchanged.
+- **Checked, no change:** publication that sets a timing or an effect stays (§15.3(2) takes effect on publication; §15.5.a(2)'s deadline; §15.9(2) starts the Stage Two clock). §15.2.a(5)'s "All determinations remain subject to judicial review" covers Territory determinations that §15.2(7) and §15.3(3) do not.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.
