@@ -248,6 +248,17 @@ While operations under this section continue, the Legat Consul must brief the Se
 - **Editor:** Article III should cite the declaration of war, kept distinct from legislative authorization (decision card, "One line in §3.7"). Both instruments already pass under §3.7's default rule, so the line adds a citation, not a rule.
 - **Checked, no change:** §3.10's "federal law prevails" stays "law", because delegated measures under §3.11 are federal law too; "statute" would narrow it. The repeated special-election wording in §3.2(5) and §3.5(1) governs two different chambers.
 
+## Proposed amendment 13 — Language review: Article IV
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-4-261206`.
+
+**Scope (old → new):**
+1. §4.2(2): "may be removed only under paragraph (3)" → "may be removed only under subsection (3)".
+
+### Rationale
+- **Check:** numbered units are "subsections" under the review's conventions. Meaning unchanged.
+- **Checked, no change:** §4.2(3) and §4.3.a state the same legislative removal rule for two different offices; citing one from the other would not shorten either. §4.5(4)'s guarantee of a judicial forum for every category of legal injury differs from §1.1's personal right to a remedy. "SC" and "Supreme Court" both appear in the text; that is left as it is.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.

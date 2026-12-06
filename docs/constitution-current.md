@@ -361,7 +361,7 @@ The Republic's judiciary consists of district courts, appellate courts, and the 
 
 (1) The Civic Consul must nominate inferior court judges from the Judicial Pool under §11.1.a without undue delay following a vacancy. The Senate confirms by a majority of its full seated membership.
 
-(2) Inferior court judges serve a single non-renewable 12-year term and may be removed only under paragraph (3). Disagreement with a decision is not grounds for removal.
+(2) Inferior court judges serve a single non-renewable 12-year term and may be removed only under subsection (3). Disagreement with a decision is not grounds for removal.
 
 (3) The Legislature may remove an inferior court judge by 2/3 of both chambers for serious misconduct, abuse of office, or permanent incapacity; the Legislature's determination that grounds exist is final. A judge may also be removed through a statutory judicial-discipline process under SC oversight on conduct- or competence-based grounds. No Monitor finding is prerequisite to either process.
 
