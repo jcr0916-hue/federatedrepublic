@@ -16,3 +16,12 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Quiet thread accepted (0148):** a second unanswered request for access confirmation to one upper gate. It stays a coordination matter: no finding about the road or operator. Registered in the new `RECORDS-REGISTER.md`. Could grow into the spring-clearing access question in the desk's open "first question of spring" assignment.
 - **New canon:** none. No named people, places or outlets.
 - **Next time:** another high-pass entry should wait for a reply or the spring clearing plan; use other Territorial Authority bodies (a valley municipality, a Territorial health services office return).
+
+## 2026-12-06 — The High Pass and the First Ballot Question (inbox `cb735b85`): ACCEPT with edits, staged as news 154 (worldSeq 201)
+
+- **What is new since the desk's last piece on this thread:** the transport office's second unanswered access request (NRS-Y14-0148) and the Authority's record that no pass is open (NRS-Y14-0146); the piece adds the Territory's first local outlet and two outside candidates asked about a Territory without a senator.
+- **Worked:** unnamed town and gate, no Authority response invented, no clearing date or election day, Compact Article 9(2) and 12(1) quoted accurately, both candidates qualified in the record (Ostrow, NRS-Y14-0016; Saremi, news 119), ferry detail as published, and a plain closing on two open calendars.
+- **Corrected:** "are to file" became "should file" (NRS 117 says should); "took effect" became "take effect", with the Authority's own record that no pass is open; the access sentence now says what NRS 236 says (the transport office asked the road's operator twice; no response; no finding); pronouns for Ostrow and Saremi removed (none is established in the record); closing line trimmed. Notes ledger and the "four Assembly seats" claim checked against the Compact (Art. 12(1)) and the Verdmont brief.
+- **New canon:** *The Verdmont Crier* (Territory outlet) and Sanne Korbas (reporter), both added to `_data/worldRegistry.json`; no near-names.
+- **Next time:** the GO asked for two candidates for the same Assembly seat and a dispatcher and shopkeeper; this draft used two outside candidates and no residents. It passed on a general question, but a follow-up should put a Verdmont resident or freight operator in front of the closure, and should not repeat candidate quotes. Verdmont has no qualified candidate in the record yet, and none may be created before a Panel notice.
+

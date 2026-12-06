@@ -30,3 +30,4 @@ The draft is the inbox submission (its JSON, or the story text saved to a file).
 | news 151 · Korda · Waiting for the Other Shore to Name a Voice | 469 | 436 | 97 | 64 | 29 | 18% |
 | news 152 · Norvane · The Ledger and the Ridge, Kept Apart at Ostel Bay | 482 | 426 | 140 | 84 | 44 | 25% |
 | news 153 · Partisan Media · A Ballot Should Not Carry a Résumé | 712 | 694 | 27 | 9 | 4 | 3% |
+| news 154 · Verdmont · The High Pass and the First Ballot Question | 467 | 485 | 83 | 101 | 43 | 19% |
