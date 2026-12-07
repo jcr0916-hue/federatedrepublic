@@ -929,7 +929,7 @@ Except under a declaration of war (§14.2.a), military force may be used only fo
 
 A statute authorizing military operations must establish their purposes and scope and provide for the orderly withdrawal of deployed personnel and fulfillment of obligations arising from the operation. The Legat Consul must provide a proposed plan of action and budget, including provision for those responsibilities. Within the authorized purposes and appropriations, the Legat Consul exercises military command and must conduct operations within the law. Expanding the authorized purposes or scope requires further legislative authorization, except as §14.2.a provides.
 
-The Senate reviews authorized operations against their legislative authorization. The Legat Consul must report to it on their conduct, progress, and continuing objectives and on material changes in their conduct or circumstances, and the Senate may require an updated operational plan, additional reporting, and explanations.
+The Senate reviews authorized operations against their legislative authorization. The Legat Consul must report to it on their conduct, progress, and continuing objectives and on material changes in their conduct or circumstances, and the Senate may require an updated operational plan, additional reporting, and explanations. Except as §14.2.a provides, the Senate may terminate a statute authorizing military operations by absolute majority of the full seated Senate.
 
 The Assembly must appropriate funds for military operations under Article XII and review military expenditures against those appropriations. The Legat Consul must keep the Civic Consul informed of military expenditure and its domestic budgetary implications through the Council of Ministers under §2.14. The Executive Monitor independently audits military expenditure, including intelligence activities supporting those operations.
 
@@ -943,7 +943,7 @@ Expiration or withdrawal of authorization or appropriations ends authority to pu
 
 (3) A declaration confers no authority over persons, property, or institutions within the Republic beyond the conduct of military operations against the named adversary. It does not itself derogate any right, impose conscription, extend any term, or postpone any election.
 
-(4) A declaration lapses two years after enactment unless renewed by statute for a further period of no more than two years. It ends earlier upon a majority vote of the Senate terminating it or upon the Legat Consul's published determination that hostilities with the named adversary have ended.
+(4) A declaration lapses two years after enactment unless renewed by statute for a further period of no more than two years. It ends earlier upon a resolution ending it adopted by absolute majority of the full seated membership of both chambers, which is not subject to veto, or upon the Legat Consul's published determination that hostilities with the named adversary have ended.
 
 ### §14.4 — Treaty-Based Military Authorization
 
