@@ -1,0 +1,19 @@
+# State page combined news feed
+
+- **Branch:** `claude/project-thread-4bhxbk`
+- **Purpose:** John found State news confusing because it appeared in three lists on each State profile. He chose (2026-12-07) one combined feed, and asked for different colors for State and national items.
+
+## Shipped
+- `_includes/state-profile.njk`: the separate "<State> State Record" and "In the public record" lists are replaced by one "What's happening in <State>" feed. It shows the ten newest records tagged with the State, with at most four routine State record entries. State record items are gold and labeled "State record". National items (newspapers, court, dispatches, National Record System) are navy and carry their own label. Links go to the full place archive and the State's record system.
+- Federal scenarios and historical tests are grouped under one "<State>'s past" heading. The "Explore <State>" rail moved to the end of the page, and its duplicate "What is happening" card became a link to the State's provisions and historical tests.
+- `eleventy.config.mjs`: added the `stateFeed` and `stateFeedTop` filters and removed the unused `stateCoverage` and `stateRecords` filters.
+- `docs/torenthia/PUBLISHING.md`: updated the record-system and jurisdiction-discovery notes.
+
+## Tests
+- Eleventy build passed (617 files). Passing suites: sites, torenthia-look, state-tests, related-rail, cross-links, world-publishing, world-published, world-coverage, state-constitution-display and vercel-routes (63 tests, 0 failures). Every State page was checked for 4 gold and 3–6 navy items.
+
+## Notes
+- Desk filings need no changes: the feed is built from the existing `worldJurisdictions` and `worldRecordSystem` metadata.
+- Rejected alternatives: tabs (would hide content) and simply tidying the three lists (would still leave three lists).
+- Territory profiles (Solara, Morantine) were not changed.
+- Branch disposition: pending the rolling cleanup after merge.
