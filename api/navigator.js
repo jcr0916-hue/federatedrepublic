@@ -19,7 +19,7 @@ const SCENARIOS = [
   {title:'Ordinary Law',file:'scenario-ordinary.html',kw:['assembly','budget','bill','formation','nrs','ordinary']},
   {title:'The Stalemate',file:'scenario-coordination-failure.html',kw:['lc','cc','domain','domain dispute','conflict','coordination','dual executive','council of ministers','cyberattack','grid','suspended']},
   {title:'The Alliance Clause',file:'scenario-alliance-clause.html',kw:['military','treaty','lc','deploy','alliance','defense','foreign']},
-  {title:'The Decapitation',file:'scenario-decapitation.html',kw:['decapitation','continuity','state emergency council','emergency designee','succession','strike','attack','reversion','2.9.a','15.7.a']},
+  {title:'The Decapitation',file:'scenario-decapitation.html',kw:['decapitation','continuity','state emergency council','emergency designee','succession','strike','attack','reversion','2.9.a','15.7.a','7.15']},
   {title:'The Recall',file:'scenario-the-recall.html',kw:['recall','removal','legat consul','referendum','participation','turnout','2.13','abuse of office']},
   {title:'The Other Veto',file:'scenario-the-other-veto.html',kw:['security veto','legat veto','intelligence','override','2.3.a','veto','lapse']},
   {title:'The Flood',file:'scenario-the-flood.html',kw:['flood','natural disaster','domestic emergency','cross-domain assistance','operational lead','postpone','postponement','2.14.b','7.2.a']},
