@@ -501,6 +501,21 @@ Article XX:
 - **Rejected:** counting no mid-term start at all (a senator filling an early vacancy could add almost six uncharged years); fixing the Legat Consul alone.
 - **Prompted by:** the editor's question of 7 December 2026 about a Senate Speaker succeeding mid-term.
 
+## Proposed amendment 30 — Stopping military action
+
+**Status (7 December 2026):** Proposed; awaiting the editor's approval. Constitutional History entry `stopping-military-action-261207`.
+
+**Scope (old → new):**
+1. §14.2, second paragraph: new last sentence: "Except as §14.2.a provides, the Senate may terminate a statute authorizing military operations by absolute majority of the full seated Senate."
+2. §14.2.a(4): "It ends earlier upon a majority vote of the Senate terminating it or upon the Legat Consul's published determination…" → "It ends earlier upon a resolution ending it adopted by absolute majority of the full seated membership of both chambers, which is not subject to veto, or upon the Legat Consul's published determination…"
+3. §14.2.a(5), new: "The Senate may by majority vote place operations under a declaration in a defense posture, limiting them to protection of the Republic's territory, citizens, and treaty allies. The defense posture continues until a resolution ending the declaration is adopted or fails in either chamber."
+
+### Rationale
+- **Editor (7 December 2026):** oversight and stopping should scale with how the action began. The Legat Consul's own action (§2.2) has steady oversight and is easy to stop (Senate majority, unchanged). An authorization is a law, so it is a little harder to stop. A war should be hard to end on a whim: it ends by a vote of both chambers, not subject to veto, because that is the people saying the war is done. The Senate alone can put a war into a defense posture, which forces that vote. Closing every loophole is not the goal; politics does the rest.
+- **Check:** before this change the ladder ran backwards: a Senate majority could end a war, but an authorization could end only by repeal statute or loss of appropriations, so it could run indefinitely. The defense posture needs no deadline: it holds until the vote is taken, so the war's supporters must win that vote to restore its full scope. "Resolution" keeps the vote outside §2.3.a and §2.7, which reach bills. The two-year lapse, §2.2 and its alert-posture vote, oversight, and §3.7 thresholds are unchanged; the editor kept the same threshold for declaring war as for authorizing operations, since a higher bar would push legislators toward authorizations.
+- **Rejected:** a higher threshold to declare war; 2/3 of the full seated Senate to end an authorization (floated, then set to absolute majority so it sits between §2.2 and war); a two-year sunset on authorizations; requiring authorizations to name an adversary; phrases such as "limited in scope" or "cannot substitute for war" (already covered by §14.1 and §14.2, or unenforceable); ending a war by statute (open to veto).
+- **Prompted by:** the editor's question of 7 December 2026 on how §14.2 and §14.2.a differ.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.

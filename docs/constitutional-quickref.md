@@ -876,6 +876,8 @@ Except under a declaration of war (§14.2.a), military force may be used only fo
 
 A statute authorizing military operations must establish their purposes and scope and provide for the orderly withdrawal of deployed personnel and fulfillment of obligations arising from the operation. The Legat Consul must provide a proposed plan of action and budget, including provision for those responsibilities.
 
+- **Thresholds:**
+  - a provides, the Senate may terminate a statute authorizing military operations by absolute majority of the full seated Senate
 - **Cross-refs:** §14.2.a, §2.14
 
 ### §14.2.a — Declaration of War
@@ -1259,6 +1261,7 @@ Selected short clauses extracted verbatim. This index is not exhaustive; consult
 | §9.9 | Constitutional Officer Removal | Removal for permanent incapacity requires approval by 2/3 of each chamber and by both Consuls |
 | §9.9 | Constitutional Officer Removal | Removal requires 2/3 of each chamber, on grounds established by statute |
 | §12.1.a | The Monetary Authority | Principal decision-makers exercising the Monetary Authority's constitutional authority must be selected through an independent candidate process and confirmed by 2/3 of the Senate |
+| §14.2 | Defense Authorization and Allocation | a provides, the Senate may terminate a statute authorizing military operations by absolute majority of the full seated Senate |
 | §15.4 | Voluntary Devolution and Merger | Upon approval, the State and the Legislature negotiate a restructuring agreement, which takes effect upon ratification by 2/3 of the full seated Senate |
 | §15.6 | Voluntary Incorporation | The petition requires a resolution adopted by the entity's own legislature by 2/3 majority, confirmed by a citizen referendum achieving a simple majority on at least 50% participation |
 | §15.6 | Voluntary Incorporation | Upon confirmation, the entity and the Legislature negotiate an incorporation agreement specifying a transition period not exceeding 48 months, which the Legislature ratifies by 2/3 of both chambers |
