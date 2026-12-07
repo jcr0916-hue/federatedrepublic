@@ -195,6 +195,8 @@ No civil servant, military member, or person exercising federal authority may co
 
 (5) A successor serves the remainder of the term. Service through full succession counts toward the 12-year limit.
 
+(6) §2.16(5) applies to full succession. A successor who declines keeps their Senate seat, and the service does not count under §2.1 or subsection (5).
+
 ### §2.9.a — State Emergency Council
 
 (1) At each federal electoral period, the Elections Panel must publish to the NRS a public-lot ordered list of States. Each State is represented for this purpose by its constitutionally designated head of state or, absent one, its presiding legislative officer.

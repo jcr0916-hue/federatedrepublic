@@ -473,6 +473,18 @@ Article XX:
 - **Editor (7 December 2026):** the Senate is briefed and reviews, and the Assembly funds; the text supports this but should say it more clearly. Chose "Reorganize only" on the decision card.
 - **Check:** every duty and power is kept; only order and wording change. The Senate still cannot end an ordinary authorization alone. It can return defensive operations to alert posture (§2.2) and end a declaration of war (§14.2.a(4)); an ordinary authorization ends by its terms, by repeal or referendum, or when the Assembly withholds funds. Adding a Senate stop for ordinary authorizations was offered as a separate option and not chosen. Meaning unchanged.
 
+## Proposed amendment 28 — Declining full Legat Consul succession
+
+**Status (7 December 2026):** Adopted under the editor's decision of 7 December 2026 (decision card, "Yes, apply §2.16(5) to §2.9"); Constitutional History entry `legat-succession-decline-261207`.
+
+**Scope (old → new):**
+1. §2.9: new subsection (6): "§2.16(5) applies to full succession. A successor who declines keeps their Senate seat, and the service does not count under §2.1 or subsection (5)."
+
+### Rationale
+- **Editor:** a successor holds the office from the moment of succession without an oath (§2.9(1), §7.15), but should be able to decline it unless they are the last available successor. Previously only acting service under §2.16 could be declined; a full successor could leave only by resigning, which vacated their Senate seat, counted toward the 12-year limit, and barred them from the next election under §2.1.
+- **Check:** reuses §2.16(5) by citation instead of restating it, so the 48-hour window, NRS publication, acceptance by silence and the last-successor rule are identical for both kinds of succession. The office still vests at once, so §2.9(4)'s chain-of-command rule is unaffected. Orders issued before a decline remain valid.
+- **Prompted by:** The Decapitation, which wrongly tied the successor's military command to an oath (fixed in PR #511).
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.

@@ -233,6 +233,7 @@ No civil servant, military member, or person exercising federal authority may co
 
 (1) Full succession activates upon the Legat Consul's death, resignation, or removal. The Senate Speaker holds the office from that moment.
 
+- **Cross-refs:** §2.1, §2.16
 
 ### §2.9.a — State Emergency Council
 
