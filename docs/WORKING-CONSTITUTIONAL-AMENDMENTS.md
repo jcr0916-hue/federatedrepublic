@@ -89,7 +89,7 @@ The Executive Monitor must audit and review the mechanism's compliance with cons
 
 ## Proposed amendment 5 — Staggered terms run on a fixed clock
 
-**Status (2 December 2026):** Adopted by the editor's decisions of 2 December 2026 and applied to the Constitution in the same pull request; Constitutional History entry `fixed-term-clock-261202`. Retained here for its rationale notes.
+**Status (2 December 2026):** Adopted and applied to the Constitution in the same pull request; Constitutional History entry `fixed-term-clock-261202`. Retained here for its rationale notes.
 
 **Scope:** Number the existing §7.9 text as paragraph (1) and add paragraph (2). Replace §4.4(5). Add one sentence to §9.3 after "For a scheduled succession, … the precise moment the incumbent's term concludes." Preserve the rest of §4.4, §9.3, §9.1.d, the Court's twelve-year and the Monitors' ten-year non-renewable terms, and §4.4.a.
 
@@ -111,8 +111,8 @@ Where a term concludes before a successor is confirmed, the next term begins und
 
 - **Gap:** Neither office had a rule for a term ending on schedule with no confirmed successor. For the Monitors, §9.1.d supplies an acting officer but "the remainder of the original term" is empty once that term has ended. For the Court, §4.4(4) supplies a Temporary Associate Justice, and "a justice's term runs from confirmation" let each delay push a seat out of its class. Raised by the 2 December 2026 scenario review (Deadlock, Long Count).
 - **Design decision:** The term belongs to the office, not the person ("the king is dead, long live the king"). This matches the Legat Consul: authority transfers immediately on term expiration (§2.1) and a successor serves the remainder of the term (§2.9(5)).
-- **One home:** The editor asked whether the fixed clock applies to the judges too, and chose to state it once and apply it where relevant (One Home Rule, `docs/CONSTITUTIONAL-DESIGN-PRINCIPLES.md`). §7.9 is the provision that says when a mandate may be shorter than its stated length, so the rule sits there and §4.4(5) and §9.3 point to it.
-- **Reach:** Only terms the Constitution itself fixes and staggers or spaces: Supreme Court justices (§4.3) and Monitor Generals (§9.3). Elected offices already run on the §7.2 calendar. The Monetary Authority's staggered terms are set by statute under §12.1.a and §3.9; the editor directed that the Legislature decide how they run. Inferior judges' terms are not staggered.
+- **One home:** The fixed clock applies to the judges too. It is stated once and applied where relevant (One Home Rule, `docs/CONSTITUTIONAL-DESIGN-PRINCIPLES.md`). §7.9 is the provision that says when a mandate may be shorter than its stated length, so the rule sits there and §4.4(5) and §9.3 point to it.
+- **Reach:** Only terms the Constitution itself fixes and staggers or spaces: Supreme Court justices (§4.3) and Monitor Generals (§9.3). Elected offices already run on the §7.2 calendar. The Monetary Authority's staggered terms are set by statute under §12.1.a and §3.9, so the Legislature decides how they run. Inferior judges' terms are not staggered.
 - **§7.9(1):** A late successor serves less than a full term. Paragraph (2) states that it is the Constitution that shortens the term, so paragraph (1) is satisfied.
 - **Spacing:** The fixed clock keeps the Court's staggered classes and the 18-month spacing between the three Monitor General terms from drifting with each delayed confirmation.
 - **Pool eligibility:** A late Monitor General successor is treated as having served a full term and may not re-enter any Monitor General pool, because the person was confirmed to the scheduled term. The narrower same-capacity bar stays limited to remainder service after an unscheduled vacancy. A former justice can never re-enter the Judicial Pool (§4.2.a), so the Court needs no counting rule.
@@ -122,7 +122,7 @@ Where a term concludes before a successor is confirmed, the next term begins und
 
 ## Proposed amendment 6 — Senate briefing on defensive operations
 
-**Status (6 December 2026):** Adopted by the editor's decision of 6 December 2026 and applied to the Constitution in the same pull request; Constitutional History entry `defensive-operations-briefing-261206`. Retained here for its rationale notes.
+**Status (6 December 2026):** Adopted and applied to the Constitution in the same pull request; Constitutional History entry `defensive-operations-briefing-261206`. Retained here for its rationale notes.
 
 **Scope:** Add one sentence at the start of the third paragraph of §2.2, before "The Senate may, by majority vote, direct that defensive military operations return to an alert posture…". Preserve the rest of §2.2, §2.3 and Article XIV.
 
@@ -133,14 +133,14 @@ While operations under this section continue, the Legat Consul must brief the Se
 ### Rationale and testing notes for future Constitutional History entry
 
 - **Gap:** The Senate holds the alert-posture brake on defensive operations the Legat Consul starts alone, but had no right to the evidence. §14.2 reporting covers only operations authorized by law; §2.3 briefings concern intelligence operations. Found by the scenario `scenario-the-unpopular-war.html` (Actor Test: a check with no information is a weak check).
-- **Editor's wording (6 December 2026):** the Legat Consul "must brief the Senate in whatever fashion the two parties establish," not confined to a whole-Senate briefing; a Senate committee may handle day-to-day briefings.
+- **Wording (6 December 2026):** the Legat Consul "must brief the Senate in whatever fashion the two parties establish," not confined to a whole-Senate briefing; a Senate committee may handle day-to-day briefings.
 - **Process Symmetry:** follows §2.3's existing "in the manner the Legat Consul and the Senate determine."
 - **Failure state:** the duty binds even if the two sides never settle a form; only the form is left to agreement, and the Senate sets its own procedures (§3.5(3)). No default form was added (Graceful Degradation limit: no fallback for a fallback).
 - **Downstream updates at release:** `constitution_data.json`, `docs/constitution-current.md`, `annotated.html`, `annotations.json` (§2.2 edited; §2.3, §14.4, §19.3.a re-hashed), `search-index.js`, the PDF, `quicksheet-article-2.html` and its PDF, `diagrams.html`, `api/_navigator-topics.js`, the Unpopular War scenario, and a Constitutional History entry.
 
 ## Proposed amendment 7 — Declaration of war
 
-**Status (6 December 2026):** Adopted by the editor's decision of 6 December 2026 (decision card: "Declared war, Senate can end it"); Constitutional History entry `declaration-of-war-261206`. Retained here for its rationale notes.
+**Status (6 December 2026):** Adopted (decision card: "Declared war, Senate can end it"); Constitutional History entry `declaration-of-war-261206`. Retained here for its rationale notes.
 
 **Scope:** Add §14.2.a after §14.2. In §14.2, the sentence on expanded purposes or scope gains "except as §14.2.a provides for a declaration of war." Preserve the rest of §14.2, §2.2, §14.1, §14.4 and §14.5.
 
@@ -156,7 +156,7 @@ While operations under this section continue, the Legat Consul must brief the Se
 
 ### Rationale and testing notes for future Constitutional History entry
 
-- **Question (editor, 6 December 2026):** should there be a general declaration of war for long-term operations, with more freedom of action, perhaps ended by a Senate majority? Raised after the scenario `scenario-the-unpopular-war.html`.
+- **Question (6 December 2026):** should there be a general declaration of war for long-term operations, with more freedom of action, perhaps ended by a Senate majority? Raised after the scenario `scenario-the-unpopular-war.html`.
 - **Options set aside:** (1) Only broaden §14.2 so a law may cover operations against a named adversary. This is the smallest change, but it gives no new way to end a war. (2) A declaration shielded from the §13.1 optional referendum. It is steadier in a long war but removes the voters' direct check, which the Unpopular War scenario shows working.
 - **Freedom traded for tenure:** scope is set by the Legat Consul within the purpose and adversary; in exchange, a two-year lapse with renewals of no more than two years, a Senate simple-majority stop (same as the §2.2 alert-posture direction), and a Legat Consul determination that hostilities have ended.
 - **Bad-Faith Test:** subsection (3) keeps "war" from unlocking domestic power. Derogation stays under §1.16 and §1.16.a, conscription under §1.4 and separate statute, and postponement only under §7.2.a.
@@ -166,7 +166,7 @@ While operations under this section continue, the Legat Consul must brief the Se
 
 ## Proposed amendment 8 — A declaration of war states its own purpose
 
-**Status (6 December 2026):** Adopted by the editor's decision of 6 December 2026 (decision card: "Own justification, with a floor"). Applied in the PR that adds this entry; Constitutional History entry `declaration-own-purpose-261206`. Retained here for its rationale notes.
+**Status (6 December 2026):** Adopted (decision card: "Own justification, with a floor"). Applied in the PR that adds this entry; Constitutional History entry `declaration-own-purpose-261206`. Retained here for its rationale notes.
 
 **Scope:**
 - §14.2.a(1): "The declaration must state which purpose under §14.1 it serves" becomes "The declaration must state its purpose, which need not be one of those in §14.1". "A declaration that names no specific adversary is void" becomes "…no specific adversary or states no purpose is void."
@@ -177,17 +177,17 @@ While operations under this section continue, the Legat Consul must brief the Se
 
 ### Rationale and testing notes for future Constitutional History entry
 
-- **Editor's view (6 December 2026):** a declaration of war differs from defensive or ordinary operations. It passes both chambers and is subject to both Consuls' vetoes, so the justification is what the law says it is. Political checks remedy an unpopular war: the Senate's majority stop vote and the Assembly's funding. Tying declarations to §14.1 would only push the Legislature to invent a pretext that fits it. Keeping §14.1 as a strict limit on defensive and executive-initiated operations, without a formal declaration, gives it real teeth and keeps its legitimacy.
+- **Rationale (6 December 2026):** a declaration of war differs from defensive or ordinary operations. It passes both chambers and is subject to both Consuls' vetoes, so the justification is what the law says it is. Political checks remedy an unpopular war: the Senate's majority stop vote and the Assembly's funding. Tying declarations to §14.1 would only push the Legislature to invent a pretext that fits it. Keeping §14.1 as a strict limit on defensive and executive-initiated operations, without a formal declaration, gives it real teeth and keeps its legitimacy.
 - **Floor:** annexation and installing a government are barred because no later Senate vote or funding cut can undo them. An earlier session removed a §14.1 prohibited-purposes list (installing a government, resource extraction, ideological imposition) as redundant. Declarations are now the one route without a fixed purpose, so two of those limits return, on declarations only.
 - **Stress test results:**
   - Conflict found and fixed: §2.2 required every non-defensive operation to be "within the purposes permitted by §14.1".
-  - Accepted, with the editor told: resource seizure or a long occupation short of annexation is not barred, and is left to the political checks. A purpose that is stated but vague passes, as long as some purpose is stated. Restoring a friendly state's own government in its own territory is not "installing a government in another state". Annexation dressed as voluntary incorporation runs into §15.6(3), which forbids any constitutional officer to induce or coerce it.
-- **Editor's decisions on the stress test (6 December 2026):** no further limits. Resource seizure and long occupation are left to the voters and the courts; the Constitution should not specify which operations a government may choose, and elected representatives are trusted with that. The Senate's majority stop vote stays without Civic Consul approval: requiring it was considered and rejected because it would mix the two executive domains.
+  - Accepted, noting: resource seizure or a long occupation short of annexation is not barred, and is left to the political checks. A purpose that is stated but vague passes, as long as some purpose is stated. Restoring a friendly state's own government in its own territory is not "installing a government in another state". Annexation dressed as voluntary incorporation runs into §15.6(3), which forbids any constitutional officer to induce or coerce it.
+- **Decisions on the stress test (6 December 2026):** no further limits. Resource seizure and long occupation are left to the voters and the courts; the Constitution should not specify which operations a government may choose, and elected representatives are trusted with that. The Senate's majority stop vote stays without Civic Consul approval: requiring it was considered and rejected because it would mix the two executive domains.
 - **Downstream updates at release:** `constitution_data.json`, `docs/constitution-current.md`, `docs/constitutional-quickref.md`, `annotated.html`, `annotations.json` (§2.2, §14.1 and §14.2.a edited; §2.3, §14.2, §14.4, §14.5 and §19.3.a re-hashed), `search-index.js`, the PDF, `quicksheet-article-2.html` and its PDF, `diagrams.html`, `api/_navigator-topics.js`, `scenario-the-declared-war.html`, `_data/scenarioBridges.json`, and a Constitutional History entry.
 
 ## Proposed amendment 9 — Trim the war-power additions
 
-**Status (6 December 2026):** Adopted at the editor's request of 6 December 2026; Constitutional History entry `declaration-redundant-sentence-261206`.
+**Status (6 December 2026):** Adopted; Constitutional History entry `declaration-redundant-sentence-261206`.
 
 **Scope (old → new):**
 1. §14.2.a(2): delete "Operations against any other adversary or for any other purpose require their own authorization."
@@ -201,26 +201,26 @@ While operations under this section continue, the Legat Consul must brief the Se
 9. §14.2.a(1): "The Legislature may by law declare war" → "The Legislature may by statute declare war"; §14.2.a(4): "renewed by law" → "renewed by statute".
 
 ### Rationale
-- **Editor:** "The authorization requires a purpose with a stated adversary, full stop. We should avoid unnecessary language." Then: check the new additions as a whole for similar language, and keep the document's language conventions.
+- **Direction:** "The authorization requires a purpose with a stated adversary, full stop. We should avoid unnecessary language." Then: check the new additions as a whole for similar language, and keep the document's language conventions.
 - **Check:** §14.2.a(1) makes the stated purpose and the named adversary the declaration's purposes and scope under §14.2, which requires further legislative authorization beyond them; §14.1 opens with the declaration exception; §14.2's withdrawal rule applies to the end of any authorization; Repeal is ordinary lawmaking. The Constitution says "by statute" 83 times and "by law" 10 times; "further legislative authorization" is §14.2's existing phrase. Meaning unchanged.
-- **Kept on purpose:** the (3) sentence that a declaration does not itself derogate any right, impose conscription, extend any term or postpone any election (the editor kept it as an explicit guard); the void sentence in (1), matching §14.1; "under this section" in §14.1; "without further legislative authorization" in (2), which marks the difference from §14.2; "by statute" in (1), because the document distinguishes statutes from chamber resolutions and the declaration's hurdle is both chambers plus the Consuls' veto.
+- **Kept on purpose:** the (3) sentence that a declaration does not itself derogate any right, impose conscription, extend any term or postpone any election (kept as an explicit guard); the void sentence in (1), matching §14.1; "under this section" in §14.1; "without further legislative authorization" in (2), which marks the difference from §14.2; "by statute" in (1), because the document distinguishes statutes from chamber resolutions and the declaration's hurdle is both chambers plus the Consuls' veto.
 
 ## Proposed amendment 10 — Language review: Article I
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-1-261206`. The review's conventions are in `docs/CONSTITUTIONAL-DESIGN-PRINCIPLES.md` ("Language conventions").
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-1-261206`. The review's conventions are in `docs/CONSTITUTIONAL-DESIGN-PRINCIPLES.md` ("Language conventions").
 
 **Scope (old → new):**
 1. §1.3: "by an agent or officer of the Republic, nor by any person acting at the direction or with the acquiescence of the Republic." → "by the Republic or by anyone acting at its direction or with its acquiescence." (§1.18's wording for the same actors.)
 2. §1.4: "civil emergency duties required by law" → "civil emergency duties required by statute".
 
 ### Rationale
-- **Editor:** avoid repeating language unless necessary, cite defining provisions instead of restating them, keep the document's conventions, and change no meaning.
+- **Direction:** avoid repeating language unless necessary, cite defining provisions instead of restating them, keep the document's conventions, and change no meaning.
 - **Check:** the Republic acts only through its agents and officers, so §1.3 reaches the same actors; §1.4's duties are imposed by statute.
-- **Kept on purpose:** §1.16.a's discrimination list (editor's decision, 6 December 2026). It is the only restatement of §1.6 in the document, and citing §1.6 would add disability, age and economic status to an absolute emergency bar. The rest of Article I has no repetition that a citation would remove.
+- **Kept on purpose:** §1.16.a's discrimination list (decision, 6 December 2026). It is the only restatement of §1.6 in the document, and citing §1.6 would add disability, age and economic status to an absolute emergency bar. The rest of Article I has no repetition that a citation would remove.
 
 ## Proposed amendment 11 — Language review: Article II
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-2-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-2-261206`.
 
 **Scope (old → new):**
 1. §2.2: delete "Operations beyond immediate defensive authority require an authorizing law supported by a proposed plan of action and budget."
@@ -231,12 +231,12 @@ While operations under this section continue, the Legat Consul must brief the Se
 
 ### Rationale
 - **Check:** §2.2's first paragraph already requires legislative authorization under Article XIV for anything beyond defense, and §14.2 already requires the Legat Consul's plan of action and budget. "Senate Speaker" has no "Speaker of the Senate" counterpart in the text, so the short form is the standard. The stray §2.6.a sentence belongs to (6). Meaning unchanged.
-- **Put to the editor:** whether §2.2's last paragraph (the Legat Consul "exercises military command and determines strategy, tactics, and methods ...") restates §2.1 and §14.2. The editor cut it; applied with amendment 12.
+- **Question:** whether §2.2's last paragraph (the Legat Consul "exercises military command and determines strategy, tactics, and methods ...") restates §2.1 and §14.2. Cut; applied with amendment 12.
 - **Kept on purpose:** §2.2's "legislative authorization under Article XIV", which covers both a statute under §14.2 and a declaration of war under §14.2.a (PR #493); §2.9(5), which separates succession from acting service under §2.16(8).
 
 ## Proposed amendment 12 — Language review: Article III, and §2.2's command paragraph
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review, with the editor's decisions on §2.2 and §3.7; Constitutional History entry `language-review-article-3-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review, with decisions on §2.2 and §3.7; Constitutional History entry `language-review-article-3-261206`.
 
 **Scope (old → new):**
 1. §2.2: delete the last paragraph, "The Legat Consul exercises military command and determines strategy, tactics, and methods within constitutionally permitted defensive purposes or the purposes and scope authorized by law, subject to Article XIV."
@@ -244,13 +244,13 @@ While operations under this section continue, the Legat Consul must brief the Se
 3. §3.7: add after the first sentence, "This applies to a statute authorizing military operations (§14.2) and to a declaration of war (§14.2.a)."
 
 ### Rationale
-- **Editor:** §2.2's last paragraph is a restatement (decision card, "Cut it"). §2.1 gives the Legat Consul military command and operational decisions; the purpose limits are §2.2's first paragraph and §14.1–§14.2.
-- **Editor:** Article III should cite the declaration of war, kept distinct from legislative authorization (decision card, "One line in §3.7"). Both instruments already pass under §3.7's default rule, so the line adds a citation, not a rule.
+- **Decision:** §2.2's last paragraph is a restatement (decision card, "Cut it"). §2.1 gives the Legat Consul military command and operational decisions; the purpose limits are §2.2's first paragraph and §14.1–§14.2.
+- **Decision:** Article III should cite the declaration of war, kept distinct from legislative authorization (decision card, "One line in §3.7"). Both instruments already pass under §3.7's default rule, so the line adds a citation, not a rule.
 - **Checked, no change:** §3.10's "federal law prevails" stays "law", because delegated measures under §3.11 are federal law too; "statute" would narrow it. The repeated special-election wording in §3.2(5) and §3.5(1) governs two different chambers.
 
 ## Proposed amendment 13 — Language review: Article IV
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-4-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-4-261206`.
 
 **Scope (old → new):**
 1. §4.2(2): "may be removed only under paragraph (3)" → "may be removed only under subsection (3)".
@@ -261,7 +261,7 @@ While operations under this section continue, the Legat Consul must brief the Se
 
 ## Proposed amendment 14 — Language review: Article V
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-5-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-5-261206`.
 
 **Scope (old → new):**
 1. §5.1.b: delete "Its content and administration are governed by statute."
@@ -272,19 +272,19 @@ While operations under this section continue, the Legat Consul must brief the Se
 
 ## Proposed amendment 15 — Language review: §6.3(5)
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-6-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-6-261206`.
 
 **Scope (old → new):**
 1. §6.1: "followed by federal certification, except as otherwise provided by this Constitution." → "followed by federal certification, unless this Constitution provides otherwise."
 
 ### Rationale
 - **Check:** "unless this Constitution provides otherwise" is the form §3.7 and §3.9 use. Meaning unchanged.
-- **Put to the editor:** whether §6.3(5)'s "The Legislature must provide for their jurisdiction and proceedings by statute" restates §3.10 and §4.1. The editor cut it; applied with amendment 25.
+- **Question:** whether §6.3(5)'s "The Legislature must provide for their jurisdiction and proceedings by statute" restates §3.10 and §4.1. Cut; applied with amendment 25.
 - **Checked, no change:** §6.2(3) and §6.3(4) both give appointed counsel, but for different proceedings (removal and challenges under §6.2; asylum under §6.3). §6.3(6)'s "full §1.18 protection from the moment of contact" fixes when protection starts for unaccompanied minors.
 
 ## Proposed amendment 16 — Language review: Article VII
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-7-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-7-261206`.
 
 **Scope (old → new):**
 1. §7.2.a: "by a two-thirds vote of each chamber of the Legislature" → "by 2/3 of each chamber".
@@ -296,7 +296,7 @@ While operations under this section continue, the Legat Consul must brief the Se
 
 ## Proposed amendment 17 — Language review: Article IX
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-9-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-9-261206`.
 
 **Scope (old → new):**
 Article VIII: reviewed, no change.
@@ -319,7 +319,7 @@ Article IX:
 
 ## Proposed amendment 18 — Language review: Article X
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-10-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-10-261206`.
 
 **Scope (old → new):**
 1. §10.1(8): delete "The Legislature defines technical standards for both systems by statute."
@@ -331,7 +331,7 @@ Article IX:
 
 ## Proposed amendment 19 — Language review: Article XI
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-11-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-11-261206`.
 
 **Scope (old → new):**
 1. §11.1.a(1): "The Elections Panel maintains constitutional candidate pools and registries and administers constitutional selection lotteries under applicable constitutional and statutory requirements. The Joint Monitor Council audits compliance with those requirements." → "The Joint Monitor Council audits the Elections Panel's compliance with the constitutional and statutory requirements for candidate pools, registries, and selection lotteries."
@@ -344,7 +344,7 @@ Article IX:
 
 ## Proposed amendment 20 — Language review: Article XII
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-12-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-12-261206`.
 
 **Scope (old → new):**
 1. §12.1.a: "confirmed by two-thirds of the Senate" → "confirmed by 2/3 of the Senate".
@@ -360,7 +360,7 @@ Article IX:
 
 ## Proposed amendment 21 — Language review: Article XIII
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-13-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-13-261206`.
 
 **Scope (old → new):**
 1. §13.1(1): "subject to §13.1(8)" → "subject to subsection (8)".
@@ -373,7 +373,7 @@ Article IX:
 
 ## Proposed amendment 22 — Language review: Article XV
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-15-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-15-261206`.
 
 **Scope (old → new):**
 1. §15.2(2): "within its constitutional mandate and publish its findings to the NRS." → "within its constitutional mandate."; "The responsible legislative chamber" → "The responsible chamber".
@@ -389,7 +389,7 @@ Article IX:
 
 ## Proposed amendment 23 — Language review: Articles XVI and XVII
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-16-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-16-261206`.
 
 **Scope (old → new):**
 Article XVI:
@@ -412,7 +412,7 @@ Article XVII:
 
 ## Proposed amendment 24 — Language review: Articles XVIII to XX
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-18-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-18-261206`.
 
 **Scope (old → new):**
 Article XVIII:
@@ -433,17 +433,17 @@ Article XX:
 
 ## Proposed amendment 25 — Language review: §6.3(5)
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-6-asylum-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-6-asylum-261206`.
 
 **Scope (old → new):**
 1. §6.3(5): delete "The Legislature must provide for their jurisdiction and proceedings by statute."
 
 ### Rationale
-- **Editor:** cut (decision card, 6 December 2026). §3.10 already fulfils every required federal function by statute, §4.1 gives the Legislature the jurisdiction of inferior courts, and §6.3(4) already refers to "the asylum proceedings statute". Meaning unchanged.
+- **Decision:** cut (decision card, 6 December 2026). §3.10 already fulfils every required federal function by statute, §4.1 gives the Legislature the jurisdiction of inferior courts, and §6.3(4) already refers to "the asylum proceedings statute". Meaning unchanged.
 
 ## Proposed amendment 26 — Language review: Article XIV
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-14-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-14-261206`.
 
 **Scope (old → new):**
 1. §14.2.a(1): "The declaration must state its purpose and is an authorization of military operations under §14.2, whose purposes and scope are that purpose and the named adversary. A declaration that names no specific adversary or states no purpose is void." → "The declaration must state its purpose. A declaration that names no specific adversary or states no purpose is void. Operations under a declaration are subject to §14.2, with the declared purpose and the named adversary as their purposes and scope and the declaration in place of their authorization."
@@ -454,13 +454,13 @@ Article XX:
 6. §14.5: "requires authorization by law" → "requires authorization by statute".
 
 ### Rationale
-- **Editor:** a declaration of war is its own instrument, distinct from legislative authorization (decision card, "Separate instruments", 6 December 2026). §14.2.a(1) no longer calls it an authorization; §14.2 still governs its operations, so plans, budgets, reporting, review, audit, appropriations and the withdrawal rule apply as before. §2.2 names both instruments, and §3.7 already cites both (amendment 12). Meaning unchanged.
+- **Decision:** a declaration of war is its own instrument, distinct from legislative authorization (decision card, "Separate instruments", 6 December 2026). §14.2.a(1) no longer calls it an authorization; §14.2 still governs its operations, so plans, budgets, reporting, review, audit, appropriations and the withdrawal rule apply as before. §2.2 names both instruments, and §3.7 already cites both (amendment 12). Meaning unchanged.
 - **Check:** "law" → "statute" or "authorized" follows the conventions; "authorized purposes or scope" avoids narrowing treaty-based operations (§14.4), whose scope comes from a treaty, not a statute. §9.5 and §10.1(2) publish Monitor findings. "Ratified under §3.6" names where a treaty is ratified.
 - **Checked, no change:** §14.5's "Such forces are subject to Article I" stays. Several Article I guarantees bind only the Republic (§1.3 reaches "the Republic or ... anyone acting at its direction"), so the sentence extends them to State forces. §14.2.a(4)'s "published determination" makes the end of a declaration turn on publication, so it stays.
 
 ## Proposed amendment 27 — §14.2 regrouped by role
 
-**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-14-roles-261206`.
+**Status (6 December 2026):** Adopted in the article-by-article language review; Constitutional History entry `language-review-article-14-roles-261206`.
 
 **Scope (old → new):**
 §14.2 regrouped into four paragraphs, with the same rules:
@@ -470,24 +470,24 @@ Article XX:
 4. End: "Expiration or withdrawal of authorization or appropriations ends authority to pursue the operation's objectives" (was "for a military operation terminates authority to pursue its objectives"); withdrawal sentence unchanged.
 
 ### Rationale
-- **Editor (7 December 2026):** the Senate is briefed and reviews, and the Assembly funds; the text supports this but should say it more clearly. Chose "Reorganize only" on the decision card.
+- **Direction (7 December 2026):** the Senate is briefed and reviews, and the Assembly funds; the text supports this but should say it more clearly. Chose "Reorganize only" on the decision card.
 - **Check:** every duty and power is kept; only order and wording change. The Senate still cannot end an ordinary authorization alone. It can return defensive operations to alert posture (§2.2) and end a declaration of war (§14.2.a(4)); an ordinary authorization ends by its terms, by repeal or referendum, or when the Assembly withholds funds. Adding a Senate stop for ordinary authorizations was offered as a separate option and not chosen. Meaning unchanged.
 
 ## Proposed amendment 28 — Declining full Legat Consul succession
 
-**Status (7 December 2026):** Adopted under the editor's decision of 7 December 2026 (decision card, "Yes, apply §2.16(5) to §2.9"); Constitutional History entry `legat-succession-decline-261207`.
+**Status (7 December 2026):** Adopted (decision card, "Yes, apply §2.16(5) to §2.9"); Constitutional History entry `legat-succession-decline-261207`.
 
 **Scope (old → new):**
 1. §2.9: new subsection (6): "§2.16(5) applies to full succession. A successor who declines keeps their Senate seat, and the service does not count under §2.1 or subsection (5)."
 
 ### Rationale
-- **Editor:** a successor holds the office from the moment of succession without an oath (§2.9(1), §7.15), but should be able to decline it unless they are the last available successor. Previously only acting service under §2.16 could be declined; a full successor could leave only by resigning, which vacated their Senate seat, counted toward the 12-year limit, and barred them from the next election under §2.1.
+- **Direction:** a successor holds the office from the moment of succession without an oath (§2.9(1), §7.15), but should be able to decline it unless they are the last available successor. Previously only acting service under §2.16 could be declined; a full successor could leave only by resigning, which vacated their Senate seat, counted toward the 12-year limit, and barred them from the next election under §2.1.
 - **Check:** reuses §2.16(5) by citation instead of restating it, so the 48-hour window, NRS publication, acceptance by silence and the last-successor rule are identical for both kinds of succession. The office still vests at once, so §2.9(4)'s chain-of-command rule is unaffected. Orders issued before a decline remain valid.
 - **Prompted by:** The Decapitation, which wrongly tied the successor's military command to an oath (fixed in PR #511).
 
 ## Proposed amendment 29 — Mid-term service and term limits
 
-**Status (7 December 2026):** Adopted under the editor's approval of 7 December 2026 (decision card, "Count terms; late starts are free", with the wording "Unless this Constitution expressly provides otherwise"); Constitutional History entry `mid-term-service-limits-261207`.
+**Status (7 December 2026):** Adopted (decision card, "Count terms; late starts are free", with the wording "Unless this Constitution expressly provides otherwise"); Constitutional History entry `mid-term-service-limits-261207`.
 
 **Scope (old → new):**
 1. §2.1: "No person may serve more than 12 years as Legat Consul." → "No person may serve more than three terms as Legat Consul."
@@ -496,24 +496,24 @@ Article XX:
 4. §7.4(3): new first sentence: "Unless this Constitution expressly provides otherwise, service that begins after the midpoint of a term does not count toward a term limit."
 
 ### Rationale
-- **Editor (7 December 2026):** a person who assumes an elected office mid-term should not lose a term for it, and nobody should be elected to a term they would have to leave before it ends. The rule covers all elected offices except the Civic Consul, who is elected by the Assembly and has no fixed term. Leaving early (resignation, removal and so on) still counts as a full term. States decide how their mid-term Senate vacancies are filled (§3.5(1)).
-- **Check:** under the 12-year cap, a Senate Speaker who succeeded with 1.5 years left and later won two terms reached 12 years 2.5 years into a third elected term, and the text did not say what happened then. Counting terms settles the question on Election Day, as §3.2(4) and §3.5(2) already do for the Assembly and Senate. The midpoint threshold keeps a long succession or an early vacancy fill from adding nearly a full uncharged term. §2.1's bar on the next election after any part of a term still applies to successors, so continuous tenure never exceeds about four years. The opening clause, reused from §7.4(4)–(5), ensures that Monitor Generals (§9.3, confirmed by popular vote) and judges (§4.2.a, §4.4(5)) keep their own rules, at the editor's direction. The Civic Consul's 12-year limit (§2.5(2), §2.6.a(3)) is unchanged.
+- **Direction (7 December 2026):** a person who assumes an elected office mid-term should not lose a term for it, and nobody should be elected to a term they would have to leave before it ends. The rule covers all elected offices except the Civic Consul, who is elected by the Assembly and has no fixed term. Leaving early (resignation, removal and so on) still counts as a full term. States decide how their mid-term Senate vacancies are filled (§3.5(1)).
+- **Check:** under the 12-year cap, a Senate Speaker who succeeded with 1.5 years left and later won two terms reached 12 years 2.5 years into a third elected term, and the text did not say what happened then. Counting terms settles the question on Election Day, as §3.2(4) and §3.5(2) already do for the Assembly and Senate. The midpoint threshold keeps a long succession or an early vacancy fill from adding nearly a full uncharged term. §2.1's bar on the next election after any part of a term still applies to successors, so continuous tenure never exceeds about four years. The opening clause, reused from §7.4(4)–(5), ensures that Monitor Generals (§9.3, confirmed by popular vote) and judges (§4.2.a, §4.4(5)) keep their own rules. The Civic Consul's 12-year limit (§2.5(2), §2.6.a(3)) is unchanged.
 - **Rejected:** counting no mid-term start at all (a senator filling an early vacancy could add almost six uncharged years); fixing the Legat Consul alone.
-- **Prompted by:** the editor's question of 7 December 2026 about a Senate Speaker succeeding mid-term.
+- **Prompted by:** a question of 7 December 2026 about a Senate Speaker succeeding mid-term.
 
 ## Proposed amendment 30 — Stopping military action
 
-**Status (7 December 2026):** Adopted under the editor's approval of 7 December 2026 (absolute majority of the Senate for authorizations; Senate consultation for all three kinds of action; adoption conditional on the three tests below passing, which they did). Constitutional History entry `stopping-military-action-261207`.
+**Status (7 December 2026):** Adopted (absolute majority of the Senate for authorizations; Senate consultation for all three kinds of action; adoption conditional on the three tests below passing, which they did). Constitutional History entry `stopping-military-action-261207`.
 
 **Scope (old → new):**
 1. §14.2, second paragraph: new last sentence: "Except as §14.2.a provides, the Senate may terminate a statute authorizing military operations by absolute majority of the full seated Senate."
 2. §14.2.a(4): "It ends earlier upon a majority vote of the Senate terminating it or upon the Legat Consul's published determination…" → "It ends earlier upon a resolution ending it adopted by absolute majority of the full seated membership of both chambers, which is not subject to veto, or upon the Legat Consul's published determination…"
 
 ### Rationale
-- **Editor (7 December 2026):** oversight and stopping should scale with how the action began. The Legat Consul's own action (§2.2) has steady oversight and is easy to stop (Senate majority, unchanged). An authorization is a law, so it is a little harder to stop. A war should be hard to end on a whim: it ends by a vote of both chambers, not subject to veto, because that is the people saying the war is done. Closing every loophole is not the goal; politics does the rest.
-- **Check:** before this change the ladder ran backwards: a Senate majority could end a war, but an authorization could end only by repeal statute or loss of appropriations, so it could run indefinitely. "Resolution" keeps the vote outside §2.3.a and §2.7, which reach bills. The two-year lapse, §2.2 and its alert-posture vote, oversight, and §3.7 thresholds are unchanged; the editor kept the same threshold for declaring war as for authorizing operations, since a higher bar would push legislators toward authorizations.
-- **Rejected:** a Senate "defense posture" vote limiting a war until both chambers vote (drafted, then dropped by the editor as raising more questions than it answered); a higher threshold to declare war; 2/3 of the full seated Senate to end an authorization (floated, then set to absolute majority so it sits between §2.2 and war); a two-year sunset on authorizations; requiring authorizations to name an adversary; phrases such as "limited in scope" or "cannot substitute for war" (already covered by §14.1 and §14.2, or unenforceable); ending a war by statute (open to veto).
-- **Prompted by:** the editor's question of 7 December 2026 on how §14.2 and §14.2.a differ.
+- **Direction (7 December 2026):** oversight and stopping should scale with how the action began. The Legat Consul's own action (§2.2) has steady oversight and is easy to stop (Senate majority, unchanged). An authorization is a law, so it is a little harder to stop. A war should be hard to end on a whim: it ends by a vote of both chambers, not subject to veto, because that is the people saying the war is done. Closing every loophole is not the goal; politics does the rest.
+- **Check:** before this change the ladder ran backwards: a Senate majority could end a war, but an authorization could end only by repeal statute or loss of appropriations, so it could run indefinitely. "Resolution" keeps the vote outside §2.3.a and §2.7, which reach bills. The two-year lapse, §2.2 and its alert-posture vote, oversight, and §3.7 thresholds are unchanged; the threshold for declaring war stays the same as for authorizing operations, since a higher bar would push legislators toward authorizations.
+- **Rejected:** a Senate "defense posture" vote limiting a war until both chambers vote (drafted, then dropped as raising more questions than it answered); a higher threshold to declare war; 2/3 of the full seated Senate to end an authorization (floated, then set to absolute majority so it sits between §2.2 and war); a two-year sunset on authorizations; requiring authorizations to name an adversary; phrases such as "limited in scope" or "cannot substitute for war" (already covered by §14.1 and §14.2, or unenforceable); ending a war by statute (open to veto).
+- **Prompted by:** a question of 7 December 2026 on how §14.2 and §14.2.a differ.
 - **Tests (test-conditions sheet: 40-seat Senate, absolute majority 21; 500-seat Assembly, 251):**
   1. *Legat Consul action (§2.2):* starts without a vote; notice to the Civic Consul and both Speakers, Senate briefings, timeline and budget to the Assembly. Stopped by a Senate majority of members voting (e.g. 15–12 with a quorum); §2.2 survives for a new attack. Pass.
   2. *Authorization (§14.2):* enacted by 251 and 21. Senate reviews and requires reports. A termination vote of 20–15 fails (a majority voting, not 21 of the full Senate); 22–14 ends it, with no veto because it is not a bill, and §14.2's withdrawal rules apply. The interim appropriation no longer covers it, since it is no longer active. Pass. Treaty operations (§14.4) are reviewed by the Senate but not terminable this way, because a treaty is not a statute; withdrawal stays under §3.6, unchanged.
