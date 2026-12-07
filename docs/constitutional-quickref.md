@@ -160,7 +160,7 @@ To hold the office of Legat Consul, a person must have been a citizen for at lea
 
 ### §2.2 — Military Authorization Framework
 
-The Legat Consul may conduct military operations necessary to repel or prevent an active or imminent attack on the Republic's territory, citizens abroad, or treaty allies, including defensive operations beyond the Republic's borders where necessary to that purpose. Military operations pursuing other objectives require legislative authorization under Article XIV.
+The Legat Consul may conduct military operations necessary to repel or prevent an active or imminent attack on the Republic's territory, citizens abroad, or treaty allies, including defensive operations beyond the Republic's borders where necessary to that purpose. Military operations pursuing other objectives require legislative authorization or a declaration of war under Article XIV.
 
 
 ### §2.3 — Consular Intelligence
@@ -868,27 +868,27 @@ The Legislature must establish by statute a fiscal equalization mechanism ensuri
 
 ### §14.1 — Authorized Purposes for Military Force
 
-Except under a declaration of war (§14.2.a), military force may be used only for two purposes: protection of the Republic’s territory, citizens, and treaty allies; and, with legislative authorization stating the specific grounds, response to crimes against humanity as defined under international law. The Legislature applies that definition directly in each authorization; no prior international recognition or…
+Except under a declaration of war (§14.2.a), military force may be used only for two purposes: protection of the Republic's territory, citizens, and treaty allies; and, with legislative authorization stating the specific grounds, response to crimes against humanity as defined under international law. The Legislature applies that definition directly in each authorization; no prior international recognition or…
 
 - **Cross-refs:** §14.2.a
 
 ### §14.2 — Defense Authorization and Allocation
 
-A law authorizing military operations must establish their purposes and scope and provide for the orderly withdrawal of deployed personnel and fulfillment of obligations arising from the operation. The Legat Consul must provide a proposed plan of action and budget, including provision for those responsibilities.
+A statute authorizing military operations must establish their purposes and scope and provide for the orderly withdrawal of deployed personnel and fulfillment of obligations arising from the operation. The Legat Consul must provide a proposed plan of action and budget, including provision for those responsibilities.
 
 - **Cross-refs:** §14.2.a, §2.14
 
 ### §14.2.a — Declaration of War
 
-(1) The Legislature may by statute declare war against a named state or a specifically identified organized armed force. The declaration must state its purpose and is an authorization of military operations under §14.2, whose purposes and scope are that purpose and the named adversary.
+(1) The Legislature may by statute declare war against a named state or a specifically identified organized armed force. The declaration must state its purpose.
 
 - **Cross-refs:** §14.2
 
 ### §14.4 — Treaty-Based Military Authorization
 
-A treaty duly ratified under this Constitution constitutes lawful authorization for military action required by its terms, within the purposes permitted by §14.1. Military operations conducted under treaty authority are subject to the command, notification, operational review, and appropriation provisions of §2.2 and Article XIV.
+A treaty ratified under §3.6 constitutes lawful authorization for military action required by its terms, within the purposes permitted by §14.1. Military operations conducted under treaty authority are subject to the command, notification, operational review, and appropriation provisions of §2.2 and Article XIV.
 
-- **Cross-refs:** §14.1, §2.2
+- **Cross-refs:** §14.1, §2.2, §3.6
 
 ### §14.5 — State Forces
 

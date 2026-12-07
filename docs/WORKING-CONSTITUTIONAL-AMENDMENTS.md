@@ -441,6 +441,23 @@ Article XX:
 ### Rationale
 - **Editor:** cut (decision card, 6 December 2026). §3.10 already fulfils every required federal function by statute, §4.1 gives the Legislature the jurisdiction of inferior courts, and §6.3(4) already refers to "the asylum proceedings statute". Meaning unchanged.
 
+## Proposed amendment 26 — Language review: Article XIV
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-14-261206`.
+
+**Scope (old → new):**
+1. §14.2.a(1): "The declaration must state its purpose and is an authorization of military operations under §14.2, whose purposes and scope are that purpose and the named adversary. A declaration that names no specific adversary or states no purpose is void." → "The declaration must state its purpose. A declaration that names no specific adversary or states no purpose is void. Operations under a declaration are subject to §14.2, with the declared purpose and the named adversary as their purposes and scope and the declaration in place of their authorization."
+2. §2.2: "require legislative authorization under Article XIV" → "require legislative authorization or a declaration of war under Article XIV".
+3. §14.1: typographic apostrophe in "Republic's" made straight.
+4. §14.2: "A law authorizing military operations" → "A statute authorizing military operations"; "expansion of the purposes or scope established by law" → "expansion of the authorized purposes or scope"; "operations authorized by law" → "authorized operations"; delete "and publishes its findings to the NRS" after the Executive Monitor's audit.
+5. §14.4: "A treaty duly ratified under this Constitution" → "A treaty ratified under §3.6".
+6. §14.5: "requires authorization by law" → "requires authorization by statute".
+
+### Rationale
+- **Editor:** a declaration of war is its own instrument, distinct from legislative authorization (decision card, "Separate instruments", 6 December 2026). §14.2.a(1) no longer calls it an authorization; §14.2 still governs its operations, so plans, budgets, reporting, review, audit, appropriations and the withdrawal rule apply as before. §2.2 names both instruments, and §3.7 already cites both (amendment 12). Meaning unchanged.
+- **Check:** "law" → "statute" or "authorized" follows the conventions; "authorized purposes or scope" avoids narrowing treaty-based operations (§14.4), whose scope comes from a treaty, not a statute. §9.5 and §10.1(2) publish Monitor findings. "Ratified under §3.6" names where a treaty is ratified.
+- **Checked, no change:** §14.5's "Such forces are subject to Article I" stays. Several Article I guarantees bind only the Republic (§1.3 reaches "the Republic or ... anyone acting at its direction"), so the sentence extends them to State forces. §14.2.a(4)'s "published determination" makes the end of a declaration turn on publication, so it stays.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.
