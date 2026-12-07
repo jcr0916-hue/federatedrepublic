@@ -18,3 +18,12 @@ Editorial notes for the Rhovane records desk. The Central Editor records what wa
 - **New canon:** Lendower Municipal Council (a body under State §5.2; no members or officers named). It does not collide with the town of Lendower in news 147.
 - **Quiet thread kept:** Lemmick Cove dock application (now with the revised drawing logged). Advance it only by small steps.
 - **Next time:** a school body or a utility, and something away from the shoreline: two of the three entries again sit on roads or the lake.
+
+## 2026-12-07 — third batch (inbox `610e0951`): 3 of 3 accepted (NRS 273–275)
+
+- **Accepted:** Wincott County County Road 9 bridge inspection completion (NRS-Y14-0185), Lendower School District heating return (0186), Rhovane Harbor Office Lemmick Cove site visit (0187). Each names the Rhovane State Record.
+- **Triage flags cleared:** Lendower School District is a new ordinary local body the editor invited on 2026-11-30; it is accepted as an established body (not "proposed") and does not collide with the Lendower Municipal Council or the town in news 147. The Lemmick Cove entry is a small step in the existing application thread (0081, 0129) and says nothing about the public-trust fence action in news 147.
+- **Edited:** dropped the desk's "Basis" lines, which cited "State law providing for public schools" and a county-road power that no record establishes; the filing-body line cites §5.1 and §6.3 only for the two bodies the constitution names. Entry texts unchanged.
+- **New canon:** Lendower School District (two school buildings; no persons named).
+- **Quiet thread kept:** Lemmick Cove dock application (site visit scheduled). Advance only by small steps: never a permit, a denial or an access finding.
+- **Next time:** a utility or a municipal body away from the lake, and something that is not an inspection or a return on an open series.

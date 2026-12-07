@@ -2,13 +2,13 @@
 
 The living file for the Republic's election package. It records **only what has been published**, with the record that established each fact. The Election Tracker desk reads it, recommends corrections and beats each Monday and Thursday, and the Central Editor edits it in the notes PR. Story numbers are file numbers (`torenthia-news-123.html` is "news 123"); `COVERAGE.md` counts in worldSeq, the running order of all World records.
 
-**Seeded:** November 19, 2026, from the published record through worldSeq 189 (news 142, NRS 141). **Updated:** November 30, 2026, through worldSeq 194 (news 147, NRS 216; Pree's second Dispatch is entry 2 on its page and takes no new worldSeq).
+**Seeded:** November 19, 2026, from the published record through worldSeq 189 (news 142, NRS 141). **Updated:** December 7, 2026, through worldSeq 198 (news 151, NRS 271; Pree's second Dispatch is entry 2 on its page and takes no new worldSeq). Since the last update: news 148 and 151 (Kelvant's open approval question, read from Korda) and news 149 (Executive Monitor succession, opinion) move no election fact; news 150 (the Panel's counter worksheet) is the one election story.
 
 ## Status
 
 - **Fictional date:** Year 14, Month 2. It does not advance until a published record advances it. The Elections Panel's first formal notice is the natural point to move to Month 3.
 - **Election window:** spring Year 14. Month bounds and the exact date are not established, and no season boundaries for numbered months exist (STORY-STATUS, LC election clock).
-- **Ballot order:** not set. NRS 116 says it is "set by public lot"; no lot has been conducted (NRS 132).
+- **Ballot order:** not set. NRS 116 says it is "set by public lot"; no lot has been conducted (NRS 132). A working worksheet at the Panel's counter lists the four qualified candidates above a blank "Order" column; staff disagree about how the blank should read, and no label rule exists (news 150).
 - **Outcome:** none. No desk proposes or implies a winner; the Central Editor and John decide.
 
 ## Legat Consul race
@@ -65,7 +65,7 @@ Added November 19, 2026 from a conversation between John and the Central Editor.
 ## Beats still to build (proposals, not canon)
 
 - The Panel's first formal notice and election calendar, answering the open questions above.
-- Candidate profiles and issue comparisons that return to Carrow, Mak, Vael and Sandris (none has been named in the recent run of stories; the last coverage was the practice-ballot stories around news 131; see `COVERAGE.md`).
+- Candidate profiles and issue comparisons that return to Carrow, Mak, Vael and Sandris (none has had campaign-facing coverage since the practice-ballot stories around news 131; the four are named only as qualified names on the Panel's worksheet in news 150; see `COVERAGE.md`).
 - The ballot-order lot, with the Panel as the actor.
 - Electoral-finance mechanics under §8.1 using the contribution records.
 - How the Lake Varda conference and the Korda settlement shape the campaigns.

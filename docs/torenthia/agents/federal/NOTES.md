@@ -46,3 +46,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **New canon:** Marlow Trennick and Odette Laris, staff of the Elections Panel (no title, unit or office established).
 - **Next time:** keep the staff offices unnamed; if a published Panel record ever sets a label or a lot, follow it. The lot and the Panel's formal notice remain the next public steps (DESK-CLOCK); this story does not take either.
 
+
+## 2026-12-07 — Closure of the Source-Table Correction Window (MILESTONE M01; ACCEPTED with edits; NRS 272, NRS-Y14-0184; inbox `a871432f`)
+
+- **Worked:** a short record that does exactly what John decided on 2026-12-05: closes the NRS 128 window with the record itself, acknowledges the corrected tables without naming any State or Territory, and carries its limits (no table adopted, no estimates, formula, weights or envelope, no recommendation, no markup, no Executive Monitor finding). It leaves NRS 127's open request alone. The triage flag (title does not name M01) is cleared: the filing says it carries out the M01 decision.
+- **Edits made:** cut the recital that the Committee "has been conducting an evidentiary phase" (no published record says so); merged the recital and the corrected-tables sentence; dropped "for the current round" repeated in the operative clause; added links to NRS 128 and NRS 127; set the filing body and record type lines; arcs and provision tags `fiscal-equalization`, §12.6; no jurisdictions tagged because none is named.
+- **Checked:** against NRS 127 and 128 (the window "for the current round" is the one NRS 128 opened; no deadline was ever published, so nothing is "late"); no estimate, vote, markup date, enactment or Monitor finding; fictional date stays Year 14, Month 2; M02 (the Panel's notice) is not mentioned.
+- **New canon:** none. The window is closed once this merges. `FISCAL-TRACKER.md` rung 1 and `STORY-CLOCK.md` M01 are folded in after it is published, not before.
+- **Next time:** the next fiscal rung is NRS 127's illustrations (M04); keep them labeled as staff assumptions with sensitivity, and the Committee's choice of an option a separate, later record.
