@@ -77,6 +77,7 @@ All three are recorded in STORY-STATUS (and the Corindal line in the Story Bible
 
 ## Slips and watch items
 
+- **M03 is drafted and held (2026-12-06).** The Monitors desk filed the term-end record (inbox `a8202dfb`); the Central Editor accepted it and is holding it so it publishes immediately after the Elections Panel's M02 notice. M02 is not yet filed. If the Federal desk has not filed M02 by Wednesday, December 9, the Federal desk's assignment should be re-checked, since both milestones are due December 11.
 - The older storyline plan is behind the published record on the housing bill (planned to pass in Month 1; still in committee). Treat `STORYLINES-Y14.md` as a menu, not a schedule.
 - No exact election date, ballot-order lot, published EM term-end record or Korda referendum date exists yet. Any of these can move the fictional date to Month 3, so each is set by a published record, never by a desk.
 

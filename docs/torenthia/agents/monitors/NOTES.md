@@ -2,6 +2,13 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-06 — Scheduled Conclusion of the Executive Monitor's Term — Joint Continuity Notice (M03; inbox `a8202dfb`): ACCEPT, held until M02 publishes
+
+- **Verdict:** accept with light edits, **not staged yet.** This is the M03 record (Solt's term end and the spring-ballot confirmation of her successor). The desk clock puts it after the Elections Panel's first formal notice (M02), and the record itself defers Election Day to that notice, so staging it first would also put its NRS number ahead of the notice's. The Federal desk files M02 on Monday, Wednesday or Friday; stage M03 in the same day's PRs, immediately after M02, with the next nrsSeq.
+- **Checked:** the term facts match John's 2026-12-04 decision (STORY-BIBLE, KNOWN-NAMES); the §9.1.d acting-mechanism and §9.3 sixty-day-from-vacancy wording repeats NRS-Y14-0035 (news 123 notes the same); the seven-member pool finding is NRS-Y14-0034; no Election Day, nominee, vacancy or lottery is stated; Speakers Marit Hosk and Lucan Brandt match NRS-Y14-0035. "Offices of the Executive Monitor General" follows NRS-Y14-0034's "Offices of the Legislative Monitor General and Judicial Monitor General"; keep it.
+- **Edits to make at staging:** title carries "MILESTONE M03" only if the desk's assignment requires it (the desk editor flagged its absence; the published title should stay as filed); delete "so that subsequent filings can distinguish the settled term from the open succession" (it explains rather than records); no other change. Registry: no new names. Add the Monitors desk ASSIGNMENTS M03 item to Done on staging, and set M03 to `done: <record path>` in STORY-CLOCK.md.
+- **Next time:** put "MILESTONE M03:" at the start of a milestone filing's title so the triage routes it without a flag.
+
 ## 2026-12-05 — Audit reconstruction, Round 3 approved (editor)
 
 - **Approved by John.** The reconciled account is canon and now on the Corindal profile, with the three blocs and senators Dannick Rove (Halvard County), Brea Callen (Thornwood County) and Selda Wren (Brackett County). The profile's "Elections Monitor" now reads Elections Panel and "Early Warning" now reads Remediation Plan.
