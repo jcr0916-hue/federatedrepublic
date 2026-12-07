@@ -427,11 +427,11 @@ Before adding constitutional detail, ask: **Is it necessary to make a constituti
 
 ### Language conventions (language review, 6 December 2026)
 
-Settled with the editor for the article-by-article language review. Apply them to new text too.
+Settled in the article-by-article language review. Apply them to new text too.
 
 - **No restatement.** Say a rule once, in the provision that owns it, and cite that provision
   elsewhere (One Home Rule at the level of wording). Keep a restatement only where it changes scope:
-  §1.16.a's shorter discrimination list stays (editor, 6 December 2026), because citing §1.6 would
+  §1.16.a's shorter discrimination list stays (decided 6 December 2026), because citing §1.6 would
   void age- and disability-based emergency measures.
 - **Statute, not law.** A legislative act is a "statute": "by statute", "established by statute",
   "a statute authorizing". Keep "law" where it does not mean a single enactment: "becomes law",
@@ -457,12 +457,31 @@ Settled with the editor for the article-by-article language review. Apply them t
 - **Same actor, same phrase.** Where two provisions reach the same actors, use one wording: "by the
   Republic or by anyone acting at its direction or with its acquiescence" (§1.3, §1.18).
 - **War powers.** "Legislative authorization" or "a statute authorizing military operations" (§14.2)
-  and "a declaration of war" (§14.2.a) are different instruments (editor, 6 December 2026): a
+  and "a declaration of war" (§14.2.a) are different instruments (decided 6 December 2026): a
   declaration is not "an authorization"; its operations are subject to §14.2 with the declaration in
   place of their authorization. Name the one meant, and cite
   §14.2.a wherever a rule turns on a declaration.
-- **Meaning first.** A language edit changes no meaning. Anything that would goes to the editor as
+- **Meaning first.** A language edit changes no meaning. Anything that would goes to John as
   a question.
+
+
+### History entries (Constitutional History page and working amendments)
+
+Set by John, 7 December 2026. A history entry records what changed, not who asked for it.
+
+- **State the change.** Lead with the provision and what it now says or no longer says: "§6.3(5)
+  no longer says ...", "The section is regrouped so ...", "\"...\" was removed, because ...".
+- **No attribution.** Do not write "the editor", "at the editor's direction/request", "the editor
+  chose", "John asked" or similar. Give the reason itself: "Why. A declaration of war is ...", not
+  "The editor's view: ...". Use the passive or the provision as subject for decisions: "was removed",
+  "was considered and not adopted", "Alternatives set aside: ...".
+- **Origins that are not people stay.** A scenario, a stress test, an outside review or an earlier
+  session may still be named as the source of a finding ("The gap was found by the scenario ...").
+- **Close with the counts.** "No provision was added or removed. The edition remains at N articles and
+  M provisions. Recorded as working amendment K."
+- **Working amendments file.** Status lines read "Adopted ..." or "Adopted in the article-by-article
+  language review"; rationale bullets use labels such as **Decision**, **Direction**, **Question**,
+  **Rationale**, **Check**, **Rejected**, **Prompted by**, not **Editor**.
 
 ---
 
