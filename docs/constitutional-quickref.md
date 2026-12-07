@@ -7,7 +7,7 @@
 > because the hand-written version drifted 25% out of sync and invented a threshold that
 > does not exist in the constitution.
 >
-> **20 articles · 177 provisions**
+> **20 articles · 178 provisions**
 
 ---
 
@@ -26,7 +26,7 @@
 - **Article XI — NRS Panel and Elections Panel**  ·  §11.1–§11.3  (4 provisions)
 - **Article XII — Social State and Economic Rights**  ·  §12.1–§12.6  (9 provisions)
 - **Article XIII — Direct Democracy**  ·  §13.1–§13.2  (2 provisions)
-- **Article XIV — Military Authorization and Accountability**  ·  §14.1–§14.5  (4 provisions)
+- **Article XIV — Military Authorization and Accountability**  ·  §14.1–§14.5  (5 provisions)
 - **Article XV — Territorial Structure and Statehood**  ·  §15.1–§15.10  (15 provisions)
 - **Article XVI — Indigenous Sovereignty**  ·  §16.1–§16.5  (5 provisions)
 - **Article XVII — Constitutional Amendments**  ·  §17.1–§17.4  (4 provisions)
@@ -50,12 +50,12 @@ Every person possesses an inviolable sphere of personal sovereignty over their o
 
 ### §1.3 — Prohibition of Torture and Cruel Treatment
 
-Torture and cruel, inhuman, or degrading treatment are absolutely prohibited. No person, wherever located, may be subjected to such treatment by an agent or officer of the Republic, nor by any person acting at the direction or with the acquiescence of the Republic.
+Torture and cruel, inhuman, or degrading treatment are absolutely prohibited. No person, wherever located, may be subjected to such treatment by the Republic or by anyone acting at its direction or with its acquiescence.
 
 
 ### §1.4 — Prohibition of Slavery and Forced Labor
 
-Slavery, involuntary servitude, and forced labor are absolutely prohibited. Lawful criminal sentences, jury service, military conscription, and civil emergency duties required by law do not constitute forced labor.
+Slavery, involuntary servitude, and forced labor are absolutely prohibited. Lawful criminal sentences, jury service, military conscription, and civil emergency duties required by statute do not constitute forced labor.
 
 
 ### §1.5 — Civil and Political Liberties
@@ -151,18 +151,16 @@ No person, wherever located, may be returned, expelled, or extradited by the Rep
 
 ### §2.1 — The Legat Consul — Domain and Term
 
-To hold the office of Legat Consul, a person must have been a citizen for at least 7 years at the time of taking office. The Legat Consul holds authority over military command, force employment, foreign affairs, external intelligence (§2.3), trade agreements (§2.4), and indigenous nation relations (Article XVI).
+To hold the office of Legat Consul, a person must have been a citizen for at least 7 years at the time of taking office. The Legat Consul holds authority over military command, force employment, foreign affairs, external intelligence (§2.3), trade agreements (§2.4), and Indigenous nation relations (Article XVI).
 
 - **Time limits:**
   - To hold the office of Legat Consul, a person must have been a citizen for at least 7 years at the time of taking office
-  - No person may serve more than 12 years as Legat Consul
 - **Cross-refs:** §2.3, §2.4
 
 ### §2.2 — Military Authorization Framework
 
-The Legat Consul may conduct military operations necessary to repel or prevent an active or imminent attack on the Republic's territory, citizens abroad, or treaty allies, including defensive operations beyond the Republic's borders where necessary to that purpose. Military operations pursuing other objectives require authorization by law within the purposes permitted by §14.1.
+The Legat Consul may conduct military operations necessary to repel or prevent an active or imminent attack on the Republic's territory, citizens abroad, or treaty allies, including defensive operations beyond the Republic's borders where necessary to that purpose. Military operations pursuing other objectives require legislative authorization or a declaration of war under Article XIV.
 
-- **Cross-refs:** §14.1
 
 ### §2.3 — Consular Intelligence
 
@@ -178,7 +176,7 @@ The Legat Consul may veto legislation raising a genuine constitutional concern w
 
 ### §2.4 — Legat Consul International Agreements
 
-The Legat Consul negotiates and concludes treaties and trade agreements, subject to §3.6. The Legat Consul must consult the Civic Consul on trade and indigenous agreements bearing on domestic interests; the Civic Consul's response is advisory.
+The Legat Consul negotiates and concludes treaties and trade agreements, subject to §3.6. The Legat Consul must consult the Civic Consul on trade and Indigenous agreements bearing on domestic interests; the Civic Consul's response is advisory.
 
 - **Cross-refs:** §3.6
 
@@ -234,6 +232,7 @@ No civil servant, military member, or person exercising federal authority may co
 
 (1) Full succession activates upon the Legat Consul's death, resignation, or removal. The Senate Speaker holds the office from that moment.
 
+- **Cross-refs:** §2.1, §2.16
 
 ### §2.9.a — State Emergency Council
 
@@ -284,7 +283,7 @@ The Civic Consul is responsible for enforcement of federal law and may set gener
 
 ### §2.16 — Executive Incapacity
 
-(1) A Consul is temporarily unable to exercise authority upon their declaration or a determination by a majority of the Council of Ministers (at least five participating). Acting authority vests immediately in the Speaker of the Consul's chamber, then in statutory successors, then in the most senior chamber member by continuous service; ties resolved by age.
+(1) A Consul is temporarily unable to exercise authority upon their declaration or a determination by a majority of the Council of Ministers (at least five participating). Acting authority vests immediately in the Speaker of the Consul's chamber, then in statutory successors, then in the most senior chamber member by continuous service; ties are resolved by age.
 
 - **Thresholds:**
   - If incapacity is determined again on substantially the same grounds within 90 days, the renewed determination requires 2/3 of the deciding body
@@ -358,11 +357,12 @@ Treaties and compact agreements require ratification by 2/3 of the full seated S
 
 ### §3.7 — Legislative Process and Passage
 
-Legislation requires an absolute majority of the full seated membership of both chambers unless this Constitution provides otherwise. Higher thresholds are counted from the full seated membership of the chamber or chambers specified.
+Legislation requires an absolute majority of the full seated membership of both chambers unless this Constitution provides otherwise. This applies to a statute authorizing military operations (§14.2) and to a declaration of war (§14.2.a).
 
 - **Thresholds:**
   - Legislation requires an absolute majority of the full seated membership of both chambers unless this Constitution provides otherwise
   - Where this Constitution requires a simple majority of a chamber, it means a majority of members voting, a quorum being present
+- **Cross-refs:** §14.2, §14.2.a
 
 ### §3.8 — Legislative Oversight
 
@@ -496,7 +496,7 @@ Where removal of a parent or guardian would deprive a child of their primary car
 
 ### §6.1 — The Two-Stage Immigration System
 
-Legal residency requires sponsorship under the applicable State or federal framework, followed by federal certification, except as otherwise provided by this Constitution. States retain discretion over whom they sponsor but may not apply sponsorship criteria that violate §1.6.
+Legal residency requires sponsorship under the applicable State or federal framework, followed by federal certification, unless this Constitution provides otherwise. States retain discretion over whom they sponsor but may not apply sponsorship criteria that violate §1.6.
 
 - **Cross-refs:** §1.17, §1.6
 
@@ -535,8 +535,10 @@ A person whose removal cannot be executed remains at liberty, subject to all app
 
 ### §7.2.a — Special Elections and Postponements
 
-Special elections are conducted under procedures established by statute. A federal election may be postponed due to a natural disaster by a two-thirds vote of each chamber of the Legislature.
+Special elections are conducted under procedures established by statute. A federal election may be postponed due to a natural disaster by 2/3 of each chamber.
 
+- **Thresholds:**
+  - A federal election may be postponed due to a natural disaster by 2/3 of each chamber
 
 ### §7.3 — Electoral Supermajority Threshold
 
@@ -661,7 +663,7 @@ A Monitor General's constitutional authority terminates automatically upon expir
 
 A Monitor General may declare themselves temporarily unable to exercise the duties of office. Where the Monitor General is unable to make such a declaration, the constitutional authority responsible for suspension under §9.7.a may determine temporary incapacity on stated functional grounds.
 
-- **Cross-refs:** §9.1.d, §9.7.a, §9.9
+- **Cross-refs:** §9.7.a, §9.9
 
 ### §9.2 — Selection and Independence
 
@@ -693,7 +695,7 @@ Monitor findings and assessments must be published permanently to the NRS, subje
 
 ### §9.5.a — Compliance Standards and Findings
 
-Monitors must publish their audit findings to the NRS and submit them to the constitutional institution responsible for the matter under review. Where this Constitution requires a determination of compliance based on an audit, that institution must make the determination under the applicable constitutional and statutory procedures.
+Monitors must submit their audit findings to the constitutional institution responsible for the matter under review. Where this Constitution requires a determination of compliance based on an audit, that institution must make the determination under the applicable constitutional and statutory procedures.
 
 
 ### §9.5.b — Agency Accountability
@@ -708,16 +710,19 @@ The three Monitor Generals constitute the Joint Monitor Council, which coordinat
 
 ### §9.7.a — Institutional Compromise Protocol
 
-Where two Monitor Generals find evidence that the third has engaged in serious misconduct or abuse of office, they may recommend suspension by publishing their findings to the NRS. Suspension requires approval by a majority of the Supreme Court for the Legislative Monitor General, jointly by the Speakers of both legislative chambers for the Executive Monitor General, or jointly by both executives for the Judicial…
+Where two Monitor Generals find evidence that the third has engaged in serious misconduct or abuse of office, they may recommend suspension by publishing their findings to the NRS. Suspension requires approval by a majority of the Supreme Court for the Legislative Monitor General, jointly by the Speakers of both chambers for the Executive Monitor General, or jointly by both executives for the Judicial Monitor…
 
 - **Time limits:**
   - A suspension may continue for no more than 90 days unless removal proceedings have been initiated under §9
-- **Cross-refs:** §9.1.d, §9.9
+- **Cross-refs:** §9.9
 
 ### §9.9 — Constitutional Officer Removal
 
-(1) A proceeding to remove a Monitor General for serious misconduct or abuse of office may be initiated by an institution outside the Monitor's audit mandate: for the Legislative Monitor General, by either Consul; for the Executive Monitor General, by either legislative chamber; for the Judicial Monitor General, by either legislative chamber or either Consul. The initiating authority must publish stated grounds…
+(1) A proceeding to remove a Monitor General for serious misconduct or abuse of office may be initiated by an institution outside the Monitor's audit mandate: for the Legislative Monitor General, by either Consul; for the Executive Monitor General, by either chamber; for the Judicial Monitor General, by either chamber or either Consul. The initiating authority must publish stated grounds to the NRS.
 
+- **Thresholds:**
+  - Removal for permanent incapacity requires approval by 2/3 of each chamber and by both Consuls
+  - Removal requires 2/3 of each chamber, on grounds established by statute
 - **Time limits:**
   - (2) The Elections Panel must administer a national removal referendum within 90 days of initiation, or at the next regularly scheduled federal election, whichever occurs first
 - **Cross-refs:** §7.3
@@ -763,7 +768,7 @@ Government records may be classified only where required to protect national sec
 
 ### §11.1.a — Constitutional Pool Framework
 
-(1) The Elections Panel maintains constitutional candidate pools and registries and administers constitutional selection lotteries under applicable constitutional and statutory requirements. The Joint Monitor Council audits compliance with those requirements.
+(1) The Joint Monitor Council audits the Elections Panel's compliance with the constitutional and statutory requirements for candidate pools, registries, and selection lotteries. Pool records are publicly accessible through the NRS.
 
 - **Cross-refs:** §7.10
 
@@ -774,7 +779,7 @@ The National Voting System must maintain three constitutionally required propert
 
 ### §11.3 — State Election Non-Compliance
 
-Where the Elections Panel finds through audit that a State's election administration materially fails to meet the federal election standards under §11.1 or the requirements of §11.2, it publishes the finding to the NRS and notifies the State formally. The State has the period defined by statute to cure the identified failures.
+Where the Elections Panel finds through audit that a State's election administration materially fails to meet the federal election standards under §11.1 or the requirements of §11.2, it notifies the State formally. The State has the period defined by statute to cure the identified failures.
 
 - **Cross-refs:** §11.1, §11.2, §7.2.a
 
@@ -791,6 +796,8 @@ The Republic is a social state. Every Inhabitant, meaning every person present w
 
 The Monetary Authority is a constitutionally mandated independent agency under §3.9.a, governed by §3.9 except as this section provides. It is responsible for monetary policy, currency issuance, fiscal integrity certification, and the National Endowment functions assigned by this Article.
 
+- **Thresholds:**
+  - Principal decision-makers exercising the Monetary Authority's constitutional authority must be selected through an independent candidate process and confirmed by 2/3 of the Senate
 - **Cross-refs:** §3.9, §3.9.a
 
 ### §12.1.b — Monetary Authority Reporting
@@ -808,7 +815,7 @@ The Monetary Authority publishes a State of the Economy report to the NRS, the A
 
 ### §12.2.a — Extraordinary Defensive Expenditure
 
-Where an active or imminent attack requires immediate defensive expenditure beyond available appropriations, and the Assembly is unable to act, the Legat Consul may authorize expenditure necessary for the immediate defense of the Republic. The Legat Consul must report such expenditure to the Speaker of the Assembly without undue delay.
+Where an active or imminent attack requires immediate defensive expenditure beyond available appropriations, and the Assembly is unable to act, the Legat Consul may authorize expenditure necessary for the immediate defense of the Republic. The Legat Consul must report such expenditure to the Assembly Speaker without undue delay.
 
 
 ### §12.3 — Taxing Power and National Revenue Fund
@@ -819,7 +826,7 @@ The Legislature has exclusive authority to levy taxes, duties, and tariffs by st
 
 ### §12.4 — National Endowment
 
-The National Endowment is a constitutionally established reserve fund that backstops the Republic’s social state obligations under §12.1 during a Severe Revenue Contraction — a decline in national revenue that meets a threshold the Monetary Authority defines and publishes to the NRS before applying it, as certified by the Monetary Authority. The Endowment operates independently of the annual budget process and is…
+The National Endowment is a constitutionally established reserve fund that backstops the Republic's social state obligations under §12.1 during a Severe Revenue Contraction — a decline in national revenue that meets a threshold the Monetary Authority defines and publishes to the NRS before applying it, as certified by the Monetary Authority. The Endowment operates independently of the annual budget process and is…
 
 - **Cross-refs:** §12.1
 
@@ -830,7 +837,7 @@ No State or Territory may impose requirements on goods, services, or economic ac
 
 ### §12.6 — Fiscal Equalization
 
-The Legislature must establish by statute a fiscal equalization mechanism ensuring that every State and Territory has fiscal capacity reasonably sufficient to fulfill the Social State obligations under §12.1 and the rights guaranteed under Article I. The Executive Monitor must audit and review the mechanism's compliance with constitutional requirements, publish its findings to the NRS, and submit them to the…
+The Legislature must establish by statute a fiscal equalization mechanism ensuring that every State and Territory has fiscal capacity reasonably sufficient to fulfill the social state obligations under §12.1 and the rights guaranteed under Article I. The Executive Monitor must audit and review the mechanism's compliance with constitutional requirements and submit its findings to the Speakers of both chambers and…
 
 - **Cross-refs:** §12.1
 
@@ -845,7 +852,6 @@ The Legislature must establish by statute a fiscal equalization mechanism ensuri
 - **Time limits:**
   - A petition must be filed with the Elections Panel within 90 days of enactment and proceeds in two phases, each authenticated through the NVS
   - (6) Upon verification of the required petition signatures, the Elections Panel must administer the referendum within 90 days
-- **Cross-refs:** §13.1
 
 ### §13.2 — Citizen Legislative Initiative
 
@@ -862,20 +868,29 @@ The Legislature must establish by statute a fiscal equalization mechanism ensuri
 
 ### §14.1 — Authorized Purposes for Military Force
 
-Military force may be used only for two purposes: protection of the Republic’s territory, citizens, and treaty allies; and, with legislative authorization stating the specific grounds, response to crimes against humanity as defined under international law. The Legislature applies that definition directly in each authorization; no prior international recognition or finding is required.
+Except under a declaration of war (§14.2.a), military force may be used only for two purposes: protection of the Republic's territory, citizens, and treaty allies; and, with legislative authorization stating the specific grounds, response to crimes against humanity as defined under international law. The Legislature applies that definition directly in each authorization; no prior international recognition or…
 
+- **Cross-refs:** §14.2.a
 
 ### §14.2 — Defense Authorization and Allocation
 
-A law authorizing military operations must establish their purposes and scope and provide for the orderly withdrawal of deployed personnel and fulfillment of obligations arising from the operation. The Legat Consul must provide a proposed plan of action and budget, including provision for those responsibilities.
+A statute authorizing military operations must establish their purposes and scope and provide for the orderly withdrawal of deployed personnel and fulfillment of obligations arising from the operation. The Legat Consul must provide a proposed plan of action and budget, including provision for those responsibilities.
 
-- **Cross-refs:** §2.14
+- **Thresholds:**
+  - a provides, the Senate may terminate a statute authorizing military operations by absolute majority of the full seated Senate
+- **Cross-refs:** §14.2.a, §2.14
+
+### §14.2.a — Declaration of War
+
+(1) The Legislature may by statute declare war against a named state or a specifically identified organized armed force. The declaration must state its purpose.
+
+- **Cross-refs:** §14.2
 
 ### §14.4 — Treaty-Based Military Authorization
 
-A treaty duly ratified under this Constitution constitutes lawful authorization for military action required by its terms, within the purposes permitted by §14.1. Military operations conducted under treaty authority are subject to the command, notification, operational review, and appropriation provisions of §2.2 and Article XIV.
+A treaty ratified under §3.6 constitutes lawful authorization for military action required by its terms, within the purposes permitted by §14.1. Military operations conducted under treaty authority are subject to the command, notification, operational review, and appropriation provisions of §2.2 and Article XIV.
 
-- **Cross-refs:** §14.1, §2.2
+- **Cross-refs:** §14.1, §2.2, §3.6
 
 ### §14.5 — State Forces
 
@@ -941,10 +956,10 @@ A Territory resulting from devolution is deemed to have requested a Statehood Au
 
 ### §15.5.a — Remainder Viability
 
-(1) Where two or more petitions under §15.4 or §15.2 affecting different defined portions of the same Territory are certified within 90 days of one another, they are addressed together under paragraph (4). (2) Where paragraph (1) does not apply, the Joint Monitor Council must assess whether the remaining portion of a Territory could independently satisfy the constitutional requirements for Statehood and publish…
+(1) Where two or more petitions under §15.4 or §15.2 affecting different defined portions of the same Territory are certified within 90 days of one another, they are addressed together under subsection (4). (2) Where subsection (1) does not apply, the Joint Monitor Council must assess whether the remaining portion of a Territory could independently satisfy the constitutional requirements for Statehood and publish…
 
 - **Time limits:**
-  - 2 affecting different defined portions of the same Territory are certified within 90 days of one another, they are addressed together under paragraph (4)
+  - 2 affecting different defined portions of the same Territory are certified within 90 days of one another, they are addressed together under subsection (4)
   - The Assembly must make its determination within the period established by statute, not exceeding 90 days
 - **Cross-refs:** §15.2, §15.2.a, §15.4
 
@@ -1015,6 +1030,8 @@ Indigenous nations hold sovereignty that precedes the Republic. This sovereignty
 
 (1) At ratification, the Republic formally notifies every nation on the founding register of its rights under this section. (2) During the founding admission period established by the ratified founding arrangements, each recognized Indigenous nation may elect the founding status options provided by this section through its own lawful democratic or traditional governance process.
 
+- **Thresholds:**
+  - the nation and Legislature must negotiate an incorporation agreement ratified by 2/3 of both chambers
 - **Cross-refs:** §15.6, §20.3
 
 ### §16.3 — Treaty Supremacy and Continuity
@@ -1025,7 +1042,7 @@ Indigenous nations hold sovereignty that precedes the Republic. This sovereignty
 
 ### §16.4 — Post-Founding Recognition
 
-(1) A people asserting sovereignty preceding the Republic may petition for recognition under this section. The JMC must investigate the claim against the recognition criteria established in §16.1 and publish its findings to the NRS.
+(1) A people asserting sovereignty preceding the Republic may petition for recognition under this section. The JMC must investigate the claim against the recognition criteria established in §16.1.
 
 - **Cross-refs:** §16.1, §16.3
 
@@ -1042,6 +1059,10 @@ Indigenous nations hold sovereignty that precedes the Republic. This sovereignty
 
 (1) This Constitution may be amended through the parliamentary path or through citizen initiative. Every member's vote on any amendment is published to the NRS.
 
+- **Thresholds:**
+  - (2) A parliamentary amendment requires approval by 2/3 of both chambers
+  - State Ratification requires approval by 2/3 of the States
+  - Popular Ratification requires approval by 2/3 of votes cast in a national referendum
 - **Time limits:**
   - Upon verification of the required signatures, the Elections Panel must administer a national referendum within 180 days
 - **Cross-refs:** §1.16.a, §10.1, §11.1, §13.1, §15.7.a, §17.3, §3.10, §9.1, §9.2, §9.4
@@ -1057,7 +1078,7 @@ No Consul signature or veto applies to an amendment. An amendment takes effect u
 
 - **Time limits:**
   - The JM has 30 days following parliamentary approval or verification of a citizen initiative's required petition signatures to publish its findings
-- **Cross-refs:** §1.16.a, §17.3
+- **Cross-refs:** §1.16.a
 
 ### §17.4 — Supremacy of This Constitution
 
@@ -1089,7 +1110,11 @@ The federal government must publish notice of termination to the NRS in accordan
 
 (1) Land designated to the National Trust is held for the permanent benefit and use of the people of the Republic. Designation requires the consent of the State in which the land is situated and does not alter that State's territorial sovereignty.
 
-- **Cross-refs:** §18.4, §18.5
+- **Thresholds:**
+  - (2) Designation of land to the National Trust requires approval by 2/3 of both chambers and the consent of the host State, except that territorial participation is governed by §18
+  - Removal of land from the National Trust requires approval by 2/3 of both chambers and ratification by 60% of votes cast in a national referendum administered by the Elections Panel
+  - Where land is subject to an international conservation agreement, withdrawal from that agreement requires approval by 2/3 of the Senate before the removal process proceeds
+- **Cross-refs:** §18.5
 
 ### §18.5 — National Trust Land in Territories
 
@@ -1123,7 +1148,7 @@ This Constitution takes effect upon interim Elections Panel certification that t
 
 - **Time limits:**
   - Within 14 days of assuming office, the Legat Consul must submit such an operation for legislative authorization or begin its orderly cessation
-- **Cross-refs:** §14.5, §19.3, §19.5, §2.2
+- **Cross-refs:** §14.5, §19.3, §19.5
 
 ### §19.4 — Pre-Constitutional Classified Documents
 
@@ -1145,11 +1170,10 @@ Predecessor classified material is subject to Article X from Day Zero. The Legis
 
 (1) The interim Elections Panel must prepare the initial Candidate Registers in accordance with the applicable constitutional eligibility requirements. (2) The founding register of recognized Indigenous nations is established from the authoritative predecessor records and published to the NRS.
 
-- **Cross-refs:** §12.1.a
 
 ### §19.8 — Transitional Accountability Mechanism
 
-Where documented violations by a predecessor government warrant transitional accountability, the Legislature may establish a temporary, non-criminal Transitional Accountability Mechanism by a two-thirds vote of both chambers. The establishing statute must define the mechanism's jurisdiction, powers, procedures, and duration.
+Where documented violations by a predecessor government warrant transitional accountability, the Legislature may establish a temporary, non-criminal Transitional Accountability Mechanism by 2/3 of both chambers. The establishing statute must define the mechanism's jurisdiction, powers, procedures, and duration.
 
 
 ### §19.9 — Required Institutions and Temporary Continuity
@@ -1179,7 +1203,7 @@ The Republic and an Associated Community are equal sovereign parties to their co
 
 ### §20.3 — Compact Conditions and Compliance
 
-(1) No compact may be entered or ratified with an entity whose governance practices include, authorize, or systematically permit violations of the non-derogable rights in §1.16.a against any person within its jurisdiction. (2) Allegations of violations of §1.16.a arising under an association compact is subject to review through the compact's independent arbitration mechanism.
+(1) No compact may be entered or ratified with an entity whose governance practices include, authorize, or systematically permit violations of the non-derogable rights in §1.16.a against any person within its jurisdiction. (2) Allegations of violations of §1.16.a arising under an association compact are subject to review through the compact's independent arbitration mechanism.
 
 - **Cross-refs:** §1.16.a
 
@@ -1232,10 +1256,22 @@ Selected short clauses extracted verbatim. This index is not exhaustive; consult
 | §4.2 | Judicial Appointments and Independence | (3) The Legislature may remove an inferior court judge by 2/3 of both chambers for serious misconduct, abuse of office, or permanent incapacity |
 | §4.3 | The Supreme Court | Altering the number of seats requires 2/3 of both chambers |
 | §4.3.a | Supreme Court Justice Removal | A Supreme Court justice may be removed by 2/3 of both chambers for serious misconduct, abuse of office, or permanent incapacity |
+| §7.2.a | Special Elections and Postponements | A federal election may be postponed due to a natural disaster by 2/3 of each chamber |
 | §9.3 | Monitor General Selection | All Monitor General confirmations follow the same process: the nominated or lottery-selected candidate is confirmed by national popular vote at the next federal electoral period by simple majority |
+| §9.9 | Constitutional Officer Removal | Removal for permanent incapacity requires approval by 2/3 of each chamber and by both Consuls |
+| §9.9 | Constitutional Officer Removal | Removal requires 2/3 of each chamber, on grounds established by statute |
+| §12.1.a | The Monetary Authority | Principal decision-makers exercising the Monetary Authority's constitutional authority must be selected through an independent candidate process and confirmed by 2/3 of the Senate |
+| §14.2 | Defense Authorization and Allocation | a provides, the Senate may terminate a statute authorizing military operations by absolute majority of the full seated Senate |
 | §15.4 | Voluntary Devolution and Merger | Upon approval, the State and the Legislature negotiate a restructuring agreement, which takes effect upon ratification by 2/3 of the full seated Senate |
 | §15.6 | Voluntary Incorporation | The petition requires a resolution adopted by the entity's own legislature by 2/3 majority, confirmed by a citizen referendum achieving a simple majority on at least 50% participation |
 | §15.6 | Voluntary Incorporation | Upon confirmation, the entity and the Legislature negotiate an incorporation agreement specifying a transition period not exceeding 48 months, which the Legislature ratifies by 2/3 of both chambers |
 | §15.9 | Voluntary State Independence | Stage One requires the State legislature to resolve by 2/3 majority to submit the independence question to the State's eligible voters |
 | §15.9 | Voluntary State Independence | If either chamber fails to achieve 2/3 or fails to vote within 90 days, the petition lapses |
+| §16.2 | Founding Status Election | the nation and Legislature must negotiate an incorporation agreement ratified by 2/3 of both chambers |
+| §17.1 | Amendment Paths | (2) A parliamentary amendment requires approval by 2/3 of both chambers |
+| §17.1 | Amendment Paths | State Ratification requires approval by 2/3 of the States |
+| §17.1 | Amendment Paths | Popular Ratification requires approval by 2/3 of votes cast in a national referendum |
+| §18.4 | The National Trust | (2) Designation of land to the National Trust requires approval by 2/3 of both chambers and the consent of the host State, except that territorial participation is governed by §18 |
+| §18.4 | The National Trust | Removal of land from the National Trust requires approval by 2/3 of both chambers and ratification by 60% of votes cast in a national referendum administered by the Elections Panel |
+| §18.4 | The National Trust | Where land is subject to an international conservation agreement, withdrawal from that agreement requires approval by 2/3 of the Senate before the removal process proceeds |
 

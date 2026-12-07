@@ -321,8 +321,8 @@ test('Generator endpoint answers only on protected vercel.app hosts and returns 
   const status = fakeRes();
   await gen({ method: 'GET', headers: { host: 'x.vercel.app' }, query: { op: 'status' } }, status);
   assert.equal(status.statusCode, 200);
-  assert.equal(status.body.total, 177);
-  assert.equal(status.body.fresh + status.body.staleCount, 177);
+  assert.equal(status.body.total, 178);
+  assert.equal(status.body.fresh + status.body.staleCount, 178);
 
   const tooMany = fakeRes();
   await gen({ method: 'GET', headers: { host: 'x.vercel.app' }, query: { op: 'generate', nums: '1.1,1.2,1.3,1.4,1.5,1.6,1.7,1.8,1.9' } }, tooMany);

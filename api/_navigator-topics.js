@@ -72,7 +72,7 @@ const TOPICS = [
       'statehood process',
       'territory to state',
     ],
-    answer: "A Territory starts by resolution or a qualifying citizen petition. All three Monitor findings complete an audit; the responsible legislative chamber determines compliance. Two qualifying audits must be completed within the two-year windows and receive affirmative determinations under §§15.2 and 15.2.a. A timely completed audit remains eligible for decision afterward. The second affirmative determination creates Statehood immediately, subject to subdivision viability where applicable; no separate admission act follows.",
+    answer: "A Territory starts by resolution or a qualifying citizen petition. All three Monitor findings complete an audit; the responsible chamber determines compliance. Two qualifying audits must be completed within the two-year windows and receive affirmative determinations under §§15.2 and 15.2.a. A timely completed audit remains eligible for decision afterward. The second affirmative determination creates Statehood immediately, subject to subdivision viability where applicable; no separate admission act follows.",
     sections: [["§15.2", "Initiation, completed audit records, qualification periods and Statehood"], ["§15.2.a", "Affirmative legislative decisions, exclusive transfer on delay and judicial enforcement"]],
   },
   {
@@ -138,9 +138,11 @@ const TOPICS = [
       'who can use military force',
       'military authority',
       'military command',
+      'declaration of war',
+      'declare war',
     ],
-    answer: "The Legat Consul commands operations necessary against an active or imminent attack, including necessary defense beyond the border. Other objectives require authorization by law within §14.1 purposes; a ratified treaty may supply authority for action its terms require. The Senate may require an alert posture when active defensive operations are no longer justified. Operational review, scope, appropriations and withdrawal duties remain governed by §§2.2 and 14.2.",
-    sections: [["§2.2", "Immediate defense, notice, Senate alert-posture direction and command"], ["§14.1", "Permitted military purposes"], ["§14.2", "Authorization, operational review, appropriations and withdrawal"], ["§14.4", "Treaty authority within its terms"]],
+    answer: "The Legat Consul commands operations necessary against an active or imminent attack, including necessary defense beyond the border. Other objectives require legislative authorization within §14.1 purposes. For long wars the Legislature may declare war on a named adversary (§14.2.a). A declaration states its own purpose, which need not be one of §14.1's, but may not annex territory or install a government abroad; the Legat Consul then sets scope within it, the declaration lapses after two years unless renewed, and a Senate majority can end it. A ratified treaty may supply authority for action its terms require. While defensive operations continue the Legat Consul briefs the Senate in a manner they agree, which may be a Senate committee. The Senate may require an alert posture when active defensive operations are no longer justified. Operational review, scope, appropriations and withdrawal duties remain governed by §§2.2 and 14.2.",
+    sections: [["§2.2", "Immediate defense, notice and Senate alert-posture direction"], ["§3.7", "Passage of an authorizing statute or a declaration of war"], ["§14.1", "Permitted military purposes"], ["§14.2", "Authorization, operational review, appropriations and withdrawal"], ["§14.2.a", "Declaration of war: scope, lapse and termination"], ["§14.4", "Treaty authority within its terms"]],
   },
   {
     id: 'amendments',
@@ -151,7 +153,7 @@ const TOPICS = [
       'constitutional amendment process',
       'amendment process',
     ],
-    answer: 'The Constitution has two amendment paths. A parliamentary amendment requires two-thirds of the full seated membership of both chambers and then either State Ratification or Popular Ratification as specified by the proposing body. A citizen-initiative amendment uses the two-phase petition process in §17.1 and then goes directly to a national referendum under the higher constitutional thresholds stated there.',
+    answer: 'The Constitution has two amendment paths. A parliamentary amendment requires 2/3 of both chambers and then either State Ratification or Popular Ratification as specified by the proposing body. A citizen-initiative amendment uses the two-phase petition process in §17.1 and then goes directly to a national referendum under the higher constitutional thresholds stated there.',
     sections: [
       ['§17.1', 'Parliamentary and citizen-initiative amendment paths'],
     ],

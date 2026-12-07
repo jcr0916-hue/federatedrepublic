@@ -5,7 +5,7 @@
 > To change anything here, change `constitution_data.json` and re-run the script.
 > This is the complete text; nothing is truncated or summarized.
 >
-> **20 articles · 177 provisions**
+> **20 articles · 178 provisions**
 
 thefederatedrepublic.org
 
@@ -23,11 +23,11 @@ Every person possesses an inviolable sphere of personal sovereignty over their o
 
 ### §1.3 — Prohibition of Torture and Cruel Treatment
 
-Torture and cruel, inhuman, or degrading treatment are absolutely prohibited. No person, wherever located, may be subjected to such treatment by an agent or officer of the Republic, nor by any person acting at the direction or with the acquiescence of the Republic.
+Torture and cruel, inhuman, or degrading treatment are absolutely prohibited. No person, wherever located, may be subjected to such treatment by the Republic or by anyone acting at its direction or with its acquiescence.
 
 ### §1.4 — Prohibition of Slavery and Forced Labor
 
-Slavery, involuntary servitude, and forced labor are absolutely prohibited. Lawful criminal sentences, jury service, military conscription, and civil emergency duties required by law do not constitute forced labor. Labor for the benefit of a private party requires the person's consent.
+Slavery, involuntary servitude, and forced labor are absolutely prohibited. Lawful criminal sentences, jury service, military conscription, and civil emergency duties required by statute do not constitute forced labor. Labor for the benefit of a private party requires the person's consent.
 
 ### §1.5 — Civil and Political Liberties
 
@@ -105,17 +105,15 @@ No person, wherever located, may be returned, expelled, or extradited by the Rep
 
 ### §2.1 — The Legat Consul — Domain and Term
 
-To hold the office of Legat Consul, a person must have been a citizen for at least 7 years at the time of taking office. The Legat Consul holds authority over military command, force employment, foreign affairs, external intelligence (§2.3), trade agreements (§2.4), and indigenous nation relations (Article XVI). Operational decisions within this domain belong to the Legat Consul. The Legat Consul serves a four-year term. No person may serve more than 12 years as Legat Consul. A person who serves any portion of a term, by election or succession, may not seek election at the next election for that office. Upon term expiration, all authority transfers immediately to the incoming Legat Consul.
+To hold the office of Legat Consul, a person must have been a citizen for at least 7 years at the time of taking office. The Legat Consul holds authority over military command, force employment, foreign affairs, external intelligence (§2.3), trade agreements (§2.4), and Indigenous nation relations (Article XVI). Operational decisions within this domain belong to the Legat Consul. The Legat Consul serves a four-year term. No person may serve more than three terms as Legat Consul. A person who serves any portion of a term, by election or succession, may not seek election at the next election for that office. Upon term expiration, all authority transfers immediately to the incoming Legat Consul.
 
 ### §2.2 — Military Authorization Framework
 
-The Legat Consul may conduct military operations necessary to repel or prevent an active or imminent attack on the Republic's territory, citizens abroad, or treaty allies, including defensive operations beyond the Republic's borders where necessary to that purpose. Military operations pursuing other objectives require authorization by law within the purposes permitted by §14.1.
+The Legat Consul may conduct military operations necessary to repel or prevent an active or imminent attack on the Republic's territory, citizens abroad, or treaty allies, including defensive operations beyond the Republic's borders where necessary to that purpose. Military operations pursuing other objectives require legislative authorization or a declaration of war under Article XIV.
 
-Upon initiating military action, the Legat Consul must notify the Civic Consul and the Speakers of both chambers, stating its purposes and grounds. The Civic Consul receives notice for the exercise of domestic responsibilities and does not thereby acquire authority to direct military operations. Following notification, the Legat Consul must submit to the Speaker of the Assembly the proposed operational timeline and budget for planned action. Operations beyond immediate defensive authority require an authorizing law supported by a proposed plan of action and budget.
+Upon initiating military action, the Legat Consul must notify the Civic Consul and the Speakers of both chambers, stating its purposes and grounds. The Civic Consul receives notice for the exercise of domestic responsibilities and does not thereby acquire authority to direct military operations. Following notification, the Legat Consul must submit to the Assembly Speaker the proposed operational timeline and budget for planned action.
 
-The Senate may, by majority vote, direct that defensive military operations return to an alert posture where continued active operations are no longer justified by an active or imminent threat. Such a determination terminates authority for continued active defensive operations but does not restrict the Legat Consul's authority to respond immediately to a new or renewed active or imminent attack.
-
-The Legat Consul exercises military command and determines strategy, tactics, and methods within constitutionally permitted defensive purposes or the purposes and scope authorized by law, subject to Article XIV.
+While operations under this section continue, the Legat Consul must brief the Senate on them in the manner the Legat Consul and the Senate determine, which may include regular briefings to a Senate committee. The Senate may, by majority vote, direct that defensive military operations return to an alert posture where continued active operations are no longer justified by an active or imminent threat. Such a determination terminates authority for continued active defensive operations but does not restrict the Legat Consul's authority to respond immediately to a new or renewed active or imminent attack.
 
 ### §2.3 — Consular Intelligence
 
@@ -127,7 +125,7 @@ The Legat Consul may veto legislation raising a genuine constitutional concern w
 
 ### §2.4 — Legat Consul International Agreements
 
-The Legat Consul negotiates and concludes treaties and trade agreements, subject to §3.6. The Legat Consul must consult the Civic Consul on trade and indigenous agreements bearing on domestic interests; the Civic Consul's response is advisory.
+The Legat Consul negotiates and concludes treaties and trade agreements, subject to §3.6. The Legat Consul must consult the Civic Consul on trade and Indigenous agreements bearing on domestic interests; the Civic Consul's response is advisory.
 
 ### §2.4.a — Domain Officers
 
@@ -169,9 +167,7 @@ The Legat Consul may appoint domain officers to exercise defined authority. Offi
 
 (5) The Elections Panel administers a national election within the statutory period (constitutional default: 45 days; absolute maximum: 90 days from the nominating ballot). Where more than one candidate advances, the election uses ranked-choice voting; where only one candidate advances, voters confirm or reject that candidate by a yes-or-no vote.
 
-(6) The winner becomes Civic Consul; acting service ends upon installation.
-
-If no candidate is elected, the nomination and election process repeats.
+(6) The winner becomes Civic Consul; acting service ends upon installation. If no candidate is elected, the nomination and election process repeats.
 
 (7) Before the national election begins, the Assembly may elect a Civic Consul by absolute majority, terminating the fallback. Once the national election begins, it proceeds to conclusion.
 
@@ -197,7 +193,9 @@ No civil servant, military member, or person exercising federal authority may co
 
 (4) The military chain of command recognizes succession from the moment of transfer. Orders issued in the prior Legat Consul's name after transfer are void.
 
-(5) A successor serves the remainder of the term. Service through full succession counts toward the 12-year limit.
+(5) A successor serves the remainder of the term.
+
+(6) §2.16(5) applies to full succession. A successor who declines keeps their Senate seat, and the service does not count under §2.1.
 
 ### §2.9.a — State Emergency Council
 
@@ -225,7 +223,7 @@ Declarations lapse after 30 days unless renewed by the same process. Any member 
 
 Each Consul may grant clemency only within their domain: the Legat Consul for military and national-security offenses, the Civic Consul for domestic federal offenses. Self-clemency is void.
 
-Every grant must state its reasons. Clemency does not bar any constitutional, political, civil, or criminal remedy for misconduct connected with its exercise. Group amnesty requires legislation.
+Every grant must state its reasons. Clemency does not bar any constitutional, political, civil, or criminal remedy for misconduct connected with its exercise. Group amnesty requires a statute.
 
 ### §2.13 — Consular Removal
 
@@ -251,7 +249,7 @@ The Civic Consul is responsible for enforcement of federal law and may set gener
 
 ### §2.16 — Executive Incapacity
 
-(1) A Consul is temporarily unable to exercise authority upon their declaration or a determination by a majority of the Council of Ministers (at least five participating). Acting authority vests immediately in the Speaker of the Consul's chamber, then in statutory successors, then in the most senior chamber member by continuous service; ties resolved by age.
+(1) A Consul is temporarily unable to exercise authority upon their declaration or a determination by a majority of the Council of Ministers (at least five participating). Acting authority vests immediately in the Speaker of the Consul's chamber, then in statutory successors, then in the most senior chamber member by continuous service; ties are resolved by age.
 
 (2) The Consul may declare the incapacity ended, restoring authority 24 hours after publication. If incapacity is determined again on substantially the same grounds within 90 days, the renewed determination requires 2/3 of the deciding body. Following that determination, authority may be restored by majority approval of that body.
 
@@ -315,17 +313,17 @@ The Legislature must maintain an ethics process capable of sanctioning and refer
 
 (2) No person may serve more than two terms in the Senate.
 
-(3) Senators elect the Senate Speaker. The Senate defines its own internal procedures.
+(3) Senators elect the Senate Speaker. The Senate establishes its own internal procedures.
 
 ### §3.6 — Treaties and Trade Agreements
 
 Treaties and compact agreements require ratification by 2/3 of the full seated Senate. Trade agreements concluded by the Legat Consul take effect upon approval by an absolute majority of the full seated membership of both chambers. Neither chamber may amend the terms of a concluded international agreement. If the Senate disputes the Legat Consul's classification of an instrument as a trade agreement, it is treated as a treaty pending resolution, and the Senate or Legat Consul may seek expedited SC determination.
 
-The Legat Consul may initiate treaty withdrawal by notice. Withdrawal requires affirmation by 2/3 of the full seated Senate within the period defined by statute, not exceeding 90 days of the notice; absent affirmation, the notice lapses. Treaties with recognized indigenous nations under Article XVI may not be unilaterally withdrawn.
+The Legat Consul may initiate treaty withdrawal by notice. Withdrawal requires affirmation by 2/3 of the full seated Senate within the period defined by statute, not exceeding 90 days of the notice; absent affirmation, the notice lapses. Treaties with recognized Indigenous nations under Article XVI may not be unilaterally withdrawn.
 
 ### §3.7 — Legislative Process and Passage
 
-Legislation requires an absolute majority of the full seated membership of both chambers unless this Constitution provides otherwise. Higher thresholds are counted from the full seated membership of the chamber or chambers specified. Where this Constitution requires a simple majority of a chamber, it means a majority of members voting, a quorum being present.
+Legislation requires an absolute majority of the full seated membership of both chambers unless this Constitution provides otherwise. This applies to a statute authorizing military operations (§14.2) and to a declaration of war (§14.2.a). Higher thresholds are counted from the full seated membership of the chamber or chambers specified. Where this Constitution requires a simple majority of a chamber, it means a majority of members voting, a quorum being present.
 
 ### §3.8 — Legislative Oversight
 
@@ -365,7 +363,7 @@ The Republic's judiciary consists of district courts, appellate courts, and the 
 
 (1) The Civic Consul must nominate inferior court judges from the Judicial Pool under §11.1.a without undue delay following a vacancy. The Senate confirms by a majority of its full seated membership.
 
-(2) Inferior court judges serve a single non-renewable 12-year term and may be removed only under paragraph (3). Disagreement with a decision is not grounds for removal.
+(2) Inferior court judges serve a single non-renewable 12-year term and may be removed only under subsection (3). Disagreement with a decision is not grounds for removal.
 
 (3) The Legislature may remove an inferior court judge by 2/3 of both chambers for serious misconduct, abuse of office, or permanent incapacity; the Legislature's determination that grounds exist is final. A judge may also be removed through a statutory judicial-discipline process under SC oversight on conduct- or competence-based grounds. No Monitor finding is prerequisite to either process.
 
@@ -463,7 +461,7 @@ Every citizen is a voting citizen of exactly one State or Territory, determined 
 
 ### §5.1.b — Civic and Constitutional Proficiency
 
-The Republic must maintain a civic and constitutional proficiency assessment administered by an independent agency under §3.9. The assessment must comply with §1.6 and may not evaluate political opinion or cultural loyalty. Its content and administration are governed by statute.
+The Republic must maintain a civic and constitutional proficiency assessment administered by an independent agency under §3.9. The assessment must comply with §1.6 and may not evaluate political opinion or cultural loyalty.
 
 ### §5.2 — Legal Resident Rights
 
@@ -479,7 +477,7 @@ Where removal of a parent or guardian would deprive a child of their primary car
 
 ### §6.1 — The Two-Stage Immigration System
 
-Legal residency requires sponsorship under the applicable State or federal framework, followed by federal certification, except as otherwise provided by this Constitution. States retain discretion over whom they sponsor but may not apply sponsorship criteria that violate §1.6. Federal certification categories are established by statute; no ideological screening or nationality-based quotas may be applied at any stage. Any denial must specify the precise ground in writing. Upon completion of both stages, legal residency vests by operation of law; neither executive may delay, condition, or deny that status. The Legislature may set aggregate limits on total applications received and processed in any period. Asylum claims under §1.17 are exempt from ordinary sponsorship, certification, and aggregate application limits; no refusal of sponsorship may extinguish such a claim. Immigration into Territories is administered under federal standards, with each Territory entitled to negotiate immigration volumes and applicant qualifications with the Republic under its Territorial Compact.
+Legal residency requires sponsorship under the applicable State or federal framework, followed by federal certification, unless this Constitution provides otherwise. States retain discretion over whom they sponsor but may not apply sponsorship criteria that violate §1.6. Federal certification categories are established by statute; no ideological screening or nationality-based quotas may be applied at any stage. Any denial must specify the precise ground in writing. Upon completion of both stages, legal residency vests by operation of law; neither executive may delay, condition, or deny that status. The Legislature may set aggregate limits on total applications received and processed in any period. Asylum claims under §1.17 are exempt from ordinary sponsorship, certification, and aggregate application limits; no refusal of sponsorship may extinguish such a claim. Immigration into Territories is administered under federal standards, with each Territory entitled to negotiate immigration volumes and applicant qualifications with the Republic under its Territorial Compact.
 
 ### §6.2 — Enforcement, Removal, and Appeals
 
@@ -499,7 +497,7 @@ Legal residency requires sponsorship under the applicable State or federal frame
 
 (4) Asylum proceedings must provide a qualified adjudicator; interpreter access; the right to present evidence and witnesses; the right to legal representation with appointed counsel at public expense where the applicant cannot afford representation; a written decision with grounds; and a right of appeal. The asylum proceedings statute must ensure accessibility to persons in Territories and geographically remote areas.
 
-(5) Asylum claims must be adjudicated by independent courts within the judicial branch. The Legislature must provide for their jurisdiction and proceedings by statute.
+(5) Asylum claims must be adjudicated by independent courts within the judicial branch.
 
 (6) An unaccompanied minor arriving in the Republic holds full §1.18 protection from the moment of contact. A federal legal guardian must be appointed by an independent federal court with jurisdiction over the point of contact within 72 hours.
 
@@ -543,7 +541,7 @@ A person whose removal cannot be executed remains at liberty, subject to all app
 
 Special elections are conducted under procedures established by statute.
 
-A federal election may be postponed due to a natural disaster by a two-thirds vote of each chamber of the Legislature. A postponed election must be held as soon as practicable. The mandates of affected officeholders continue until certification of the postponed election.
+A federal election may be postponed due to a natural disaster by 2/3 of each chamber. A postponed election must be held as soon as practicable. The mandates of affected officeholders continue until certification of the postponed election.
 
 ### §7.3 — Electoral Supermajority Threshold
 
@@ -555,7 +553,7 @@ Except for constitutional-amendment referendums governed by §17.1, any supermaj
 
 (2) No criminal conviction disqualifies a person from federal office except a conviction for insurrection, rebellion, or treason against the Republic, or subversion of a federal election. These grounds are exhaustive and require conviction rather than accusation or pending charges.
 
-(3) A person who leaves a constitutional office before the expiration of their term is deemed to have completed that term for purposes of term limits and required cooling-off periods. Departure from office does not shorten, waive, or extend any cooling-off period otherwise required by this Constitution.
+(3) Unless this Constitution expressly provides otherwise, service that begins after the midpoint of a term does not count toward a term limit. A person who leaves a constitutional office before the expiration of their term is deemed to have completed that term for purposes of term limits and required cooling-off periods. Departure from office does not shorten, waive, or extend any cooling-off period otherwise required by this Constitution.
 
 (4) A person constitutionally ineligible for an office may not exercise its authority, including through succession or acting service, except where this Constitution expressly provides otherwise. Succession passes to the next eligible person.
 
@@ -583,7 +581,7 @@ No person may simultaneously hold office in more than one branch of government, 
 
 (1) An elected constitutional mandate may not be shortened, suspended, or terminated except through a mechanism expressly provided or authorized by this Constitution.
 
-(2) Where this Constitution fixes the length of a term and requires the terms of an office to be staggered or spaced, as for Supreme Court justices under §4.3 and Monitor Generals under §9.3, each term belongs to the seat and begins and ends on its scheduled date. A term that concludes before a successor takes office is followed at that moment by the next term; any temporary or acting officer serves within it, and the successor serves its remainder. A term so shortened is shortened by this Constitution for purposes of paragraph (1).
+(2) Where this Constitution fixes the length of a term and requires the terms of an office to be staggered or spaced, as for Supreme Court justices under §4.3 and Monitor Generals under §9.3, each term belongs to the seat and begins and ends on its scheduled date. A term that concludes before a successor takes office is followed at that moment by the next term; any temporary or acting officer serves within it, and the successor serves its remainder. A term so shortened is shortened by this Constitution for purposes of subsection (1).
 
 ### §7.10 — Ethics and Financial Disclosure
 
@@ -673,13 +671,11 @@ The Judicial Monitor audits the courts, judicial officers, the Elections Panel, 
 
 A Monitor General's constitutional authority terminates automatically upon expiration of the term. Any official act taken after term expiry is void. Where the office becomes vacant, including upon term expiry without a successor, or the Monitor General is temporarily unable to exercise authority or is constitutionally suspended, the most senior eligible member of that Monitor's candidate pool by continuous pool tenure who accepts designation serves as Acting Monitor General. Ties in pool tenure are resolved in favor of the older eligible member.
 
-The Acting Monitor General holds full constitutional authority until the permanent successor assumes office or the original Monitor General's authority is restored, but may not be appointed as the permanent successor to the Monitor General for whom they act. At the conclusion of acting service, the acting officer returns to the candidate pool. The designation is recorded to the NRS and both executives notified. Incapacity or suspension does not vacate the permanent office or interrupt its term.
+The Acting Monitor General holds full constitutional authority until the permanent successor assumes office or the original Monitor General's authority is restored, but may not be appointed as the permanent successor to the Monitor General for whom they act. At the conclusion of acting service, the acting officer returns to the candidate pool. Both executives are notified of the designation. Incapacity or suspension does not vacate the permanent office or interrupt its term.
 
 ### §9.1.e — Monitor General Incapacity
 
 A Monitor General may declare themselves temporarily unable to exercise the duties of office. Where the Monitor General is unable to make such a declaration, the constitutional authority responsible for suspension under §9.7.a may determine temporary incapacity on stated functional grounds. Political or policy disagreement alone is not incapacity; publication of the grounds must protect confidential personal information.
-
-During temporary incapacity, the Acting Monitor General assumes authority under §9.1.d. Temporary incapacity does not vacate the office or interrupt its term.
 
 The affected Monitor General may declare recovery and resume the exercise of authority immediately, unless the authority responsible for the involuntary incapacity determination obtains judicial relief preventing restoration. That authority bears the burden of establishing grounds for continuing the involuntary restriction. Involuntary incapacity and any continued restriction are subject to expedited independent judicial review. Temporary incapacity may not be used as a substitute for permanent removal under §9.9.
 
@@ -689,7 +685,7 @@ Each Monitor General must be selected through a process that excludes the instit
 
 ### §9.3 — Monitor General Selection
 
-All Monitor General confirmations follow the same process: the nominated or lottery-selected candidate is confirmed by national popular vote at the next federal electoral period by simple majority; timing is defined by statute to ensure seamless succession; if the confirmation vote fails, the §9.1.d acting mechanism activates and a new selection must begin within 60 days. The Elections Panel administers all confirmation votes. The LM Monitor General is nominated by the SC from the LM candidate pool, which is audited jointly by the EM and JM. Where the SC fails to nominate an LM Monitor General within 60 days of a vacancy, the JMC must select a nominee by public lottery from the eligible LM candidate pool. The EM Monitor General is nominated jointly by the Assembly Speaker and Senate Speaker from the EM candidate pool, which is audited jointly by the LM and JM, with JM audit findings on the nominee’s disclosure record published to the NRS before the vote; where the Speakers fail to jointly nominate within 60 days of a vacancy, the JMC must select a nominee by public lottery from the eligible EM candidate pool. The JM Monitor General is selected by public lottery under §11.1.a from the JM Candidate Pool under §9.4. No two Monitor General full terms may be scheduled to begin within 18 months of each other; service for the remainder of a predecessor's term does not commence a new term for the purposes of this spacing requirement. For a scheduled succession, the confirmed successor assumes full authority at the precise moment the incumbent's term concludes. Where a term concludes before a successor is confirmed, the next term begins under §7.9(2); the Acting Monitor General serves within it under §9.1.d, and the confirmed successor assumes full authority upon certification of the confirmation result and serves its remainder, which counts as a full term for purposes of this section. A successor confirmed following an unscheduled vacancy assumes full authority immediately upon certification of the confirmation result and serves the remainder of the original term. Any person confirmed by the public to serve a full term as a Monitor General is not subsequently eligible to enter any Monitor General pool. A person confirmed by national popular vote to serve the remainder of a predecessor's term following an unscheduled vacancy under this section may not subsequently enter the Monitor General pool for that same capacity, but remains eligible for the pools of the other two capacities if otherwise qualified. Acting service under §9.1.d does not constitute confirmation for purposes of this provision.
+All Monitor General confirmations follow the same process: the nominated or lottery-selected candidate is confirmed by national popular vote at the next federal electoral period by simple majority; timing is defined by statute to ensure seamless succession; if the confirmation vote fails, the §9.1.d acting mechanism activates and a new selection must begin within 60 days. The Elections Panel administers all confirmation votes. The LM Monitor General is nominated by the SC from the LM candidate pool, which is audited jointly by the EM and JM. Where the SC fails to nominate an LM Monitor General within 60 days of a vacancy, the JMC must select a nominee by public lottery from the eligible LM candidate pool. The EM Monitor General is nominated jointly by the Assembly Speaker and Senate Speaker from the EM candidate pool, which is audited jointly by the LM and JM, with JM audit findings on the nominee's disclosure record published to the NRS before the vote; where the Speakers fail to jointly nominate within 60 days of a vacancy, the JMC must select a nominee by public lottery from the eligible EM candidate pool. The JM Monitor General is selected by public lottery under §11.1.a from the JM Candidate Pool under §9.4. No two Monitor General full terms may be scheduled to begin within 18 months of each other; service for the remainder of a predecessor's term does not commence a new term for the purposes of this spacing requirement. For a scheduled succession, the confirmed successor assumes full authority at the precise moment the incumbent's term concludes. Where a term concludes before a successor is confirmed, the next term begins under §7.9(2); the Acting Monitor General serves within it under §9.1.d, and the confirmed successor assumes full authority upon certification of the confirmation result and serves its remainder, which counts as a full term for purposes of this section. A successor confirmed following an unscheduled vacancy assumes full authority immediately upon certification of the confirmation result and serves the remainder of the original term. Any person confirmed by the public to serve a full term as a Monitor General is not subsequently eligible to enter any Monitor General pool. A person confirmed by national popular vote to serve the remainder of a predecessor's term following an unscheduled vacancy under this section may not subsequently enter the Monitor General pool for that same capacity, but remains eligible for the pools of the other two capacities if otherwise qualified. Acting service under §9.1.d does not constitute confirmation for purposes of this provision.
 
 ### §9.4 — Judicial Monitor Candidate Pool
 
@@ -709,7 +705,7 @@ The three Monitors must periodically provide the Legislature and the citizens wi
 
 ### §9.5.a — Compliance Standards and Findings
 
-Monitors must publish their audit findings to the NRS and submit them to the constitutional institution responsible for the matter under review.
+Monitors must submit their audit findings to the constitutional institution responsible for the matter under review.
 
 Where this Constitution requires a determination of compliance based on an audit, that institution must make the determination under the applicable constitutional and statutory procedures.
 
@@ -733,25 +729,25 @@ The Council must audit the National Record System at intervals defined by statut
 
 Where two Monitor Generals find evidence that the third has engaged in serious misconduct or abuse of office, they may recommend suspension by publishing their findings to the NRS.
 
-Suspension requires approval by a majority of the Supreme Court for the Legislative Monitor General, jointly by the Speakers of both legislative chambers for the Executive Monitor General, or jointly by both executives for the Judicial Monitor General. Disagreement with a Monitor General's findings or conclusions is not grounds for suspension.
+Suspension requires approval by a majority of the Supreme Court for the Legislative Monitor General, jointly by the Speakers of both chambers for the Executive Monitor General, or jointly by both executives for the Judicial Monitor General. Disagreement with a Monitor General's findings or conclusions is not grounds for suspension.
 
 A suspension may continue for no more than 90 days unless removal proceedings have been initiated under §9.9. Upon initiation of removal proceedings, a valid suspension may continue until their conclusion, subject to expedited independent judicial review of its continuing necessity. A court may terminate a suspension whose continuing necessity is not established. Suspension ends immediately if removal is rejected or the proceeding concludes without removal. Initiation of removal alone does not suspend the Monitor General.
 
-Suspension does not constitute removal and may not be used as a substitute for permanent removal. During suspension, acting authority operates under §9.1.d.
+Suspension does not constitute removal and may not be used as a substitute for permanent removal.
 
 ### §9.9 — Constitutional Officer Removal
 
-(1) A proceeding to remove a Monitor General for serious misconduct or abuse of office may be initiated by an institution outside the Monitor's audit mandate: for the Legislative Monitor General, by either Consul; for the Executive Monitor General, by either legislative chamber; for the Judicial Monitor General, by either legislative chamber or either Consul. The initiating authority must publish stated grounds to the NRS. Initiation does not suspend the Monitor General's authority.
+(1) A proceeding to remove a Monitor General for serious misconduct or abuse of office may be initiated by an institution outside the Monitor's audit mandate: for the Legislative Monitor General, by either Consul; for the Executive Monitor General, by either chamber; for the Judicial Monitor General, by either chamber or either Consul. The initiating authority must publish stated grounds to the NRS. Initiation does not suspend the Monitor General's authority.
 
 (2) The Elections Panel must administer a national removal referendum within 90 days of initiation, or at the next regularly scheduled federal election, whichever occurs first. Removal requires approval by 60% of votes cast under §7.3, without a turnout requirement. Failure to conduct the referendum within that period does not terminate the proceeding. The affected Monitor General retains their authority unless separately suspended under this Constitution.
 
 (3) Where a removal referendum fails, another proceeding may not be initiated against the same Monitor General on substantially the same grounds arising from the same conduct during that term. This restriction does not apply to materially new conduct or evidence.
 
-(4) Where two Monitor Generals determine that the third is permanently incapable of performing the duties of office, they may submit a recommendation for removal to the Speaker of the Assembly. Removal for permanent incapacity requires approval by two-thirds of each chamber of the Legislature and by both Consuls. Political disagreement with a Monitor General's findings or conclusions does not constitute incapacity.
+(4) Where two Monitor Generals determine that the third is permanently incapable of performing the duties of office, they may submit a recommendation for removal to the Assembly Speaker. Removal for permanent incapacity requires approval by 2/3 of each chamber and by both Consuls. Political disagreement with a Monitor General's findings or conclusions does not constitute incapacity.
 
-(5) For constitutionally confirmed independent officers other than Monitor Generals and federal judges, removal may be initiated by a resolution supported by one-third of either legislative chamber. Removal requires a concurrent vote of two-thirds of the full seated membership of each chamber, on grounds established by statute. Initiation does not suspend the officer's authority.
+(5) For constitutionally confirmed independent officers other than Monitor Generals and federal judges, removal may be initiated by a resolution supported by one-third of either chamber. Removal requires 2/3 of each chamber, on grounds established by statute. Initiation does not suspend the officer's authority.
 
-(6) The Legislature defines enumerated removal categories by statute for the offices covered by paragraph (5). Changes to removal categories apply only to conduct occurring after they take effect.
+(6) The Legislature defines enumerated removal categories by statute for the offices covered by subsection (5). Changes to removal categories apply only to conduct occurring after they take effect.
 
 ### §9.9.a — Monitor General Disclosure
 
@@ -777,11 +773,9 @@ Monitor Generals disclose financial interests under the same substantive require
 
 (7) The JM maintains a continuously operating parallel authentication system, physically independent of the NRS, capable of preserving all constitutional acts with full constitutional effect from issuance; upon NRS restoration, parallel records migrate with their original timestamps. Where the NRS has not been restored within 180 days, the parallel system becomes the constitutional record.
 
-(8) The Legislature defines technical standards for both systems by statute.
-
 ### §10.2 — Classification Criteria
 
-Government records may be classified only where required to protect national security, under grounds defined by statute or standards the classifying executive has published to the NRS before the classification; a statute prevails over any conflicting executive standard. The classifying authority must state the ground relied on at the time of classification. No record may remain classified beyond 25 years from the date of original classification. A single 5-year extension takes effect when the executive that classified the record publishes a justification to the EM; the EM assesses whether it meets the applicable standard and publishes its finding to the NRS. Within 30 days after classification expires, the NRS Panel publishes the declassified record; this obligation is automatic and requires no further government act. Any person with standing may at any time petition the court designated by statute for release of a classified record. The court orders release of every portion whose classification is not required to protect national security under a ground consistent with statute and this Constitution; any redactions, and the ground for each, are published with the released portion.
+Government records may be classified only where required to protect national security, under grounds defined by statute or standards the classifying executive has published to the NRS before the classification; a statute prevails over any conflicting executive standard. The classifying authority must state the ground relied on at the time of classification. No record may remain classified beyond 25 years from the date of original classification. A single 5-year extension takes effect when the executive that classified the record publishes a justification to the EM; the EM assesses whether it meets the applicable standard. Within 30 days after classification expires, the NRS Panel publishes the declassified record; this obligation is automatic and requires no further government act. Any person with standing may at any time petition the court designated by statute for release of a classified record. The court orders release of every portion whose classification is not required to protect national security under a ground consistent with statute and this Constitution; any redactions, and the ground for each, are published with the released portion.
 
 ---
 
@@ -799,11 +793,11 @@ Government records may be classified only where required to protect national sec
 
 (5) Each panel may adopt temporary technical measures in response to imminent security threats or system failures within its domain, under any procedure statute establishes or, absent statute, by majority vote of its seated members. Such measures may not change electoral rules, timelines, or NRS record permanence, and expire after 72 hours. A panel may adopt a further measure only on a fresh published determination of an imminent threat.
 
-(6) Where either Panel falls below the five-member floor, the remaining members may by majority vote designate qualified civil servants employed by that Panel as Acting members for the period defined by statute, not to exceed 180 days. Where the remaining members are unable to designate, the Civic Consul designates from the same group. Acting members designated by the Civic Consul may not at any time constitute a majority of the Panel's seated membership. An Acting member exercises all authorities of a full member during the designation.
+(6) Where either panel falls below the five-member floor, the remaining members may by majority vote designate qualified civil servants employed by that panel as Acting members for the period defined by statute, not to exceed 180 days. Where the remaining members are unable to designate, the Civic Consul designates from the same group. Acting members designated by the Civic Consul may not at any time constitute a majority of the panel's seated membership. An Acting member exercises all authorities of a full member during the designation.
 
 ### §11.1.a — Constitutional Pool Framework
 
-(1) The Elections Panel maintains constitutional candidate pools and registries and administers constitutional selection lotteries under applicable constitutional and statutory requirements. The Joint Monitor Council audits compliance with those requirements. Pool records are publicly accessible through the NRS.
+(1) The Joint Monitor Council audits the Elections Panel's compliance with the constitutional and statutory requirements for candidate pools, registries, and selection lotteries. Pool records are publicly accessible through the NRS.
 
 (2) Each constitutional candidate pool must contain at least five eligible members. A deficiency must be published to the NRS, and the Elections Panel must take action to restore the pool under procedures established by statute.
 
@@ -819,7 +813,7 @@ The National Voting System must maintain three constitutionally required propert
 
 ### §11.3 — State Election Non-Compliance
 
-Where the Elections Panel finds through audit that a State's election administration materially fails to meet the federal election standards under §11.1 or the requirements of §11.2, it publishes the finding to the NRS and notifies the State formally. The State has the period defined by statute to cure the identified failures. Where the finding is made before an election, the Panel may withhold result certification for affected districts pending compliance or a special election under §7.2.a. Where the State does not cure within the cure period, the Elections Panel administers the relevant federal election directly within that State for that electoral period only; State administration then resumes automatically. Neither a finding of non-compliance nor withholding of certification affects the validity of votes cast.
+Where the Elections Panel finds through audit that a State's election administration materially fails to meet the federal election standards under §11.1 or the requirements of §11.2, it notifies the State formally. The State has the period defined by statute to cure the identified failures. Where the finding is made before an election, the Panel may withhold result certification for affected districts pending compliance or a special election under §7.2.a. Where the State does not cure within the cure period, the Elections Panel administers the relevant federal election directly within that State for that electoral period only; State administration then resumes automatically. Neither a finding of non-compliance nor withholding of certification affects the validity of votes cast.
 
 ---
 
@@ -839,7 +833,7 @@ The Monetary Authority is a constitutionally mandated independent agency under �
 
 It is responsible for monetary policy, currency issuance, fiscal integrity certification, and the National Endowment functions assigned by this Article. The Monetary Authority has exclusive authority to issue the Republic's currency; no other body may issue instruments intended to function as legal tender within the Republic.
 
-Principal decision-makers exercising the Monetary Authority's constitutional authority must be selected through an independent candidate process and confirmed by two-thirds of the Senate. No single officer or institution may appoint a majority of its principal decision-makers. Their terms must be staggered so that ordinary electoral turnover cannot replace the entire leadership at once.
+Principal decision-makers exercising the Monetary Authority's constitutional authority must be selected through an independent candidate process and confirmed by 2/3 of the Senate. No single officer or institution may appoint a majority of its principal decision-makers. Their terms must be staggered so that ordinary electoral turnover cannot replace the entire leadership at once.
 
 Disagreement over monetary policy, economic judgment, or a lawful certification is not cause for removal. A vacancy does not suspend or transfer the Monetary Authority's constitutional functions.
 
@@ -865,23 +859,23 @@ The Monetary Authority publishes a State of the Economy report to the NRS, the A
 
 (4) The interim appropriation continues at the prior fiscal year's inflation-adjusted level until a budget is enacted; no new programs may be initiated or expanded under it.
 
-(6) The Legislature must fund the National Endowment by appropriation in years of fiscal surplus. The EM assesses compliance annually.
+(5) The Legislature must fund the National Endowment by appropriation in years of fiscal surplus. The EM assesses compliance annually.
 
 ### §12.2.a — Extraordinary Defensive Expenditure
 
 Where an active or imminent attack requires immediate defensive expenditure beyond available appropriations, and the Assembly is unable to act, the Legat Consul may authorize expenditure necessary for the immediate defense of the Republic.
 
-The Legat Consul must report such expenditure to the Speaker of the Assembly without undue delay. The Assembly must exercise its appropriation authority as soon as it is able to act.
+The Legat Consul must report such expenditure to the Assembly Speaker without undue delay. The Assembly must exercise its appropriation authority as soon as it is able to act.
 
 This authority continues only while the conditions requiring its exercise persist.
 
 ### §12.3 — Taxing Power and National Revenue Fund
 
-The Legislature has exclusive authority to levy taxes, duties, and tariffs by statute. States, Territories, and local governments retain authority to tax within their own jurisdictions, subject to §12.5. All public money received by the Republic, other than the National Endowment's assets, is deposited into the National Revenue Fund. No money may be withdrawn from the Fund except by appropriation, including the interim appropriation under §12.2. The Executive Monitor audits the National Revenue Fund's receipts and disbursements, reviews their compliance with constitutional and statutory requirements, and publishes its findings to the NRS. Tariff rates established by a ratified treaty or approved trade agreement under §3.6 constitute legislatively authorized rates for the duration of that instrument; the Legislature may set tariff schedules within which the Legat Consul may negotiate specific rates.
+The Legislature has exclusive authority to levy taxes, duties, and tariffs by statute. States, Territories, and local governments retain authority to tax within their own jurisdictions, subject to §12.5. All public money received by the Republic, other than the National Endowment's assets, is deposited into the National Revenue Fund. No money may be withdrawn from the Fund except by appropriation, including the interim appropriation under §12.2. The Executive Monitor audits the National Revenue Fund's receipts and disbursements, and reviews their compliance with constitutional and statutory requirements. Tariff rates established by a ratified treaty or approved trade agreement under §3.6 constitute legislatively authorized rates for the duration of that instrument; the Legislature may set tariff schedules within which the Legat Consul may negotiate specific rates.
 
 ### §12.4 — National Endowment
 
-The National Endowment is a constitutionally established reserve fund that backstops the Republic’s social state obligations under §12.1 during a Severe Revenue Contraction — a decline in national revenue that meets a threshold the Monetary Authority defines and publishes to the NRS before applying it, as certified by the Monetary Authority. The Endowment operates independently of the annual budget process and is managed by the Monetary Authority, whose sole obligation with respect to it is to preserve and grow it for that backstop purpose. On Monetary Authority certification of a Severe Revenue Contraction, disbursements to the National Revenue Fund for social state obligations under §12.1 begin and continue until the Monetary Authority certifies the contraction has ended. Where a certified Severe Revenue Contraction continues beyond 12 months, continued disbursement requires authorization by statute, enacted through the ordinary legislative process and renewed at intervals not to exceed 12 months for the duration of the contraction. Where authorization is not renewed, disbursements cease. The Monetary Authority's certification of the contraction's end terminates disbursements regardless of authorization status.
+The National Endowment is a constitutionally established reserve fund that backstops the Republic's social state obligations under §12.1 during a Severe Revenue Contraction — a decline in national revenue that meets a threshold the Monetary Authority defines and publishes to the NRS before applying it, as certified by the Monetary Authority. The Endowment operates independently of the annual budget process and is managed by the Monetary Authority, whose sole obligation with respect to it is to preserve and grow it for that backstop purpose. On Monetary Authority certification of a Severe Revenue Contraction, disbursements to the National Revenue Fund for social state obligations under §12.1 begin and continue until the Monetary Authority certifies the contraction has ended. Where a certified Severe Revenue Contraction continues beyond 12 months, continued disbursement requires authorization by statute, enacted through the ordinary legislative process and renewed at intervals not to exceed 12 months for the duration of the contraction. Where authorization is not renewed, disbursements cease. The Monetary Authority's certification of the contraction's end terminates disbursements regardless of authorization status.
 
 ### §12.5 — Internal Commerce
 
@@ -889,9 +883,9 @@ No State or Territory may impose requirements on goods, services, or economic ac
 
 ### §12.6 — Fiscal Equalization
 
-The Legislature must establish by statute a fiscal equalization mechanism ensuring that every State and Territory has fiscal capacity reasonably sufficient to fulfill the Social State obligations under §12.1 and the rights guaranteed under Article I.
+The Legislature must establish by statute a fiscal equalization mechanism ensuring that every State and Territory has fiscal capacity reasonably sufficient to fulfill the social state obligations under §12.1 and the rights guaranteed under Article I.
 
-The Executive Monitor must audit and review the mechanism's compliance with constitutional requirements, publish its findings to the NRS, and submit them to the Speakers of both legislative chambers and the Civic Consul.
+The Executive Monitor must audit and review the mechanism's compliance with constitutional requirements and submit its findings to the Speakers of both chambers and the Civic Consul.
 
 ---
 
@@ -899,15 +893,13 @@ The Executive Monitor must audit and review the mechanism's compliance with cons
 
 ### §13.1 — Optional Referendum
 
-(1) Citizens may initiate a national referendum to repeal enacted legislation. A petition must be filed with the Elections Panel within 90 days of enactment and proceeds in two phases, each authenticated through the NVS. The period for completing both phases is established by statute, subject to §13.1(8).
+(1) Citizens may initiate a national referendum to repeal enacted legislation. A petition must be filed with the Elections Panel within 90 days of enactment and proceeds in two phases, each authenticated through the NVS. The period for completing both phases is established by statute, subject to subsection (8).
 
 (2) Phase One requires signatures from citizens equal to a percentage of eligible voters, defined by statute at not less than 0.5% nor more than 3%, in each of at least one-third of all States and Territories.
 
 (3) Phase Two begins on completion of Phase One and requires signatures from 5% of eligible voters nationally; signatures gathered in Phase One carry over and count toward this threshold.
 
-(4) Legislation is not exempt from optional referendum solely because it expands a constitutional right or implements a constitutional obligation. The repeal of legislation does not extinguish, suspend, or diminish any right or obligation established by this Constitution.
-
-Citizens may repeal legislation through an optional referendum, including legislation containing appropriations. A referendum may not amend an appropriation or substitute a different amount. Repeal of legislation terminates the authority it establishes, subject to existing lawful obligations and the constitutional requirements for continuity of government.
+(4) Legislation is not exempt from optional referendum solely because it expands a constitutional right or implements a constitutional obligation. The repeal of legislation does not extinguish, suspend, or diminish any right or obligation established by this Constitution. Legislation containing appropriations is subject to optional referendum, but a referendum may not amend an appropriation or substitute a different amount. Repeal of legislation terminates the authority it establishes, subject to existing lawful obligations and the constitutional requirements for continuity of government.
 
 (5) The Elections Panel must determine eligibility for optional referendum upon filing and publish its reasons to the NRS. Its determination is subject to timely judicial review under procedures established by statute.
 
@@ -923,7 +915,7 @@ Citizens may repeal legislation through an optional referendum, including legisl
 
 (2) Upon verification of the required petition signatures, the Legislature has 90 days to enact the proposed legislation. If the Legislature does not enact the proposal within that period, the Elections Panel must administer a national referendum on the proposal within the following 90 days. The proposal becomes law upon certification of approval by 60% of votes cast.
 
-(3) An initiative enacted under this section is subject to this Constitution as any statute is, and may not narrow a right under Article I, directly appropriate public funds, or impose or alter taxes, duties, or tariffs. The need for legislative appropriations to implement an initiative does not make it ineligible. Disputes concerning an initiative's constitutional validity are subject to judicial review on petition of any person with standing.
+(3) An initiative enacted under this section is subject to this Constitution as any statute is, and may not narrow a right under Article I, directly appropriate public funds, or impose or alter taxes, duties, or tariffs. The need for legislative appropriations to implement an initiative does not make it ineligible.
 
 ---
 
@@ -931,23 +923,31 @@ Citizens may repeal legislation through an optional referendum, including legisl
 
 ### §14.1 — Authorized Purposes for Military Force
 
-Military force may be used only for two purposes: protection of the Republic’s territory, citizens, and treaty allies; and, with legislative authorization stating the specific grounds, response to crimes against humanity as defined under international law. The Legislature applies that definition directly in each authorization; no prior international recognition or finding is required. Legislative authorization must state which purpose it serves; an authorization that states neither is void.
+Except under a declaration of war (§14.2.a), military force may be used only for two purposes: protection of the Republic's territory, citizens, and treaty allies; and, with legislative authorization stating the specific grounds, response to crimes against humanity as defined under international law. The Legislature applies that definition directly in each authorization; no prior international recognition or finding is required. Legislative authorization under this section must state which purpose it serves; an authorization that states neither is void.
 
 ### §14.2 — Defense Authorization and Allocation
 
-A law authorizing military operations must establish their purposes and scope and provide for the orderly withdrawal of deployed personnel and fulfillment of obligations arising from the operation. The Legat Consul must provide a proposed plan of action and budget, including provision for those responsibilities. The Assembly must appropriate funds for military operations under Article XII. Within the authorized purposes and appropriations, the Legat Consul exercises military command.
+A statute authorizing military operations must establish their purposes and scope and provide for the orderly withdrawal of deployed personnel and fulfillment of obligations arising from the operation. The Legat Consul must provide a proposed plan of action and budget, including provision for those responsibilities. Within the authorized purposes and appropriations, the Legat Consul exercises military command and must conduct operations within the law. Expanding the authorized purposes or scope requires further legislative authorization, except as §14.2.a provides.
 
-The Legat Consul must conduct authorized operations within the law and report material changes in their conduct or circumstances to the Senate. The Senate may require an updated operational plan for review. Operations requiring expansion of the purposes or scope established by law must be submitted for further legislative authorization.
+The Senate reviews authorized operations against their legislative authorization. The Legat Consul must report to it on their conduct, progress, and continuing objectives and on material changes in their conduct or circumstances, and the Senate may require an updated operational plan, additional reporting, and explanations. Except as §14.2.a provides, the Senate may terminate a statute authorizing military operations by absolute majority of the full seated Senate.
 
-The Legat Consul must report to the Senate on the conduct, progress, and continuing objectives of operations authorized by law. The Senate must review those operations against their legislative authorization and may require additional reporting and explanations. The Assembly must review military expenditures against the appropriations authorized for those operations.
+The Assembly must appropriate funds for military operations under Article XII and review military expenditures against those appropriations. The Legat Consul must keep the Civic Consul informed of military expenditure and its domestic budgetary implications through the Council of Ministers under §2.14. The Executive Monitor independently audits military expenditure, including intelligence activities supporting those operations.
 
-The Legat Consul must keep the Civic Consul informed of military expenditure and its domestic budgetary implications through the Council of Ministers under §2.14. The Executive Monitor independently audits military expenditure, including intelligence activities supporting those operations, and publishes its findings to the NRS.
+Expiration or withdrawal of authorization or appropriations ends authority to pursue the operation's objectives. The Legat Consul retains authority to conduct an orderly withdrawal, protect personnel during withdrawal, and fulfill existing lawful obligations, subject to the Legislature's appropriation authority.
 
-Expiration or withdrawal of authorization or appropriations for a military operation terminates authority to pursue its objectives. The Legat Consul retains authority to conduct an orderly withdrawal, protect personnel during withdrawal, and fulfill existing lawful obligations, subject to the Legislature's appropriation authority.
+### §14.2.a — Declaration of War
+
+(1) The Legislature may by statute declare war against a named state or a specifically identified organized armed force. The declaration must state its purpose. A declaration that names no specific adversary or states no purpose is void. Operations under a declaration are subject to §14.2, with the declared purpose and the named adversary as their purposes and scope and the declaration in place of their authorization.
+
+(2) Within the declared purpose and against the named adversary, the Legat Consul determines the scope of operations without further legislative authorization. No declaration may authorize the Republic to annex territory or to install a government in another state.
+
+(3) A declaration confers no authority over persons, property, or institutions within the Republic beyond the conduct of military operations against the named adversary. It does not itself derogate any right, impose conscription, extend any term, or postpone any election.
+
+(4) A declaration lapses two years after enactment unless renewed by statute for a further period of no more than two years. It ends earlier upon a resolution ending it adopted by absolute majority of the full seated membership of both chambers, which is not subject to veto, or upon the Legat Consul's published determination that hostilities with the named adversary have ended.
 
 ### §14.4 — Treaty-Based Military Authorization
 
-A treaty duly ratified under this Constitution constitutes lawful authorization for military action required by its terms, within the purposes permitted by §14.1.
+A treaty ratified under §3.6 constitutes lawful authorization for military action required by its terms, within the purposes permitted by §14.1.
 
 Military operations conducted under treaty authority are subject to the command, notification, operational review, and appropriation provisions of §2.2 and Article XIV.
 
@@ -957,7 +957,7 @@ The courts may determine whether a treaty's conditions for military action have 
 
 States may maintain organized forces for disaster response, civil emergencies, and the preservation of public order within their territories. Such forces are subject to Article I.
 
-The Legat Consul may call State forces into federal service when necessary to defend the Republic against an active or imminent external attack. State forces so called serve under federal command for the duration of the defensive necessity. Other federal employment of State forces requires authorization by law. Upon completion of federal service, command of State forces returns to the respective State.
+The Legat Consul may call State forces into federal service when necessary to defend the Republic against an active or imminent external attack. State forces so called serve under federal command for the duration of the defensive necessity. Other federal employment of State forces requires authorization by statute. Upon completion of federal service, command of State forces returns to the respective State.
 
 The Civic Consul may request the assistance of a State's forces within that State, with the consent of the State authority designated by its own constitution, which may withdraw consent at any time. No State force may be employed against the constitutional order of the Republic, against another State, or to obstruct a federal constitutional function. Composition, training, equipment standards, and terms of federal call-up are established by statute.
 
@@ -979,7 +979,7 @@ Upon two consecutive biennial Statehood Audits determined to demonstrate complia
 
 (1) A Territory's elected governing authority under §15.1 may by resolution request a Statehood Audit for the whole Territory. Alternatively, a citizen petition — signed by a percentage of eligible voters within the Territory defined by statute at not less than 5% nor more than 15%, authenticated through the NVS, and certified by the Elections Panel — achieves the same effect. A defined geographic subdivision of a Territory may petition for Statehood independently of the remainder under the same criteria, using the citizen petition mechanism scoped to eligible voters within the subdivision.
 
-(2) Each Monitor must conduct the portion of the Statehood Audit within its constitutional mandate and publish its findings to the NRS. The audit examines: free, lawful, and competitive elections; functioning constitutional government capable of State responsibilities; fiscal capacity to discharge constitutional and lawful obligations; effective rule of law and lawful administration; substantial compliance with Article I; and other objective constitutional-capacity criteria established by statute. A completed Statehood Audit requires findings from all three Monitors. The responsible legislative chamber must determine overall compliance with the applicable constitutional requirements based on the complete audit record. No individual Monitor finding, nor any combination of Monitor findings, automatically determines the outcome of the audit.
+(2) Each Monitor must conduct the portion of the Statehood Audit within its constitutional mandate. The audit examines: free, lawful, and competitive elections; functioning constitutional government capable of State responsibilities; fiscal capacity to discharge constitutional and lawful obligations; effective rule of law and lawful administration; substantial compliance with Article I; and other objective constitutional-capacity criteria established by statute. A completed Statehood Audit requires findings from all three Monitors. The responsible chamber must determine overall compliance with the applicable constitutional requirements based on the complete audit record. No individual Monitor finding, nor any combination of Monitor findings, automatically determines the outcome of the audit.
 
 (3) Initiation under subsection (1) opens a Statehood proceeding. The Territory must obtain an affirmative legislative determination of compliance on a first Statehood Audit completed within two years after initiation. An audit is completed when all three required Monitor findings have been published to the NRS. An audit completed within the period remains eligible for legislative determination afterward; legislative delay does not invalidate it. If no audit completed within the period is determined compliant, the proceeding lapses when the period expires and no timely completed audit remains awaiting determination, and may be initiated again under subsection (1).
 
@@ -989,7 +989,7 @@ Upon two consecutive biennial Statehood Audits determined to demonstrate complia
 
 (6) Statehood immediately creates two Senate seats. The Elections Panel assigns the two seats by public lot to two distinct existing Senate classes and administers a special election within 90 days. The first senators serve only the remainder of the assigned class terms.
 
-(7) Every State undergoes a biennial Statehood Audit. The Senate must determine compliance for each State under §15.2.a. The Senate may consider multiple audit reports together, provided that each State receives a separately identifiable determination supported by the required majority and published to the NRS. Failure to reach a determination within the prescribed period transfers authority to the Assembly under §15.2.a. Determinations remain subject to judicial review for legality, jurisdiction, procedure, and application of lawful criteria; courts may not substitute policy judgment for the legislative determination.
+(7) Every State undergoes a biennial Statehood Audit. The Senate must determine compliance for each State under §15.2.a. The Senate may consider multiple audit reports together, provided that each State receives a separately identifiable determination supported by the required majority. Failure to reach a determination within the prescribed period transfers authority to the Assembly under §15.2.a. Determinations remain subject to judicial review for legality, jurisdiction, procedure, and application of lawful criteria; courts may not substitute policy judgment for the legislative determination.
 
 (8) Where active conflict prevents completion of a biennial Statehood Audit in a significant portion of a State's territory, the Monitors may publish a provisional audit-status finding. Such a finding constitutes neither compliance nor noncompliance and does not count toward consecutive audit failures. Provisional audit status is unavailable where the State materially contributed to the conditions preventing completion of the audit.
 
@@ -1009,7 +1009,7 @@ Upon two consecutive biennial Statehood Audits determined to demonstrate complia
 
 (1) A State receiving a failed biennial Statehood Audit enters remediation. Following the first consecutive failure, the State must publish a Remediation Plan to the NRS. Following a second consecutive failure, the State must publish a revised Remediation Plan. A successful audit interrupts the sequence of consecutive failures. A third consecutive failure permits consideration of Provisional status under this section. The periods for submitting Remediation Plans are established by statute.
 
-(2) Upon a third consecutive failed biennial Statehood Audit, the Monitors must submit the audit history and findings to the Senate. The Senate must determine whether the seriousness and persistence of the State's constitutional deficiencies justify Provisional status. Entry into Provisional status requires a majority of the full seated membership of the deciding chamber and takes effect upon publication of the determination to the NRS. If the chamber declines to place the State into Provisional status, the State remains subject to remediation. A subsequent failed biennial Statehood Audit permits renewed consideration under this section. The Senate must decide under §15.2.a; on Senate inaction authority transfers to the Assembly under that section.
+(2) Upon a third consecutive failed biennial Statehood Audit, the Monitors must submit the audit history and findings to the Senate. The Senate must determine under §15.2.a whether the seriousness and persistence of the State's constitutional deficiencies justify Provisional status. Entry into Provisional status takes effect upon publication of the determination to the NRS. If the chamber declines to place the State into Provisional status, the State remains subject to remediation. A subsequent failed biennial Statehood Audit permits renewed consideration under this section.
 
 (3) Determinations under this section are subject to judicial review for constitutional compliance, jurisdiction, and procedural legality. A court may invalidate a determination made contrary to this Constitution but may not substitute its judgment for the legislative chamber's assessment of whether Provisional status is warranted.
 
@@ -1019,7 +1019,7 @@ Upon two consecutive biennial Statehood Audits determined to demonstrate complia
 
 (2) The State retains its existing status, ordinary or Provisional, until the restructuring agreement takes effect, when each successor jurisdiction becomes a Territory.
 
-(3) A Territory or a defined portion of a Territory may merge with a geographically contiguous existing State. Merger requires a referendum approving it by 60% of votes cast with participation by at least 50% of eligible voters, approval by the existing State through its own constitutional process, a joint assessment by the Legislative and Judicial Monitors of the merger's effect on the receiving State's constitutional integrity, published to the NRS and considered by the Senate, and ratification by a simple majority of the Senate. The referendum is triggered by a petition signed by citizens equal to a percentage of eligible voters within the Territory or defined portion, set by statute at not less than 5% nor more than 15%, authenticated through the NVS and certified by the Elections Panel. The petition period may not exceed 12 months.
+(3) A Territory or a defined portion of a Territory may merge with a geographically contiguous existing State. Merger requires a referendum approving it by 60% of votes cast with participation by at least 50% of eligible voters, approval by the existing State through its own constitutional process, a joint assessment by the Legislative and Judicial Monitors of the merger's effect on the receiving State's constitutional integrity, considered by the Senate, and ratification by a simple majority of the Senate. The referendum is triggered by a petition signed by citizens equal to a percentage of eligible voters within the Territory or defined portion, set by statute at not less than 5% nor more than 15%, authenticated through the NVS and certified by the Elections Panel. The petition period may not exceed 12 months.
 
 (4) Following certification of a referendum under this section, any party with standing has 30 days to challenge the process or result. After that period, no challenge may be filed, and the next step proceeds upon the expiration of the period or the resolution of any challenge.
 
@@ -1029,15 +1029,15 @@ A Territory resulting from devolution is deemed to have requested a Statehood Au
 
 ### §15.5.a — Remainder Viability
 
-(1) Where two or more petitions under §15.4 or §15.2 affecting different defined portions of the same Territory are certified within 90 days of one another, they are addressed together under paragraph (4).
+(1) Where two or more petitions under §15.4 or §15.2 affecting different defined portions of the same Territory are certified within 90 days of one another, they are addressed together under subsection (4).
 
-(2) Where paragraph (1) does not apply, the Joint Monitor Council must assess whether the remaining portion of a Territory could independently satisfy the constitutional requirements for Statehood and publish its findings to the NRS within the period established by statute. A missing or late assessment does not determine viability or nonviability.
+(2) Where subsection (1) does not apply, the Joint Monitor Council must assess whether the remaining portion of a Territory could independently satisfy the constitutional requirements for Statehood and publish its findings to the NRS within the period established by statute. A missing or late assessment does not determine viability or nonviability.
 
-(3) If the Council fails to publish its assessment within that period, the Civic Consul must establish viability standards consistent with the constitutional requirements for Statehood, apply those standards to the remaining Territory, and publish the standards, evidence, findings and resulting assessment to the NRS. The Civic Consul must transmit the report to the Speakers of both legislative chambers for distribution to their members.
+(3) If the Council fails to publish its assessment within that period, the Civic Consul must establish viability standards consistent with the constitutional requirements for Statehood, apply those standards to the remaining Territory, and publish the standards, evidence, findings and resulting assessment to the NRS. The Civic Consul must transmit the report to the Speakers of both chambers for distribution to their members.
 
-The Assembly must determine whether the proposed subdivision would compromise the remaining Territory's constitutional viability, considering available assessments and evidence under procedures established by statute. If neither the Council nor the Civic Consul reports, the Legislature must establish the necessary assessment procedures by statute and proceed to a determination. The absence of either report does not constitute a determination or prevent legislative action. The period for the Assembly's viability determination begins upon receipt of the Joint Monitor Council's assessment, or, where the Council fails to report, upon receipt of the Civic Consul's assessment or expiration of the period established by statute for that assessment, whichever occurs first. The Assembly must make its determination within the period established by statute, not exceeding 90 days. Failure to determine the matter transfers authority automatically and exclusively to the Senate, subject to the receiving chamber's decision period and judicial enforcement under §15.2.a. An adverse determination triggers paragraph (4). The determination must precede any referendum on the proposed subdivision or the subdivision's acquisition of Statehood. Qualification periods under §15.2 remain governed by that section.
+The Assembly must determine whether the proposed subdivision would compromise the remaining Territory's constitutional viability, considering available assessments and evidence under procedures established by statute. If neither the Council nor the Civic Consul reports, the Legislature must establish the necessary assessment procedures by statute and proceed to a determination. The absence of either report does not constitute a determination or prevent legislative action. The period for the Assembly's viability determination begins upon receipt of the Joint Monitor Council's assessment, or, where the Council fails to report, upon receipt of the Civic Consul's assessment or expiration of the period established by statute for that assessment, whichever occurs first. The Assembly must make its determination within the period established by statute, not exceeding 90 days. Failure to determine the matter transfers authority automatically and exclusively to the Senate, subject to the receiving chamber's decision period and judicial enforcement under §15.2.a. An adverse determination triggers subsection (4). The determination must precede any referendum on the proposed subdivision or the subdivision's acquisition of Statehood. Qualification periods under §15.2 remain governed by that section.
 
-(4) Where paragraph (1) applies, or the responsible legislative chamber determines that the remaining portion would not be viable, the underlying referendums or Statehood certifications do not proceed. The Civic Consul convenes a Territory Convention, composed of the Assembly members representing districts within the Territory, which has 90 days from its first session to produce a proposed resolution addressing all affected portions together. If no resolution is produced within that period, all petitions addressed under this paragraph lapse together, the Territory continues undivided, and none of them may be reinitiated under substantially the same geographic scope for three years. A resolution the Convention produces must be ratified by referendum of the eligible voters it affects and then proceeds under the applicable process of §15.2 or §15.4.
+(4) Where subsection (1) applies, or the responsible chamber determines that the remaining portion would not be viable, the underlying referendums or Statehood certifications do not proceed. The Civic Consul convenes a Territory Convention, composed of the Assembly members representing districts within the Territory, which has 90 days from its first session to produce a proposed resolution addressing all affected portions together. If no resolution is produced within that period, all petitions addressed under this subsection lapse together, the Territory continues undivided, and none of them may be reinitiated under substantially the same geographic scope for three years. A resolution the Convention produces must be ratified by referendum of the eligible voters it affects and then proceeds under the applicable process of §15.2 or §15.4.
 
 ### §15.6 — Voluntary Incorporation
 
@@ -1085,7 +1085,7 @@ Cities, counties, municipalities, and other local subdivisions receive constitut
 
 (6) A State whose petition lapses at Stage Two or Stage Three may reinitiate Stage One without restriction.
 
-(7) Upon certification of an affirmative Stage Three result, the State and the Legislature negotiate a separation agreement specifying asset and liability allocation, borders, transition timeline, fiscal obligations, and continuing obligations, ratified by the Senate by 2/3 of full seated membership; independence takes effect on the date the agreement specifies.
+(7) Upon certification of an affirmative Stage Three result, the State and the Legislature negotiate a separation agreement specifying asset and liability allocation, borders, transition timeline, fiscal obligations, and continuing obligations, ratified by 2/3 of the full seated Senate; independence takes effect on the date the agreement specifies.
 
 ### §15.10 — State Government Incapacity
 
@@ -1097,7 +1097,7 @@ Where a State's constitutional government has become incapable of exercising gov
 
 ### §16.1 — Acknowledgment of Prior Sovereignty and Recognition
 
-Indigenous nations hold sovereignty that precedes the Republic. This sovereignty is acknowledged, not granted, and the Republic may not extinguish it. The Republic deals with recognized indigenous nations as sovereign nations. A recognized indigenous nation, wherever that term appears in this Constitution, means a nation that, as of Day Zero, held a treaty with, a compact with, or formal recognition from a predecessor government, or a nation recognized under §16.4. A nation omitted from the founding register may appeal to the SC within the period defined by statute on the sole ground that the predecessor record was misapplied. Recognition confers no territorial rights of itself.
+Indigenous nations hold sovereignty that precedes the Republic. This sovereignty is acknowledged, not granted, and the Republic may not extinguish it. The Republic deals with recognized Indigenous nations as sovereign nations. A recognized Indigenous nation, wherever that term appears in this Constitution, means a nation that, as of Day Zero, held a treaty with, a compact with, or formal recognition from a predecessor government, or a nation recognized under §16.4. A nation omitted from the founding register may appeal to the SC within the period defined by statute on the sole ground that the predecessor record was misapplied. Recognition confers no territorial rights of itself.
 
 Indigenous nation membership and Republic citizenship are compatible and independent statuses.
 
@@ -1107,7 +1107,7 @@ Indigenous nation membership and Republic citizenship are compatible and indepen
 
 (2) During the founding admission period established by the ratified founding arrangements, each recognized Indigenous nation may elect the founding status options provided by this section through its own lawful democratic or traditional governance process.
 
-The nation may elect Associated Community status, remaining a fully sovereign political community in a consensual compact relationship under Article XX, or Territorial Integration under Article XV with the ordinary Statehood pathway available. An election for Territorial Integration constitutes the petition and confirmation otherwise required by §15.6; the nation and Legislature must negotiate an incorporation agreement ratified by two-thirds of both chambers. A nation independently qualifying for direct founding-State entry under Article XIX may pursue that route during the founding admission period.
+The nation may elect Associated Community status, remaining a fully sovereign political community in a consensual compact relationship under Article XX, or Territorial Integration under Article XV with the ordinary Statehood pathway available. An election for Territorial Integration constitutes the petition and confirmation otherwise required by §15.6; the nation and Legislature must negotiate an incorporation agreement ratified by 2/3 of both chambers. A nation independently qualifying for direct founding-State entry under Article XIX may pursue that route during the founding admission period.
 
 (3) A recognized Indigenous nation that does not elect integration during the founding admission period remains a sovereign independent nation, treated as an Associated Community pending conclusion or confirmation of a compact under Article XX. That default relationship does not constitute consent to terms the nation has not agreed to. After the founding admission period, the nation may seek admission under procedures available to independent nations.
 
@@ -1129,17 +1129,17 @@ A community that subsequently becomes an independent sovereign nation may establ
 
 The Legat Consul and the Indigenous nation must determine an appropriate successor arrangement through mutual agreement.
 
-(3) The EM must audit and report on the Republic's compliance with its treaty obligations under this section. The frequency and procedures of such audits are established by statute.
+(3) The EM must audit and report on the Republic's compliance with its treaty obligations under this section.
 
 ### §16.4 — Post-Founding Recognition
 
 (1) A people asserting sovereignty preceding the Republic may petition for recognition under this section.
 
-The JMC must investigate the claim against the recognition criteria established in §16.1 and publish its findings to the NRS.
+The JMC must investigate the claim against the recognition criteria established in §16.1.
 
 (2) Upon receipt of a petition supported by the JMC's findings, the Legat Consul must determine whether recognition is granted and publish the decision and its reasons to the NRS.
 
-A declined claim may be reconsidered upon presentation of material new evidence. Procedures and deadlines for recognition decisions are established by statute.
+A declined claim may be reconsidered upon presentation of material new evidence.
 
 (3) Recognition under this section establishes the nation as a recognized sovereign legal person and activates the Republic's applicable obligations under §16.3.
 
@@ -1153,8 +1153,6 @@ Disputes arising under those arrangements are subject to judicial review under A
 
 (2) The Republic must undertake compact negotiations with a recognized Indigenous nation holding Associated Community status and must conduct those negotiations in good faith.
 
-Procedures for initiating negotiations are established by statute.
-
 ---
 
 ## Article XVII — Constitutional Amendments
@@ -1163,11 +1161,11 @@ Procedures for initiating negotiations are established by statute.
 
 (1) This Constitution may be amended through the parliamentary path or through citizen initiative. Every member's vote on any amendment is published to the NRS.
 
-(2) A parliamentary amendment requires approval by two-thirds of the full seated membership of both legislative chambers.
+(2) A parliamentary amendment requires approval by 2/3 of both chambers.
 
 The proposing body must specify whether the amendment proceeds through State Ratification or Popular Ratification and establish a definite period for ratification in accordance with statute.
 
-State Ratification requires approval by two-thirds of the States. Popular Ratification requires approval by two-thirds of votes cast in a national referendum.
+State Ratification requires approval by 2/3 of the States. Popular Ratification requires approval by 2/3 of votes cast in a national referendum.
 
 The ratification period established for an amendment remains fixed throughout its consideration.
 
@@ -1177,7 +1175,7 @@ Upon verification of the required signatures, the Elections Panel must administe
 
 An amendment rejected by the voters may not be reinitiated in substantially the same form within five years, unless materially changed.
 
-(4) Amendment of the following provisions requires Popular Ratification regardless of the amendment's origin: the Monitor selection mechanisms and independence protections (§9.2–§9.4), the Monitor information-only mandate and non-dependency principle (§9.1), the sufficiency-of-resources protection for the Monitors under §3.10, the NRS architecture and permanence requirements (§10.1), the Elections Panel and NRS Panel independence (§11.1), the designation of non-derogable rights (§1.16.a) and the limit on amendments extinguishing them (§17.3(3)), the reversion of authority to the States and Territories (§15.7.a), and this subsection. A Citizen Initiative Amendment satisfies this requirement through its own referendum under paragraph (3).
+(4) Amendment of the following provisions requires Popular Ratification regardless of the amendment's origin: the Monitor selection mechanisms and independence protections (§9.2–§9.4), the Monitor information-only mandate and non-dependency principle (§9.1), the sufficiency-of-resources protection for the Monitors under §3.10, the NRS architecture and permanence requirements (§10.1), the Elections Panel and NRS Panel independence (§11.1), the designation of non-derogable rights (§1.16.a) and the limit on amendments extinguishing them (§17.3(3)), the reversion of authority to the States and Territories (§15.7.a), and this subsection. A Citizen Initiative Amendment satisfies this requirement through its own referendum under subsection (3).
 
 An amendment that modifies the substance or legal effect of a provision protected under this subsection requires Popular Ratification, regardless of where the amendment is placed in this Constitution.
 
@@ -1189,9 +1187,9 @@ No Consul signature or veto applies to an amendment. An amendment takes effect u
 
 (1) A proposed constitutional amendment must identify the provisions it repeals or modifies.
 
-An amendment ratified in accordance with this Constitution is interpreted consistently with existing provisions wherever reasonably possible. Where an irreconcilable conflict exists, the later amendment governs to the extent of the conflict, subject to the protections established by §17.3(3).
+An amendment ratified in accordance with this Constitution is interpreted consistently with existing provisions wherever reasonably possible. Where an irreconcilable conflict exists, the later amendment governs to the extent of the conflict, subject to the protections established by subsection (3).
 
-(2) The JM must examine each proposed constitutional amendment for consistency with this Constitution and publish its findings to the NRS.
+(2) The JM must examine each proposed constitutional amendment for consistency with this Constitution.
 
 The JM has 30 days following parliamentary approval or verification of a citizen initiative's required petition signatures to publish its findings.
 
@@ -1253,13 +1251,13 @@ Designation requires the consent of the State in which the land is situated and 
 
 Management may be exercised by the State, the Republic, or jointly, under arrangements established in accordance with law.
 
-Land remains protected by the National Trust until its designation is removed under §18.4(2).
+Land remains protected by the National Trust until its designation is removed under subsection (2).
 
-(2) Designation of land to the National Trust requires approval by two-thirds of both legislative chambers and the consent of the host State, except that territorial participation is governed by §18.5.
+(2) Designation of land to the National Trust requires approval by 2/3 of both chambers and the consent of the host State, except that territorial participation is governed by §18.5.
 
-Removal of land from the National Trust requires approval by two-thirds of both legislative chambers and ratification by 60% of votes cast in a national referendum administered by the Elections Panel.
+Removal of land from the National Trust requires approval by 2/3 of both chambers and ratification by 60% of votes cast in a national referendum administered by the Elections Panel.
 
-Where land is subject to an international conservation agreement, withdrawal from that agreement requires approval by two-thirds of the Senate before the removal process proceeds.
+Where land is subject to an international conservation agreement, withdrawal from that agreement requires approval by 2/3 of the Senate before the removal process proceeds.
 
 (3) Land designated to the National Trust must be maintained for its designated public purposes, preserving ecological integrity and public accessibility.
 
@@ -1335,7 +1333,7 @@ Operational information may be classified only in accordance with Article X.
 
 The joint Monitor panel has access to records necessary to assess compliance with this section and must report its findings in accordance with §19.3(3).
 
-(6) A military operation commenced under caretaker authority may continue under its transitional authorization for no more than 60 days after the Legislature becomes constitutionally capable of exercising its authority, unless the Legislature authorizes its continuation under §2.2 or directs its cessation.
+(6) A military operation commenced under caretaker authority may continue under its transitional authorization for no more than 60 days after the Legislature becomes constitutionally capable of exercising its authority, unless the Legislature authorizes its continuation under Article XIV or directs its cessation.
 
 Within 14 days of assuming office, the Legat Consul must submit such an operation for legislative authorization or begin its orderly cessation.
 
@@ -1389,11 +1387,9 @@ The compilation is ministerial and does not alter the recognition or standing of
 
 (3) Until the Monetary Authority becomes constitutionally capable of exercising its functions, a lawful temporary institution may perform the certification functions necessary to preserve monetary continuity.
 
-The Monetary Authority must be constituted in accordance with §12.1.a.
-
 ### §19.8 — Transitional Accountability Mechanism
 
-Where documented violations by a predecessor government warrant transitional accountability, the Legislature may establish a temporary, non-criminal Transitional Accountability Mechanism by a two-thirds vote of both chambers.
+Where documented violations by a predecessor government warrant transitional accountability, the Legislature may establish a temporary, non-criminal Transitional Accountability Mechanism by 2/3 of both chambers.
 
 The establishing statute must define the mechanism's jurisdiction, powers, procedures, and duration. Any expansion of its jurisdiction or powers requires the same legislative approval.
 
@@ -1435,7 +1431,7 @@ The Republic may not require an Associated Community to adopt a particular form 
 
 (1) No compact may be entered or ratified with an entity whose governance practices include, authorize, or systematically permit violations of the non-derogable rights in §1.16.a against any person within its jurisdiction.
 
-(2) Allegations of violations of §1.16.a arising under an association compact is subject to review through the compact's independent arbitration mechanism.
+(2) Allegations of violations of §1.16.a arising under an association compact are subject to review through the compact's independent arbitration mechanism.
 
 The compact may be suspended upon a preliminary determination by that mechanism that the violations meet the standard established in subsection (1).
 
