@@ -487,7 +487,7 @@ Article XX:
 
 ## Proposed amendment 29 — Mid-term service and term limits
 
-**Status (7 December 2026):** Proposed; awaiting the editor's approval of the final text. Constitutional History entry `mid-term-service-limits-261207`.
+**Status (7 December 2026):** Adopted under the editor's approval of 7 December 2026 (decision card, "Count terms; late starts are free", with the wording "Unless this Constitution expressly provides otherwise"); Constitutional History entry `mid-term-service-limits-261207`.
 
 **Scope (old → new):**
 1. §2.1: "No person may serve more than 12 years as Legat Consul." → "No person may serve more than three terms as Legat Consul."
