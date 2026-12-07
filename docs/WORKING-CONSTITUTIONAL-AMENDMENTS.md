@@ -458,7 +458,22 @@ Article XX:
 - **Check:** "law" → "statute" or "authorized" follows the conventions; "authorized purposes or scope" avoids narrowing treaty-based operations (§14.4), whose scope comes from a treaty, not a statute. §9.5 and §10.1(2) publish Monitor findings. "Ratified under §3.6" names where a treaty is ratified.
 - **Checked, no change:** §14.5's "Such forces are subject to Article I" stays. Several Article I guarantees bind only the Republic (§1.3 reaches "the Republic or ... anyone acting at its direction"), so the sentence extends them to State forces. §14.2.a(4)'s "published determination" makes the end of a declaration turn on publication, so it stays.
 
-## Proposed amendment 27 — Declining full Legat Consul succession
+## Proposed amendment 27 — §14.2 regrouped by role
+
+**Status (6 December 2026):** Adopted under the editor's approval of 6 December 2026 for the article-by-article language review; Constitutional History entry `language-review-article-14-roles-261206`.
+
+**Scope (old → new):**
+§14.2 regrouped into four paragraphs, with the same rules:
+1. Authorization and command: the statute's contents, the plan and budget, command "within the authorized purposes and appropriations" with the duty to "conduct operations within the law", and "Expanding the authorized purposes or scope requires further legislative authorization, except as §14.2.a provides" (was "Operations requiring expansion of the authorized purposes or scope must be submitted for further legislative authorization").
+2. Senate: "The Senate reviews authorized operations against their legislative authorization. The Legat Consul must report to it on their conduct, progress, and continuing objectives and on material changes in their conduct or circumstances, and the Senate may require an updated operational plan, additional reporting, and explanations." (merges the two overlapping reporting sentences).
+3. Assembly and audit: "The Assembly must appropriate funds for military operations under Article XII and review military expenditures against those appropriations." with the Civic Consul and Executive Monitor sentences unchanged.
+4. End: "Expiration or withdrawal of authorization or appropriations ends authority to pursue the operation's objectives" (was "for a military operation terminates authority to pursue its objectives"); withdrawal sentence unchanged.
+
+### Rationale
+- **Editor (7 December 2026):** the Senate is briefed and reviews, and the Assembly funds; the text supports this but should say it more clearly. Chose "Reorganize only" on the decision card.
+- **Check:** every duty and power is kept; only order and wording change. The Senate still cannot end an ordinary authorization alone. It can return defensive operations to alert posture (§2.2) and end a declaration of war (§14.2.a(4)); an ordinary authorization ends by its terms, by repeal or referendum, or when the Assembly withholds funds. Adding a Senate stop for ordinary authorizations was offered as a separate option and not chosen. Meaning unchanged.
+
+## Proposed amendment 28 — Declining full Legat Consul succession
 
 **Status (7 December 2026):** Adopted under the editor's decision of 7 December 2026 (decision card, "Yes, apply §2.16(5) to §2.9"); Constitutional History entry `legat-succession-decline-261207`.
 

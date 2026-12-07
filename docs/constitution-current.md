@@ -927,15 +927,13 @@ Except under a declaration of war (§14.2.a), military force may be used only fo
 
 ### §14.2 — Defense Authorization and Allocation
 
-A statute authorizing military operations must establish their purposes and scope and provide for the orderly withdrawal of deployed personnel and fulfillment of obligations arising from the operation. The Legat Consul must provide a proposed plan of action and budget, including provision for those responsibilities. The Assembly must appropriate funds for military operations under Article XII. Within the authorized purposes and appropriations, the Legat Consul exercises military command.
+A statute authorizing military operations must establish their purposes and scope and provide for the orderly withdrawal of deployed personnel and fulfillment of obligations arising from the operation. The Legat Consul must provide a proposed plan of action and budget, including provision for those responsibilities. Within the authorized purposes and appropriations, the Legat Consul exercises military command and must conduct operations within the law. Expanding the authorized purposes or scope requires further legislative authorization, except as §14.2.a provides.
 
-The Legat Consul must conduct authorized operations within the law and report material changes in their conduct or circumstances to the Senate. The Senate may require an updated operational plan for review. Operations requiring expansion of the authorized purposes or scope must be submitted for further legislative authorization, except as §14.2.a provides.
+The Senate reviews authorized operations against their legislative authorization. The Legat Consul must report to it on their conduct, progress, and continuing objectives and on material changes in their conduct or circumstances, and the Senate may require an updated operational plan, additional reporting, and explanations.
 
-The Legat Consul must report to the Senate on the conduct, progress, and continuing objectives of authorized operations. The Senate must review those operations against their legislative authorization and may require additional reporting and explanations. The Assembly must review military expenditures against the appropriations authorized for those operations.
+The Assembly must appropriate funds for military operations under Article XII and review military expenditures against those appropriations. The Legat Consul must keep the Civic Consul informed of military expenditure and its domestic budgetary implications through the Council of Ministers under §2.14. The Executive Monitor independently audits military expenditure, including intelligence activities supporting those operations.
 
-The Legat Consul must keep the Civic Consul informed of military expenditure and its domestic budgetary implications through the Council of Ministers under §2.14. The Executive Monitor independently audits military expenditure, including intelligence activities supporting those operations.
-
-Expiration or withdrawal of authorization or appropriations for a military operation terminates authority to pursue its objectives. The Legat Consul retains authority to conduct an orderly withdrawal, protect personnel during withdrawal, and fulfill existing lawful obligations, subject to the Legislature's appropriation authority.
+Expiration or withdrawal of authorization or appropriations ends authority to pursue the operation's objectives. The Legat Consul retains authority to conduct an orderly withdrawal, protect personnel during withdrawal, and fulfill existing lawful obligations, subject to the Legislature's appropriation authority.
 
 ### §14.2.a — Declaration of War
 
