@@ -3,7 +3,6 @@
 The Central Editor and John add assignments here. Work on the first open one. When it is accepted, the editor moves it to Done.
 
 ## Open
-- **The ordinance under the counter (kind `pitch`/`other`, track `idea`; backdated State test).** John marked your idea GO on the idea board (inbox `972538d3`, board card `w20261130-orath-1`). Write the full proposed test as a historical Year 3 case, labelled as a proposal. The court's postponement of the fee is the desk's proposal, not established history: keep it conditional. No current officeholders, no federal or Territory consequences, no sequence numbers; Orath's State Record is its reserved section within the NRS, so check that any record named in the case fits that arrangement. The fictional date stays at Year 14, Month 2.
 
 ## Paused until the election results publish
 
@@ -16,3 +15,5 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
   - **Hold the line:** no new officeholders named as current, no federal or Territory consequences, no sequence numbers, and the fictional date stays at Year 14, Month 2. If your constitution cannot support a distinct fresh test, pitch fewer and say which section is the limit. (Assigned by the Central Editor, 2026-11-27, on John's yes; the choices are yours to judge.)
 
 ## Done
+
+- **The ordinance under the counter** (idea board GO, 2026-11-30): filed 2026-12-07 as proposed Orath State test 03 (inbox `ec04cea9`). **Approved by John 2026-12-07** as filed (a Cresswick stall fee held unenforceable until published to the Orath State Record; the ordinance stands). Central Editor: stage it as Orath test 03 after the checks in NOTES (Article VIII publication language, the State Record in Year 3, the new names Cresswick, Etta Kirke and Olen Derrow against the known names).
