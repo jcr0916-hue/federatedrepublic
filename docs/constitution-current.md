@@ -945,8 +945,6 @@ Expiration or withdrawal of authorization or appropriations ends authority to pu
 
 (4) A declaration lapses two years after enactment unless renewed by statute for a further period of no more than two years. It ends earlier upon a resolution ending it adopted by absolute majority of the full seated membership of both chambers, which is not subject to veto, or upon the Legat Consul's published determination that hostilities with the named adversary have ended.
 
-(5) The Senate may by majority vote place operations under a declaration in a defense posture, limiting them to protection of the Republic's territory, citizens, and treaty allies. The defense posture continues until a resolution ending the declaration is adopted or fails in either chamber.
-
 ### §14.4 — Treaty-Based Military Authorization
 
 A treaty ratified under §3.6 constitutes lawful authorization for military action required by its terms, within the purposes permitted by §14.1.
