@@ -155,7 +155,6 @@ To hold the office of Legat Consul, a person must have been a citizen for at lea
 
 - **Time limits:**
   - To hold the office of Legat Consul, a person must have been a citizen for at least 7 years at the time of taking office
-  - No person may serve more than 12 years as Legat Consul
 - **Cross-refs:** §2.3, §2.4
 
 ### §2.2 — Military Authorization Framework
