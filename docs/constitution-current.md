@@ -553,7 +553,7 @@ Except for constitutional-amendment referendums governed by §17.1, any supermaj
 
 (2) No criminal conviction disqualifies a person from federal office except a conviction for insurrection, rebellion, or treason against the Republic, or subversion of a federal election. These grounds are exhaustive and require conviction rather than accusation or pending charges.
 
-(3) Service that begins after the midpoint of a term does not count toward a term limit. A person who leaves a constitutional office before the expiration of their term is deemed to have completed that term for purposes of term limits and required cooling-off periods. Departure from office does not shorten, waive, or extend any cooling-off period otherwise required by this Constitution.
+(3) Unless this Constitution expressly provides otherwise, service that begins after the midpoint of a term does not count toward a term limit. A person who leaves a constitutional office before the expiration of their term is deemed to have completed that term for purposes of term limits and required cooling-off periods. Departure from office does not shorten, waive, or extend any cooling-off period otherwise required by this Constitution.
 
 (4) A person constitutionally ineligible for an office may not exercise its authority, including through succession or acting service, except where this Constitution expressly provides otherwise. Succession passes to the next eligible person.
 
