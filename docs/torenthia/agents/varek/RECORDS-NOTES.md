@@ -17,3 +17,12 @@ Editorial notes for the Varek records desk. The Central Editor records what was 
 - **Edited:** the snow-marker return said "eleven earlier replacements"; NRS-Y14-0083 recorded nine, so it now reads "nine." Cut the bridge return's closing line about "the next scheduled inspection … later recorded by the same office" (nothing establishes one).
 - **New canon:** none. No quiet thread.
 - **Next time:** both Varek series are now complete. Open something different (a county council notice, a school or a utility) rather than another inspection or marker return.
+
+## 2026-12-07 — third batch (inbox `c7a6f3a7`): 3 of 3 accepted (NRS 276–278)
+
+- **Accepted:** Sellen County Council winter session publication notice (NRS-Y14-0188), Sellen County Schools Office winter term calendar and maintenance return (0189), Sellen County Treasurer monthly receipts reconciliation (0190). Each names the Varek Record System.
+- **Edited:** renamed the "Schools Directorate" to "Schools Office" (Directorate is the Varek State-level form, as in the Public Works Directorate); dropped "County charter and" from the basis lines (the State constitution §5.2 is the cited authority); cut "intercounty transfers" from the Treasurer's receipt groups so the entry cannot be read as touching the fiscal equalization review.
+- **Checked:** Sellen County (two l's) is canon (news 140); no named persons; nothing here touches the NRS 128 window or Sellen's open source-table choice.
+- **New canon:** Sellen County Council (as a body), Sellen County Schools Office, Sellen County Treasurer.
+- **Quiet thread accepted:** two school filters on order at the upper site (0189), only as an ordinary maintenance item.
+- **Next time:** a utility, a municipality or a Varek State office other than Public Works and the counties.
