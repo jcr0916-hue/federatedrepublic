@@ -109,7 +109,7 @@ To hold the office of Legat Consul, a person must have been a citizen for at lea
 
 ### §2.2 — Military Authorization Framework
 
-The Legat Consul may conduct military operations necessary to repel or prevent an active or imminent attack on the Republic's territory, citizens abroad, or treaty allies, including defensive operations beyond the Republic's borders where necessary to that purpose. Military operations pursuing other objectives require legislative authorization under Article XIV.
+The Legat Consul may conduct military operations necessary to repel or prevent an active or imminent attack on the Republic's territory, citizens abroad, or treaty allies, including defensive operations beyond the Republic's borders where necessary to that purpose. Military operations pursuing other objectives require legislative authorization or a declaration of war under Article XIV.
 
 Upon initiating military action, the Legat Consul must notify the Civic Consul and the Speakers of both chambers, stating its purposes and grounds. The Civic Consul receives notice for the exercise of domestic responsibilities and does not thereby acquire authority to direct military operations. Following notification, the Legat Consul must submit to the Assembly Speaker the proposed operational timeline and budget for planned action.
 
@@ -921,23 +921,23 @@ The Executive Monitor must audit and review the mechanism's compliance with cons
 
 ### §14.1 — Authorized Purposes for Military Force
 
-Except under a declaration of war (§14.2.a), military force may be used only for two purposes: protection of the Republic’s territory, citizens, and treaty allies; and, with legislative authorization stating the specific grounds, response to crimes against humanity as defined under international law. The Legislature applies that definition directly in each authorization; no prior international recognition or finding is required. Legislative authorization under this section must state which purpose it serves; an authorization that states neither is void.
+Except under a declaration of war (§14.2.a), military force may be used only for two purposes: protection of the Republic's territory, citizens, and treaty allies; and, with legislative authorization stating the specific grounds, response to crimes against humanity as defined under international law. The Legislature applies that definition directly in each authorization; no prior international recognition or finding is required. Legislative authorization under this section must state which purpose it serves; an authorization that states neither is void.
 
 ### §14.2 — Defense Authorization and Allocation
 
-A law authorizing military operations must establish their purposes and scope and provide for the orderly withdrawal of deployed personnel and fulfillment of obligations arising from the operation. The Legat Consul must provide a proposed plan of action and budget, including provision for those responsibilities. The Assembly must appropriate funds for military operations under Article XII. Within the authorized purposes and appropriations, the Legat Consul exercises military command.
+A statute authorizing military operations must establish their purposes and scope and provide for the orderly withdrawal of deployed personnel and fulfillment of obligations arising from the operation. The Legat Consul must provide a proposed plan of action and budget, including provision for those responsibilities. The Assembly must appropriate funds for military operations under Article XII. Within the authorized purposes and appropriations, the Legat Consul exercises military command.
 
-The Legat Consul must conduct authorized operations within the law and report material changes in their conduct or circumstances to the Senate. The Senate may require an updated operational plan for review. Operations requiring expansion of the purposes or scope established by law must be submitted for further legislative authorization, except as §14.2.a provides.
+The Legat Consul must conduct authorized operations within the law and report material changes in their conduct or circumstances to the Senate. The Senate may require an updated operational plan for review. Operations requiring expansion of the authorized purposes or scope must be submitted for further legislative authorization, except as §14.2.a provides.
 
-The Legat Consul must report to the Senate on the conduct, progress, and continuing objectives of operations authorized by law. The Senate must review those operations against their legislative authorization and may require additional reporting and explanations. The Assembly must review military expenditures against the appropriations authorized for those operations.
+The Legat Consul must report to the Senate on the conduct, progress, and continuing objectives of authorized operations. The Senate must review those operations against their legislative authorization and may require additional reporting and explanations. The Assembly must review military expenditures against the appropriations authorized for those operations.
 
-The Legat Consul must keep the Civic Consul informed of military expenditure and its domestic budgetary implications through the Council of Ministers under §2.14. The Executive Monitor independently audits military expenditure, including intelligence activities supporting those operations, and publishes its findings to the NRS.
+The Legat Consul must keep the Civic Consul informed of military expenditure and its domestic budgetary implications through the Council of Ministers under §2.14. The Executive Monitor independently audits military expenditure, including intelligence activities supporting those operations.
 
 Expiration or withdrawal of authorization or appropriations for a military operation terminates authority to pursue its objectives. The Legat Consul retains authority to conduct an orderly withdrawal, protect personnel during withdrawal, and fulfill existing lawful obligations, subject to the Legislature's appropriation authority.
 
 ### §14.2.a — Declaration of War
 
-(1) The Legislature may by statute declare war against a named state or a specifically identified organized armed force. The declaration must state its purpose and is an authorization of military operations under §14.2, whose purposes and scope are that purpose and the named adversary. A declaration that names no specific adversary or states no purpose is void.
+(1) The Legislature may by statute declare war against a named state or a specifically identified organized armed force. The declaration must state its purpose. A declaration that names no specific adversary or states no purpose is void. Operations under a declaration are subject to §14.2, with the declared purpose and the named adversary as their purposes and scope and the declaration in place of their authorization.
 
 (2) Within the declared purpose and against the named adversary, the Legat Consul determines the scope of operations without further legislative authorization. No declaration may authorize the Republic to annex territory or to install a government in another state.
 
@@ -947,7 +947,7 @@ Expiration or withdrawal of authorization or appropriations for a military opera
 
 ### §14.4 — Treaty-Based Military Authorization
 
-A treaty duly ratified under this Constitution constitutes lawful authorization for military action required by its terms, within the purposes permitted by §14.1.
+A treaty ratified under §3.6 constitutes lawful authorization for military action required by its terms, within the purposes permitted by §14.1.
 
 Military operations conducted under treaty authority are subject to the command, notification, operational review, and appropriation provisions of §2.2 and Article XIV.
 
@@ -957,7 +957,7 @@ The courts may determine whether a treaty's conditions for military action have 
 
 States may maintain organized forces for disaster response, civil emergencies, and the preservation of public order within their territories. Such forces are subject to Article I.
 
-The Legat Consul may call State forces into federal service when necessary to defend the Republic against an active or imminent external attack. State forces so called serve under federal command for the duration of the defensive necessity. Other federal employment of State forces requires authorization by law. Upon completion of federal service, command of State forces returns to the respective State.
+The Legat Consul may call State forces into federal service when necessary to defend the Republic against an active or imminent external attack. State forces so called serve under federal command for the duration of the defensive necessity. Other federal employment of State forces requires authorization by statute. Upon completion of federal service, command of State forces returns to the respective State.
 
 The Civic Consul may request the assistance of a State's forces within that State, with the consent of the State authority designated by its own constitution, which may withdraw consent at any time. No State force may be employed against the constitutional order of the Republic, against another State, or to obstruct a federal constitutional function. Composition, training, equipment standards, and terms of federal call-up are established by statute.
 

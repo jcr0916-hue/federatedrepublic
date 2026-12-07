@@ -457,7 +457,9 @@ Settled with the editor for the article-by-article language review. Apply them t
 - **Same actor, same phrase.** Where two provisions reach the same actors, use one wording: "by the
   Republic or by anyone acting at its direction or with its acquiescence" (§1.3, §1.18).
 - **War powers.** "Legislative authorization" or "a statute authorizing military operations" (§14.2)
-  and "a declaration of war" (§14.2.a) are different instruments. Name the one meant, and cite
+  and "a declaration of war" (§14.2.a) are different instruments (editor, 6 December 2026): a
+  declaration is not "an authorization"; its operations are subject to §14.2 with the declaration in
+  place of their authorization. Name the one meant, and cite
   §14.2.a wherever a rule turns on a declaration.
 - **Meaning first.** A language edit changes no meaning. Anything that would goes to the editor as
   a question.
