@@ -485,6 +485,22 @@ Article XX:
 - **Check:** reuses §2.16(5) by citation instead of restating it, so the 48-hour window, NRS publication, acceptance by silence and the last-successor rule are identical for both kinds of succession. The office still vests at once, so §2.9(4)'s chain-of-command rule is unaffected. Orders issued before a decline remain valid.
 - **Prompted by:** The Decapitation, which wrongly tied the successor's military command to an oath (fixed in PR #511).
 
+## Proposed amendment 29 — Mid-term service and term limits
+
+**Status (7 December 2026):** Adopted under the editor's approval of 7 December 2026 (decision card, "Count terms; late starts are free", with the wording "Unless this Constitution expressly provides otherwise"); Constitutional History entry `mid-term-service-limits-261207`.
+
+**Scope (old → new):**
+1. §2.1: "No person may serve more than 12 years as Legat Consul." → "No person may serve more than three terms as Legat Consul."
+2. §2.9(5): "A successor serves the remainder of the term. Service through full succession counts toward the 12-year limit." → "A successor serves the remainder of the term."
+3. §2.9(6): "…does not count under §2.1 or subsection (5)." → "…does not count under §2.1."
+4. §7.4(3): new first sentence: "Unless this Constitution expressly provides otherwise, service that begins after the midpoint of a term does not count toward a term limit."
+
+### Rationale
+- **Editor (7 December 2026):** a person who assumes an elected office mid-term should not lose a term for it, and nobody should be elected to a term they would have to leave before it ends. The rule covers all elected offices except the Civic Consul, who is elected by the Assembly and has no fixed term. Leaving early (resignation, removal and so on) still counts as a full term. States decide how their mid-term Senate vacancies are filled (§3.5(1)).
+- **Check:** under the 12-year cap, a Senate Speaker who succeeded with 1.5 years left and later won two terms reached 12 years 2.5 years into a third elected term, and the text did not say what happened then. Counting terms settles the question on Election Day, as §3.2(4) and §3.5(2) already do for the Assembly and Senate. The midpoint threshold keeps a long succession or an early vacancy fill from adding nearly a full uncharged term. §2.1's bar on the next election after any part of a term still applies to successors, so continuous tenure never exceeds about four years. The opening clause, reused from §7.4(4)–(5), ensures that Monitor Generals (§9.3, confirmed by popular vote) and judges (§4.2.a, §4.4(5)) keep their own rules, at the editor's direction. The Civic Consul's 12-year limit (§2.5(2), §2.6.a(3)) is unchanged.
+- **Rejected:** counting no mid-term start at all (a senator filling an early vacancy could add almost six uncharged years); fixing the Legat Consul alone.
+- **Prompted by:** the editor's question of 7 December 2026 about a Senate Speaker succeeding mid-term.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.

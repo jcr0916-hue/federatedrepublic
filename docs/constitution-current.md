@@ -105,7 +105,7 @@ No person, wherever located, may be returned, expelled, or extradited by the Rep
 
 ### §2.1 — The Legat Consul — Domain and Term
 
-To hold the office of Legat Consul, a person must have been a citizen for at least 7 years at the time of taking office. The Legat Consul holds authority over military command, force employment, foreign affairs, external intelligence (§2.3), trade agreements (§2.4), and Indigenous nation relations (Article XVI). Operational decisions within this domain belong to the Legat Consul. The Legat Consul serves a four-year term. No person may serve more than 12 years as Legat Consul. A person who serves any portion of a term, by election or succession, may not seek election at the next election for that office. Upon term expiration, all authority transfers immediately to the incoming Legat Consul.
+To hold the office of Legat Consul, a person must have been a citizen for at least 7 years at the time of taking office. The Legat Consul holds authority over military command, force employment, foreign affairs, external intelligence (§2.3), trade agreements (§2.4), and Indigenous nation relations (Article XVI). Operational decisions within this domain belong to the Legat Consul. The Legat Consul serves a four-year term. No person may serve more than three terms as Legat Consul. A person who serves any portion of a term, by election or succession, may not seek election at the next election for that office. Upon term expiration, all authority transfers immediately to the incoming Legat Consul.
 
 ### §2.2 — Military Authorization Framework
 
@@ -193,9 +193,9 @@ No civil servant, military member, or person exercising federal authority may co
 
 (4) The military chain of command recognizes succession from the moment of transfer. Orders issued in the prior Legat Consul's name after transfer are void.
 
-(5) A successor serves the remainder of the term. Service through full succession counts toward the 12-year limit.
+(5) A successor serves the remainder of the term.
 
-(6) §2.16(5) applies to full succession. A successor who declines keeps their Senate seat, and the service does not count under §2.1 or subsection (5).
+(6) §2.16(5) applies to full succession. A successor who declines keeps their Senate seat, and the service does not count under §2.1.
 
 ### §2.9.a — State Emergency Council
 
@@ -553,7 +553,7 @@ Except for constitutional-amendment referendums governed by §17.1, any supermaj
 
 (2) No criminal conviction disqualifies a person from federal office except a conviction for insurrection, rebellion, or treason against the Republic, or subversion of a federal election. These grounds are exhaustive and require conviction rather than accusation or pending charges.
 
-(3) A person who leaves a constitutional office before the expiration of their term is deemed to have completed that term for purposes of term limits and required cooling-off periods. Departure from office does not shorten, waive, or extend any cooling-off period otherwise required by this Constitution.
+(3) Unless this Constitution expressly provides otherwise, service that begins after the midpoint of a term does not count toward a term limit. A person who leaves a constitutional office before the expiration of their term is deemed to have completed that term for purposes of term limits and required cooling-off periods. Departure from office does not shorten, waive, or extend any cooling-off period otherwise required by this Constitution.
 
 (4) A person constitutionally ineligible for an office may not exercise its authority, including through succession or acting service, except where this Constitution expressly provides otherwise. Succession passes to the next eligible person.
 
