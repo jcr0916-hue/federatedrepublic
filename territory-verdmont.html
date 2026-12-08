@@ -15,5 +15,4 @@ eyebrow: "Torenthia · Territory profile"
 <h2>Territory and Statehood</h2>
 <p>Verdmont remains a Territory and has not begun a Statehood Audit. Federal territorial government, local capacity and the possible future Statehood process remain subject to the Constitution, particularly <a href="annotated.html#s15-1">§15.1</a> and <a href="annotated.html#s15-2">§15.2</a>.</p>
 <div class="link-row"><a href="republic-at-a-glance.html#verdmont">Locate Verdmont on the map</a><a href="torenthia-record.html?place=Verdmont">Related public records</a><a href="quicksheet-states.html">States and Territories Quick Sheet</a></div>
-<h2>Related public records</h2>
-<div class="record-grid">{% for p in collections.world | jurisdictionRecords('Verdmont') | reverse | take(4) %}{% include "record-card.njk" %}{% endfor %}</div>
+{% set feedPlace = 'Verdmont' %}{% set feedMode = 'territory' %}{% set feedRecordSystem = false %}{% include "jurisdiction-feed.njk" %}

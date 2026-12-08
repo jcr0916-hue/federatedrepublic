@@ -21,4 +21,5 @@
 ## Follow-up (2026-12-08)
 - John noticed that Varek's page still had a hand-written "Latest reporting from Varek" card list, which repeated the new feed. That list was removed from `torenthia-state-varek.html` and `torenthia-state-corindal.html`, the only two State pages that had one.
 - Checked all 12 State pages: no other record lists remain. The prose sections titled "<State> in the current record" (Aldenmere, Caldenmere, Rhovane) are part of the feature stories, not feeds, so they were kept.
-- Territory pages (Solara, Morantine, Verdmont) keep their "Related public records" cards, because they don't use the State feed.
+- Territory pages were first left alone (see the next item).
+- Territories (John, 2026-12-08): the feed moved into a shared include, `_includes/jurisdiction-feed.njk`, and its CSS moved to `site.css`. Solara, Morantine and Verdmont now use it in place of their "Related public records" card grids, and their duplicate "What is happening" rail cards were removed. Gold "Territory record" = a routine NRS filing (`worldMundane: true`) that lists the Territory first in `worldJurisdictions`. Navy = everything else. The `stateFeedTop` filter was replaced by `feedTop` and `feedIsLocal`. Korda has no Territory profile page (only a dossier and its Compact), so it was not changed.

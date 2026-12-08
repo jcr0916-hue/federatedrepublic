@@ -1,0 +1,20 @@
+{#- Combined news feed for a State or Territory page. Set feedPlace, feedMode ('state' or 'territory') and, for States, feedRecordSystem before including. -#}
+{% set feedSlug = feedPlace | lower %}
+{% set feedEntries = collections.world | stateFeed(feedPlace) %}
+{% set feedLocalLabel = 'Territory record' if feedMode == 'territory' else 'State record' %}
+<section class="state-feed" id="state-news" aria-labelledby="{{ feedSlug }}-news-title">
+  <span class="section-kicker">News and records</span>
+  <h2 id="{{ feedSlug }}-news-title">What’s happening in {{ feedPlace }}</h2>
+  <p class="state-feed-key">Newest first, up to ten items, with at most four routine local filings. <span class="feed-key feed-key-state">Gold</span> items were filed by {{ feedPlace }}{% if feedMode == 'territory' %}’s Territorial Authority and its local offices{% else %} and its counties and municipalities{% if feedRecordSystem %} in the {{ feedRecordSystem }}{% endif %}{% endif %}. <span class="feed-key feed-key-national">Navy</span> items are national: newspaper reporting, court rulings, dispatches and the National Record System.</p>
+  {% if feedEntries.length %}
+  <ul class="state-feed-list">
+  {% for piece in feedEntries | feedTop(feedPlace, feedMode, 10, 4) %}
+    {% set isLocal = piece | feedIsLocal(feedPlace, feedMode) %}
+    <li class="{% if isLocal %}feed-state{% else %}feed-national{% endif %}"><span class="feed-tag">{% if isLocal %}{{ feedLocalLabel }}{% elif piece.data.worldKind == 'nrs' %}National record{% elif piece.data.worldKind == 'sc' %}Court{% elif piece.data.worldKind == 'dispatch' %}Dispatch{% else %}Newspaper{% endif %}</span><a href="{{ piece.url }}">{{ piece.data.worldTitle }}</a><small>{{ piece.data.worldOutlet }} · {{ piece.data.worldDate | worldDateLabel }}</small></li>
+  {% endfor %}
+  </ul>
+  {% else %}
+  <p>Nothing tied to {{ feedPlace }} has been published yet.</p>
+  {% endif %}
+  <p class="state-feed-more"><a href="torenthia-record.html?place={{ feedPlace }}">Everything tied to {{ feedPlace }} ({{ feedEntries.length }}) →</a>{% if feedRecordSystem %}<a href="torenthia-record.html?source={{ feedRecordSystem | urlencode }}&amp;routine=1">{{ feedRecordSystem }} only →</a>{% endif %}</p>
+</section>
