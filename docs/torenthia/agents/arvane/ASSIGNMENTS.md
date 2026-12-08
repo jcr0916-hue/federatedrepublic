@@ -15,4 +15,4 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
-- **The State-Operated Harbor Shuttle** (idea board GO, 2026-11-30): filed 2026-12-05 as a proposed Year 4 test (inbox `8926964c`); **approved by John 2026-12-07** as filed (the draft's narrow §7.9 reading: a law calling the shuttle essential is not enough where private water taxis serve the same piers; §1.9 left unreached). Central Editor: stage it as Arvane test 03, Year 4, Month 06, per NOTES.
+- **The State-Operated Harbor Shuttle** (idea board GO, 2026-11-30): filed 2026-12-05 as a proposed Year 4 test (inbox `8926964c`); **approved by John 2026-12-07** as filed (the draft's narrow §7.9 reading: a law calling the shuttle essential is not enough where private water taxis serve the same piers; §1.9 left unreached). Staged 2026-12-08 as Arvane test 03, Year 4, Month 6 (PR #NNN).
