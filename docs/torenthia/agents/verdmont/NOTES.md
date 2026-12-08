@@ -25,3 +25,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **New canon:** *The Verdmont Crier* (Territory outlet) and Sanne Korbas (reporter), both added to `_data/worldRegistry.json`; no near-names.
 - **Next time:** the GO asked for two candidates for the same Assembly seat and a dispatcher and shopkeeper; this draft used two outside candidates and no residents. It passed on a general question, but a follow-up should put a Verdmont resident or freight operator in front of the closure, and should not repeat candidate quotes. Verdmont has no qualified candidate in the record yet, and none may be created before a Panel notice.
 
+## 2026-12-08 — winter transport series (inbox `daf58059`): 3 of 3 accepted (NRS 282–284)
+
+- **Accepted:** equipment service recheck (NRS-Y14-0194), one freight alternate-route plan received (0195), third written request for high-pass gate access confirmation (0196). All name the National Record System; Verdmont has no record system of its own.
+- **Edited:** dropped the invented "Basis" and "Location" lines. The third request now says what the published record says: the first request went out in Month 1, the second is NRS-Y14-0148, and no response to either has been received (the filing said only that "earlier requests received no reply"). Added "No clearing date has been set." The recheck and the filing now cite NRS-Y14-0147 and 0146.
+- **Checked against news 154:** it reported two requests unanswered; this record is the next step and implies no wrongdoing, finding or deadline.
+- **Quiet thread:** the gate access request advances one step (register updated). A fourth request would repeat it; wait for a reply or the clearing plan.
+- **New canon:** none.
+- **Next time:** the three Month 2 series are advanced; leave the gate thread alone until something answers it, and try an ordinary Verdmont body other than the transport office.

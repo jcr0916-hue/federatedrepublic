@@ -41,7 +41,7 @@ John's direction: fiscal equalization should be settled in the story before the 
 
 ### The ladder (proposals; each step needs its own published record)
 
-1. Correction window closes (NRS 128 opened it; no close date is published). John decided on 2026-12-05 that it closes with the Joint Committee's closing record itself, at the end of Month 2 (milestone M01).
+1. Correction window closes (NRS 128 opened it). **Done: NRS 272 (NRS-Y14-0184), published December 7, 2026, closes the window effective on publication.** It acknowledges corrected tables from State and Territory administrations without naming any, adopts or validates no table, and publishes no estimates, formula, weights, funding envelope, recommendation or markup date (milestone M01).
 2. Staff publish the comparable illustrations NRS 127 directed.
 3. The Committee debates, narrows to a recommendation and holds markup.
 4. Statutory text is introduced.

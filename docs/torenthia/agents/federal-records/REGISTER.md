@@ -2,7 +2,7 @@
 
 Federal bodies that have filed routine NRS records, and their series. The Central Editor updates this when records are published. Desks: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **264**, latest reference **NRS-Y14-0176** (Year 14, Month 2).
+Published frontier at last update: nrsSeq **290**, latest reference **NRS-Y14-0202** (Year 14, Month 2).
 
 ## NRS Panel
 - **Administration / Records Administration.** Records-storage cabinet order **RP-13-118** (24 cabinets): contract modification (NRS-Y13-0707), first consignment of 12 accepted (0715), final 12 accepted (0722), final payment authorized with warranty in force (0728), placement and inventory tagging (0735). *Series complete; warranty open.*
@@ -52,8 +52,18 @@ Published frontier at last update: nrsSeq **264**, latest reference **NRS-Y14-01
 - Quarterly ministry reporting calendar under the executive transparency duty (NRS-Y14-0015). *Ministries file on that calendar.*
 - Council of Ministers session summary, Year 14 Month 2: informational budget-calendar review, no decision (NRS-Y14-0046); a further session summary, informational reporting-calendar review and a cross-domain coordination item, no decision (NRS-Y14-0087). Informational review of scheduled maintenance and reporting items across ministries, no decision, lead or dispute (NRS-Y14-0170). *Summaries only; never record a decision, a lead designation or a dispute.*
 
+## Federal Maritime Maintenance Service
+- Winter service return for the outer western approach markers, a group distinct from the Westport harbor series (NRS-Y14-0002, 0053, 0088): all serviceable, one lens cleaned and re-seated, nothing carried over (NRS-Y14-0191). *Seasonal; do not repeat in Month 2.*
+
+## Federal Public Access Administration
+- District Records Office public-counter equipment renewal (NRS-Y14-0005); delivery and installation completed (NRS-Y14-0192). *Series complete.*
+
+## NRS Panel — Records Administration (access control)
+- Quarterly archive storage-area access-log reconciliation; every entry authorized, Archive Storage 7 shows two retrievals by one departmental office, returned on schedule (NRS-Y14-0193). *Quarterly; next a quarter later.*
+
 ## Quiet threads
 Details planted in routine records that might grow into storylines. The editor lists each accepted one here with the record that carries it. Continue an open thread only by small, ordinary steps.
 
 - **Archive Room 3 humidity logger** (NRS-Y14-0061). A brief reading above the normal band during filter work; the logger is to be checked for calibration before the next cycle. Next ordinary step: the calibration result, which may well be a faulty logger. Nothing about any record's condition is established.
 - **Unit S-4 spreader conveyor bearing (NRS-Y14-0150).** Within service limits, scheduled for replacement at the next service cycle. Next ordinary step: the replacement, reported in the next return. Anything beyond that (a deferral, a failure) needs a reason in the record and the editor.
+- **Archive Storage 7 retrievals (NRS-Y14-0193).** Two access events by the same departmental office in the quarter, both returned on schedule, nothing missing. Could grow into an ordinary records-retrieval question. Next ordinary step: the next quarterly reconciliation, which may simply show the same pattern or none. Nothing is decided and no wrongdoing is implied; do not name the office or add a finding.

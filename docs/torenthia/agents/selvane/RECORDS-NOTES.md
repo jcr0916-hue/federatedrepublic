@@ -18,3 +18,11 @@ Editorial notes for the Selvane records desk. The Central Editor records what wa
 - **Worked:** entry 4 is the refiled return the 11-26 note asked for, now whole and without unsupported figures. The Elections Authority entry stays on the administrative side: it sets no date, ballot order, certification or result, and cites §60 only for independence. The Weller County counter is a descriptive service, not a new body; §62(c) now sits in the record text.
 - **New canon:** none.
 - **Next time:** Selvane's State Record now carries every body the desk was asked to use. Add a municipal or county body that is not a counter or a road (a school board schedule, a market notice). Never a ballot date or result.
+
+## 2026-12-08 — motor pool, Elm Ford bridge, Elm Ford market (inbox `9d5ab0ad`): 3 of 3 accepted (NRS 288–290)
+
+- **Accepted:** Chief Administrator motor-pool second lot completed (NRS-Y14-0200), Weller County County Engineer's Office Elm Ford bridge inspection record (0201), Elm Ford Town Office winter market schedule (0202). Each names the Selvane State Record.
+- **Edited:** dropped the invented "Basis" lines and cited State sections in words; the market notice lost "off the central square", the alternate indoor location and the vendor-registration sentence (invented detail); prior records cited by NRS number.
+- **Quiet thread accepted:** the set-aside sedan awaiting a routine follow-up check (0200). Keep it small.
+- **New canon:** Elm Ford Town Office (body name only).
+- **Next time:** the Mill Creek and millrace bridge records are the only open series; file them one at a time and only if the desk has nothing else. Try a different county or town body.
