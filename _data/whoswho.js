@@ -9,7 +9,7 @@ const registry = JSON.parse(readFileSync('_data/worldRegistry.json', 'utf8'));
 const REPUBLIC_GROUPS = ['Government', 'Legat Consul race', 'Monitors', 'Supreme Court', 'Press', 'Opinion', 'Founding generation'];
 const LOCAL_GROUPS = ['Senate', 'Government', 'Courts and law', 'Press', 'Residents'];
 const TERRITORIES = [
-  { name: 'Korda', url: 'dossier-korda.html' },
+  { name: 'Korda', url: 'territory-korda.html' },
   { name: 'Morantine', url: 'territory-morantine.html' },
   { name: 'Solara', url: 'territory-solara.html' },
   { name: 'Verdmont', url: 'territory-verdmont.html' },
