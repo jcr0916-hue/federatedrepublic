@@ -2,6 +2,10 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-08 — Arvane test 03, "The Shuttle That Ran the Same Water" (inbox `8926964c`): STAGED as filed (PR #522)
+
+- John approved the draft on 2026-12-07 with its narrow §7.9 reading (a law calling the shuttle essential is not enough where private water taxis serve the same piers) and §1.9 left unreached. Staged at `state-tests/arvane/arvane-test-03-the-shuttle-that-ran-the-same-water.html` (Year 4, Month 6; §§7.9, 1.9, 4.5, 4.2; callout at §7.9), rewritten from conditional to past tense with the holdings unchanged.
+
 ## 2026-11-28 — The State-Operated Harbor Shuttle (inbox `1eef6496`, pitch)
 
 - **Held for the Monday idea board.** A backdated Year 4 State-constitutional test. The §7.9 outcome is a proposal until a test is drafted and published; it must not read as established history in the card.

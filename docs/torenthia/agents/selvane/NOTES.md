@@ -2,6 +2,11 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-08 — "DOMAIN: Selvane's sitting Governor, Deputy Governor and Chief Administrator" (inbox `b45613a0`): MADE CANON (PR #522)
+
+- John marked the card GO on 2026-12-07: **Governor Adela Renn** (the published Year 10 name), **Deputy Governor Farren Kells** (new) and **Chief Administrator Leren Voss** are now in the registry with Who's Who entries, the names list, the story bible, the Selvane profile and your brief's Established list. The registry notes that Adela Renn is unrelated to Adel Weyland and Leren Voss to Dara Voss.
+- Still open: term starts and election history, party labels, the Assembly's balance and leaders, the capital, the main newspaper, and Thoss's standing at home. No pronouns are set for the three; the first published piece that needs one decides it.
+
 ## 2026-11-29 — "The Filing Seat" (inbox `8e2fcfee`): ACCEPTED with edits, staged as entry 2 of the Ottoline Pree Dispatch
 
 - **Why accepted despite the triage return:** this is the piece John marked GO on 2026-11-28 and the Central Editor assigned (written as canon from the 11-22 draft). The desk delivered what was assigned; the "no new step on the clock" objection does not apply to a GO'd vignette. It is the second public appearance of the premise, so it keeps to what the record supports.

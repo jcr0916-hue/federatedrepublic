@@ -36,10 +36,9 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - A Governor elected by ranked choice for four years, two consecutive terms at most (§2.1, §2.2); a Lieutenant Governor (§2.5); a Legislature of a Senate and an Assembly of 60 to 100 members (Article III); counties and home rule (Article V); the Kelvant State Record (Article IX).
 - Rhondel is the lake-shore city and seat of government (§11.5). North and South Landing are published places.
 - Published people (news 148): State Senator Mael Tarrow, Governor's office lawyer Olenna Orrow, Assembly adviser Tannis Cobb, Lorvale County counsel Sora Iver, and Joran Pike of The Lakeland Gazette.
-- No sitting Governor or Lieutenant Governor is named.
+- Sitting executive (World-building card, approved by John 2026-12-07): **Governor Rilla Wexler** (she), a Rhondel lawyer from lakefront practice, and **Lieutenant Governor Hollis Grant** (he), elected on her ticket and President of the Senate. No party, term start, election history or position on Korda is established for either. Wexler is one letter from Weller County (Selvane); unrelated.
 
 **Missing: fill these, labeled as proposed**
-- The sitting Governor and Lieutenant Governor.
 - Party balance and leaders in both houses.
 - Rhondel's lakefront economy: fishing, shipping, and the people who live off Lake Varda.
 - How Kelvant's politics split over Korda next door.

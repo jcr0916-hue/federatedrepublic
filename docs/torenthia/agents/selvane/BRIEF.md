@@ -30,10 +30,9 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 **Established**
 - A unicameral Selvane Assembly of 99 members by open-list proportional representation in one statewide district (§15, §16); a Governor and Deputy Governor on one ticket for four years (§25); a professional Chief Administrator (§28); a Civil Service Commission; local self-government (§46).
 - Elin Thoss's home State. Published: the State Elections Authority, the Office of the State Record, the Office of the Chief Administrator, Weller County and Elm Ford. Ottoline Pree, Weller County deputy registrar; Herbert Sole, retired federal appellate judge.
-- No sitting Governor, Deputy Governor or Chief Administrator is named.
+- Sitting executive (World-building card, approved by John 2026-12-07): **Governor Adela Renn** (in office since at least Year 10; unrelated to Adel Weyland), **Deputy Governor Farren Kells**, and **Chief Administrator Leren Voss** (chosen by public lot in Year 10; unrelated to Dara Voss). No term starts, election history or party is established for any of them.
 
 **Missing: fill these, labeled as proposed**
-- The sitting Governor, Deputy Governor and Chief Administrator.
 - The Assembly's party balance and its leaders.
 - What Thoss's own party looks like at home: who in Selvane supports and doubts her.
 - Selvane's capital: not yet named in the published record.

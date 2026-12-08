@@ -36,7 +36,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 
 **Established**
 - A five-member Executive Council acting collectively: three Popular Councillors elected statewide and two Assembly Councillors (Article II); a unicameral General Assembly, 60 percent district seats and 40 percent compensatory list seats (Article III); municipalities and industrial districts (Article V); an Economic Order article (Article VII).
-- The seat of government is set by law (§12.4). Published bodies include the Departments of Industry, Labor and Social Services, the Assembly Committee on Industry and the Reedford Municipal Office.
+- The seat of government is set by law (§12.4), and the General Assembly has designated **Reedford** (World-building card, approved by John 2026-12-07): the Council's meetings, Assembly sessions, the departments' principal offices and the State Record's primary record site are there. Reedford stays an ordinary municipality with its own elected local government (§5.5) and gains no authority over the State; the enabling law's title, date and number are not established. Published bodies include the Departments of Industry, Labor and Social Services, the Assembly Committee on Industry and the Reedford Municipal Office.
 - No sitting Councillor, Assembly leader or department head is named.
 
 **Missing: fill these, labeled as proposed**
@@ -44,5 +44,4 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - The General Assembly's party balance under the list system.
 - The industrial districts: which ones matter, and who runs them.
 - The big manufacturers and unions.
-- Which city the law names as the seat of government (a proposal John must approve).
 - Anything else you find missing in your realm: name it in your notes as a gap, then fill it.
