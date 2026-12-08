@@ -7,6 +7,7 @@ Repository: https://github.com/jcr0916-hue/federatedrepublic
 ## Constitutional framework
 - `constitution_data.json` — **current federal Constitution**, especially §§3.2, 3.5, 15.1, 15.2, 15.4, 15.5.a, 16.2, 16.3. The agent should receive its own full federal Constitution file.
 - `dossier-korda.html` — public explanatory dossier, *Korda: One Territory, Competing Futures*; check linked records and latest date.
+- `territory-korda.html` — Korda Territory profile (added 2026-12-08): facts, Territory Now summary from `_data/stats.js`, Compact link and the combined news feed. It restates published facts only; the dossier remains the detailed current file.
 - `korda-crossroads.json` — historical/interactive context, **not proof of a new real-world canon event** by itself; use published World/NRS for facts.
 
 ## Operative published chronology

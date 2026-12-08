@@ -66,7 +66,7 @@ test('the Korda Compact source has no draft header and its notes stay unpublishe
 });
 
 test('profiles link to the on-site Compact page, not to GitHub', () => {
-  const files = {korda: 'dossier-korda.html', morantine: 'territory-morantine.html', solara: 'territory-solara.html', verdmont: 'territory-verdmont.html'};
+  const files = {korda: 'territory-korda.html', morantine: 'territory-morantine.html', solara: 'territory-solara.html', verdmont: 'territory-verdmont.html'};
   for (const [id, file] of Object.entries(files)) {
     const html = fs.readFileSync(file, 'utf8');
     assert.ok(html.includes(`href="territory-${id}-compact.html"`), `${file} links to the page`);

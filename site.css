@@ -1180,3 +1180,16 @@ h1.qs-title:focus,h2.section-label:focus{outline:none}
 .test-conditions dd span{display:block;font-size:.85rem;color:var(--muted)}
 .test-conditions ul{margin:.5rem 0 0 1.1rem;font-size:.88rem}
 @media(max-width:600px){.test-conditions{padding:1.1rem}.test-conditions dl{grid-template-columns:1fr;gap:.15rem}.test-conditions dd{margin-bottom:.6rem}}
+
+/* State and Territory combined news feed (_includes/jurisdiction-feed.njk) */
+.state-feed{margin-top:3rem;padding-top:1.25rem;border-top:2px solid #C9A84C}
+.state-feed-key{color:#5C626B;font-size:.95rem}
+.feed-key{font-weight:700;padding:0 .3em;border-left:4px solid}.feed-key-state{border-color:#C9A84C}.feed-key-national{border-color:#10243F}
+.state-feed-list{list-style:none;padding:0;margin:1rem 0}
+.state-feed-list li{margin:0 0 .7rem;padding:.55rem .8rem .6rem;border-left:4px solid #10243F;background:rgba(16,36,63,.035)}
+.state-feed-list li.feed-state{border-left-color:#C9A84C;background:rgba(180,155,92,.09)}
+.state-feed-list a{display:block;font-weight:600}
+.state-feed-list small{display:block;opacity:.75}
+.feed-tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#10243F;padding:.1em .5em;border-radius:3px;margin-bottom:.2rem}
+.feed-state .feed-tag{background:#7a6630}
+.state-feed-more a{margin-right:1.2rem}

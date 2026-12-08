@@ -101,8 +101,11 @@ export default function (eleventyConfig) {
 
   // Related State coverage follows explicit jurisdiction metadata.
   eleventyConfig.addFilter("stateFeed", (pieces,name)=>[...pieces].reverse().filter(p=>p.data.worldJurisdictions.includes(name)));
-  // State page feed: newest first, but routine State-record filings never take more than `maxRoutine` of the `limit` slots.
-  eleventyConfig.addFilter("stateFeedTop", (pieces,limit=10,maxRoutine=4)=>{let routine=0;const out=[];for(const p of pieces){if(out.length>=limit)break;if(p.data.worldRecordSystem){if(routine>=maxRoutine)continue;routine++;}out.push(p);}return out;});
+  // A record counts as the place's own routine filing: a State's record-system entry, or a Territory's routine NRS filing that names that Territory first.
+  const feedIsLocal=(p,place,mode)=>mode==='territory' ? (p.data.worldKind==='nrs' && p.data.worldMundane===true && p.data.worldJurisdictions[0]===place) : Boolean(p.data.worldRecordSystem);
+  eleventyConfig.addFilter("feedIsLocal", feedIsLocal);
+  // Feed: newest first, but routine local filings never take more than `maxLocal` of the `limit` slots.
+  eleventyConfig.addFilter("feedTop", (pieces,place,mode='state',limit=10,maxLocal=4)=>{let local=0;const out=[];for(const p of pieces){if(out.length>=limit)break;if(feedIsLocal(p,place,mode)){if(local>=maxLocal)continue;local++;}out.push(p);}return out;});
   eleventyConfig.addFilter("stateTestsFor", (entries,name)=>entries.filter(test=>test.state===String(name).toLowerCase()));
   eleventyConfig.addFilter("stateTestsForProvision", (entries,state,number)=>entries.filter(test=>test.state===String(state).toLowerCase() && test.displayProvision===String(number)));
   eleventyConfig.addFilter("stateTestDateLabel", value=>{const [year,month]=String(value).split('.');return `Year ${Number(year)}, Month ${Number(month)}`;});
