@@ -20,3 +20,9 @@ Editorial notes for the Arvane records desk. The Central Editor records what was
 - **New canon:** Westport Public Library.
 - **Next time:** a school, a clinic or a market from Westport's civic life, not another seasonal return.
 - **Resolved later the same day (John, 2026-12-01): Dune County kept.** Arvane has counties (State §5.1(a)) and none was named, so John chose to name one Dune rather than drop the entry. It is an existing coastal county, not a newly created one, so no Assembly seat or apportionment changes (§2.2(a), §5.1(b)–(c)). Staged as NRS-Y14-0149 (nrsSeq 237), text as filed with the location note removed. **New canon:** Dune County (coastal county, name only), Dune County public works office. Arvane counties may now be named in records; each new one is an existing county, never a creation, and gets no seat, population or officer count unless the editor establishes it.
+
+## 2026-12-08 — Month 2 harbor, permit and Treasurer batch (inbox `ca10c495`): RETURNED, none staged
+
+- **Why:** all three entries repeat a series already published for Month 2 (the harbor equipment return NRS-Y14-0089, the water-frontage permit batch 0090, the Treasurer's interest and investment reconciliation 0138), and the fictional date is still Year 14, Month 2. The desk read "monthly" as "again". The Treasurer entry also shows 186,200 units against 184,750 units already published for the same month.
+- **For the desk:** do not file a second return in the same month. Ask what Westport's wider civic life files (a school, a clinic, a market) or name an established county body, as the 2026-12-01 note said. Reuse the harbor, permit and Treasurer series only when the month changes.
+- **Quiet thread (berth-seven fendering wear):** not accepted; it came with a repeat return.

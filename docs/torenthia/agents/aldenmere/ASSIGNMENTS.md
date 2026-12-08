@@ -4,6 +4,8 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
+- **Write up the approved constitutional tests (kind `pitch`, track `idea`).** John marked your Aldenmere tests GO on the idea board (card `w20261207-aldenmere-1`, inbox `bbff5ca7`) on 2026-12-07, which lifts the pause for these tests only. Draft the two tests you pitched (a redistricting commission lot fallback with judicial map review; a licence that needs an environmental review first) in full, in the form of your published test 01 page, one filing per test with a title ending "(proposed Aldenmere test NN)". The phrase about a default review period must follow the State constitution's own wording; check it against the text before you draft. No new officeholders as current, no federal or Territory consequences, no sequence numbers, fictional date stays Year 14, Month 2. The drafts come back to John for approval before they are staged. (Assigned by the Central Editor, 2026-12-08.)
+
 ## Paused until the election results publish
 
 State constitutional-test pitches are paused until the spring Year 14 results publish (target 2027-01-22; see the Story Clock). Do not work these until the Central Editor moves them back under Open. In the meantime, keep writing stories as usual; domain work is also open to you on any run (see "Your domain" in the rules and "Known and missing" in your brief).

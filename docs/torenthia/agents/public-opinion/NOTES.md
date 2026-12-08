@@ -14,3 +14,9 @@ None yet as full releases. Before the first documented poll, the Stats ledger (`
 
 ## Accepted canon
 - Polling firm: Meridian Public Research Consortium (MPRC), Verentum, *proposed* in the Month 2 filing; not yet accepted. Keep using it.
+
+## 2026-12-08 — Torenthia Index Month 2, refiled (inbox `b132de90`): BANKED, nothing published
+
+- **Held:** John's decision of 2026-12-01 stands (use the numbers, do not publish the release for now). This is the same release refiled with new fieldwork dates (Days 7–10; the first filing said Days 3–6), the same approval figures (Thoss 44, Rehn 64, already in the Stats ledger) and new issue questions. Nothing in it is canon until John says to publish.
+- **If John wants it published later:** the editor would need to settle Meridian Public Research Consortium and its director, check the respondent quotes (Rowan, Naylor, Tey) against the registry, and decide whether the issue-question results (equalization, Lake Varda, election attention) may be stated as the Republic's opinion before any such record exists.
+- **Next time:** do not refile the same Month 2 release. The next poll is Month 3 and measures against 44 and 64.

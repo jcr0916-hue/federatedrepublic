@@ -67,3 +67,12 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Quiet threads:** none, as filed.
 - **New canon:** none.
 - **Next time:** the calibration group and the sample-chain round 2 are done; wait for the next rotation group and do not set a review cadence. Try the Public Record Access Service, Federal Public Access Administration or Federal Maritime Maintenance Service next. A second Council summary in the same month is probably enough; leave the series for now.
+
+## 2026-12-08 — winter service, counter renewal, access log, reading room (inbox `58238453`): 3 of 4 accepted (NRS 279–281), 1 banked
+
+- **Accepted:** Federal Maritime Maintenance Service winter service return for the outer western approach markers (NRS-Y14-0191), Federal Public Access Administration counter-equipment delivery and installation (0192), NRS Panel Records Administration archive access-log reconciliation (0193). None decides anything; no date, vote, finding or appointment.
+- **Edited:** dropped the invented "Basis" and "Location" lines; the marker return now sits in the register as a group distinct from the Westport harbor series (0002, 0053, 0088); typography only otherwise.
+- **Banked: Public Record Access Service reading-room afternoon closure for staff training.** The reading room already closed for an afternoon this month for the filter replacement (NRS-Y14-0116); a second closure notice in the same month reads thin. Keep it for Month 3 or drop it.
+- **Quiet thread accepted:** Archive Storage 7, two retrievals by one departmental office, returned on schedule (0193). Stay routine: no office named, no finding.
+- **New canon:** none.
+- **Next time:** the marker, counter and access-log series are done for Month 2. Try a body not yet used this season (a records or maintenance service outside the Panel) rather than a fifth reading-room or archive item.

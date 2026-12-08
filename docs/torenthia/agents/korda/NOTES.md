@@ -55,3 +55,6 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **New canon:** none. Kelvant's side is not given a voice.
 - **Next time:** the Kelvant reaction has been answered; come back to Korda only when something moves (a Kelvant act, an Elections Panel step on the affected electorate, a change to the posted schedule). Do not file another piece that reports the approval question as still open. The records desk stays on the Compact Article 10(2) hold until John rules.
 
+## 2026-12-08 — "The Correction Window Closes; Korda Keeps Its Tables Local" (inbox `24a11744`): to the idea board (Monday 2026-12-14)
+
+- **Routed:** idea-board; not edited. The pitch is sound on the record (NRS 272, NRS 127, Compact Article 10(2)). For John at the card: it uses a proposed clerk, Rina Ovelle (clear on the registry), and says Korda's clerks "kept their corrected tables local". NRS 272 names no State or Territory, so the story must not say Korda's tables were received or that Korda corrected any. If GO, it is a canon article with that framing and no Joint Committee next step.
