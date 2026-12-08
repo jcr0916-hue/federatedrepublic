@@ -15,3 +15,9 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Difference with the editor's draft:** the desk calls Ostara the "historic territorial capital"; the draft says "historic civic center" because the capital bid is still open. The draft stays; the desk should use "civic center". The desk also names nine federal seats where the Compact says "the federal Assembly seats"; the draft follows the Compact. No other conflict.
 - **Recorded** in the Round log of `agents/COMPACT-BACKGROUND.md`. Not published; Solara's page waits for John's Round 3 decision.
 - **Next time:** ferry stays closed until a transport-office act (NRS 130 is the latest); use the Register for island business, not another ferry mirror.
+
+## 2026-12-08 — Compact background, reconciled account (inbox `21401b90`; USE as working account, nothing staged)
+
+- **Worked:** the desk's Round 1b reconciliation. It adopts the editor's two wording choices ("historic civic center"; "the federal Assembly seats", no nine-seat count), names no instrument, date, vote or signatory, leaves the capital bid and the Marisvia claim out and keeps the ferry records out. No conflict with the Round 3 draft.
+- **Recorded** in the Round log of `agents/COMPACT-BACKGROUND.md`; Solara's page still waits on John's Round 3 decision.
+- **Next time:** no further Compact background until John decides Round 3.

@@ -20,3 +20,13 @@ Editorial notes for the Norvane records desk. The Central Editor records what wa
 - **0141, edited.** Cut "A final reconciliation notice will follow the office's review of the facility receipts": a promised later record. The text now says the reconciliation is under way.
 - **New canon:** Brannen County (county, name only), Brannen County Public Works Office. *Confirmed by John, 2026-12-01: Norvane has counties (State constitution, local government article and the transition clause continuing existing counties), so a named existing county is kept.*
 - **Next time:** the Auditor series next advances only with a response summary or a schedule note, never a finding. Keep non-reception texture coming (a municipal body outside Ilyr).
+
+## 2026-12-08 — Auditor progress, Ostel Bay winter works, reception reconciliation (inbox `fdba12ad`): 3 of 3 accepted (NRS 285–287)
+
+- **Accepted:** Office of the State Auditor local equalization review progress notice (NRS-Y14-0197), Ostel Bay Municipal Office winter lakeshore access maintenance (0198), Secretary of Housing and Reception cold-season supply reconciliation (0199). Each names the Norvane State Record.
+- **Edited (0197):** cut the list of "neutral factors" the work plan asked for (NRS-Y14-0139 asked for transfers received, reported service burdens and local tax capacity, and the §5.6(b) list belongs to the Assembly's formula, not the Auditor's request); "municipalities and districts" became "municipalities and counties" as in 0139; cut "verification of the returns received and a public meeting for comment" (no verification phase or public meeting is established). The line separating it from the federal review stays. No finding, weight, formula, deadline or result.
+- **Edited (0198):** cut "files this notice under its obligation to keep public records of municipal works" (invented duty). Ostel Bay Municipal Office is accepted as a descriptive body name; keep it to local works, not the arrival-cost ledger or council debate (news 152).
+- **Edited (0199):** linked NRS-Y14-0093 and 0141; otherwise as filed.
+- **Quiet thread:** the Auditor's review advances one ordinary step (register updated).
+- **New canon:** Ostel Bay Municipal Office (body name only).
+- **Next time:** the Auditor series now waits for something to happen; do not announce phases. The housing series is complete. Another non-reception municipal or county body.
