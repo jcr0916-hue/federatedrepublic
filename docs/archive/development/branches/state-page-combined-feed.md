@@ -17,3 +17,8 @@
 - Rejected alternatives: tabs (would hide content) and simply tidying the three lists (would still leave three lists).
 - Territory profiles (Solara, Morantine) were not changed.
 - Branch disposition: pending the rolling cleanup after merge.
+
+## Follow-up (2026-12-08)
+- John noticed that Varek's page still had a hand-written "Latest reporting from Varek" card list, which repeated the new feed. That list was removed from `torenthia-state-varek.html` and `torenthia-state-corindal.html`, the only two State pages that had one.
+- Checked all 12 State pages: no other record lists remain. The prose sections titled "<State> in the current record" (Aldenmere, Caldenmere, Rhovane) are part of the feature stories, not feeds, so they were kept.
+- Territory pages (Solara, Morantine, Verdmont) keep their "Related public records" cards, because they don't use the State feed.
