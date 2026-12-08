@@ -2,7 +2,7 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
-## 2026-12-08 — "DOMAIN: The sitting Governor and Lieutenant Governor of Kelvant" (inbox `89b66769`): MADE CANON (PR #NNN)
+## 2026-12-08 — "DOMAIN: The sitting Governor and Lieutenant Governor of Kelvant" (inbox `89b66769`): MADE CANON (PR #522)
 
 - John marked the card GO on 2026-12-07 and kept the Lieutenant Governor (§2.5 creates the office; the triage flag was wrong). **Governor Rilla Wexler** (she) and **Lieutenant Governor Hollis Grant** (he) are now in the registry with Who's Who entries, the names list, the story bible, the Kelvant profile and your brief's Established list.
 - Still open, as the build said: party labels, terms and election history, the legislative balance and leaders (including the Senate President Pro Tempore), any gubernatorial act, and every Korda ratification step. Wexler is one letter from Weller County (Selvane); the registry notes they are unrelated.

@@ -2,7 +2,7 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
-## 2026-12-08 — Arvane test 03, "The Shuttle That Ran the Same Water" (inbox `8926964c`): STAGED as filed (PR #NNN)
+## 2026-12-08 — Arvane test 03, "The Shuttle That Ran the Same Water" (inbox `8926964c`): STAGED as filed (PR #522)
 
 - John approved the draft on 2026-12-07 with its narrow §7.9 reading (a law calling the shuttle essential is not enough where private water taxis serve the same piers) and §1.9 left unreached. Staged at `state-tests/arvane/arvane-test-03-the-shuttle-that-ran-the-same-water.html` (Year 4, Month 6; §§7.9, 1.9, 4.5, 4.2; callout at §7.9), rewritten from conditional to past tense with the holdings unchanged.
 

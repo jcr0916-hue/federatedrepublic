@@ -16,4 +16,4 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
-- **The ordinance under the counter** (idea board GO, 2026-11-30): filed 2026-12-07 as proposed Orath State test 03 (inbox `ec04cea9`). **Approved by John 2026-12-07** as filed (a Cresswick stall fee held unenforceable until published to the Orath State Record; the ordinance stands). Checks run and staged 2026-12-08 as Orath test 03, Year 3, Month 5 (PR #NNN).
+- **The ordinance under the counter** (idea board GO, 2026-11-30): filed 2026-12-07 as proposed Orath State test 03 (inbox `ec04cea9`). **Approved by John 2026-12-07** as filed (a Cresswick stall fee held unenforceable until published to the Orath State Record; the ordinance stands). Checks run and staged 2026-12-08 as Orath test 03, Year 3, Month 5 (PR #522).
