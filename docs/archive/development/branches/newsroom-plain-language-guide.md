@@ -13,7 +13,7 @@ John (2026-12-09) asked for a basic, plain-language understanding of how the new
 
 ## Decisions and lessons
 - Extended the existing NEWSROOM.md rather than adding a parallel overview (John 2026-12-04: reuse existing docs).
-- Recommended, not built: a one-page "Storylines at a glance" for John, kept current from the Story Clock desk's Friday report. Awaiting John.
+- Storyline tracking: superseded by the Arcs table in STORY-CLOCK.md (PR #531); the guide points there. No separate at-a-glance page.
 
 ## Preservation and branch disposition
 - Content lands on `main` on merge; handoff archived with it.
