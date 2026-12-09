@@ -2,6 +2,14 @@
 
 Each desk speaks for one jurisdiction or institution. Desks propose; the Central Editor reviews; John decides what becomes canon.
 
+## In plain terms
+
+A plain-language version of this page, with a diagram, is John's doc [How the newsroom desks work](https://claude.ai/artifact/GEwGVwC9N9RWVbR62aTrCy) (written 2026-12-09). Keep it in step when the flow below changes. In short:
+
+- A desk is a roster line in `agents/desks.json` plus three files in its folder: `BRIEF.md` (its job), `ASSIGNMENTS.md` (its to-do list) and `NOTES.md` (the editor's feedback). Every desk also reads `agents/NEWSROOM-RULES.md` and the shared sources. Files are read from `main` at each run, so a merged change applies at the next run.
+- Every day the desks that are due write one filing each (DeepSeek models, not Claude) into a private inbox. Claude sorts the day (desk editor, 16:37 UTC), then the Central Editor (17:05 UTC) edits the shortlist, updates the trackers and opens a draft PR.
+- John's levers are merging PRs (the only way anything reaches the site), GO / LATER / NO on the idea board, and the milestone decisions in `STORY-CLOCK.md`.
+
 ## The flow
 
 1. **Every day at about 16:07 UTC**, the Vercel schedule `newsroom-daily` calls `api/newsroom-run.js` on the website project. Vercel Schedules may start a run up to 15 minutes late on the Hobby plan, and in rare cases runs it twice. A duplicate costs a few cents and the editor discards the extra draft.
