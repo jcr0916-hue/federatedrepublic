@@ -87,7 +87,7 @@
 
 - **Toren River low-flow:** wait for the Y14 dry season; trigger only if a published weather/flow record earns it.
 - **Corindal long game:** stays parked (Bible).
-- **Supreme Court seat cycle:** the template remains uninstantiated; only activate once a published seat date is established.
+- **Supreme Court seat cycle:** instantiated 2026-12-09 (John). Three seats (Mevra, Careth, Aldren) end Y14 M7, after the election; nominations and Senate votes follow. Planned: Thoss nominates Herbert Sole for one seat; the other nominees and outcomes are open.
 
 ## Recommended sequencing
 

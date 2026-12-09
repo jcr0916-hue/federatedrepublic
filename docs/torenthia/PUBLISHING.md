@@ -696,7 +696,7 @@ Statuses:
 - `scheduled`: established future obligation/window.
 - `planned`: editorial intention only; never advances the canonical frontier or raises overdue warnings.
 
-`_data/worldClocks.json` records `trigger -> timing -> status -> nextAction`, with stable IDs and source records. Timing supports exact/month-level `deadline`, bounded or named-season `window`, unresolved `relative` duration, `unscheduled`, `none`, and uninstantiated `template`. This accommodates term expirations, nominations and Senate windows once their triggers become canon; no justice/class is currently assigned.
+`_data/worldClocks.json` records `trigger -> timing -> status -> nextAction`, with stable IDs and source records. Timing supports exact/month-level `deadline`, bounded or named-season `window`, unresolved `relative` duration, `unscheduled`, `none`, and uninstantiated `template`. This accommodates term expirations, nominations and Senate windows once their triggers become canon. `sc-seat-cycle` is instantiated (John, 2026-12-09): founding Court seated Y2 M7; seat classes end Y14 M7 (Mevra, Careth, Aldren), Y18 M7 (Halvath, Vrentis, Corse) and Y22 M7 (Imen, Doran, Norven).
 
 The checker does not convert active days to calendar dates or assign numbered months to spring. It warns about definite crossings only beyond a known endpoint. Remaining inside a bounded window does not warn. A named season without numeric bounds or a relative clock with unresolved calendar conversion produces a separate actionable review warning after its explicit review checkpoint. A month-only proposed date cannot prove passage of a deadline within that same month. No deadline is invented for the conference, redaction petition or Fiscal Equalization.
 
