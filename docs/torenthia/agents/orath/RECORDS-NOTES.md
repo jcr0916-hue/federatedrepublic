@@ -19,3 +19,13 @@ Editorial notes for the Orath records desk. The Central Editor records what was 
 - **0160, 0161:** accepted as filed (bases moved into the text). The certification passes on no record's substance and creates no obligation.
 - **New canon:** Dorven Municipal Council and Linden County Assembly as filing bodies (descriptive; no persons). No quiet thread.
 - **Next time:** another incorporated place or county notice, the Water Board's next quarterly register, or the Sponsorship Office's next schedule. Keep the Dorven freight estimate and source-table series out.
+
+## 2026-12-09 — Orath batch (inbox `30512b80`; NRS-Y14-0211 to 0213)
+
+- **Accepted (3 of 3):** Eastmoor County Assembly meeting and agenda notice (0211), Gresham County winter road maintenance return (0212), Dorven Municipal Council building permit batch (0213).
+- **Triage flag cleared:** the Dorven batch records permits already issued under existing standards (State §5.3(b)); it is an ordinary administrative return, not a council decision on any permit.
+- **Checked:** the Sponsorship Office mobile hours reference is right (NRS-Y14-0109 is that schedule); linked. State §5.2(b) and (c), §8.6(a) and §8.7 read as cited; the "(State §8.7)" citation was cut from the text because the release check reads a bare section number as federal.
+- **Edited:** dropped the "Basis" and "Location" lines; typography.
+- **Quiet thread accepted:** the culvert beneath Gresham County Road 14, noted for spring re-inspection (0212). Next ordinary step: the spring re-inspection result. No defect, closure or cost is established.
+- **New canon:** Gresham County (an existing county, per John's 2026-12-01 rule) and its County Road 14.
+- **Next time:** Eastmoor and Linden have now both filed a meeting notice in the month; try a different kind of record next.

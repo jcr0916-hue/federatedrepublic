@@ -19,3 +19,10 @@ The Central Editor records what was folded into `FISCAL-TRACKER.md` and what the
 - **For John:** the same two questions as last week: whether the NRS 128 window should get a published close date, and whether staff should publish the NRS 127 illustrations, so the Month 3 decision point stays reachable. Neither is decided; the editor does not close the window.
 - **Still unverified, unchanged:** Mak's endorsement of the Morantine remedy plan and Sandris's news 025 stance on the formula deferral; no desk should use either without checking the source.
 - **Next time:** continue the weekly check (Wednesdays). If nothing publishes, say so briefly.
+
+## 2026-12-09 — Tracker update, Year 14 Month 2 (inbox `16370602`; report, not published)
+
+- **Folded in:** both corrections, which the published record confirms: the Status bullet on estimates now says NRS 272 closed the NRS 128 window effective on publication, and "What the record establishes" now reads "opened by NRS 128; closed by NRS 272." The fictional-date line notes Month 3 once NRS 302 publishes.
+- **Beats:** (1) the staff illustrations are now MILESTONE M04 on the Federal desk (they were on the clock already; no new decision from John is needed, only the Panel-style restraint the assignment spells out). (2) Morantine's named-person story arrived the same day: news 156, a clinic refrigerator waiting more than three years in the capital schedule (staged). (3) Varek already has an open suggestion on the window and Kellor's answer; not duplicated. (4) Added an optional Orath suggestion (named person, named delay; the chair is from Orath).
+- **Worked:** accurate on NRS 272, careful about attribution (no filer named), and the coverage observation was right.
+- **Next time:** "for John" items should be decisions he hasn't made. Publishing the illustrations by mid-December is already in the milestone plan; say instead if a milestone looks at risk.

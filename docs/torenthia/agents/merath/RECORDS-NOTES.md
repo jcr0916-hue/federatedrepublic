@@ -19,3 +19,12 @@ Editorial notes for the Merath records desk. The Central Editor records what was
 - **0157:** Reedford is a new municipality, name proposed; it passes the registry near-name check (no neighbors). **Quiet thread accepted:** the rail-side culvert second-inspection request queued for Month 3, with no finding. **0159:** accepted as filed (basis moved into the text).
 - **New canon:** Reedford (municipality) and the General Assembly Committee on Industry (committee name), both proposed; no officers or members established.
 - **Next time:** the Month 3 inspection of the Reedford culvert only when the calendar reaches Month 3; the Labor inspection office's follow-up visits; a different municipality. No chair, members or hearing for the Committee on Industry.
+
+## 2026-12-09 — Merath batch (inbox `327b0de5`; NRS-Y14-0208 to 0210)
+
+- **Accepted (3 of 3):** industrial inspection office follow-up visit (0208), Department of Public Safety fleet winter maintenance (0209), Osford Municipal Office water distribution winter maintenance schedule (0210).
+- **Triage flag cleared:** the Osford entry treats Osford as an existing municipality with its own office (State §5.1, §5.5(a)); "newly proposed" referred only to the name being new to the record. Same rule as Reedford: no mayor, council member or charter is established.
+- **Edited:** dropped the "Basis" and "Location" lines; cut "and on the municipal public record" (no such municipal system is established); 0208 trimmed ("without incident" cut). Otherwise as filed.
+- **Quiet threads:** none new. The Reedford rail-side culvert request stays queued for Month 3.
+- **New canon:** Osford (municipality; Osford Municipal Office).
+- **Next time:** the fictional date moves to Month 3 when the Elections Panel notice merges. Osford's Month 3 flushing completion return and the Reedford culvert inspection are natural next steps.

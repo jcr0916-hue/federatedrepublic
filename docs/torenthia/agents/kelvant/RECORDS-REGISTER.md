@@ -2,7 +2,7 @@
 
 Kelvant bodies that have filed routine entries to the Kelvant State Record (the State Record in the State constitution), and their series. The Kelvant State Record and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **250**, latest reference **NRS-Y14-0162** (Year 14, Month 2).
+Published frontier at last update: nrsSeq **303**, latest reference **NRS-Y14-0215** (Year 14, Month 3; routine Month 2 entries end at NRS-Y14-0213).
 
 ## State Treasury (State §7.2)
 - Monthly receipt reconciliation, Month 2: three lines corrected by new entry under §9.3, nothing transferred, no appropriation exercised (NRS-Y14-0101). *Monthly; custody and reconciliation only.*
@@ -20,5 +20,16 @@ Published frontier at last update: nrsSeq **250**, latest reference **NRS-Y14-01
 ## Kelvant State Record (State §9.3)
 - Month 2 integrity return: entries through Month 2 checked, nothing altered, no correction needed (NRS-Y14-0156). *Monthly or quarterly cadence is not established.*
 
+## State Election Commission (State §6.3)
+- Month 2 filing-log reconciliation and recount-equipment verification; nothing missing or altered; verification repeated with a spare-parts count, all units serviceable (NRS-Y14-0205). *Administrative side only: never a date, ballot, qualification, recount or certification.*
+
+## Rhondel Shore Services
+- Winter mooring and shore-access maintenance: north and south public mooring fields, two mooring lines replaced, ladders at the two small-craft approaches serviced (NRS-Y14-0206). *Public shore fixtures only; never ferry scheduling or landing operations.*
+
+## Cleven County (State §1.13)
+- Month 2 local petition responses: winter office hours posted; speed-limit review on the road serving the Cleven school grounds recorded, nothing changed (NRS-Y14-0207). *Inland county; keep it away from the shore and the Korda corridor.*
+
 ## Quiet threads
-None open. (The South Landing junction box thread closed with NRS-Y14-0154.)
+- **Recount-equipment verification repeated (NRS-Y14-0205).** The Commission ran its scheduled verification twice this period and added a spare-parts count; all units serviceable. Next ordinary step: a later routine verification. No reason, fault, date or recount is established.
+
+(The South Landing junction box thread closed with NRS-Y14-0154.)
