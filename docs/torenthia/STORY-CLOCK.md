@@ -25,10 +25,10 @@ The dated plan John approved on December 4, 2026. **Target:** results payoff 202
 | M05 | 2026-12-18 | Ballot-order lot held and recorded | federal | Decided 2026-12-09: a recorded random draw (drawn; order held in the Federal desk assignment) | open |
 | M06 | 2026-12-18 | Lake Varda conference session record or delegation working paper | federal | — | open |
 | M07 | 2026-12-22 | Committee recommendation and markup (fiscal ladder step 3) | federal | Shape of the deal: the price, who loses ground, the funding envelope | open |
-| M08 | 2026-12-30 | Speakers' joint Executive Monitor nomination, or a record that the lottery fallback has begun | federal | Nominee (or the fallback) | open |
+| M08 | 2026-12-30 | Speakers' joint Executive Monitor nomination, or a record that the lottery fallback has begun | federal | Decided 2026-12-09: a joint nomination of Edda Marsh, the compromise name (Federal ASSIGNMENTS, MILESTONE M08) | open |
 | M09 | 2026-12-30 | Lake Varda text agreed ad referendum (or a recorded stall) | federal | Agree or stall (the plan says agree) | open |
 | M10 | 2026-12-30 | Equalization bill introduced (fiscal ladder step 4) | federal | — | open |
-| M11 | 2027-01-08 | Judicial Monitor disclosure findings on the Executive Monitor nominee | monitors | Findings (clean or qualified) | open |
+| M11 | 2027-01-08 | Judicial Monitor disclosure findings on the Executive Monitor nominee | monitors | Decided 2026-12-09: no disqualifying interest; one item filed late and corrected by Marsh herself, noted as lawful (Monitors ASSIGNMENTS, MILESTONE M11) | open |
 | M12 | 2027-01-13 | Assembly and Senate votes on equalization (fiscal ladder step 5) | federal | Vote margins | open |
 | M13 | 2027-01-13 | Senate ratification vote on the Lake Varda text (two-thirds) | federal | Vote margin | open |
 | M14 | 2027-01-20 | Election-day coverage | federal, election-tracker | — | open |
@@ -44,7 +44,7 @@ The dated plan John approved on December 4, 2026. **Target:** results payoff 202
 |---|---|---|---|---|
 | 1 | **Fiscal equalization (§12.6)** | Correction window open (NRS 128); no estimates, formula, weights or bill. EM Year 13 certification found no failure; no ninety-day clock. | Window closes, staff estimates, committee recommendation, bill, votes. Passes as a qualified success before the vote; the EM audit is left for after. | Fiscal Tracker, Federal, Assembly and Senate desks |
 | 2 | **Election package** | Electoral period opened and Election Day set as Month 3, Day 24 (NRS 302, staged). Four Legat Consul candidates qualified. Ballot-order lot not yet held. The Panel's counter worksheet shows the four qualified names with no order (news 150). | Elections Panel formal notice (moves the date to Month 3), ballot-order lot, date. Practice-ballot materials are already published (NRS 132); the formal notice remains the next published step. | Election Tracker, Federal |
-| 3 | **Executive Monitor succession** | Seven pool members eligible; Speakers' consultation notice (NRS 123); no nominee. Solt's term end and the spring-ballot confirmation are stated in NRS 303 (staged with M02); news 149 is opinion only and establishes no nominee or clock. | Nomination (M08) and JM disclosure findings (M11). | Federal, Monitors |
+| 3 | **Executive Monitor succession** | Seven pool members eligible; Speakers' consultation notice (NRS 123); no published nominee (John chose Edda Marsh on 2026-12-09; M08 records it). Solt's term end and the spring-ballot confirmation are stated in NRS 303 (staged with M02); news 149 is opinion only and establishes no nominee or clock. | Nomination (M08) and JM disclosure findings (M11). | Federal, Monitors |
 | 4 | **Lake Varda / Valedon accord** | Conference opened in Month 1; no agreed text; Sunderland silent. | Text agreed ad referendum, then Senate ratification (two-thirds). Planned for Month 3, with Carrow's record in the campaign. | Federal, Foreign |
 | 5 | **Argent Ridge** | Housing bill NRS 088 in committee, no disposition (latest action NRS 118). Norvane refused Trust consent; a Norvane citizen initiative is an open idea for its desk. Repeal signature period runs up to eight months from Month 9, Day 12; the calendar convention is unresolved. | Bill outcome and Thoss's reconsideration notice. Keep repeal and Trust protection separate. Background beats only. | Federal, Norvane, Varek |
 
@@ -67,6 +67,11 @@ The dated plan John approved on December 4, 2026. **Target:** results payoff 202
 
 1. **Schedule:** the milestones above. Results by January 22, 2027; early February is the latest the payoff can go.
 2. **Reya Solt's term:** her ten-year term began with the spring Year 4 federal electoral period and ends at the close of the spring Year 14 one. The founders aligned it so that the confirmation vote on her successor falls on the regular spring Year 14 Election Day; the confirmed successor takes office at the moment her term concludes (§9.3, scheduled succession). The exact day follows the Panel's notice of Election Day. Recorded in the Story Bible, STORY-STATUS and the cast registry; a published record (M03) must state it before any story relies on it.
+## Decided by John (December 9, 2026)
+
+1. **The Speakers' nominee (M08):** Hosk and Brandt jointly nominate **Edda Marsh** from the Executive Monitor pool, in Month 3 and well before Election Day. It is the compromise name: Hosk preferred Ilse Warrend and Brandt preferred Joren Tavish, and each gave up a first choice. The process is by the book; the sixty-day lottery fallback never starts, because it runs from a vacancy and Solt holds office until her term concludes.
+2. **Disclosure findings (M11):** the Judicial Monitor publishes its findings on Marsh's disclosure record before the vote. They find no disqualifying interest and note one item she filed late and corrected herself, which was lawful. That is the only friction.
+
 ## Decided by John (December 5, 2026)
 
 1. **Correction window (M01):** closes with the Joint Committee's closing record itself, at the end of Month 2; no separate future close date.
