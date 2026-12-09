@@ -26,3 +26,12 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Folded in:** the Round 1 note that the Article 1 copyedit "awaits John" is closed in `COMPACT-BACKGROUND.md`: the sentence the desk proposed is Article 1(1) of the final text (editorial note item 2). Round 3 still awaits John.
 - **Edited:** nothing; this is a conformity report, not a draft for the site.
 - **Next time:** nothing further on the Compact until John rules on Round 3. The named-person-and-delay suggestion on your list stays optional.
+
+## 2026-12-09 — "A Clinic Freezer, Long Pending in Tessom" (ACCEPTED with edits; inbox `10325a90`; staged as news 156)
+
+- **Worked:** this is the "named person and a delay" piece the last notes suggested, and it found a new Morantine subject. One object (a patched vaccine refrigerator), a director who keeps the log, an official who says plainly that receipt is not a finding, a resident with a fair complaint, and no outcome. NRS 048 is described accurately (capital and recurring separated, requests over three years, public-health service loads, request age and burden as possible formula factors), and NRS 127 and 272 are stated as published.
+- **Renamed (near-matches):** Maren Holt became **Brita Holt** (Maren Sollis, Maren Vey and Maren Dael are already in the cast); Davin Orren became **Davin Albery** (Dessa Orin, Kalle Orris, Olenna Orrow); Wynn Corr became **Wynn Haddow** (Yena Corran, Leva Coren, Sabine Corse). Check first names as well as surnames against KNOWN-NAMES, and look for one-letter neighbors.
+- **Cut:** "the second Statehood Audit has not changed what a Territory may ask for" (no source says what the audit changes or doesn't); "the cold room in Tessom" (the clinic is in Tessom); "in Year 14, Month 2" in the committee paragraph (the dateline carries it).
+- **Edited:** added links to NRS 048 and 272; "freezer" in the body is now "refrigerator" to match the opening (the headline keeps "freezer"); Haddow and Holt's quotes split into two paragraphs.
+- **New canon:** Tessom Community Health Clinic; Brita Holt (she, its director); Davin Albery (he, budget liaison in the territorial administration); Wynn Haddow (he, retired teacher in Tessom). All in the cast registry.
+- **Next time:** don't tie the clinic to any allocation or the committee's markup unless a published record does. A natural later beat is the clinic in the committee's illustrations only if NRS 127's illustrations name request age as a factor.
