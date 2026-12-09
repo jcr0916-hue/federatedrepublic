@@ -160,7 +160,7 @@
     "timing": {
       "kind": "none"
     },
-    "summary": "Committee review active; staff are directed to prepare comparable distributional illustrations of the three published approaches. No estimates, selected weights, recommendation or constitutional action deadline.",
+    "summary": "Committee review active; staff are directed to prepare comparable distributional illustrations of the three published approaches. No estimates, selected weights, recommendation or constitutional action deadline. The source-table correction window is closed (NRS 272).",
     "nextAction": "Track publication of comparable estimates and any later committee recommendation or draft text; do not infer enactment, a markup date or an EM noncompliance finding.",
     "sources": [
       "torenthia-nrs-018",
@@ -179,12 +179,20 @@
   {
     "id": "sc-seat-cycle",
     "title": "Supreme Court seat cycle",
-    "status": "planned",
+    "status": "scheduled",
     "trigger": {
-      "description": "Future known term expiration or vacancy; no current seat/class assigned"
+      "description": "Founding Court seated Y2 M7; the §19.10(2) lot split the nine founding seats 3/3/3 into 4-, 8- and 12-year first terms (classes set by John 2026-12-09 from a recorded random draw)",
+      "date": {
+        "year": 2,
+        "month": 7
+      }
     },
     "timing": {
-      "kind": "template",
+      "kind": "deadline",
+      "due": {
+        "year": 14,
+        "month": 7
+      },
       "termYears": 12,
       "stages": [
         {
@@ -194,34 +202,41 @@
             "amount": 12,
             "unit": "years"
           },
-          "note": "Each term runs on the seat's schedule; a justice confirmed after the term has begun, after a scheduled expiry or a mid-term vacancy, serves only its remainder."
+          "note": "Class ending Y14 M7: Mevra, Careth, Aldren (the last founding justices). Later classes: Y18 M7 (Halvath, Vrentis, Corse, seated Y6) and Y22 M7 (Imen, Doran, Norven, seated Y10). A justice confirmed after the term has begun serves only its remainder."
+        },
+        {
+          "id": "temporary-associate-justices",
+          "trigger": "vacancy",
+          "note": "The most senior eligible Appellate Court judges by continuous service sit at once, one per vacant seat, with full votes (§4.4(4)); not yet named."
         },
         {
           "id": "nomination",
           "trigger": "vacancy",
           "maximumDays": 90,
-          "note": "Actual period defined by statute."
+          "note": "Civic Consul nominates from the Judicial Pool; actual period defined by statute."
         },
         {
           "id": "senate-vote",
           "trigger": "nomination",
           "maximumDays": 120,
-          "note": "Actual period defined by statute; no deemed confirmation."
+          "note": "Majority of the full seated Senate; no deemed confirmation. The sitting Senate votes; the class elected Y14 M3 D24 takes its seats in Y15."
         }
       ],
-      "note": "Instantiate only after the seat and trigger are established. Nomination and Senate periods are statutory with constitutional ceilings under §4.4; no current seat/class or statutory duration is assigned."
+      "note": "Statutory nomination and Senate periods are not set; the constitutional ceilings apply."
     },
-    "summary": "Framework only; no current justice or class selected.",
-    "nextAction": "When canon establishes a seat, create its term-expiration and nomination/Senate clocks from the constitutional rules.",
+    "summary": "Three seats (Mevra, Careth, Aldren) end Y14 M7, about four months after Election Day; later classes end Y18 M7 and Y22 M7.",
+    "nextAction": "At Y14 M7, record the three expiries and the Temporary Associate Justices; Civic Consul nominations within 90 days, then Senate votes within 120 days. Planned, not published: Thoss nominates Herbert Sole (in the Pool since Y13 M11) for one seat.",
     "sources": [
-      "torenthia-sc-002"
+      "torenthia-sc-002",
+      "torenthia-nrs-033"
     ],
     "arcs": [],
     "jurisdictions": [],
     "provisions": [
       "§4.3",
       "§4.4",
-      "§19.10"
+      "§7.9(2)",
+      "§19.10(2)"
     ]
   },
   {

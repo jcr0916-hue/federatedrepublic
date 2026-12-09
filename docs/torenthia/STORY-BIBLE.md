@@ -219,9 +219,10 @@ Sollis’s recurring students: **Deva**, **Orren**, and **Tor**.
   infrastructure.
 - **Herbert Sole** — retired Selvane federal appellate judge; represented corridor petitioners/Kelvant
   interests in the Supreme Court challenge. Thoss interned for him for two years during law school;
-  he suggested politics, and she later encouraged his Judicial Pool application (news 047). Whether
-  he applied was left unanswered. A future SC nomination is an internal author intention, not a
-  published appointment or proof of Pool membership; do not collapse these threads.
+  he suggested politics, and she later encouraged his Judicial Pool application (news 047). He
+  applied and was one of the nine admitted in NRS 033 (Y13 M11; the notice names no one). Set by
+  John 2026-12-09: Thoss nominates him for one of the three seats opening Y14 M7. The mentor link
+  is already public, so her §7.10(4) disclosure is routine. Confirmation is not decided.
 
 ### Supreme Court
 
@@ -239,6 +240,10 @@ Nine justices. Two major published lineups currently matter:
 - First names and pronouns for the seven associate justices were set by the editor on 2026-12-01,
   matching their portraits. Published pages use surnames only ("Justice Careth"), which stays correct.
 - The Court gives no interviews. Public contact runs through the clerk.
+- **Seat classes** (John, 2026-12-09; recorded random draw under §19.10(2)): the founding Court was
+  seated **Y2 M7**. Seats ending **Y14 M7**: Mevra, Careth, Aldren (the last founding justices).
+  **Y18 M7**: Halvath, Vrentis, Corse (seated Y6). **Y22 M7**: Imen, Doran, Norven (seated Y10).
+  Each later term is 12 years on the seat's schedule (§7.9(2)). Clock: `sc-seat-cycle`.
 
 ### Name-collision / continuity warnings
 
