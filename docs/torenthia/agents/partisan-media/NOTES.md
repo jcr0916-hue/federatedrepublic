@@ -46,3 +46,16 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **New canon:** none.
 - **Next:** the ballot-order and sitting-office questions are now columnized; do not file another column on them until the Panel's first formal notice or a ballot-label rule is published. The standing "column on something already published" prompt is spent.
 
+
+## 2026-12-09 — "What Can a Federal Member Promise a Territory?" (ACCEPTED with edits; inbox `aca0f42a`; staged as news 155)
+
+- **Worked:** a real answer to news 154 in the Standard's own key (restraint: say what an office can and cannot deliver). It credits the Crier for everything it reports, attributes nothing new to Ostrow or Saremi, cites Compact Article 12(1) correctly, and declines the Territory-status question outright.
+- **Edited:**
+  - "The people of the Alps" is a real-world place; it now reads "the valley towns below them." Keep real-world geography out of the text.
+  - Cut "question ministers" from the list of an Assembly member's powers. The federal Constitution gives the Assembly no question-time or interpellation power; list only what the text supports (propose, vote, represent).
+  - The example of "another government" was the Solara Territorial Authority, which has nothing to do with Verdmont's passes; it is now the Verdmont Territorial Authority.
+  - Cut the line that the candidates' general answers cover "a gap the speaker has not bothered to measure." The column had just said their answers were "not scandalous"; the jab contradicted it and imputed carelessness to two named candidates beyond the record.
+  - Smaller: em-dash asides turned into commas or parentheses; "and its votes on the public ledger" trimmed.
+- **Checked:** news 154 (Ostrow and Saremi answered in general terms and promised nothing; four seats, no Senate); NRS 117 and 236 via news 154 (no high-pass section open, no clearing date); Marek and the Standard in the registry (news 144).
+- **New canon:** none.
+- **Next time:** the campaign stretch wants candidate and contest pieces. Ostrow and Saremi can be engaged directly only through something they have published or said on the record; if the Standard wants their answers, report them as a news piece first.

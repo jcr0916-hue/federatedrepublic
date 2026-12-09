@@ -2,13 +2,13 @@
 
 The living file for the Republic's election package. It records **only what has been published**, with the record that established each fact. The Election Tracker desk reads it, recommends corrections and beats each Monday and Thursday, and the Central Editor edits it in the notes PR. Story numbers are file numbers (`torenthia-news-123.html` is "news 123"); `COVERAGE.md` counts in worldSeq, the running order of all World records.
 
-**Seeded:** November 19, 2026, from the published record through worldSeq 189 (news 142, NRS 141). **Updated:** December 7, 2026, through worldSeq 198 (news 151, NRS 271; Pree's second Dispatch is entry 2 on its page and takes no new worldSeq). Since the last update: news 148 and 151 (Kelvant's open approval question, read from Korda) and news 149 (Executive Monitor succession, opinion) move no election fact; news 150 (the Panel's counter worksheet) is the one election story.
+**Seeded:** November 19, 2026, from the published record through worldSeq 189 (news 142, NRS 141). **Updated:** December 9, 2026, by the Central Editor for the staged M02 and M03 records (NRS 302, 303); previously December 7, 2026, through worldSeq 198 (news 151, NRS 271; Pree's second Dispatch is entry 2 on its page and takes no new worldSeq). Since the last update: news 148 and 151 (Kelvant's open approval question, read from Korda) and news 149 (Executive Monitor succession, opinion) move no election fact; news 150 (the Panel's counter worksheet) is the one election story.
 
 ## Status
 
-- **Fictional date:** Year 14, Month 2. It does not advance until a published record advances it. The Elections Panel's first formal notice is the natural point to move to Month 3.
-- **Election window:** spring Year 14. Month bounds and the exact date are not established, and no season boundaries for numbered months exist (STORY-STATUS, LC election clock).
-- **Ballot order:** not set. NRS 116 says it is "set by public lot"; no lot has been conducted (NRS 132). A working worksheet at the Panel's counter lists the four qualified candidates above a blank "Order" column; staff disagree about how the blank should read, and no label rule exists (news 150).
+- **Fictional date:** Year 14, Month 3 once the Elections Panel's first formal notice (NRS 302, NRS-Y14-0214; staged 2026-12-09) publishes; it opens Month 3. It does not advance further until a published record advances it.
+- **Electoral period and Election Day (NRS 302, once published):** the spring Year 14 federal electoral period is opened by the Panel's notice; Election Day is **Year 14, Month 3, Day 24**. The notice prescribes no ballot form, casting method, polling hours or counting procedure.
+- **Ballot order:** not set. NRS 116 says it is "set by public lot" under the Panel's published standards; NRS 302 repeats that the lot is still to be held and sets no date, time or manner for it. A working worksheet at the Panel's counter lists the four qualified candidates above a blank "Order" column; staff disagree about how the blank should read, and no label rule exists (news 150).
 - **Outcome:** none. No desk proposes or implies a winner; the Central Editor and John decide.
 
 ## Legat Consul race
@@ -32,16 +32,16 @@ The intended package (STORY-STATUS, bundled-ballot guardrail) is Assembly electi
 
 - **Assembly:** 500 seats. Halsey Maddox (he), a Port of Calden gantry operator and first-time candidate for the federal Assembly in Caldenmere, has received the equal initial §8.4 allocation (news 120, news 143); no district roll, date or ballot order is published for Caldenmere. Published qualification rolls: Orath's Dorven seat (NRS 104: Renna Ostrow, incumbent; Dev Marrick; Fenwick Lund) and Solara's Ostara district, three seats by proportional ranked-choice voting (NRS 109, news 119: Ilka Saremi, incumbent; Anse Dorvallo; Mira Tollan; Joss Brenner; Teo Varrin). Solara has nine Assembly seats. The Panel explained counting methods (NRS 129).
 - **Civic Consul:** Elin Thoss took office in Year 13 Month 9 and is not on the ballot; there is no general-election reset (news 122). Installation vote 274; reported working support 266.
-- **Executive Monitor:** the seven-member candidate pool passed a roster-compliance audit (NRS 122). The Speakers recorded separate consultations and no joint nominee (NRS 123). Reya Solt's term end is not yet in a published record; the 60-day lottery fallback starts only on a vacancy. (Editorial decision, not yet canon in print: John set on 2026-12-04 that her term ends at the close of the spring Year 14 electoral period, aligned by the founders so her successor's confirmation vote falls on the regular Election Day. Milestone M03 publishes it.)
-- **Senate:** which class is due is not established. Do not imply every Senate seat is being elected. Both Ottoline Pree Dispatch entries (Weller County, Selvane) say one Selvane Senate seat is on the spring window and that no ballot date has been set; her office sets no election dates. (Editorial decision, not yet canon in print: John set on 2026-12-05 that the contests are the Senate class whose six-year terms end in Year 15 (about a third of the seats; §3.5 gives each State two senators in staggered classes, so not every State has a seat in it), including Selvane's seat. Corindal's seat in that class is not contested, as its Year 11 seat went unfilled. The Panel's notice, milestone M02, publishes it.)
+- **Executive Monitor:** the seven-member candidate pool passed a roster-compliance audit (NRS 122). The Speakers recorded separate consultations and no joint nominee (NRS 123). NRS 302 places the confirmation vote on the successor on the Election Day ballot (§9.3). NRS 303 (NRS-Y14-0215, staged after NRS 302) records that Reya Solt's ten-year term began with the spring Year 4 electoral period and concludes at the close of the spring Year 14 one, the confirmed successor taking office at that moment; no nominee, vacancy or lottery. The 60-day lottery fallback starts only on a vacancy.
+- **Senate (NRS 302, once published):** the contests are the Senate class whose six-year terms end in Year 15, about a third of the seats (§3.5 gives each State two senators in staggered classes, so not every State has a seat in it), including Selvane's seat. Corindal's seat in that class is not contested: no new Senate term begins while its Provisional status continues (§15.1.a), and its seat whose term ended in Year 11 went unfilled. Both Ottoline Pree Dispatch entries (Weller County, Selvane) say one Selvane Senate seat is on the spring window; her office sets no election dates.
 - **Money and process:** the Panel's contribution-record intake and publication-readiness review is complete (NRS 135). Registrar training on ranked-choice tabulation was scheduled by Selvane (NRS 106).
 
 ## Open questions that block the full ballot
 
-1. Schedules for the other contests (§7.2 gives different office cycles and leaves timing to statute).
-2. The Executive Monitor confirmation trigger and Solt's term-end date (decided by John 2026-12-04; awaiting the published record, milestone M03).
-3. Which Senate class is due (decided 2026-12-05: the Year 15 class, Corindal's seat uncontested; awaiting M02).
-4. The Elections Panel's formal notice: the window, the calendar and the ballot-order lot (Election Day decided 2026-12-05: Year 14, Month 3, Day 24; awaiting M02, which also schedules the lot).
+1. Schedules for the other contests (§7.2 gives different office cycles and leaves timing to statute). NRS 302 places all of them on one Election Day.
+2. The Legat Consul ballot-order lot: date, manner and result (milestone M05; John decides the resulting order or a recorded random draw).
+3. The Executive Monitor nominee (the Speakers' joint nomination or the lottery fallback, M08) and the Judicial Monitor's disclosure findings (M11).
+4. Settled by NRS 302 and 303 once published: Election Day (Year 14, Month 3, Day 24), the Senate class due, and Solt's term end.
 
 ## Editorial plan (internal; not canon, not known to any character or institution)
 

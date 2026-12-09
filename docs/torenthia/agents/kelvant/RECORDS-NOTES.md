@@ -19,3 +19,12 @@ Editorial notes for the Kelvant records desk. The Central Editor records what wa
 - **0156, edited.** "The full published classes listed in §9.2" became "the classes of entry listed in State §9.2"; the basis (§9.3) moved into the text. No cadence is stated; do not call it monthly.
 - **New canon:** none (Lorvale County was already in the cast through news 148).
 - **Next time:** the State Election Commission's administrative side (never a date), the Superintendent's or Treasury's next return, or another county's petition docket. Keep Lorvale, boundaries and the settlement out.
+
+## 2026-12-09 — Kelvant batch (inbox `1d3b193d`; NRS-Y14-0205 to 0207)
+
+- **Accepted (3 of 3):** State Election Commission filing-log reconciliation and recount-equipment verification (0205), Rhondel Shore Services winter mooring and shore-access maintenance (0206), Cleven County Month 2 petition responses (0207).
+- **Triage flag cleared:** "State Election Commission" is Kelvant's own constitutional body (State §6.3), not a near-copy of Selvane's State Elections Authority. Keep the name exactly.
+- **Edited:** dropped the "Basis" and "Location" lines; cut "At a supervisor's direction" (it hints at a reason the record doesn't give); the city's landing-lamp line cut from 0206 (another body's series). Text otherwise as filed.
+- **Quiet thread accepted:** the repeated recount-equipment verification with a spare-parts count (0205). Next ordinary step: a later verification that is routine, or none. Never a date, a recount, a fault or a reason.
+- **New canon:** Cleven County (an existing inland county, per John's 2026-12-01 county rule; no apportionment change), its county hall, school grounds and the county road serving them; two public mooring fields (north and south) and two small-craft approaches on the Rhondel city shore.
+- **Next time:** Cleven's docket mirrors Lorvale's (a speed review on a county road); give the next county a different kind of petition.

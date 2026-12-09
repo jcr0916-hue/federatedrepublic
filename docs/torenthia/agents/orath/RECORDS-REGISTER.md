@@ -2,7 +2,7 @@
 
 Orath bodies that have filed routine entries to the Orath State Record (the State Record in the State constitution), and their series. The Orath State Record and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **250**, latest reference **NRS-Y14-0162** (Year 14, Month 2).
+Published frontier at last update: nrsSeq **303**, latest reference **NRS-Y14-0215** (Year 14, Month 3; routine Month 2 entries end at NRS-Y14-0213).
 
 ## Toren Tributary Water Board (State §10.2)
 - Quarterly water-rights register reconciliation: no new transfers; one upstream producer's transfer application pending and incomplete (NRS-Y14-0107). *The Board never approves or decides anything in a routine record.*
@@ -22,5 +22,15 @@ Published frontier at last update: nrsSeq **250**, latest reference **NRS-Y14-01
 ## Linden County Assembly (State §5.2(b))
 - Regular meeting and agenda publication notice; the agenda is expected to include the gravel-road plan, the clerk's quarterly report and the Sponsorship Office's mobile office hours; no action taken (NRS-Y14-0162). *New filing body; a distinct body from the federal Dorven-area Assembly seat. No members, chair or clerk are established.*
 
+## Eastmoor County Assembly (State §5.2(b))
+- Regular meeting and agenda notice: clerk's quarterly report, gravel-road program, Sponsorship Office mobile hours (NRS-Y14-0109); no action (NRS-Y14-0211).
+
+## Gresham County (State §5.2(c))
+- Winter road maintenance return: graders and sanding vehicles serviceable, supplies in hand, no restrictions; culvert under County Road 14 noted for spring re-inspection (NRS-Y14-0212). *First filing; existing county.*
+
+## Dorven Municipal Council (State §5.3(b)) — permits
+- Building permit batch, second half of Month 2: five residential additions, two agricultural storage structures, one commercial repair building near the freight yard, three fencing and site-work permits (NRS-Y14-0213). *Record of issuance only; never a decision on an application.*
+
 ## Quiet threads
+- **Gresham County Road 14 culvert (NRS-Y14-0212).** Noted during winter checks for spring re-inspection; no closure or restriction. Next ordinary step: the spring re-inspection. No defect or cost is established.
 - **Pending water-transfer application (NRS-Y14-0107).** One upstream producer's application sits incomplete on the register. Next ordinary step: the application is completed or still pending next quarter. Never a Board decision; §10.2(d) limits transfers, so anything beyond "still pending" needs the Orath desk and the editor.

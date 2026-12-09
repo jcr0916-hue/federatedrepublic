@@ -31,4 +31,5 @@ The draft is the inbox submission (its JSON, or the story text saved to a file).
 | news 152 · Norvane · The Ledger and the Ridge, Kept Apart at Ostel Bay | 482 | 426 | 140 | 84 | 44 | 25% |
 | news 153 · Partisan Media · A Ballot Should Not Carry a Résumé | 712 | 694 | 27 | 9 | 4 | 3% |
 | news 154 · Verdmont · The High Pass and the First Ballot Question | 467 | 485 | 83 | 101 | 43 | 19% |
+| news 155 · Partisan Media · What Can a Federal Member Promise a Territory? | 724 | 670 | 63 | 9 | 12 | 5% |
 | news 156 · Morantine · A Clinic Freezer, Long Pending in Tessom | 547 | 516 | 50 | 19 | 16 | 7% |

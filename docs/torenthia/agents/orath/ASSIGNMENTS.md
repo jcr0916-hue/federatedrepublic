@@ -4,6 +4,8 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
+- **Suggestion (not a firm assignment): an Orath view of the equalization review.** The Fiscal Equalization Tracker notes that Orath has had no story in the thread, though the Joint Committee's chair, Renata Kell, is from Orath. If it fits your run, you may judge whether a story with a named Orath person and a named delay (a county service, a backlog, a request that has waited) belongs here. Decide nothing for the Committee: no formula, weight, estimate or outcome. (Suggested by the Central Editor 2026-12-09 from the fiscal tracker.)
+
 ## Paused until the election results publish
 
 State constitutional-test pitches are paused until the spring Year 14 results publish (target 2027-01-22; see the Story Clock). Do not work these until the Central Editor moves them back under Open. In the meantime, keep writing stories as usual; domain work is also open to you on any run (see "Your domain" in the rules and "Known and missing" in your brief).

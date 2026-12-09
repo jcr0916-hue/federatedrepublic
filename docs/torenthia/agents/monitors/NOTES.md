@@ -34,3 +34,8 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Checked:** the §3.3 mechanism is described correctly (interim Panel map only where the Panel finds non-compliance and an election comes before a compliant map). The desk **withdrew** its Round 1 claim that the Panel drew an interim map in every cycle; it now says only that the Panel had authority to. The Executive Monitor point is labeled an inference, as asked. No new names, no dates finer than a year, nothing after Year 9.
 - **Worked:** concedes where the Corindal desk's account is stronger; reconciles the two lists of grounds (population deviation and §1.6 first; compactness and contiguity as plausible later-cycle defects) without allocating them by year.
 - **Open for Round 3:** whether any interim map was ever drawn or reused; the year-by-year allocation of grounds; the "Early Warning" profile correction (pending John).
+
+## 2026-12-09 — M03 staged (NRS 303, NRS-Y14-0215; inbox `a8202dfb`)
+
+- Staged immediately after the Elections Panel's M02 notice (NRS 302) in the same PR, as planned on 2026-12-06. Edits as recorded then: the "so that subsequent filings can distinguish..." clause cut; title kept as filed. One addition: "the Elections Panel's notice" now names and links NRS-Y14-0214, since that notice now exists. Headings and links to NRS 087, 122 and 123 set; dated Year 14, Month 3.
+- Moved to Done in ASSIGNMENTS.md; STORY-CLOCK M03 set to done on merge.

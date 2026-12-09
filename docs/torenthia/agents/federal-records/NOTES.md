@@ -76,3 +76,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Quiet thread accepted:** Archive Storage 7, two retrievals by one departmental office, returned on schedule (0193). Stay routine: no office named, no finding.
 - **New canon:** none.
 - **Next time:** the marker, counter and access-log series are done for Month 2. Try a body not yet used this season (a records or maintenance service outside the Panel) rather than a fifth reading-room or archive item.
+
+## 2026-12-09 — maintenance and inventory returns (inbox `0136988f`): 2 of 3 accepted (NRS 291–292), 1 returned
+
+- **Accepted:** Federal Maritime Maintenance Service, Calden harbor entrance markers service return (NRS-Y14-0203); Department of Health, regional health office supply inventory return (0204). Neither decides anything.
+- **Edited:** dropped the "Basis" and "Location" lines again (a records page has filing body and record type only); typography.
+- **Returned: Federal Facilities Maintenance Service air-handling filter replacement.** It invents a new federal body and a "federal records building" and grounds them in a Civic Consul power (§2.5(3)) no record attaches to building maintenance. Records buildings belong to the NRS Panel and the Public Record Access Service, which already filed two filter replacements this month (NRS-Y14-0061, 0116). Don't invent a body when an established one does the job, and don't refile the same kind of work in the month.
+- **New canon:** none. The Calden markers are a group distinct from the Westport and outer western approach series.
+- **Next time:** the open quiet threads (Archive Room 3 humidity logger, Unit S-4 bearing, Archive Storage 7) are due their next ordinary steps in Month 3. The fictional date moves to Month 3 when the Elections Panel notice merges; file Month 3 returns from then on.
