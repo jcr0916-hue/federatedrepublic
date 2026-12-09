@@ -14,13 +14,13 @@ The Central Editor owns this page. It puts every storyline's in-world due date a
 
 ## Milestones
 
-The dated plan John approved on December 4, 2026. **Target:** results payoff 2027-01-22; hard limit 2027-02-05. "Publish by" is the real-world date by which a published record should meet the milestone. The owner desks file against a `MILESTONE Mxx` assignment in their `ASSIGNMENTS.md`, and a filing that carries one out names it in its title ("MILESTONE M02"); the desk editor never banks it. The Central Editor sets Status to `done: <record path>` when the record publishes. `npm run newsroom:pacing` prints the status, and the desk editor's daily triage opens with it. Desks never see these dates: `agents/DESK-CLOCK.md` carries only the in-world order.
+The dated plan John approved on December 4, 2026. **Target:** results payoff 2027-01-22; hard limit 2027-02-05. "Publish by" is the real-world date by which a published record should meet the milestone. The owner desks file against a `MILESTONE Mxx` assignment in their `ASSIGNMENTS.md`, and a filing that carries one out names it in its title ("MILESTONE M02"); the desk editor never banks it. The Central Editor sets Status to `done: <record path>` when the record publishes (the path first, so the check can find the file). `npm run newsroom:pacing` prints the status, and the desk editor's daily triage opens with it. Desks never see these dates: `agents/DESK-CLOCK.md` carries only the in-world order.
 
 | ID | Publish by | Milestone | Files | John decides | Status |
 |---|---|---|---|---|---|
-| M01 | 2026-12-09 | Joint Committee closes the source-table correction window (fiscal ladder step 1) | federal | Decided 2026-12-05: closes with the record itself, end of Month 2 | done: NRS 272 (NRS-Y14-0184), published 2026-12-07 |
-| M02 | 2026-12-11 | Elections Panel first formal notice: opens Month 3, sets Election Day, lists the contests, schedules the ballot-order lot | federal, election-tracker | Decided 2026-12-05: Election Day Month 3, Day 24; the Year 15 Senate class, Corindal's seat uncontested | done: NRS 302 (NRS-Y14-0214), staged 2026-12-09, publishes on merge |
-| M03 | 2026-12-11 | Record stating Reya Solt's term end (close of the spring Year 14 electoral period) and that her successor's confirmation is on the spring ballot | monitors, federal | — (decided December 4; see below) | done: NRS 303 (NRS-Y14-0215), staged 2026-12-09 right after NRS 302, publishes on merge |
+| M01 | 2026-12-09 | Joint Committee closes the source-table correction window (fiscal ladder step 1) | federal | Decided 2026-12-05: closes with the record itself, end of Month 2 | done: `torenthia/nrs/torenthia-nrs-272.html` (NRS 272, NRS-Y14-0184), published 2026-12-07 |
+| M02 | 2026-12-11 | Elections Panel first formal notice: opens Month 3, sets Election Day, lists the contests, schedules the ballot-order lot | federal, election-tracker | Decided 2026-12-05: Election Day Month 3, Day 24; the Year 15 Senate class, Corindal's seat uncontested | done: `torenthia/nrs/torenthia-nrs-302.html` (NRS 302, NRS-Y14-0214), published 2026-12-09 (PR #526) |
+| M03 | 2026-12-11 | Record stating Reya Solt's term end (close of the spring Year 14 electoral period) and that her successor's confirmation is on the spring ballot | monitors, federal | — (decided December 4; see below) | done: `torenthia/nrs/torenthia-nrs-303.html` (NRS 303, NRS-Y14-0215), published 2026-12-09 with NRS 302 (PR #526) |
 | M04 | 2026-12-15 | Staff publish the comparable illustrations NRS 127 directed (fiscal ladder step 2) | federal, fiscal-tracker | — | open |
 | M05 | 2026-12-18 | Ballot-order lot held and recorded | federal | Decided 2026-12-09: a recorded random draw (drawn; order held in the Federal desk assignment) | open |
 | M06 | 2026-12-18 | Lake Varda conference session record or delegation working paper | federal | — | open |
@@ -38,6 +38,28 @@ The dated plan John approved on December 4, 2026. **Target:** results payoff 202
 
 **Paused until results publish (M15):** State constitutional-test pitches, Corindal Industrial Partners (already held) and new Argent Ridge beats. The State desks' test-pitch rounds sit under `## Paused` in their ASSIGNMENTS.md; a run with no story worth filing may go to domain work instead (DOMAIN:, HISTORY: and PROFILE: filings, an option on any run), which goes to the idea board and never takes an editor slot (John, 2026-12-05). Korda runs every other week; its vote comes after the election.
 
+## Arcs
+
+Planned storylines beyond the election milestones (John, December 9, 2026): everything the newsroom means to do later, in one list, so no plan depends on anyone remembering it. A row is a plan, never canon. **Check by** is the real-world day by which the arc's next step should publish; if it hasn't, the Central Editor either moves the arc forward with an assignment or re-dates the row with a reason in the notes PR. `npm run newsroom:pacing` and the desk editor's daily triage list every arc past its check-by date or due within two weeks, and every `idea` row, below the election pacing. The Story Clock desk reviews the table each Friday, and the weekly ops review reports it to John.
+
+**Status:** `open` (being worked), `parked` (quiet on purpose, still re-checked on its date), `idea` (John mentioned it and must say whether it is an arc), `dropped`, or `done: <record path>`. **Owner:** roster desk ids, or `editor` for the Central Editor. Whenever John states a plan or intention anywhere (a thread, the project chat, an idea-board note), it gets a row here the same day, with a pointer to where the full plan is written.
+
+| ID | Check by | Arc | Next step | Plan in | Owner | John decides | Status |
+|---|---|---|---|---|---|---|---|
+| A01 | 2027-01-29 | Supreme Court: three seats end in Y14 M7 (Mevra, Careth, Aldren); Thoss nominates Herbert Sole for one | A record of the seat classes (§19.10(2) lot), then the Y14 M7 openings and Temporary Associate Justices | STORY-STATUS (Supreme Court) · POLITICAL-CHARACTER-PLANNING §8 | federal | The other two nominees; confirmation outcomes | open |
+| A02 | 2027-01-29 | Korda ratification referendum, after the election | Elections Panel's affected-electorate determination and ballot date | STORY-STATUS (Korda) · this page, decisions of November 21 | korda, federal, kelvant | The outcome | open |
+| A03 | 2027-01-29 | Fiscal equalization after the vote: the Executive Monitor's audit of the new formula | The EM's certification step once an equalization law passes (M12) | this page, pre-election table row 1 · POLITICAL-CHARACTER-PLANNING §10 | federal, monitors | The audit finding | open |
+| A04 | 2027-01-29 | Argent Ridge: housing bill outcome, the repeal campaign, a possible Varek citizen initiative | Housing bill (NRS 088) committee step; repeal signature progress | STORY-STATUS (Argent Ridge) · DESK-CLOCK | federal, varek, norvane | Whether repeal or protection prevails | parked |
+| A05 | 2027-02-12 | Fair Start petition: a two-phase citizen initiative (§13.1), found eligible in NRS 119 | A Phase One signature-progress record | STORYLINES-Y14 §E · STORY-STATUS | federal, caldenmere | — | open |
+| A06 | 2027-02-12 | Thoss after the election: rebuilding her working majority; the unused public voice | Coalition talks once the results (M15) publish | POLITICAL-CHARACTER-PLANNING §3 | federal, partisan-media | The coalition's shape | open |
+| A07 | 2027-03-01 | Toren River low-flow dispute | A dry-season flow record in Year 14, only if earned | STORY-STATUS (Toren River) · STORYLINES-Y14 (Held) | federal | — | parked |
+| A08 | 2027-03-01 | Living Crossroads: the next game installment | Choose a new unsettled story for it | STORY-STATUS (Living Crossroads) | editor | Which story | parked |
+| A09 | 2027-06-01 | Kelvant: State Senator Rilla Wexler runs for Governor in Year 16 | Nothing before Year 15; then put the Years 8/12/16 cycle on the record | POLITICAL-CHARACTER-PLANNING §11 | kelvant | — | parked |
+| A10 | 2027-06-01 | Rehn and Corindal long-range arc (with Corindal Industrial Partners) | Runs unseen at John's request; no plan is written here | POLITICAL-CHARACTER-PLANNING §4 | corindal | — | parked |
+| A11 | 2026-12-16 | An Indigenous Governor of Kelvant who pushed the Korda idea (John's recollection, December 2026) | None yet: no file records it, and the corridor merger began as a citizen petition (news 148) | not written anywhere | — | Keep it as an arc, or drop it | idea |
+
+The election-season threads (fiscal votes, the Executive Monitor nomination, Lake Varda) are tracked in the Milestones table above, not here.
+
 ## What must be finished before the election vote (proposed order)
 
 | # | Thread | Where it stands | Next published step | Owner |
@@ -54,7 +76,7 @@ The dated plan John approved on December 4, 2026. **Target:** results payoff 202
 - **Corindal audit reconstruction:** Round 1 in progress. The Monitors desk files Sundays, the Corindal desk Thursdays. Rounds 2 and 3 follow. John approves the reconciled account.
 - **Elin Thoss:** working support stands at 266 (installation vote was 274). The election changes the arithmetic; only a named successor and an absolute Assembly majority removes her.
 - **Due dates already set:** MA State of the Economy report and the Judicial Pool quarterly return, both no later than Year 14, Month 5.
-- **Quiet or parked:** Toren River low flow, Corindal Industrial Partners (held by design), Supreme Court seat cycle (no seat established), Fair Start petition idea, Maren Sollis (irregular).
+- **Quiet or parked:** each has a row in the Arcs table above (Toren River, Corindal, the Supreme Court seats, Fair Start). Maren Sollis stays irregular, with no arc.
 - **Held for after the election:** remote voting debate, §13.2 initiative, Supreme Court case on implementation, coercion question, paper plus check code (see the election tracker).
 
 ## Decided by John (November 21, 2026)
@@ -90,4 +112,4 @@ All three are recorded in STORY-STATUS (and the Corindal line in the Story Bible
 
 The Story Clock desk (Fridays) compares every thread with the calendar and advises; the Central Editor folds its report into these pages. The desk-facing version is `docs/torenthia/agents/DESK-CLOCK.md`, which every desk reads each run (it is in the roster's shared sources). It carries in-world timing windows only: no real-world dates, no planned outcomes. The Central Editor keeps the two pages in step. The desks choose how a thread moves; the clock sets when it must reach a decision point.
 
-The daily review reads this page and updates it in the day's notes PR when a published record moves a thread, including the Status column of the milestone table. The desk editor's daily triage opens with the pacing report computed from that table (overdue, due soon, and the decisions John owes), so a slip shows up the day it happens. The review mentions the clock to John only when a milestone slips or a decision above is needed.
+The daily review reads this page and updates it in the day's notes PR when a published record moves a thread, including the Status columns of the milestone and arc tables. The desk editor's daily triage opens with the pacing report computed from that table (overdue, due soon, and the decisions John owes), so a slip shows up the day it happens. The review mentions the clock to John only when a milestone slips or a decision above is needed.

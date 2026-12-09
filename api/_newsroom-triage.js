@@ -219,6 +219,7 @@ function declaredRoute(it) {
 function renderTriage(result, items, now, direct = [], since = null, meta = {}) {
   const { rows, missing, stray } = matchRows(result, items);
   const pace = meta.pace || null;
+  const arcRows = meta.arcRows || null;
   for (const r of rows) {
     const it = items.find((i) => i.key === r.key);
     r.flags = [...(it && it.formFlag ? [it.formFlag] : []), ...(Array.isArray(r.flags) ? r.flags : [])];
@@ -247,6 +248,7 @@ function renderTriage(result, items, now, direct = [], since = null, meta = {}) 
   rows.sort((a, b) => (order[a.route] ?? 9) - (order[b.route] ?? 9) || (!!b.milestone - !!a.milestone) || (b.go === true) - (a.go === true) || (a.rank ?? 99) - (b.rank ?? 99));
   const out = [`Desk editor triage for ${now.toISOString().slice(0, 10)}: ${items.length + direct.length} new filings${since ? ` since ${new Date(since).toISOString().slice(0, 16)}Z` : ''}.`, ''];
   if (pace) out.push(pacing.renderPacing(pace), '');
+  if (arcRows && arcRows.length) out.push(pacing.renderArcs(arcRows), '');
   out.push(String(result && result.summary || '').trim(), '');
   if (missing.length) {
     out.push(`Note: the desk editor sorted ${items.length - missing.length} of ${items.length} filings${meta.retried ? ' (after a second try)' : ''}; the other ${missing.length} follow the track their desk declared${missing.some((i) => trackOf(i) === 'canon') ? ', and canon filings stay unsorted for the Central Editor to rank' : ''}.${stray.length ? ` Keys it returned that matched no filing: ${stray.slice(0, 3).join(', ')}.` : ''}`, '');
@@ -291,6 +293,9 @@ async function runTriage({ env = process.env, fetchImpl = fetch, now = new Date(
   const clock = await core.loadOptional(fetchImpl, pacing.MILESTONES_PATH, undefined, ref);
   const plan = clock ? pacing.parseClock(clock) : null;
   if (plan && plan.milestones && plan.milestones.length) pace = pacing.pacingStatus(plan, now);
+  // Story arcs ride along for the Central Editor; they never bank or force a filing.
+  const arcs = clock ? pacing.parseArcs(clock) : null;
+  const arcRows = arcs ? pacing.arcsStatus(arcs, now) : null;
   if (!items.length && !direct.length && !(pace && pace.overdue.length)) return { status: 'nothing-new', commit: ref };
 
   // Canon filings are read whole, so the desk editor judges the piece and not a stub. Ideas are read
@@ -337,7 +342,7 @@ async function runTriage({ env = process.env, fetchImpl = fetch, now = new Date(
       } catch { /* keep the first reply */ }
     }
   }
-  const body = renderTriage(result, items, now, direct, since, { retried, pace });
+  const body = renderTriage(result, items, now, direct, since, { retried, pace, arcRows });
   const proposal = {
     kind: 'report',
     title: `Desk editor triage — ${now.toISOString().slice(0, 10)}`,
