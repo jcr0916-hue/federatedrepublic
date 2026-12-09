@@ -199,6 +199,13 @@ Sollis’s recurring students: **Deva**, **Orren**, and **Tor**.
 - **Reya Solt** (she) — Executive Monitor; her ten-year non-renewable term began with the spring Year 4 federal electoral period and ends at the close of the spring Year 14 one. The founders aligned it so that the confirmation vote on her successor falls on the regular spring Year 14 Election Day, and the confirmed successor takes office at the moment her term concludes (§9.3). Election Day is Year 14, Month 3, Day 24 (NRS 302). Decided by John on 2026-12-04; published in NRS 303 (NRS-Y14-0215).
 - **Aldric Feyn** — Legislative Monitor.
 - **Kessa Vray** — Judicial Monitor; dissented on the Korda remainder-viability finding.
+- **Executive Monitor candidate pool** (NRS 087, audited eligible in NRS 122): Pell Ardane, Teodor Lind, Edda Marsh, Maud Ostrander, Odile Perrin, Joren Tavish, Ilse Warrend. Placement is eligibility only.
+- **Edda Marsh** (she) — Executive Monitor pool member. **Decided by John on 2026-12-09, not yet published:** the Speakers' joint nominee to succeed Solt, recorded by milestone M08. A career public auditor whose last post was chief examiner in a State audit office; never elected and never in a party role. The compromise name: Hosk preferred Ilse Warrend and Brandt preferred Joren Tavish, and each gave up a first choice. The Judicial Monitor's disclosure findings (M11) note one item she filed late and corrected herself: lawful, nothing disqualifying. Voters confirm or reject her on Election Day (§9.3). No story names her as the nominee before M08 publishes.
+
+### Speakers of the Legislature
+
+- **Marit Hosk** (she) — Assembly Speaker (NRS 087, 118). Paused the §2.7 review period on the Northern Arrival Housing Capacity Act (NRS 118). Nominates the Executive Monitor jointly with Brandt (§9.3).
+- **Lucan Brandt** (he) — Senate Speaker (NRS 087). Nominates the Executive Monitor jointly with Hosk (§9.3). Not Ilse Brandt, an unapproved Aldenmere resident name in a desk proposal.
 
 ### Korda
 

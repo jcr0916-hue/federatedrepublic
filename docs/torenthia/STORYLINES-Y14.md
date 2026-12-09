@@ -41,18 +41,19 @@
 
 **Premise.** Canon: Reya Solt's term expires in this cycle and an EM confirmation vote is on the spring ballot (news 013, 016; Sollis Dispatch). No nominee is named. Tor (Sollis's student) noticed "nobody else is talking about it."
 
-**Machinery.** §9.3: the Assembly Speaker and Senate Speaker jointly nominate from the EM pool, with the LM and JM auditing and JM disclosure findings published before the vote; if they cannot agree within 60 days of the vacancy, the Senate selects from the pool by 2/3. National confirmation by simple majority at the next federal electoral period. Solt cannot be renominated (10-year non-renewable; no re-entry to any Monitor General pool).
+**Machinery.** §9.3: the Assembly Speaker and Senate Speaker jointly nominate from the EM pool, which the LM and JM audit; JM findings on the nominee's disclosure record are published before the vote. If they fail to nominate jointly within 60 days of a vacancy, the **JMC selects a nominee by public lottery** from the eligible pool (not a Senate vote). National confirmation by simple majority at the next federal electoral period, administered by the Elections Panel. Solt cannot be renominated (10-year non-renewable; no re-entry to any Monitor General pool).
 
-**Story shape.** Two Speakers from different coalitions, each with a preferred pool member. The quiet story is that the EM audits the executives Thoss leads, and the Speakers know it. The JM disclosure audit surfaces something minor about one candidate (a late disclosure correction, lawful and corrected) — a dry-record beat, not a scandal.
+**Decided by John (2026-12-09).** By the book, with one minor snag. Hosk preferred Ilse Warrend and Brandt preferred Joren Tavish; each gives up a first choice and they jointly nominate **Edda Marsh** (she), a career public auditor whose last post was chief examiner in a State audit office, never elected and never in a party role. The lottery fallback never starts: its clock runs from a vacancy, and Solt holds office until her term concludes. The JM disclosure findings note one item Marsh filed late and corrected herself, lawful and not disqualifying: a dry-record beat, not a scandal. The quiet story stays: the EM audits the executives Thoss leads, and the Speakers know it.
 
-**New names needed.** Assembly Speaker (Thoss's successor in the chair); Senate Speaker; two or three pool candidates. Check existing names first.
+**Names.** Assembly Speaker Marit Hosk and Senate Speaker Lucan Brandt (NRS 087); pool of seven (NRS 087). All in the registry.
 
 **Beats.**
-1. Y13 M12 — NRS: Elections Panel publishes the EM pool roster and the nomination window.
-2. Y14 M1 — Speakers' talks reported; Sollis *Show Your Work* explains the joint nomination and the JMC lottery fallback.
-3. Y14 M2 — Either a joint nomination or the 60-day deadline passes → Senate 2/3 selection from the pool. **Recommend the fallback**: the World has never shown it.
-4. Y14 M3 — JM disclosure findings published. Solt's final certification work (Fiscal Equalization's revised mechanism) is her last major act.
-5. Y14 M4 — Confirmation on the bundled ballot.
+1. Y13 M12 — done: NRS 087, Elections Panel pool roster and nomination notice.
+2. Y14 M1 — done: NRS 122 roster audit, NRS 123 Speakers' consultation notice, news 126.
+3. Y14 M3 — done: NRS 303, Solt's term end and the spring-ballot confirmation.
+4. Y14 M3 — M08: the Speakers' joint nomination of Marsh (Federal desk).
+5. Y14 M3 — M11: JM disclosure findings on Marsh, before Election Day (Monitors desk).
+6. Y14 M3 D24 — confirmation on the bundled ballot (M14, M15).
 
 ---
 
