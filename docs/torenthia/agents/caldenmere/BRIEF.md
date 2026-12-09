@@ -30,7 +30,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - A Governor for ceremonial representation and diplomatic liaison (§2.1), and a President of the State Senate who holds administrative executive authority (§2.4); State Ministers lead the departments (§2.8). A House of Districts elected by proportional representation and a State Senate of 18 to 30 members with an absolute veto, subject to the Sovereign Recourse (Article III). The Caldenmere Registry (Article VIII).
 - Calden is the port and finance city. Published bodies include the Calden Port Authority, the Ministry of Maritime Affairs, the State Treasury and Tern Landing's Harbor Committee.
 - Aldous Fenn is a Caldenmere senator (federal) in the registry.
-- No sitting Governor, President of the State Senate or Minister is named.
+- No sitting Governor, President of the State Senate or Minister is named. Historical: **Governor Selda Marr** (she) in Year 9 (Caldenmere test 01); unrelated to Selda Wren (Corindal).
 
 **Missing: fill these, labeled as proposed**
 - The sitting Governor and the President of the State Senate, and how the two offices actually share power.

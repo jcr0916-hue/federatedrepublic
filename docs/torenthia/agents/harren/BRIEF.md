@@ -28,7 +28,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 **Established**
 - A dual executive: a Governor for political leadership and an independent State Administrator for operations, neither subordinate (§2.1); a Lieutenant Governor (§2.4); a two-house Legislature of Senate and Assembly (§3.1); county boards (§5.1); the Harren State Record (Article IX).
 - Hadrin is the capital. Brindle and Northgate Counties and the Harren Harbor Authority appear in published records. Tobias Vael speaks for northern Harren as well as Varek.
-- No sitting Governor, State Administrator, Lieutenant Governor or legislative leader is named.
+- No sitting Governor, State Administrator, Lieutenant Governor or legislative leader is named. Historical: **Governor Aric Vane** (he) in Year 11 (Harren test 01); whether he still serves is not established.
 
 **Missing: fill these, labeled as proposed**
 - The sitting Governor and State Administrator, and where their spheres rub.

@@ -2,6 +2,11 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-09 — Correction to the Governor card (PR #NNN)
+
+- Kelvant test 02 (Year 11, Month 5) already named **Governor Elian Rusk** (he); the domain build missed it. John confirmed Rusk is still the sitting Governor. **Hollis Grant** stays Lieutenant Governor, now on Rusk's ticket. **Rilla Wexler** keeps her name and background and becomes a **State Senator for a Rhondel district**. Before proposing any officeholder, search `state-tests/` as well as KNOWN-NAMES: historical tests name people that are not on the list.
+- Planning only, not for stories yet: Wexler is expected to run for Governor in Year 16, when Rusk is term-limited (see POLITICAL-CHARACTER-PLANNING §11). Don't write that she is running.
+
 ## 2026-12-08 — "DOMAIN: The sitting Governor and Lieutenant Governor of Kelvant" (inbox `89b66769`): MADE CANON (PR #522)
 
 - John marked the card GO on 2026-12-07 and kept the Lieutenant Governor (§2.5 creates the office; the triage flag was wrong). **Governor Rilla Wexler** (she) and **Lieutenant Governor Hollis Grant** (he) are now in the registry with Who's Who entries, the names list, the story bible, the Kelvant profile and your brief's Established list.
