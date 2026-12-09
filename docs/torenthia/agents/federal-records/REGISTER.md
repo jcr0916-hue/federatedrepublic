@@ -2,7 +2,7 @@
 
 Federal bodies that have filed routine NRS records, and their series. The Central Editor updates this when records are published. Desks: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **290**, latest reference **NRS-Y14-0202** (Year 14, Month 2).
+Published frontier at last update: nrsSeq **303**, latest reference **NRS-Y14-0215** (Year 14, Month 3; routine Month 2 entries end at NRS-Y14-0213).
 
 ## NRS Panel
 - **Administration / Records Administration.** Records-storage cabinet order **RP-13-118** (24 cabinets): contract modification (NRS-Y13-0707), first consignment of 12 accepted (0715), final 12 accepted (0722), final payment authorized with warranty in force (0728), placement and inventory tagging (0735). *Series complete; warranty open.*
@@ -60,6 +60,12 @@ Published frontier at last update: nrsSeq **290**, latest reference **NRS-Y14-02
 
 ## NRS Panel — Records Administration (access control)
 - Quarterly archive storage-area access-log reconciliation; every entry authorized, Archive Storage 7 shows two retrievals by one departmental office, returned on schedule (NRS-Y14-0193). *Quarterly; next a quarter later.*
+
+## Federal Maritime Maintenance Service (Calden harbor)
+- Calden harbor entrance markers, inspection and service return: all serviceable, one lens cleaned and re-seated, nothing removed or carried over (NRS-Y14-0203). *A group distinct from Westport (0002, 0053, 0088) and the outer western approaches (0191).*
+
+## Department of Health (supply inventory)
+- Regional health office stationery and small-consumables inventory: no discrepancies, no reorders (NRS-Y14-0204). *One office, unnamed; no cadence established.*
 
 ## Quiet threads
 Details planted in routine records that might grow into storylines. The editor lists each accepted one here with the record that carries it. Continue an open thread only by small, ordinary steps.
