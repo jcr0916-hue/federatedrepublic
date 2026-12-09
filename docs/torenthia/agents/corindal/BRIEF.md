@@ -34,7 +34,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - A Governor elected by ranked choice for four years (§2.1, §2.2) and a Lieutenant Governor (§2.4); a unicameral State Senate of 51 members (Article III); an Economic Development article and a Development Commission (Article V); counties (§6.1).
 - A self-governing Provisional State since Year 9 after failed audits in Years 5, 7 and 9 (see the audit-cause record). State senators Rove, Callen and Wren and their counties are canon (2026-12-05). The Corindal Ledger (Elias Venn) and civics teacher Maren Sollis.
 - Ardwell County is a published county.
-- No sitting Governor or Lieutenant Governor is named.
+- No sitting Governor or Lieutenant Governor is named. Historical: **Governor Oren Halvek** (he) in Year 10 (Corindal test 01); whether he still serves is not established.
 
 **Missing: fill these, labeled as proposed**
 - The sitting Governor and Lieutenant Governor, and how they work under provisional status.

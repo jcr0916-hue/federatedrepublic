@@ -144,3 +144,10 @@ In addition to the published priorities, optional later proposals include Nation
 An earlier fiscal outline targeted Month 12 evidence, Year 14 Month 1 option comparison, Month 2 report/markup, late Month 2 or early Month 3 legislation if votes held, then independent EM certification around Month 3. These are **earlier editorial targets, not deadlines or accomplished steps**. At the current Month 2 frontier, the published process remains source-table correction and comparative illustrations; no estimates, formula choice, markup date or bill is established. Do not force that outline's schedule or favorable outcome. The desired qualified governing success must depend on actual legislative choices, independent audit and later published records.
 
 **Preservation:** the author's uploaded reference was held outside GitHub during the repair. This integrated internal copy preserves its political distinctions and intentions; the same-PR [branch handoff](../archive/development/branches/weekend-state-tests-research-framework-20261031.md) records validation and lifecycle limits.
+
+## 11. Kelvant: Wexler for Governor in Year 16 (planned, not canon)
+
+John (2026-12-09): State Senator **Rilla Wexler** is planned to run for Governor of Kelvant in **Year 16**. This is an author intention only: no published piece may say she is running, has announced, or will run until a record establishes it.
+
+**Why the timing works.** Kelvant holds general elections in even-numbered years (State §6.2) and Governors serve four years, two consecutive terms at most (§2.2). Governor Elian Rusk was already in office in Year 11 (Kelvant test 02) and is still sitting in Year 14. If gubernatorial elections fall in Years 8, 12 and 16, Rusk was first elected in Year 8, re-elected in Year 12, and is **term-limited in Year 16**, so the seat is open. If a later desk needs the cycle on the record, use Years 8, 12 and 16. Don't use Years 10 and 14: that would put a Kelvant Governor election on this spring's ballot and leave Year 16 with no Governor election. Neither the cycle nor Rusk's election years are published yet.
+
