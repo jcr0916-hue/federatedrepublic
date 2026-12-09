@@ -1,7 +1,7 @@
 # Branch history — claude/project-thread-yophoo
 
 **Original branch:** `claude/project-thread-yophoo`  
-**PR:** see PR for this branch  
+**PR:** #530  
 **Status:** proposed (awaiting John's merge)
 
 ## Purpose
