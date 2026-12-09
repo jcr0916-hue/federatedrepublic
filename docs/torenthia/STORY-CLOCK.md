@@ -22,7 +22,7 @@ The dated plan John approved on December 4, 2026. **Target:** results payoff 202
 | M02 | 2026-12-11 | Elections Panel first formal notice: opens Month 3, sets Election Day, lists the contests, schedules the ballot-order lot | federal, election-tracker | Decided 2026-12-05: Election Day Month 3, Day 24; the Year 15 Senate class, Corindal's seat uncontested | done: NRS 302 (NRS-Y14-0214), staged 2026-12-09, publishes on merge |
 | M03 | 2026-12-11 | Record stating Reya Solt's term end (close of the spring Year 14 electoral period) and that her successor's confirmation is on the spring ballot | monitors, federal | — (decided December 4; see below) | done: NRS 303 (NRS-Y14-0215), staged 2026-12-09 right after NRS 302, publishes on merge |
 | M04 | 2026-12-15 | Staff publish the comparable illustrations NRS 127 directed (fiscal ladder step 2) | federal, fiscal-tracker | — | open |
-| M05 | 2026-12-18 | Ballot-order lot held and recorded | federal | Resulting order (or a recorded random draw) | open |
+| M05 | 2026-12-18 | Ballot-order lot held and recorded | federal | Decided 2026-12-09: a recorded random draw (drawn; order held in the Federal desk assignment) | open |
 | M06 | 2026-12-18 | Lake Varda conference session record or delegation working paper | federal | — | open |
 | M07 | 2026-12-22 | Committee recommendation and markup (fiscal ladder step 3) | federal | Shape of the deal: the price, who loses ground, the funding envelope | open |
 | M08 | 2026-12-30 | Speakers' joint Executive Monitor nomination, or a record that the lottery fallback has begun | federal | Nominee (or the fallback) | open |
@@ -77,7 +77,7 @@ All three are recorded in STORY-STATUS (and the Corindal line in the Story Bible
 
 ## Slips and watch items
 
-- **M02 and M03 staged together (2026-12-09)**, two days ahead of their December 11 target, as NRS 302 and 303 in the same PR, after the day's Month 2 routine records (NRS 291 to 301) so record numbers stay in date order. **M04** (staff illustrations, December 15) and **M06** (Lake Varda session, December 18) are now MILESTONE assignments on the Federal desk, which runs Monday, Wednesday and Friday. **M05** (ballot-order lot, December 18) needs John's call first: the resulting order, or a recorded random draw.
+- **M02 and M03 staged together (2026-12-09)**, two days ahead of their December 11 target, as NRS 302 and 303 in the same PR, after the day's Month 2 routine records (NRS 291 to 301) so record numbers stay in date order. **M04** (staff illustrations, December 15) and **M06** (Lake Varda session, December 18) are now MILESTONE assignments on the Federal desk, which runs Monday, Wednesday and Friday. **M05** (ballot-order lot, December 18): John decided on December 9 that it is a recorded random draw; it is now a MILESTONE assignment on the Federal desk, after M04.
 - The older storyline plan is behind the published record on the housing bill (planned to pass in Month 1; still in committee). Treat `STORYLINES-Y14.md` as a menu, not a schedule.
 - No exact election date, ballot-order lot, published EM term-end record or Korda referendum date exists yet. Any of these can move the fictional date to Month 3, so each is set by a published record, never by a desk.
 

@@ -39,7 +39,7 @@ The intended package (STORY-STATUS, bundled-ballot guardrail) is Assembly electi
 ## Open questions that block the full ballot
 
 1. Schedules for the other contests (§7.2 gives different office cycles and leaves timing to statute). NRS 302 places all of them on one Election Day.
-2. The Legat Consul ballot-order lot: date, manner and result (milestone M05; John decides the resulting order or a recorded random draw).
+2. The Legat Consul ballot-order lot: date, manner and result (milestone M05; John decided 2026-12-09 on a recorded random draw, already drawn and held in the Federal desk assignment until the lot record publishes).
 3. The Executive Monitor nominee (the Speakers' joint nomination or the lottery fallback, M08) and the Judicial Monitor's disclosure findings (M11).
 4. Settled by NRS 302 and 303 once published: Election Day (Year 14, Month 3, Day 24), the Senate class due, and Solt's term end.
 

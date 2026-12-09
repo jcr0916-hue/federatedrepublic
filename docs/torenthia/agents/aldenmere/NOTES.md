@@ -14,3 +14,8 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Received** under the GO'd assignment (card `w20261207-aldenmere-1`). The desk filed both tests in one filing; the assignment asked for one filing per test. No need to refile.
 - **Spot check:** test 02's Chair fallback follows State §3.7(a) (30 days after the sixth member takes office, absent a law; the State Elections Commission draws by lot), which settles the "default review period" wording the card flagged. Test 03 quotes §9.3 accurately (review before approval, public participation), and the Department of Environmental Protection is an established Aldenmere body. No current officeholders, no federal consequences, no fictional-date change.
 - **Next:** the assignment says the drafts return to John for approval before staging. On his GO the Central Editor stages both as test pages in one PR, as Orath and Arvane test 03 were (PR #522).
+
+## 2026-12-09 — Aldenmere tests 02 and 03: approved by John and staged
+
+- John approved the drafts on 2026-12-09. Staged as `state-tests/aldenmere/aldenmere-test-02-the-chair-that-had-to-be-drawn.html` (Year 3, Month 8) and `aldenmere-test-03-the-license-that-needed-the-review-first.html` (Year 5, Month 9), in the layout of the published Orath and Arvane test pages.
+- **Edits:** "Licence" is now "License" (American English); the "(proposed ...)" labels and closing proposed-history notes removed, since approval makes them canonical history; test 02's default period stated once as the constitution's 30 days; the challenger in test 03 is "a resident" with no pronoun. No new names.
