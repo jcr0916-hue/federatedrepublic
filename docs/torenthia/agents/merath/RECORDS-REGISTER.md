@@ -2,10 +2,11 @@
 
 Merath bodies that have filed routine entries to the Merath State Record (the State Record in the State constitution), and their series. The Merath State Record and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **250**, latest reference **NRS-Y14-0162** (Year 14, Month 2).
+Published frontier at last update: nrsSeq **303**, latest reference **NRS-Y14-0215** (Year 14, Month 3; routine Month 2 entries end at NRS-Y14-0213).
 
 ## Merath industrial inspection office (State §2.11(a), Department of Labor)
 - Inspection completion return for the Month 1 calendar (NRS-Y14-0011): all listed inspections done, one on a second visit, no penalty, no emergency order (NRS-Y14-0104). *Follow-up visits will be reported in their own returns.*
+- Month 2 follow-up visit at that facility: no penalty, no emergency order, no new violation; stays on the standing calendar (NRS-Y14-0208). *Not a compliance finding.*
 
 ## Department of Industry (State §2.11(a))
 - Calibration service return: freight-scale and load-testing equipment; one load cell sent to its manufacturer for recalibration and replaced (NRS-Y14-0105).
@@ -21,6 +22,12 @@ Published frontier at last update: nrsSeq **250**, latest reference **NRS-Y14-01
 
 ## Department of Social Services (State §2.11(a))
 - Public counter hours notice: weekdays 9 a.m. to 3 p.m. for the rest of Month 2, no change to eligibility or benefits (NRS-Y14-0159). *Administrative only; never a benefit determination.*
+
+## Department of Public Safety (State §2.11(a))
+- State vehicle fleet winter maintenance: brakes, tires, heating, windscreens, emergency lighting; all returned to duty, no replacements requested (NRS-Y14-0209).
+
+## Osford Municipal Office (State §5.1, §5.5(a))
+- Water distribution winter maintenance schedule for Month 3: hydrant inspection and flushing, then gate valves; notice to affected addresses (NRS-Y14-0210). *New municipality, name proposed by the desk and now canon. No officer, council or charter established. Next: the completion return.*
 
 ## Quiet threads
 - **Reedford rail-side culvert crossing (NRS-Y14-0157).** A written request for a second inspection is queued for Month 3. Next ordinary step: a Month 3 return recording the inspection. No defect is established; a finding needs the desk and the editor.

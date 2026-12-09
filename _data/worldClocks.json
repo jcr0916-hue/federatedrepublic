@@ -69,18 +69,29 @@
     "title": "LC election",
     "status": "scheduled",
     "trigger": {
-      "description": "Published campaign points to spring election"
+      "description": "Elections Panel's first formal notice opens the spring Year 14 federal electoral period (NRS-Y14-0214)",
+      "date": {
+        "year": 14,
+        "month": 3
+      }
     },
     "timing": {
       "kind": "window",
-      "year": 14,
-      "season": "spring",
-      "note": "Spring Y14; no exact date or numbered-month season boundaries established."
+      "start": {
+        "year": 14,
+        "month": 3
+      },
+      "end": {
+        "year": 14,
+        "month": 3
+      },
+      "note": "Election Day fixed as Year 14, Month 3, Day 24 (NRS-Y14-0214). Ballot-order lot not yet held; no result."
     },
-    "summary": "Spring Y14 window; no exact date.",
-    "nextAction": "Review election scheduling and electoral obligations within the spring window.",
+    "summary": "Spring Y14 electoral period open; Election Day Y14 M3 D24 (Assembly, Legat Consul, Executive Monitor confirmation, Year 15 Senate class).",
+    "nextAction": "Ballot-order lot under the Panel's published standards; then Election Day and certification.",
     "sources": [
-      "torenthia-news-044"
+      "torenthia-news-044",
+      "torenthia-nrs-302"
     ],
     "arcs": [],
     "jurisdictions": []

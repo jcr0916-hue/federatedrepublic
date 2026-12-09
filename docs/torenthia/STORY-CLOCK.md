@@ -2,11 +2,11 @@
 
 The Central Editor owns this page. It puts every storyline's in-world due date and the real-world calendar in one place, so John does not have to track them. `STORY-STATUS.md` and the structured dashboard in `_data/worldClocks.json` remain the source for published facts; this page adds sequencing and decisions. Everything marked **proposed** is a plan, not canon. A step has happened only when a published record says so.
 
-**Updated:** December 4, 2026, milestones added (published frontier: Year 14, Month 2 · worldSeq through 197 · nrsSeq through 255).
+**Updated:** December 9, 2026, M02 and M03 staged (published frontier once they merge: Year 14, Month 3 · nrsSeq through 303).
 
 ## Frame
 
-- **Fictional date:** Year 14, Month 2. It moves only when a published record moves it.
+- **Fictional date:** Year 14, Month 3 once NRS 302 (the Elections Panel's first formal notice) merges; Year 14, Month 2 until then. It moves only when a published record moves it.
 - **Real-world target (internal):** results and certification publish by **January 22, 2027**. **Early February (February 5, 2027) is John's hard limit** (decided December 4, 2026); after it the newsroom moves on to other storylines. The in-world election vote is planned for Year 14, Month 3. The election tracker runs through February 28, 2027.
 - **Pace:** Month 2 has run since October 27, about five and a half real weeks, against a plan of about three. Month 3 opens with the Elections Panel's formal notice (milestone M02, December 11) and runs to the vote; the dated milestones below set the tempo, and the daily pacing check reports against them.
 - **Who keeps pace:** the coordinator owns pacing for John (hitting the milestones with the right stories at the right tempo). The desks write, the Central Editor edits and publishes, and the Story Clock desk advises on Fridays.
@@ -19,8 +19,8 @@ The dated plan John approved on December 4, 2026. **Target:** results payoff 202
 | ID | Publish by | Milestone | Files | John decides | Status |
 |---|---|---|---|---|---|
 | M01 | 2026-12-09 | Joint Committee closes the source-table correction window (fiscal ladder step 1) | federal | Decided 2026-12-05: closes with the record itself, end of Month 2 | done: NRS 272 (NRS-Y14-0184), published 2026-12-07 |
-| M02 | 2026-12-11 | Elections Panel first formal notice: opens Month 3, sets Election Day, lists the contests, schedules the ballot-order lot | federal, election-tracker | Decided 2026-12-05: Election Day Month 3, Day 24; the Year 15 Senate class, Corindal's seat uncontested | open |
-| M03 | 2026-12-11 | Record stating Reya Solt's term end (close of the spring Year 14 electoral period) and that her successor's confirmation is on the spring ballot | monitors, federal | — (decided December 4; see below) | open |
+| M02 | 2026-12-11 | Elections Panel first formal notice: opens Month 3, sets Election Day, lists the contests, schedules the ballot-order lot | federal, election-tracker | Decided 2026-12-05: Election Day Month 3, Day 24; the Year 15 Senate class, Corindal's seat uncontested | done: NRS 302 (NRS-Y14-0214), staged 2026-12-09, publishes on merge |
+| M03 | 2026-12-11 | Record stating Reya Solt's term end (close of the spring Year 14 electoral period) and that her successor's confirmation is on the spring ballot | monitors, federal | — (decided December 4; see below) | done: NRS 303 (NRS-Y14-0215), staged 2026-12-09 right after NRS 302, publishes on merge |
 | M04 | 2026-12-15 | Staff publish the comparable illustrations NRS 127 directed (fiscal ladder step 2) | federal, fiscal-tracker | — | open |
 | M05 | 2026-12-18 | Ballot-order lot held and recorded | federal | Resulting order (or a recorded random draw) | open |
 | M06 | 2026-12-18 | Lake Varda conference session record or delegation working paper | federal | — | open |
@@ -43,8 +43,8 @@ The dated plan John approved on December 4, 2026. **Target:** results payoff 202
 | # | Thread | Where it stands | Next published step | Owner |
 |---|---|---|---|---|
 | 1 | **Fiscal equalization (§12.6)** | Correction window open (NRS 128); no estimates, formula, weights or bill. EM Year 13 certification found no failure; no ninety-day clock. | Window closes, staff estimates, committee recommendation, bill, votes. Passes as a qualified success before the vote; the EM audit is left for after. | Fiscal Tracker, Federal, Assembly and Senate desks |
-| 2 | **Election package** | Four Legat Consul candidates qualified. Spring Year 14 window; no date. Ballot-order lot unscheduled; no formal notice. The Panel's counter worksheet shows the four qualified names with no order (news 150). | Elections Panel formal notice (moves the date to Month 3), ballot-order lot, date. Practice-ballot materials are already published (NRS 132); the formal notice remains the next published step. | Election Tracker, Federal |
-| 3 | **Executive Monitor succession** | Seven pool members eligible; Speakers' consultation notice (NRS 123); no nominee. Solt's term end is decided (below) but not yet in a published record; news 149 is opinion only and establishes no nominee or clock. | A record stating the term end and the spring-ballot confirmation (M03), then nomination (M08) and JM disclosure findings (M11). | Federal, Monitors |
+| 2 | **Election package** | Electoral period opened and Election Day set as Month 3, Day 24 (NRS 302, staged). Four Legat Consul candidates qualified. Ballot-order lot not yet held. The Panel's counter worksheet shows the four qualified names with no order (news 150). | Elections Panel formal notice (moves the date to Month 3), ballot-order lot, date. Practice-ballot materials are already published (NRS 132); the formal notice remains the next published step. | Election Tracker, Federal |
+| 3 | **Executive Monitor succession** | Seven pool members eligible; Speakers' consultation notice (NRS 123); no nominee. Solt's term end and the spring-ballot confirmation are stated in NRS 303 (staged with M02); news 149 is opinion only and establishes no nominee or clock. | Nomination (M08) and JM disclosure findings (M11). | Federal, Monitors |
 | 4 | **Lake Varda / Valedon accord** | Conference opened in Month 1; no agreed text; Sunderland silent. | Text agreed ad referendum, then Senate ratification (two-thirds). Planned for Month 3, with Carrow's record in the campaign. | Federal, Foreign |
 | 5 | **Argent Ridge** | Housing bill NRS 088 in committee, no disposition (latest action NRS 118). Norvane refused Trust consent; a Norvane citizen initiative is an open idea for its desk. Repeal signature period runs up to eight months from Month 9, Day 12; the calendar convention is unresolved. | Bill outcome and Thoss's reconsideration notice. Keep repeal and Trust protection separate. Background beats only. | Federal, Norvane, Varek |
 
@@ -77,7 +77,7 @@ All three are recorded in STORY-STATUS (and the Corindal line in the Story Bible
 
 ## Slips and watch items
 
-- **M03 is drafted and held (2026-12-06).** The Monitors desk filed the term-end record (inbox `a8202dfb`); the Central Editor accepted it and is holding it so it publishes immediately after the Elections Panel's M02 notice. M02 is not yet filed. If the Federal desk has not filed M02 by Wednesday, December 9, the Federal desk's assignment should be re-checked, since both milestones are due December 11.
+- **M02 and M03 staged together (2026-12-09)**, two days ahead of their December 11 target, as NRS 302 and 303 in the same PR, after the day's Month 2 routine records (NRS 291 to 301) so record numbers stay in date order. **M04** (staff illustrations, December 15) and **M06** (Lake Varda session, December 18) are now MILESTONE assignments on the Federal desk, which runs Monday, Wednesday and Friday. **M05** (ballot-order lot, December 18) needs John's call first: the resulting order, or a recorded random draw.
 - The older storyline plan is behind the published record on the housing bill (planned to pass in Month 1; still in committee). Treat `STORYLINES-Y14.md` as a menu, not a schedule.
 - No exact election date, ballot-order lot, published EM term-end record or Korda referendum date exists yet. Any of these can move the fictional date to Month 3, so each is set by a published record, never by a desk.
 
