@@ -31,6 +31,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - Calden is the port and finance city. Published bodies include the Calden Port Authority, the Ministry of Maritime Affairs, the State Treasury and Tern Landing's Harbor Committee.
 - Aldous Fenn is a Caldenmere senator (federal) in the registry.
 - No sitting Governor, President of the State Senate or Minister is named. Historical: **Governor Selda Marr** (she) in Year 9 (Caldenmere test 01); unrelated to Selda Wren (Corindal).
+- Settled history (tests 02 and 03, approved 2026-12-10): the Sovereign Recourse's sixty days run from the veto itself, counted against the State Election Office's certified roll on the day of the veto (Year 4); Strategic State Infrastructure may override zoning for a genuine purpose but may not be enforced by a coercive grant condition (§5.4; the Salthaven tidegate, Year 11). Historical names: Representative Galen Hurst (he), Salthaven homeowner Ivo Thane (he).
 
 **Missing: fill these, labeled as proposed**
 - The sitting Governor and the President of the State Senate, and how the two offices actually share power.
