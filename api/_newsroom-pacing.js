@@ -135,7 +135,7 @@ function validateArcs(arcs) {
     if (Number.isNaN(parseDay(a.checkBy))) errors.push(`${a.id}: bad check-by date ${a.checkBy}`);
     if (!ARC_STATES.includes(a.status)) errors.push(`${a.id}: bad status ${a.status}`);
     if (a.status === 'done' && !a.doneBy) errors.push(`${a.id}: done without doneBy (the published record that finished it)`);
-    if (a.status !== 'idea' && !a.owner.length) errors.push(`${a.id}: no owner desk`);
+    if (a.status !== 'idea' && a.status !== 'dropped' && !a.owner.length) errors.push(`${a.id}: no owner desk`);
   }
   return errors;
 }
