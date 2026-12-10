@@ -5,3 +5,10 @@
 - **Assignment edited:** the December 14 campaign-coverage item now says to build from the worksheet, as the report suggested. The worksheet-story assignment moved to Done.
 - **Registry:** Marlow Trennick and Odette Laris are already canon from news 150 (Federal desk NOTES, 2026-12-03); the publish check decides whether the registry needs them.
 - **Recommended beats:** the Panel's notice (M02) is the Federal desk's; candidate profiles from December 14 stay a suggestion for this desk's campaign pieces. No candidate drift, pronoun or party issue. Nothing for John.
+
+## 2026-12-10 — Update, Year 14 Month 3 (worldSeq 203; inbox `a0a156eb`): FOLDED IN
+
+- **Folded into `ELECTION-TRACKER.md`:** NRS 302 and 303 are published, so the "once published" wording is gone from Status and the Senate line; the fictional-date line reads as fact; old open questions 1 (other contests' schedules, answered by NRS 302's one Election Day) and 4 (settled by NRS 302/303) are folded into a "Settled" line; news 155 and 156 noted as moving no election fact.
+- **Sandris's office:** confirmed. The Bible and registry say Aldenmere State Assembly; news 123 ("Vael and Sandris sit in the Senate") and news 150 say Senate. Added as open question 3 and sent to John with a recommendation. Hold any campaign piece that would name his office.
+- **Beats assigned (suggestions, not firm):** a Selvane Senate-race piece (Tamsin Hadley, news 116) to the Selvane desk; a Harren home-State piece with Vael as context to the Harren desk, after its GO'd tests; a dry Aldenmere polling-place or practice-ballot step to the Aldenmere desk. Not assigned: the Executive Monitor confirmation explainer (better after M08 names a nominee) and the lot (already M05).
+- **No candidate pronoun or party drift.** Coverage balance (Harren 74 back, Aldenmere 70 back) is answered by the beats above.

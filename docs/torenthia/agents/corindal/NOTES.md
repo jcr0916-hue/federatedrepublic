@@ -21,3 +21,9 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Worked:** a clean reconciliation that does not reach beyond Year 9 and keeps the three blocs and the names Brea Callen, Dannick Rove and Selda Wren parked rather than relying on them.
 - **Checked:** no withdrawn Round 1 specific leaked back; wording tracks the Monitors' Round 2 in the joint file; no date, outcome or name added.
 - **Next:** Round 3 is the editor's reconciled account for John (proposed in the joint file). The desk files nothing more until John approves.
+
+## 2026-12-10 — Proposed publishable form for the Corindal side (inbox `e7e689ee`; for John, nothing staged)
+
+- **Received** as the form proposal the assignment allowed. The desk proposes one Corindal Register entry, a historical compilation titled "Remediation Plans and Legislative Proceedings, Years 5–9": the two Remediation Plans (presented as reconstructed), the State Senate votes that never reached 26, the three blocs by geography and leader (Rove, Callen, Wren), the State's objections as debate positions with no formal challenge, and the interim-map question left open. No Rehn, nothing after Year 9, no new names. A *Corindal Ledger* explainer would follow only after the entry publishes.
+- **Checks:** consistent with the approved Round 3 account. One correction: the basis is §8.1(b)(vi) (Senate proceedings including votes) and §8.1(a); §8.1(d) is about corrections and preserving original entries, not compilations, so the entry should not lean on it. It would be published in Year 14 with historical content; it is not "backdated."
+- **Sent to John** with the Monitors' side still to choose (their reconstructed Year 9 §15.3(2) submission). The desk files nothing on this matter until he picks a form.
