@@ -2,6 +2,11 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-10 — Audit reconstruction: publishable form chosen (inbox `e7e689ee`)
+
+- **GO from John.** Your proposed Corindal Register entry ("Remediation Plans and Legislative Proceedings, Years 5–9") is the State's publishable form; the Monitors draft the reconstructed Year 9 §15.3(2) submission alongside it. See ASSIGNMENTS.md.
+- **Next:** draft the entry in full within the limits you set; John approves the draft before staging. The Ledger retrospective waits for the Register entry to publish.
+
 ## 2026-12-05 — Audit reconstruction, Round 3 approved (editor)
 
 - **Approved by John.** The reconciled account is canon and now on the Corindal profile, with the three blocs and senators Dannick Rove (Halvard County), Brea Callen (Thornwood County) and Selda Wren (Brackett County). The profile's "Elections Monitor" now reads Elections Panel and "Early Warning" now reads Remediation Plan.
@@ -27,3 +32,4 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Received** as the form proposal the assignment allowed. The desk proposes one Corindal Register entry, a historical compilation titled "Remediation Plans and Legislative Proceedings, Years 5–9": the two Remediation Plans (presented as reconstructed), the State Senate votes that never reached 26, the three blocs by geography and leader (Rove, Callen, Wren), the State's objections as debate positions with no formal challenge, and the interim-map question left open. No Rehn, nothing after Year 9, no new names. A *Corindal Ledger* explainer would follow only after the entry publishes.
 - **Checks:** consistent with the approved Round 3 account. One correction: the basis is §8.1(b)(vi) (Senate proceedings including votes) and §8.1(a); §8.1(d) is about corrections and preserving original entries, not compilations, so the entry should not lean on it. It would be published in Year 14 with historical content; it is not "backdated."
 - **Sent to John** with the Monitors' side still to choose (their reconstructed Year 9 §15.3(2) submission). The desk files nothing on this matter until he picks a form.
+- **Superseded the same day:** John chose both forms (GO, PR #533). See the entry above and ASSIGNMENTS.md; the §8.1 correction here applies to the draft.

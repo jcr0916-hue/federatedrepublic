@@ -19,8 +19,15 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Watch on the board:** Test 02 leans on §3.9 (the veto's publication to the Registry), which published test 01 already used; the card should say Test 02 turns on §§3.3, 3.5, 3.7 and 7.3, not re-argue §3.9. Test 02's "registered electorate baseline" is the State Election Office's certified statewide roll; confirm in the text before any draft. No new names are proposed.
 - **Next time:** nothing until John decides on the board.
 
-## 2026-12-10 — Caldenmere tests 02 and 03, full drafts (inbox `0c72768a`): test 03 to John, test 02 REVISE
+## 2026-12-10 — Caldenmere tests 02 and 03, full drafts (inbox `0c72768a`): test 03 to John, test 02 REVISE (superseded the same day; see the next two entries)
 
 - **Routing:** filed under the GO'd assignment (card `w20261207-caldenmere-1`); the desk editor's triage did not list it, so it was sorted here. Both tests came in one filing; no need to split.
 - **Test 03 ("The Tidegate and the Town's Home Rule", Year 11):** holds against §§1.8, 1.11, 5.3 and 5.4 as written: legislative designation on a Minister's recommendation, High Chancery review before the override, independent valuation before title passes, and the funding condition severed under §5.4. Salthaven is established (Salthaven Town Council, KNOWN-NAMES). New historical name Ivo Thane (he): clear in the registry; "Gilly Thane" appears only in an unpublished Verdmont proposal. Waiting for John's approval to stage. At staging: drop the "(proposed ...)" labels; the filing's title ("...the Tidegate Could Not Buy the Charter") and the heading differ, and the heading wins.
 - **Test 02 ("The Sixty Days Ran From the Veto", Year 4): REVISE.** The sections hold (§3.7(3) "within sixty days of the veto", §3.9, §7.3), but the clock logic is inverted: counting from the later Registry date gives the organizers more time, not less, so the Office could not find them short on that count and lose. The card flagged this clock. Galen Hurst (he) is clear in the registry. Revise note added under the open assignment.
+
+## 2026-12-10 — Caldenmere tests 02 and 03: approved by John and staged (inbox `0c72768a`)
+
+- John approved both drafts on 2026-12-10, including the desk's reading that §3.7's "total registered electorate" is the State Election Office's certified statewide roll on the day of the veto. Staged as `state-tests/caldenmere/caldenmere-test-02-the-sixty-days-ran-from-the-veto.html` (Year 4, Month 8) and `caldenmere-test-03-the-tidegate-and-the-towns-home-rule.html` (Year 11, Month 5).
+- **Edits:** "(proposed ...)" labels removed, since approval makes them canonical history; test 02 no longer leans on §3.9 (test 01's provision), as the 2026-12-03 note asked; test 03 says the Minister (not the Ministry) recommended, as §5.3 reads.
+- **New canon (historical, test only):** Galen Hurst (he), House of Districts member in Year 4; Ivo Thane (he), Salthaven homeowner in Year 11. Added to the registry and KNOWN-NAMES.
+
