@@ -24,7 +24,7 @@ The living file for the Republic's election package. It records **only what has 
 - **Ines Carrow (she).** Director of Foreign Affairs under Rehn since Year 10; leads the Lake Varda delegation. Declined comment on Korda, citing institutional separation (news 085). Her office is Foreign Affairs, not an intelligence post.
 - **Seren Mak (she).** Rhovane-based Assembly member; forceful, sometimes ahead of the record. Called the Korda committee's formation a sign of stalemate, arguably overstating its filing (news 085).
 - **Tobias Vael (he).** Varek and northern-Harren sovereignty voice; terse and deliberately hard to quote. Kept his Korda answer short and outside his stated priorities (news 085).
-- **Pell Sandris (he).** Narrower ballot-access base, substantive policy focus, especially Korda; sent a policy memo (news 085). "Jorin Sandris" in early material was a corrected slip.
+- **Pell Sandris (he).** Aldenmere State Assembly member (Revenue and Infrastructure Committee; confirmed by John 2026-12-10). Narrower ballot-access base, substantive policy focus, especially Korda; sent a policy memo (news 085). "Jorin Sandris" in early material was a corrected slip.
 
 ## Other contests in the package
 
@@ -40,7 +40,7 @@ The intended package (STORY-STATUS, bundled-ballot guardrail) is Assembly electi
 
 1. The Legat Consul ballot-order lot: date, manner and result (milestone M05; John decided 2026-12-09 on a recorded random draw, already drawn and held in the Federal desk assignment until the lot record publishes).
 2. The Executive Monitor nominee (the Speakers' joint nomination or the lottery fallback, M08) and the Judicial Monitor's disclosure findings (M11).
-3. Pell Sandris's office. The STORY-BIBLE and `_data/worldRegistry.json` list him as an Aldenmere State Assembly member; news 123 and news 150 put him in the Senate. Waiting for John (raised 2026-12-10). Until he rules, no story names Sandris's office.
+Settled by John (2026-12-10): Pell Sandris is an Aldenmere State Assembly member, not a federal Senator. News 123, 150 and 028 were corrected to match.
 
 Settled by NRS 302 and 303: Election Day (Year 14, Month 3, Day 24), one Election Day for every contest in the package, the Senate class due, and Solt's term end.
 
