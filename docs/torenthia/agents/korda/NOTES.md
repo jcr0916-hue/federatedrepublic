@@ -58,3 +58,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 ## 2026-12-08 — "The Correction Window Closes; Korda Keeps Its Tables Local" (inbox `24a11744`): to the idea board (Monday 2026-12-14)
 
 - **Routed:** idea-board; not edited. The pitch is sound on the record (NRS 272, NRS 127, Compact Article 10(2)). For John at the card: it uses a proposed clerk, Rina Ovelle (clear on the registry), and says Korda's clerks "kept their corrected tables local". NRS 272 names no State or Territory, so the story must not say Korda's tables were received or that Korda corrected any. If GO, it is a canon article with that framing and no Joint Committee next step.
+
+## 2026-12-10 — Korda records batch (inbox `f396b562`; RETURNED a third time, not staged)
+
+- **Worked:** the three entries are ordinary (Public Works Office servicing return, North Freight Landing freight-register reconciliation, the Territorial Assembly's sitting calendar), use established bodies (the Public Works Office from news 145; the Speaker from Compact Article 6) and decide nothing about the settlement, the affected electorate or ratification.
+- **Why returned:** the same hold as 2026-11-26 and 2026-12-03. Each entry describes itself as a local internal administrative record "not published to the National Record System" (Compact Article 10(2)), so staging it as an NRS entry would contradict its own text, and there is no Korda record system to stage it in. John has not yet ruled; the question is in today's summary to him with a recommendation.
+- **Also for that ruling:** the North Freight Landing entry carries a standing request for a pre-thaw inspection of the north pier. It is harmless on its face, but LC-N3 is in the proposed transfer area and the adopted settlement's service-continuity terms cover water-access services there. If John allows routine returns, refile without the pier request until the Korda vote.
+- **Next time:** keep the records desk to filings the Compact places in the NRS (Territorial legislation, regulations, acts requiring publication) until John rules.
