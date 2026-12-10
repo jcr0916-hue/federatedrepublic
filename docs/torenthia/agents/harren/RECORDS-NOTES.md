@@ -22,3 +22,10 @@ Editorial notes for the Harren records desk. The Central Editor records what was
 - **Quiet thread accepted:** Brindle's one earlier-year entry set aside for rechecking against the paper register (0164). It decides nothing and implies no wrongdoing; continue only by small steps (a recheck result returned to the State administration), never a federal filing by the county.
 - **Triage flag cleared:** the Brindle entry is a return to the State administration, not a certification, finding or federal transmittal (NRS 128 invites States, not counties).
 - **Next time:** pick a series that has something left open (the Northgate end-of-season return belongs to a later month; a Hadrin records office item).
+
+## 2026-12-10 — Y14 M3 routine batch (inbox `283f71f9`): 3 of 3 accepted (NRS 304–306)
+
+- **Accepted:** Brindle County Board recheck completed and returned to the State administration (NRS-Y14-0216, closes the 0164 quiet thread), Harren State Archives spring reading-room hours at Hadrin (0217, follows 0024), Harren Harbor Authority spring fitting-out inspection (0218, opens the Authority's series; the body is in KNOWN-NAMES).
+- **Edited:** Brindle: cut "does not reopen, extend, or otherwise change the source-table correction procedure for the current equalization review" (it explains, and points at the federal clock the entry has nothing to do with); kept the plain "not a submission to any federal body." Small trims elsewhere.
+- **Triage flag cleared:** the Brindle entry is a county return to the State administration made after the NRS 272 window closed. It reports a reconciliation to the county's paper register; it does not say any table was adopted, validated or sent anywhere federal.
+- **Next time:** the Brindle thread is closed at the county end. Good open series: the Northgate end-of-season return (a later month), a Hadrin records office item, the State Records Division's next quarterly return.

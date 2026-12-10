@@ -23,3 +23,10 @@ Editorial notes for the Solara records desk. The Central Editor records what was
 - **Returned:** the Ostara Harbor Office gangway replacement. NRS-Y14-0113 rated all public gangways for use and scheduled no gangway repair; the only open items were an access ladder on the inner harbor wall noted for re-coating before spring, and the fish-market cleat already reset. Refile as the ladder re-coating completion, or as another ordinary harbor item, and cite 0113 accurately.
 - **No quiet thread this batch.** The cargo-booking extract thread is untouched.
 - **Next time:** a spring inspection result (the engineer's condition report) is the next step on the rail bracket; do not report the bracket as replaced until the inspection has happened in a published record.
+
+## 2026-12-10 — spring condition report / ladder / Archive hours (inbox `3e63314c`): 3 of 3 accepted (NRS 307–309)
+
+- **Accepted:** transport office spring ferry inspection condition report (NRS-Y14-0219, follows 0166: bracket worn at the patch, listed for replacement, not yet done), Ostara Harbor Office inner harbor wall ladder re-coating completed (0220, the refile the 2026-12-03 note asked for; follows 0113), Solara Territorial Archive spring reading-room hours (0221, follows 0060).
+- **Edited:** ferry: cut "sets no summer timetable and authorizes no additional sailing" (the last notes asked for no summer-timetable mention at all). Small trims. Tagged `worldJurisdictions: ["Solara"]` so the entries show as Territory records on the Solara page (PUBLISHING.md, Territory feed since PR #520).
+- **No quiet thread this batch.**
+- **Next time:** the bracket replacement is the next ferry step; report it only once it is done. The Port Archive's next quarterly extract (0112 thread) is open.
