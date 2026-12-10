@@ -25,3 +25,8 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Edits:** "(proposed ...)" labels removed, since approval makes them canonical history; test 02 no longer leans on §3.9 (test 01's provision), as the 2026-12-03 note asked; test 03 says the Minister (not the Ministry) recommended, as §5.3 reads.
 - **New canon (historical, test only):** Galen Hurst (he), House of Districts member in Year 4; Ivo Thane (he), Salthaven homeowner in Year 11. Added to the registry and KNOWN-NAMES.
 
+## 2026-12-10 (later) — Test 02 clock corrected after staging
+
+- The daily review's editor found test 02's clock inverted: the Office counted from the later Registry date (more time) yet found the petition short, and the organizers won by asking for the earlier vote date (less time). Correct: as staged, that cannot happen.
+- **Fix (PR for John's approval):** the organizers counted from Registry publication and filed on the sixty-first day after the vote; the Office counted from the vote and refused; the Court of Appeals upheld the Office. The holding John approved is unchanged (sixty days from the veto; the certified roll on the day of the veto as baseline); the outcome is now that the petition failed and the veto stood. §3.9 stays out of the heading's provision list.
+
