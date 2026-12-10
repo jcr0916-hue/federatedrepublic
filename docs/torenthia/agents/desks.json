@@ -529,7 +529,6 @@
       "days": [
         "fri"
       ],
-      "until": "2027-02-28",
       "briefPath": "docs/torenthia/agents/story-clock/BRIEF.md",
       "assignmentsPath": "docs/torenthia/agents/story-clock/ASSIGNMENTS.md",
       "notesPath": "docs/torenthia/agents/story-clock/NOTES.md",
@@ -541,7 +540,8 @@
         "docs/torenthia/agents/election-tracker/ELECTION-TRACKER.md",
         "docs/torenthia/agents/fiscal-tracker/FISCAL-TRACKER.md",
         "_data/worldClocks.json",
-        "docs/torenthia/POLITICAL-CHARACTER-PLANNING.md"
+        "docs/torenthia/POLITICAL-CHARACTER-PLANNING.md",
+        "docs/torenthia/STORYLINES-Y14.md"
       ]
     },
     {

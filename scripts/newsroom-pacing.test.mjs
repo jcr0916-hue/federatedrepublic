@@ -91,3 +91,60 @@ test('with nothing overdue, the pacing rule banks nothing', () => {
   assert.doesNotMatch(body, /## bank/);
   assert.match(body, /## Election pacing: ON TRACK/);
 });
+
+const ARCS = `# Story clock
+
+## Arcs
+
+| ID | Check by | Arc | Next step | Plan in | Owner | John decides | Status |
+|---|---|---|---|---|---|---|---|
+| A01 | 2027-01-29 | Court seats | Seat-class record | STORY-STATUS | federal | Nominees | open |
+| A02 | 2026-12-20 | Wexler for Governor | Nothing yet | PCP §11 | kelvant | — | parked |
+| A03 | 2026-12-16 | A remembered Governor | None | — | — | Keep or drop | idea |
+| A04 | 2026-12-01 | Old thread | Done | — | federal | — | done: \`torenthia/nrs/torenthia-nrs-128.html\` |
+
+## Next section
+
+| A99 | 2027-01-01 | Not an arc | x | x | x | — | open |
+`;
+
+test('the Story Clock on main has a valid arcs table whose owners are roster desks', () => {
+  const arcs = pacing.parseArcs(fs.readFileSync(pacing.MILESTONES_PATH, 'utf8'));
+  assert.ok(arcs.length >= 5);
+  assert.deepEqual(pacing.validateArcs(arcs), []);
+  const roster = JSON.parse(fs.readFileSync('docs/torenthia/agents/desks.json', 'utf8'));
+  const ids = new Set([...roster.desks.map((d) => d.id), 'editor']);
+  for (const a of arcs) for (const o of a.owner) assert.ok(ids.has(o), `${a.id}: ${o}`);
+});
+
+test('the arcs table parses owners, decisions, statuses and stops at the next section', () => {
+  const arcs = pacing.parseArcs(ARCS);
+  assert.equal(arcs.length, 4);
+  assert.deepEqual(arcs[2].owner, []);
+  assert.equal(arcs[1].john, null);
+  assert.equal(arcs[3].status, 'done');
+  assert.equal(arcs[3].doneBy, 'torenthia/nrs/torenthia-nrs-128.html');
+  assert.deepEqual(pacing.validateArcs(arcs), []);
+  assert.equal(pacing.parseArcs('# no table'), null);
+  assert.deepEqual(pacing.validateArcs([{ ...arcs[0], status: 'someday' }, { ...arcs[0], owner: [] }]), ['A01: bad status someday', 'duplicate arc id: A01', 'A01: no owner desk']);
+});
+
+test('arcs past check-by or within two weeks are shown, with ideas awaiting John; done and far-off arcs are not', () => {
+  const rows = pacing.arcsStatus(pacing.parseArcs(ARCS), new Date('2026-12-18T10:00:00Z'));
+  assert.deepEqual(rows.map((r) => r.state), ['upcoming', 'due-soon', 'overdue', 'done']);
+  const text = pacing.renderArcs(rows);
+  assert.match(text, /1 past check-by/);
+  assert.match(text, /A03\*\* A remembered Governor \[idea: needs John\] — check-by passed 2 d ago/);
+  assert.match(text, /A02\*\* Wexler for Governor \[parked\] — check by 2026-12-20 \(2 d\) · kelvant/);
+  assert.doesNotMatch(text, /A01|A04/);
+  assert.match(pacing.renderArcs(rows, { all: true }), /A04\*\* Old thread — done/);
+});
+
+test('the triage report carries the arcs below the pacing report', () => {
+  const plan = pacing.parseClock(CLOCK);
+  const pace = pacing.pacingStatus(plan, new Date('2026-12-11T10:00:00Z'));
+  const arcRows = pacing.arcsStatus(pacing.parseArcs(ARCS), new Date('2026-12-18T10:00:00Z'));
+  const body = tri.renderTriage({ summary: 'Quiet day.', rows: [] }, [], new Date('2026-12-11T10:00:00Z'), [], null, { pace, arcRows });
+  assert.ok(body.indexOf('## Election pacing') < body.indexOf('## Story arcs'));
+  assert.match(body, /A03/);
+});

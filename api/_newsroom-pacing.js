@@ -96,4 +96,74 @@ function milestoneOf(item) {
   return m ? m[1].toUpperCase() : null;
 }
 
-module.exports = { MILESTONES_PATH, parseClock, validate, pacingStatus, renderPacing, milestoneOf, parseDay };
+
+// Story arcs: the "## Arcs" table in the same Story Clock, for planned storylines beyond the election
+// milestones (John, 2026-12-09). Columns: | ID | Check by | Arc | Next step | Plan in | Owner | John decides | Status |.
+// "Check by" is the real-world day by which the arc's next step should publish, or the row be re-dated
+// with a reason. Status is "open", "parked" (deliberately quiet; still re-checked on its date),
+// "idea" (John mentioned it; he must say whether it is an arc), "dropped", or "done: <record path>".
+const ARC_STATES = ['open', 'parked', 'idea', 'done', 'dropped'];
+function parseArcs(text) {
+  const sec = String(text || '').match(/^## Arcs[^\n]*\n([\s\S]*?)(?=^## |(?![\s\S]))/m);
+  if (!sec) return null;
+  const clean = (c) => c.replace(/\*\*/g, '').trim();
+  const arcs = [];
+  for (const line of sec[1].split('\n')) {
+    const cells = line.split('|').slice(1, -1).map((c) => c.trim());
+    if (cells.length < 8 || !/^\**A\d{2}\**$/.test(cells[0])) continue;
+    const st = cells[7].replace(/\*/g, '');
+    const done = st.match(/^done\b:?\s*`?([^`\s]+)?`?/i);
+    const word = (st.match(/^[a-z]+/i) || [''])[0].toLowerCase();
+    arcs.push({
+      id: clean(cells[0]), checkBy: clean(cells[1]), arc: clean(cells[2]), next: clean(cells[3]), plan: clean(cells[4]),
+      owner: clean(cells[5]).split(/,\s*|\s+and\s+/).map((x) => x.trim().toLowerCase()).filter((x) => x && !/^(—|-)$/.test(x)),
+      john: /^(—|-|n\/a|)(\s|$)/i.test(clean(cells[6])) ? null : clean(cells[6]),
+      status: done ? 'done' : ARC_STATES.includes(word) ? word : st.toLowerCase(),
+      doneBy: done && done[1] ? done[1] : null,
+    });
+  }
+  return arcs;
+}
+
+function validateArcs(arcs) {
+  if (!Array.isArray(arcs)) return ['arcs table missing'];
+  const errors = [];
+  const seen = new Set();
+  for (const a of arcs) {
+    if (seen.has(a.id)) errors.push(`duplicate arc id: ${a.id}`);
+    seen.add(a.id);
+    if (Number.isNaN(parseDay(a.checkBy))) errors.push(`${a.id}: bad check-by date ${a.checkBy}`);
+    if (!ARC_STATES.includes(a.status)) errors.push(`${a.id}: bad status ${a.status}`);
+    if (a.status === 'done' && !a.doneBy) errors.push(`${a.id}: done without doneBy (the published record that finished it)`);
+    if (a.status !== 'idea' && !a.owner.length) errors.push(`${a.id}: no owner desk`);
+  }
+  return errors;
+}
+
+const ARC_SOON_DAYS = 14; // an arc whose check-by day is within two weeks is "due soon"
+function arcsStatus(arcs, now = new Date()) {
+  const today = dayOf(now);
+  return (arcs || []).map((a) => {
+    const late = Math.round((today - parseDay(a.checkBy)) / DAY_MS);
+    const closed = a.status === 'done' || a.status === 'dropped';
+    const state = closed ? a.status : late > 0 ? 'overdue' : -late <= ARC_SOON_DAYS ? 'due-soon' : 'upcoming';
+    return { ...a, state, daysLate: state === 'overdue' ? late : 0, daysLeft: state === 'due-soon' || state === 'upcoming' ? -late : null };
+  });
+}
+
+function renderArcs(rows, { all = false } = {}) {
+  const shown = rows.filter((r) => all || r.state === 'overdue' || r.state === 'due-soon' || (r.status === 'idea' && r.state !== 'dropped'));
+  const overdue = rows.filter((r) => r.state === 'overdue').length;
+  const out = [`## Story arcs: ${overdue ? `${overdue} past check-by` : 'none past check-by'}`, ''];
+  if (!shown.length) out.push('No arc is due within two weeks.');
+  const icon = { done: '✓', overdue: '✗', 'due-soon': '!', upcoming: '·', dropped: '–' };
+  for (const r of shown) {
+    const when = r.state === 'overdue' ? `check-by passed ${r.daysLate} d ago` : r.state === 'done' ? `done (${r.doneBy})` : r.state === 'dropped' ? 'dropped' : `check by ${r.checkBy} (${r.daysLeft} d)`;
+    const tag = r.status === 'parked' ? ' [parked]' : r.status === 'idea' ? ' [idea: needs John]' : '';
+    out.push(`- ${icon[r.state]} **${r.id}** ${r.arc}${tag} — ${when}${r.owner.length ? ` · ${r.owner.join(', ')}` : ''}${r.state !== 'done' && r.state !== 'dropped' ? ` · next: ${r.next}` : ''}${r.john && r.state !== 'done' ? ` · needs John: ${r.john}` : ''}`);
+  }
+  if (!all) out.push('', '(Shown: past check-by, due within 14 days, and ideas awaiting John. `npm run newsroom:pacing -- --all` lists every arc.) A past check-by means: publish the next step, or re-date the row in STORY-CLOCK.md with a reason.');
+  return out.join('\n');
+}
+
+module.exports = { MILESTONES_PATH, parseClock, validate, pacingStatus, renderPacing, milestoneOf, parseDay, parseArcs, validateArcs, arcsStatus, renderArcs };
