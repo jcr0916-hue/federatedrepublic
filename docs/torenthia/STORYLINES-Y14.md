@@ -17,6 +17,8 @@
 2. Y14 M4 — Results. Reporting on the new working count; parties test whether a successor majority exists.
 3. Y14 M5 — Either the count holds or a constructive motion is floated. **Write both branches fully before choosing** (narrative-control rule). The constitutional point either way: losing seats is not losing office; only a named successor with an absolute majority is.
 
+4. **Deal-maker thread (John, 2026-12-10; planned, not canon).** Her party need not win; the Assembly only has to be one she can work with. A Korda-Convention rumor piece, a modest approval uptick in the Month 3 poll, and later deal-making beats. Arc A12; plan in POLITICAL-CHARACTER-PLANNING §12.
+
 ---
 
 ## B. Riverglow Unlocked — Argent Ridge meets the northern arrivals

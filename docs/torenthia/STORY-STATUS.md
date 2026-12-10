@@ -224,6 +224,8 @@ Open:
 - how Korda forces a political choice
 - ordinary domestic governance separate from crisis material
 
+- **Planned (John 2026-12-10, not canon): Thoss the deal maker**: a Korda-Convention rumor piece first, then deal-making beats and a modest approval uptick; arc A12 in STORY-CLOCK, plan in POLITICAL-CHARACTER-PLANNING §12.
+
 **Bundled ballot — planning and chronology guardrail:** the intended election package includes Assembly elections, the Legat Consul race, an EM confirmation vote and the Senate class then due. Published coverage and the structured clock establish **spring Year 14**, not Year 13, for the LC election; no exact date is established. §7.2 supplies different office cycles and leaves specific timing to statute. Establish the other races' applicable schedules and the confirmation trigger before publishing the complete bundle or broadening the clock's canonical scope. Do not imply that every Senate seat is being elected.
 
 **Election calls decided by John on 2026-12-05 (not yet published; each enters canon in print through its milestone record):** Election Day is **Year 14, Month 3, Day 24**, set by the Elections Panel's first formal notice (milestone M02), which also opens Month 3. The Senate contests are the Senate class whose six-year terms end in Year 15 (about a third of the seats; §3.5 gives each State two senators in staggered classes, so not every State has a seat in it), including Selvane's seat. Corindal's seat in that class is not contested, as its Year 11 seat went unfilled. The fiscal source-table correction window (NRS 128) closes with the Joint Committee's closing record itself, at the end of Month 2 (milestone M01); no separate future close date. Until each record publishes, no story states it.
