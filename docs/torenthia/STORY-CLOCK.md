@@ -56,7 +56,7 @@ Planned storylines beyond the election milestones (John, December 9, 2026): ever
 | A08 | 2027-03-01 | Living Crossroads: the next game installment | Choose a new unsettled story for it | STORY-STATUS (Living Crossroads) | editor | Which story | parked |
 | A09 | 2027-06-01 | Kelvant: State Senator Rilla Wexler runs for Governor in Year 16 | Nothing before Year 15; then put the Years 8/12/16 cycle on the record | POLITICAL-CHARACTER-PLANNING §11 | kelvant | — | parked |
 | A10 | 2027-06-01 | Rehn and Corindal long-range arc (with Corindal Industrial Partners) | Runs unseen at John's request; no plan is written here | POLITICAL-CHARACTER-PLANNING §4 | corindal | — | parked |
-| A11 | 2026-12-16 | An Indigenous Governor of Kelvant who pushed the Korda idea (John's recollection, December 2026) | None yet: no file records it, and the corridor merger began as a citizen petition (news 148) | not written anywhere | — | Keep it as an arc, or drop it | idea |
+| A11 | 2026-12-16 | An Indigenous Governor of Kelvant who pushed the Korda idea (John's recollection, December 2026) | None: John dropped it on December 10, 2026, because the published Korda story already took the economic route | not written anywhere | — | — | dropped |
 
 The election-season threads (fiscal votes, the Executive Monitor nomination, Lake Varda) are tracked in the Milestones table above, not here.
 
