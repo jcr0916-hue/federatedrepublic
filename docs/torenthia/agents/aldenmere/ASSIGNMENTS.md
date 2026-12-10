@@ -4,6 +4,8 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
+- **Suggestion (not a firm assignment): a dry election step in Aldenmere.** Aldenmere has had no story in a long stretch and hosts the Panel's Verentum counter (news 150). Now that Election Day is set (NRS 302), a polling-place preparation notice or a practice-ballot session would be a concrete step; it must add something new, not recap NRS 132 or news 150. No ballot form, casting method, hours or counting procedure, and do not name Pell Sandris's office (open question for John). (Suggested by the Central Editor from the Election Tracker, 2026-12-10.)
+
 ## Paused until the election results publish
 
 State constitutional-test pitches are paused until the spring Year 14 results publish (target 2027-01-22; see the Story Clock). Do not work these until the Central Editor moves them back under Open. In the meantime, keep writing stories as usual; domain work is also open to you on any run (see "Your domain" in the rules and "Known and missing" in your brief).

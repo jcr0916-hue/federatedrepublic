@@ -4,6 +4,8 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
+- **Suggestion (not a firm assignment): Selvane's Senate contest.** NRS 302 puts Selvane's seat in the Year 15-ending Senate class on the Election Day ballot (Year 14, Month 3, Day 24), and Tamsin Hadley (news 116) is the only named Senate candidate in the record. When you have room, you may judge whether a story on her campaign, or on a county registrar's office getting ready for that ballot, is worth filing. No poll, no rival invented as fact, no ballot form or counting procedure (NRS 302 prescribes none). (Suggested by the Central Editor from the Election Tracker, 2026-12-10.)
+
 ## Paused until the election results publish
 
 State constitutional-test pitches are paused until the spring Year 14 results publish (target 2027-01-22; see the Story Clock). Do not work these until the Central Editor moves them back under Open. In the meantime, keep writing stories as usual; domain work is also open to you on any run (see "Your domain" in the rules and "Known and missing" in your brief).
