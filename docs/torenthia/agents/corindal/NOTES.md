@@ -2,6 +2,11 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-10 — Audit reconstruction: publishable form chosen (inbox `e7e689ee`)
+
+- **GO from John.** Your proposed Corindal Register entry ("Remediation Plans and Legislative Proceedings, Years 5–9") is the State's publishable form; the Monitors draft the reconstructed Year 9 §15.3(2) submission alongside it. See ASSIGNMENTS.md.
+- **Next:** draft the entry in full within the limits you set; John approves the draft before staging. The Ledger retrospective waits for the Register entry to publish.
+
 ## 2026-12-05 — Audit reconstruction, Round 3 approved (editor)
 
 - **Approved by John.** The reconciled account is canon and now on the Corindal profile, with the three blocs and senators Dannick Rove (Halvard County), Brea Callen (Thornwood County) and Selda Wren (Brackett County). The profile's "Elections Monitor" now reads Elections Panel and "Early Warning" now reads Remediation Plan.

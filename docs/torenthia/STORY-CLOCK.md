@@ -73,7 +73,7 @@ The election-season threads (fiscal votes, the Executive Monitor nomination, Lak
 ## Running in the background (no election deadline)
 
 - **Korda ratification (after the election; a campaign issue before it):** electorate verification open (NRS 091 authenticated LC-N1 to LC-N3); no final electorate, ballot language or date; Kelvant consent, the joint Monitor assessment and Senate ratification still required. Kelvant's Constitution does not say which institution would approve a transfer (news 148).
-- **Corindal audit reconstruction:** Round 1 in progress. The Monitors desk files Sundays, the Corindal desk Thursdays. Rounds 2 and 3 follow. John approves the reconciled account.
+- **Corindal audit reconstruction:** Round 3 account approved 2026-12-05. On 2026-12-10 John chose the publishable forms: the Monitors' reconstructed Year 9 §15.3(2) submission and a Corindal Register entry (Years 5–9), with the *Corindal Ledger* retrospective after the entry publishes. The desks draft; John approves each draft before staging. The Monitors' succession milestones come first.
 - **Elin Thoss:** working support stands at 266 (installation vote was 274). The election changes the arithmetic; only a named successor and an absolute Assembly majority removes her.
 - **Due dates already set:** MA State of the Economy report and the Judicial Pool quarterly return, both no later than Year 14, Month 5.
 - **Quiet or parked:** each has a row in the Arcs table above (Toren River, Corindal, the Supreme Court seats, Fair Start). Maren Sollis stays irregular, with no arc.

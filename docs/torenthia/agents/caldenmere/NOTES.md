@@ -18,3 +18,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Checks:** the sections hold against the Caldenmere constitution: §3.7 Sovereign Recourse overrides a specific State Senate veto only (65% of votes cast; 15% signatures in 60 days per the desk), §§1.8, 1.11, 5.3 and 5.4 on the tidegate. Both case outcomes are the desk's proposals, not history.
 - **Watch on the board:** Test 02 leans on §3.9 (the veto's publication to the Registry), which published test 01 already used; the card should say Test 02 turns on §§3.3, 3.5, 3.7 and 7.3, not re-argue §3.9. Test 02's "registered electorate baseline" is the State Election Office's certified statewide roll; confirm in the text before any draft. No new names are proposed.
 - **Next time:** nothing until John decides on the board.
+
+## 2026-12-10 — Caldenmere tests 02 and 03: approved by John and staged (inbox `0c72768a`)
+
+- John approved both drafts on 2026-12-10, including the desk's reading that §3.7's "total registered electorate" is the State Election Office's certified statewide roll on the day of the veto. Staged as `state-tests/caldenmere/caldenmere-test-02-the-sixty-days-ran-from-the-veto.html` (Year 4, Month 8) and `caldenmere-test-03-the-tidegate-and-the-towns-home-rule.html` (Year 11, Month 5).
+- **Edits:** "(proposed ...)" labels removed, since approval makes them canonical history; test 02 no longer leans on §3.9 (test 01's provision), as the 2026-12-03 note asked; test 03 says the Minister (not the Ministry) recommended, as §5.3 reads.
+- **New canon (historical, test only):** Galen Hurst (he), House of Districts member in Year 4; Ivo Thane (he), Salthaven homeowner in Year 11. Added to the registry and KNOWN-NAMES.
+
