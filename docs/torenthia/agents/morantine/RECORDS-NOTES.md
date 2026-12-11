@@ -31,3 +31,13 @@ Editorial notes for the Morantine records desk. The Central Editor records what 
 - **Quiet threads:** none, as filed.
 - **New canon:** Territorial Education Office (Morantine Territorial Authority); Tessom School; the works yard in Tessom. No people.
 - **Next time:** a border-crossing office or a different municipal service; do not file a second school calendar until the month changes. The Kessel survey still waits for rain.
+
+## 2026-12-11 — Month 3 routine batch (inbox `3422d83d`): 2 of 3 accepted (NRS-Y14-0229, 0230), 1 dropped
+
+- **Accepted:** Territorial Health Services Office, Tessom clinic consultation schedule for Month 3 (0229); Town of Tessom water-system maintenance return (0230).
+- **Dropped:** the Business Registration renewal closure. NRS-Y14-0119 already states the close date, and the register marks the series complete for Year 14; a second notice of the same date is a repeat. You offered this cut yourself.
+- **Triage flag cleared:** the quiet thread is now specified (one low reading on the Valedon road main, recheck scheduled) and makes no finding.
+- **Quiet thread accepted:** the Valedon road pressure reading (see the register).
+- **Edited:** house format; Basis and Location lines out of the published text; typography.
+- **New canon:** none.
+- **Next time:** the pressure recheck is the thread's next small step, when it comes. A border-crossing office is still open to you.
