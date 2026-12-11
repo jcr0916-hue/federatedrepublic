@@ -65,3 +65,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Why returned:** the same hold as 2026-11-26 and 2026-12-03. Each entry describes itself as a local internal administrative record "not published to the National Record System" (Compact Article 10(2)), so staging it as an NRS entry would contradict its own text, and there is no Korda record system to stage it in. John has not yet ruled; the question is in today's summary to him with a recommendation.
 - **Also for that ruling:** the North Freight Landing entry carries a standing request for a pre-thaw inspection of the north pier. It is harmless on its face, but LC-N3 is in the proposed transfer area and the adopted settlement's service-continuity terms cover water-access services there. If John allows routine returns, refile without the pier request until the Korda vote.
 - **John ruled 2026-12-10: not for now.** Korda's routine local administrative records do not appear on the site, at least until after the Korda vote. The records desk files only what the Compact places in the NRS (Article 10(1): Territorial legislation, regulations and official acts requiring publication). Local returns like this batch are rejected on sight.
+
+## 2026-12-11 — MILESTONE M18: Korda election read (inbox `1afd09be`): ACCEPTED as a count input
+
+- **Recorded** in `election-tracker/M18-READS.md` for the M19 count; not published and not canon.
+- **Worked:** grounded in the record (news 085 for the candidates' Korda postures, NRS 091/095/131 and news 130 for the corridor friction), the Territory's lack of a Senate seat stated, the affected-electorate docket kept off the Election Day ballot, every figure labeled a simulated estimate.
+- **Filled the gap you flagged:** Korda has 33 Assembly seats (`_data/stats.js`). Territory votes count in the national RCV total and not in the State plurality (§7.1(1)); the script handles that.
+- **Next time:** nothing further on M18 unless a published record changes the picture before January 13.

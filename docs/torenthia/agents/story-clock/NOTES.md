@@ -17,3 +17,10 @@ The Central Editor records what was folded into `STORY-CLOCK.md` and `DESK-CLOCK
 - **Beats:** none added. The Panel notice and the Executive Monitor term-end date are inside the Federal desk's election step 1; the correction-window close is the Federal GO assignment from the November 30 board; the fiscal staff estimates wait on the Fiscal Tracker. A Lake Varda session record stays a background suggestion.
 - **Watch:** Executive Monitor succession is still the thread slipping (term-end date and confirmation trigger unpublished); covered by Federal step 1. The Month 3 fiscal decision point and the election vote share the same weeks, so the window close and estimates should publish before Month 3 opens.
 - **Next time:** good report: "cannot verify" for Corindal, proposals as proposals, edits tied to sources. Note that nrsSeq 255 already included the December 3 records; the report's 209-255 gap is just the published batches.
+
+## 2026-12-11 — third update (inbox `67bd1289`; folded)
+
+- **Folded:** `STORY-CLOCK.md` "Updated" line (December 11; frontier nrsSeq 309, M04 staged as NRS 319); "What must be finished" rows 1 to 3 no longer call the window open or NRS 302 and 303 staged; the M04 to M06 and M16 cluster is a watch item. `DESK-CLOCK.md`: no change, as you said.
+- **Arcs:** A13 (Corindal audit reconstruction, open) added from John's December 10 choice of forms. A14 (remote voting after the election) added as parked: it comes from John's November 19 conversation in the election tracker, so it is a stated plan. A15 (documented poll) added as an `idea` for John to keep or drop. The §8.4 levy idea stays unlisted, as you recommended.
+- **Beats:** none added. M04 came in today (a day ahead of your plan), M05 and M06 are already the Federal desk's next milestones, M16 is assigned to all five desks, A12's rumor piece is with Partisan Media, and the Corindal drafts are already joint assignments after M08 and M11.
+- **Next time:** good report. Your frontier said nrsSeq 309 while STORY-STATUS still listed 303 in places; keep reading the frontier line, which is the one the editor maintains.
