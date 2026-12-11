@@ -12,3 +12,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 ## 2026-12-04 — run error (no filing)
 
 - The desk's planner reply was not valid JSON (a pitch plan for Rhovane State constitutional tests 02 and 03), so nothing was filed. Nothing to edit. The next run starts fresh; if the pitch returns, it is an idea for the Monday board and follows the same rules as the other State test pitches (Court outcomes stated as proposed).
+
+## 2026-12-11 — MILESTONE M18: Rhovane election read (inbox `d916950f`): ACCEPTED as a count input
+
+- **Recorded** in `election-tracker/M18-READS.md` for the M19 count; not published and not canon.
+- **Worked:** every number tied to the record and the State constitution; no Senate contest invented; the Executive Monitor line conditional and unnamed.
+- **Triage flags:** the length is fine for a read (the assignment asks for reasoning); the figures are labeled desk estimates, not published results, which answers the third flag.
+- **Seat count:** Rhovane has 21 Assembly seats (`_data/stats.js`).
+- **Next time:** refresh only if the Year 15 Senate class (M16) puts a Rhovane seat on the ballot.

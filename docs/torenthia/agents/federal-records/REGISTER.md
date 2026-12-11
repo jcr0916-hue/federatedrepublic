@@ -2,7 +2,7 @@
 
 Federal bodies that have filed routine NRS records, and their series. The Central Editor updates this when records are published. Desks: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **303**, latest reference **NRS-Y14-0215** (Year 14, Month 3; routine Month 2 entries end at NRS-Y14-0213).
+Published frontier at last update: nrsSeq **319**, latest reference **NRS-Y14-0231** (Year 14, Month 3).
 
 ## NRS Panel
 - **Administration / Records Administration.** Records-storage cabinet order **RP-13-118** (24 cabinets): contract modification (NRS-Y13-0707), first consignment of 12 accepted (0715), final 12 accepted (0722), final payment authorized with warranty in force (0728), placement and inventory tagging (0735). *Series complete; warranty open.*
@@ -14,6 +14,7 @@ Published frontier at last update: nrsSeq **303**, latest reference **NRS-Y14-02
 ## Public Record Access Service
 - Public reading-room catalogue reconciliation, link-and-index (NRS-Y14-0001; next sweep NRS-Y14-0064). *Recurring.*
 - Reading-room ventilation filter replacement, one afternoon closure, counters open (NRS-Y14-0116). *One-off facilities notice; no completion return needed.*
+- Reading-room staff training closure, one afternoon in Month 3, counters and document delivery open (NRS-Y14-0225). *One-off; no follow-up return.*
 
 ## Department of Health
 - Minister **Tomas Verel**. Departmental records officer **Nera Pell**, appointed from the civil service (NRS-Y13-0708).
@@ -30,13 +31,13 @@ Published frontier at last update: nrsSeq **303**, latest reference **NRS-Y14-02
 - Bridge deck and expansion-joint inspection award, western trunk route (0720).
 - Winter service equipment inventory at the depot serving the western trunk route, nothing needing service (NRS-Y14-0135). *New series; the depot is a facility detail, not a named place. Next: the depot's ordinary winter maintenance return, not another inventory.*
 - Quarterly bridge-inspection work-order reconciliation; two follow-up inspections rescheduled, no closure (0745). Follow-up measurements completed, no restriction, findings with the Service's engineering review (NRS-Y14-0063). Engineering review complete, no restriction, no repair ordered, work order closed (NRS-Y14-0115). *Series complete; a return follows only if a later inspection round or repair is ordered.*
-- Winter maintenance return at the western trunk-route depot: service checks done, nothing removed from service; the Unit S-4 spreader conveyor bearing is within limits and scheduled for replacement at the next service cycle (NRS-Y14-0150). *Follows the inventory (0135); the depot stays an unnamed facility detail.*
+- Winter maintenance return at the western trunk-route depot: service checks done, nothing removed from service; the Unit S-4 spreader conveyor bearing is within limits and scheduled for replacement at the next service cycle (NRS-Y14-0150). Next service cycle complete, S-4 bearing replaced as scheduled, nothing carried over (NRS-Y14-0227). *Follows the inventory (0135); the depot stays an unnamed facility detail.*
 
 ## Federal Maritime Maintenance Service
-- Westport harbor marker maintenance return (NRS-Y14-0002); next round completed the two carried-over paint and fastener items (NRS-Y14-0053); Month 2 round complete, nothing carried over (NRS-Y14-0088). *Federal navigational markers; recurring; nothing carried over.*
+- Westport harbor marker maintenance return (NRS-Y14-0002); next round completed the two carried-over paint and fastener items (NRS-Y14-0053); Month 2 round complete, nothing carried over (NRS-Y14-0088); Month 3 round complete, nothing carried over (NRS-Y14-0226). *Federal navigational markers; recurring; nothing carried over.*
 
 ## Federal Public Access Administration
-- Municipal service-desk accessibility equipment return (0741; Month 2 return NRS-Y14-0086, nothing removed from service). *Recurring.*
+- Municipal service-desk accessibility equipment return (0741; Month 2 return NRS-Y14-0086, nothing removed from service; Month 3 return NRS-Y14-0228). *Recurring.*
 - Public counter queue-system maintenance returns (0744; NRS-Y14-0052, one display unit replaced from spares).
 - District records office public-counter equipment renewal (NRS-Y14-0005).
 - Spare display-unit order restoring the spare-stock level, nothing installed (NRS-Y14-0136). *Series closed for Month 2; the next return needs a new round or a different system.*
@@ -71,5 +72,5 @@ Published frontier at last update: nrsSeq **303**, latest reference **NRS-Y14-02
 Details planted in routine records that might grow into storylines. The editor lists each accepted one here with the record that carries it. Continue an open thread only by small, ordinary steps.
 
 - **Archive Room 3 humidity logger** (NRS-Y14-0061). A brief reading above the normal band during filter work; the logger is to be checked for calibration before the next cycle. Next ordinary step: the calibration result, which may well be a faulty logger. Nothing about any record's condition is established.
-- **Unit S-4 spreader conveyor bearing (NRS-Y14-0150).** Within service limits, scheduled for replacement at the next service cycle. Next ordinary step: the replacement, reported in the next return. Anything beyond that (a deferral, a failure) needs a reason in the record and the editor.
+- **Unit S-4 spreader conveyor bearing (NRS-Y14-0150).** **Closed 2026-12-11:** replaced as scheduled at the next service cycle (NRS-Y14-0227). Within service limits, scheduled for replacement at the next service cycle. Next ordinary step: the replacement, reported in the next return. Anything beyond that (a deferral, a failure) needs a reason in the record and the editor.
 - **Archive Storage 7 retrievals (NRS-Y14-0193).** Two access events by the same departmental office in the quarter, both returned on schedule, nothing missing. Could grow into an ordinary records-retrieval question. Next ordinary step: the next quarterly reconciliation, which may simply show the same pattern or none. Nothing is decided and no wrongdoing is implied; do not name the office or add a finding.

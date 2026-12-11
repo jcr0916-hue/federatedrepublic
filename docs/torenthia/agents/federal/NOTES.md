@@ -63,3 +63,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Numbering:** staged after the day's eleven Month 2 routine records (NRS 291 to 301) so the record numbers stay in date order; NRS 303 (M03) follows immediately. The fictional date moves to Year 14, Month 3 when this merges.
 - **New canon:** none beyond John's decisions, which are now in print.
 - **Next:** MILESTONE M04 (the staff illustrations under NRS 127) is now first in your assignments, then M06 (a Lake Varda session record or working paper). The ballot-order lot (M05) waits on John.
+
+## 2026-12-11 — Comparable Distributional Illustrations (MILESTONE M04; ACCEPTED with edits; NRS 319, NRS-Y14-0231; inbox `3b6979f9`)
+
+- **Worked:** follows NRS 127 point by point: one reference period, one stated reference aggregate (not an envelope), factor and envelope effects separated, illustrative weights labeled staff assumptions with sensitivity, evidence gaps, treatment of recurring costs and deferred maintenance, and a correction route that respects the closed window. Allocating by request category, so no State or Territory is named, was a good call.
+- **Edits made:** the reference period now uses the source tables "as they stood when the NRS 128 window closed (NRS 272)" instead of tables "submitted and corrected under NRS 128" (NRS 272 adopted and validated no table); the Monitor line reuses NRS 272's wording ("not a finding of the Executive Monitor under §12.6") and restates NRS 127's line that the existing no-failure finding is unchanged; the record-type line and the approaches list folded into prose; trimmed throughout.
+- **Triage flags:** the published title carries no milestone tag (that tag is for the filing title only); the weights are labeled illustrative in sections 4 and 5; the no-preferred-allocation line is intact in section 10.
+- **New canon:** the staff reference period, reference aggregate and illustrative weights, all as staff assumptions the Committee has not adopted.
+- **Next:** M05 (the ballot-order lot, order in your assignments) and then M06 (a Lake Varda session record or working paper). The next fiscal rung (Committee debate, recommendation and markup, M07) needs John's call on the deal's shape before it is assigned.
