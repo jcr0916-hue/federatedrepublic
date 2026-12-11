@@ -224,7 +224,7 @@ Open:
 - how Korda forces a political choice
 - ordinary domestic governance separate from crisis material
 
-- **Planned (John 2026-12-10, not canon): Thoss the deal maker**: a Korda-Convention rumor piece first, then deal-making beats and a modest approval uptick; arc A12 in STORY-CLOCK, plan in POLITICAL-CHARACTER-PLANNING §12.
+- **Planned (John 2026-12-10, not canon): Thoss the deal maker**: a Korda-Convention rumor piece first, then deal-making beats and a two-point approval tick before the election (44% to 46%, within the margin of error; John 2026-12-11); arc A12 in STORY-CLOCK, plan in POLITICAL-CHARACTER-PLANNING §12.
 
 **Bundled ballot — planning and chronology guardrail:** the intended election package includes Assembly elections, the Legat Consul race, an EM confirmation vote and the Senate class then due. Published coverage and the structured clock establish **spring Year 14**, not Year 13, for the LC election; no exact date is established. §7.2 supplies different office cycles and leaves specific timing to statute. Establish the other races' applicable schedules and the confirmation trigger before publishing the complete bundle or broadening the clock's canonical scope. Do not imply that every Senate seat is being elected.
 
