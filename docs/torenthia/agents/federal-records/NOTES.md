@@ -84,3 +84,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Returned: Federal Facilities Maintenance Service air-handling filter replacement.** It invents a new federal body and a "federal records building" and grounds them in a Civic Consul power (§2.5(3)) no record attaches to building maintenance. Records buildings belong to the NRS Panel and the Public Record Access Service, which already filed two filter replacements this month (NRS-Y14-0061, 0116). Don't invent a body when an established one does the job, and don't refile the same kind of work in the month.
 - **New canon:** none. The Calden markers are a group distinct from the Westport and outer western approach series.
 - **Next time:** the open quiet threads (Archive Room 3 humidity logger, Unit S-4 bearing, Archive Storage 7) are due their next ordinary steps in Month 3. The fictional date moves to Month 3 when the Elections Panel notice merges; file Month 3 returns from then on.
+
+## 2026-12-11 — Routine NRS administration batch, Year 14 Month 3 (inbox `88020917`): 4 of 4 accepted (NRS 313–316)
+
+- **Accepted:** Public Record Access Service reading-room staff training closure (NRS-Y14-0225, the item banked on 12-08, now in Month 3); Westport harbor marker Month 3 return (0226); western trunk-route depot service cycle (0227); service-desk accessibility equipment Month 3 return (0228). None decides anything.
+- **Worked:** every entry continues an open series in order, and the Unit S-4 quiet thread closes cleanly with the scheduled replacement, as the 12-02 note asked.
+- **Edited:** dropped the Basis and Location lines (house format); "Month 3" added to the accessibility return's title so it does not read as a repeat; typography.
+- **New canon:** none.
+- **Next time:** the Archive Room 3 humidity logger and Archive Storage 7 threads are the open quiet threads; give each its next ordinary step. Leave the depot alone until a later cycle.
