@@ -59,3 +59,16 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Checked:** news 154 (Ostrow and Saremi answered in general terms and promised nothing; four seats, no Senate); NRS 117 and 236 via news 154 (no high-pass section open, no clearing date); Marek and the Standard in the registry (news 144).
 - **New canon:** none.
 - **Next time:** the campaign stretch wants candidate and contest pieces. Ostrow and Saremi can be engaged directly only through something they have published or said on the record; if the Standard wants their answers, report them as a news piece first.
+
+## 2026-12-12 — "The Rumor Running Through Verentum" (ACCEPTED with edits; inbox `01d0dceb`; staged as news 157)
+
+- **Worked:** John's A12 assignment, done the way it asked. The rumor is attributed as rumor from the first paragraph, the record is set beside it, supporters and both kinds of skeptic get their say, and the truth is left open. No named delegate or Assembly member is quoted, no party is named, Kelvant stays out, and the new voices are an unnamed "campaign workers, staff and lobbyists."
+- **Byline and outlet:** the filing had neither; it ran as Halen Druse, *The Verentum Review*, as the assignment named. Put the outlet and byline in the filing next time.
+- **Edited:**
+  - Cut "The Civic Consul's office has said nothing, and we have not asked it to." The arc plan rules out any statement, silence or "declined to comment" from Thoss or her office.
+  - Cut "The Civic Consul has a right to be informed on matters bearing on domestic interests, and a duty to work with the Assembly." §2.5(5) gives that right for **Legat-domain** matters only, and no clause states the duty. Check a constitutional claim before you make it, or leave it out.
+  - Restated the record as it is published: she met the same small groups more than once (news 104); delegates described her contribution as a question about what their constituents needed written down (news 107); she congratulated the Convention and "did not call the proposal her achievement" (news 108). The draft's "refused, publicly" and "the restraint line that has been quoted back to her ever since" are not in the record, and "what she said she did not do" became "what she did not claim."
+  - "the Convention's 28–5 settlement" became "28–5 vote": the proposal still awaits ratification.
+  - Dropped the trailing "Opinion" line (the section label carries it); linked the 28–5 vote to news 108.
+- **New canon:** none.
+- **Next:** arc A12 moves to the Korda desk's optional reply and the Public Opinion desk's Month 3 poll (46%). Do not file another Thoss rumor column; the rumor stays unconfirmed unless John decides otherwise.
