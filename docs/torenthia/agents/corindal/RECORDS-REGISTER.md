@@ -2,7 +2,7 @@
 
 Corindal bodies that have filed routine entries to the Corindal Register (State constitution §8.1), and their series. The Corindal Register and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **271**, latest reference **NRS-Y14-0183** (Year 14, Month 2).
+Published frontier at last update: nrsSeq **324**, latest reference **NRS-Y14-0236** (Year 14, Month 3).
 
 ## Town of Ardwell (State constitution §6.2)
 - Seasonal readiness checklist at the public works yard; no purchase, service or ordinance change (NRS-Y14-0125). *Seasonal.*
@@ -12,6 +12,7 @@ Published frontier at last update: nrsSeq **271**, latest reference **NRS-Y14-01
 
 ## Ardwell County Water Works (State constitution §6.1)
 - Monthly pump-station log reconciliation (11 stations and the elevated tank); High Street station relief valve replaced; meter-read routes posted (NRS-Y14-0077). *Recurring monthly.*
+- Month 3 reconciliation; one flagged pressure reading within range, no repair or interruption (NRS-Y14-0236).
 - Hydrant inspection schedule, High Street corridor first; no hydrant listed for repair (NRS-Y14-0126). *Recurring.*
 
 ## Corindal Development Commission (Article V)
@@ -20,9 +21,10 @@ Published frontier at last update: nrsSeq **271**, latest reference **NRS-Y14-01
 
 ## Corindal Register office (State constitution §8.1)
 - Monthly index update; public search index current through month end; staffed reading-room assistance weekdays 9:00 to 5:00; no prior entry changed (NRS-Y14-0180). *Recurring monthly.*
+- Month 3 index update, index current through Month 2; same hours; no prior entry changed (NRS-Y14-0235).
 
 ## State Auditor's office (State constitution §5.4(b))
-- Audit calendar: the audit of the Corindal Development Commission's accounts is scheduled to begin at the start of the coming month; no examination begun, no finding; date administrative (NRS-Y14-0181). *Scheduling only; keep it free of findings.* Named "State Auditor's office" to avoid a near-twin with Aldenmere's Office of the State Auditor.
+- Audit calendar: the audit of the Corindal Development Commission's accounts is scheduled to begin at the start of the coming month; no examination begun, no finding; date administrative (NRS-Y14-0181). *Scheduling only; keep it free of findings.* A Month 3 start notice was filed 2026-12-12 (inbox `d62491b1`) and held for John: see RECORDS-NOTES. Named "State Auditor's office" to avoid a near-twin with Aldenmere's Office of the State Auditor.
 
 ## Ardwell County School District (proposed local body; the State constitution does not establish school districts)
 - Winter bus-servicing schedule; no route or service change (NRS-Y14-0182). *Seasonal.*
