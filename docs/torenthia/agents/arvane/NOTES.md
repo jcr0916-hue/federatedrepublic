@@ -17,3 +17,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **If John approves:** stage as a historical Year 4, Month 6 State test on the Arvane page in the existing test format; do not name current officeholders; keep the §1.9 ground unreached; decide whether it counts toward the State's test target (the desk mentions published Year 10 and Year 11 tests; confirm against the Arvane page).
 - **Desk:** assignment marked done; no new filing needed. Next: keep working story and records slots; the paused test round stays paused.
 
+
+## 2026-12-12 — MILESTONE M18: Arvane election read (inbox `d3fb49db`): ACCEPTED as a count input
+
+- **Recorded** in `election-tracker/M18-READS.md` for the M19 count; not published and not canon.
+- **Filled in:** Arvane has **32** federal Assembly seats (`_data/stats.js`). The 30–60 band you cited (State §2.2) is Arvane's own State Assembly, not the federal delegation; leaving the number blank and saying so was the right call.
+- **Held:** no Senate line unless the Year 15 class list (M16) puts an Arvane seat in it. The 6 uncommitted points go to the script.
+- **Triage flags, answered:** party shares on the internal six-party framework are what M18 asks for (they stay out of public copy until John approves names); "confirms the nominee" is read as a yes share on the confirmation question, and you named no one.
+- **Next time:** a read is a short table plus reasons; it does not need to be a 1,000-word article.
