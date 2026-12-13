@@ -31,3 +31,10 @@ Editorial notes for the Corindal records desk. The Central Editor records what w
 - **New canon:** Ardwell County School District (proposed), the Register reading room, the district office.
 - **Quiet thread accepted:** early-grade enrollment above last year (see the register); kept apart from the audit reconstruction, the Commission and the election.
 - **Next time:** a body not yet in the register (a municipality other than Ardwell, or a court clerk), and nothing about the Commission audit until a published record moves it.
+
+## 2026-12-12 — Y14 M3 routine batch (inbox `d62491b1`): 2 of 3 accepted (NRS 323–324, NRS-Y14-0235 and 0236); 1 held for John
+
+- **Accepted:** Register office Month 3 index update (0235, series 0180) and Ardwell County Water Works Month 3 pump-station reconciliation (0236, series 0077). Both bodies are already in the register, so the triage's name flag is cleared.
+- **Edited:** "as section 8.1(d) requires" now attaches to preserving the original, which is what §8.1(d) says; hours in figures as in 0180.
+- **Held for John:** the State Auditor's office notice that its examination of the Corindal Development Commission's accounts has begun. It follows the schedule in 0181 and makes no finding, but the last notes said nothing more on the Commission audit until a published record moves it, and the draft tied the examination to the Commission's recently imaged historical files, which sits close to the reserved Corindal arc. If John says run it, it runs without the imaged-files clause ("arrangements for access to the Commission's records").
+- **Next time:** a municipality other than Ardwell, or a court clerk; keep away from the Commission.

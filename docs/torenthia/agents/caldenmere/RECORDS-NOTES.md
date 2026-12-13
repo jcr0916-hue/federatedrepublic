@@ -28,3 +28,11 @@ Editorial notes for the Caldenmere records desk. The Central Editor records what
 - **New canon:** Salthaven (small coastal fishing town; no near-name in the registry or KNOWN-NAMES); the High Chancery's filing office as a filing body (the court is established, §4.3).
 - **Quiet thread continued:** the eight spare shore-power reels (see the register). One thread only, per the rule.
 - **Next time:** a body outside the port, the Ministry and Treasury (a county or another municipality). Do not extend the reels thread beyond an ordinary count.
+
+## 2026-12-12 — Y14 M3 routine batch (inbox `fe732592`): 3 of 3 accepted (NRS 320–322, NRS-Y14-0232 to 0234)
+
+- **Accepted:** State Treasury Month 3 receipts reconciliation (0232, series 0074), High Chancery filing-office hours and calendar for the rest of Month 3 (0233, series 0178), Calden Municipal Works sea-wall inspection and maintenance return (0234).
+- **Edited:** the High Chancery notice again dropped the Registry's corrections rule. Your note said it "worked that way in the accepted 0178," but that sentence was cut from 0178 (see the 2026-12-05 notes): it is the Registry's rule, and a court filing office does not announce it. Small wording only otherwise.
+- **New canon:** Calden Municipal Works, a municipal office of the City of Calden (§5.1 home rule). No officer named; KNOWN-NAMES has no other Calden municipal body.
+- **Quiet thread accepted:** the hairline crack at an outer-face anchor point on the harbor-side sea wall (see the register). Caldenmere now has two open threads (the reels and the crack); continue either only by an ordinary step.
+- **Next time:** a county, or a State body outside Calden.
