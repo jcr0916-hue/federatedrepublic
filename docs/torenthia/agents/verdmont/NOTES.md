@@ -9,14 +9,6 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Fix before Round 3:** the body is about 700 words in prose, within the cap, but the "Notes for the editor" ledger came through as `[object Object]`, so the conflicts list and USE/HOLD/REVISE recommendation are missing. Refile the ledger (conflicts between the Compact and the published record, new names: none) with Round 2 if the editor asks for one.
 - **Watch:** "the competent authorities supplied that framework" is fine; keep it that vague. The Council design must not read as adopted until John decides the equality review.
 
-## 2026-12-01 — Territorial records batch (inbox `86a39a5b`): 3 of 3 accepted (NRS 234–236; first Verdmont records since NRS-Y14-0029)
-
-- **Accepted:** freight alternate-route plan filing window (NRS-Y14-0146), winter road equipment service return (0147), inspection return on access confirmation for one high-pass gate (0148). All continue the published high-pass closure schedule (NRS-Y14-0029) and decide nothing.
-- **Edited:** the desk proposed "Verdmont Territorial Record" as a record system. Territories file to the National Record System under their Compacts and none is established, so the entries carry "National Record System" and no jurisdiction tag. Changed "Mountain high-pass section (unidentified gate)" to prose that names no gate.
-- **Quiet thread accepted (0148):** a second unanswered request for access confirmation to one upper gate. It stays a coordination matter: no finding about the road or operator. Registered in the new `RECORDS-REGISTER.md`. Could grow into the spring-clearing access question in the desk's open "first question of spring" assignment.
-- **New canon:** none. No named people, places or outlets.
-- **Next time:** another high-pass entry should wait for a reply or the spring clearing plan; use other Territorial Authority bodies (a valley municipality, a Territorial health services office return).
-
 ## 2026-12-06 — The High Pass and the First Ballot Question (inbox `cb735b85`): ACCEPT with edits, staged as news 154 (worldSeq 201)
 
 - **What is new since the desk's last piece on this thread:** the transport office's second unanswered access request (NRS-Y14-0148) and the Authority's record that no pass is open (NRS-Y14-0146); the piece adds the Territory's first local outlet and two outside candidates asked about a Territory without a senator.
@@ -25,11 +17,4 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **New canon:** *The Verdmont Crier* (Territory outlet) and Sanne Korbas (reporter), both added to `_data/worldRegistry.json`; no near-names.
 - **Next time:** the GO asked for two candidates for the same Assembly seat and a dispatcher and shopkeeper; this draft used two outside candidates and no residents. It passed on a general question, but a follow-up should put a Verdmont resident or freight operator in front of the closure, and should not repeat candidate quotes. Verdmont has no qualified candidate in the record yet, and none may be created before a Panel notice.
 
-## 2026-12-08 — winter transport series (inbox `daf58059`): 3 of 3 accepted (NRS 282–284)
-
-- **Accepted:** equipment service recheck (NRS-Y14-0194), one freight alternate-route plan received (0195), third written request for high-pass gate access confirmation (0196). All name the National Record System; Verdmont has no record system of its own.
-- **Edited:** dropped the invented "Basis" and "Location" lines. The third request now says what the published record says: the first request went out in Month 1, the second is NRS-Y14-0148, and no response to either has been received (the filing said only that "earlier requests received no reply"). Added "No clearing date has been set." The recheck and the filing now cite NRS-Y14-0147 and 0146.
-- **Checked against news 154:** it reported two requests unanswered; this record is the next step and implies no wrongdoing, finding or deadline.
-- **Quiet thread:** the gate access request advances one step (register updated). A fourth request would repeat it; wait for a reply or the clearing plan.
-- **New canon:** none.
-- **Next time:** the three Month 2 series are advanced; leave the gate thread alone until something answers it, and try an ordinary Verdmont body other than the transport office.
+Records batches (the `verdmont-records` desk) are noted in [`RECORDS-NOTES.md`](RECORDS-NOTES.md), which is the file that desk reads. The 2026-12-01 and 2026-12-08 records notes moved there on 2026-12-13.

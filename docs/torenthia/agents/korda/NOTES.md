@@ -72,3 +72,7 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Worked:** grounded in the record (news 085 for the candidates' Korda postures, NRS 091/095/131 and news 130 for the corridor friction), the Territory's lack of a Senate seat stated, the affected-electorate docket kept off the Election Day ballot, every figure labeled a simulated estimate.
 - **Filled the gap you flagged:** Korda has 33 Assembly seats (`_data/stats.js`). Territory votes count in the national RCV total and not in the State plurality (§7.1(1)); the script handles that.
 - **Next time:** nothing further on M18 unless a published record changes the picture before January 13.
+
+## 2026-12-13 — Korda records desk paused (weekly operations review)
+
+- The records desk never read these notes (it reads `RECORDS-NOTES.md`). John's 2026-12-10 ruling is now in [`RECORDS-NOTES.md`](RECORDS-NOTES.md), and the records desk is paused in `desks.json` until John rules again after the Korda vote.
