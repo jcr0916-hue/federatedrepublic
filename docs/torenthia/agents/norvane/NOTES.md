@@ -12,3 +12,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Format note:** in a published story, cite a State section as "Section 5.6 of the State constitution", not "State §5.6": the release check reads every § in a news page as a federal provision and fails on a State section the federal text lacks.
 - **Next time:** do not return to Ostel Bay to report the ledger is still a draft. Come back when something moves (a State request for a housing-options list, a published §12.6 step, or a ledger entry the State acts on). The optional Argent Ridge citizen-initiative idea stays paused with the other Argent Ridge beats.
 
+
+## 2026-12-12 — MILESTONE M18: Norvane election read (inbox `1a8a21b8`): ACCEPTED as a count input
+
+- **Recorded** in `election-tracker/M18-READS.md` for the M19 count; not published and not canon. Norvane has **15** federal Assembly seats (`_data/stats.js`).
+- **Worked:** every figure is labeled a planning estimate, no nominee or Senate seat is invented, and the reasons rest on published Norvane texture (news 152, NRS 038).
+- **Triage flags, answered:** Carrow leading first preferences is a voter preference, not the ballot-order lot (M05), which is untouched. The SDA and the other party shares are the internal framework M18 asks for; they stay out of public copy until John approves names. The EM line is a conditional yes share and names no one.
+- **Held:** no Senate line unless M16 puts a Norvane seat in the Year 15 class.
+- **Next time:** a read is a short table plus reasons; it does not need to be a 1,000-word article.
