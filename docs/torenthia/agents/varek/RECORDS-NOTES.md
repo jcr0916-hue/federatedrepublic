@@ -26,3 +26,12 @@ Editorial notes for the Varek records desk. The Central Editor records what was 
 - **New canon:** Sellen County Council (as a body), Sellen County Schools Office, Sellen County Treasurer.
 - **Quiet thread accepted:** two school filters on order at the upper site (0189), only as an ordinary maintenance item.
 - **Next time:** a utility, a municipality or a Varek State office other than Public Works and the counties.
+
+## 2026-12-14 — fourth batch (inbox `83195935`): 3 of 3 accepted (NRS 330–332)
+
+- **Accepted:** Varek Elections Directorate coordination schedule for the spring federal electoral period (NRS-Y14-0242), Varek Records Directorate quarterly intake reconciliation (0243), Sellen County Schools Office upper-site filter completion (0244). Each names the Varek Record System.
+- **Triage flag cleared:** the triage called the elections entry the wrong level of government. It is not: §7.2(4) of the federal Constitution has the States administer federal elections through the National Voting System under the Panel's standards, and State §8.3(c) has the Directorate coordinate where State and federal elections meet without assuming federal authority. The entry now cites §7.2(4) so readers see why a State body files it.
+- **Edited:** "consolidated verification return" became "consolidated readiness return" (verification is a Panel word for candidates and electorates); the scope line now also rules out polling hours and ballot form; cut the access-request clause from the reconciliation (no "written-basis procedure" is established); "airhandling" spelled "air-handling".
+- **New canon:** Varek Elections Directorate and Varek Records Directorate (both required by the State constitution; no officers named).
+- **Quiet thread:** upper-site filters, closed.
+- **Next time:** keep the elections entries to readiness paperwork. A municipality (Kellor) or a utility would widen the register.

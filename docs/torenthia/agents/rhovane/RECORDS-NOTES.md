@@ -27,3 +27,12 @@ Editorial notes for the Rhovane records desk. The Central Editor records what wa
 - **New canon:** Lendower School District (two school buildings; no persons named).
 - **Quiet thread kept:** Lemmick Cove dock application (site visit scheduled). Advance only by small steps: never a permit, a denial or an access finding.
 - **Next time:** a utility or a municipal body away from the lake, and something that is not an inspection or a return on an open series.
+
+## 2026-12-14 — fourth batch (inbox `821a574f`): 4 of 4 accepted (NRS 326–329)
+
+- **Accepted:** Lake Varda Stewardship Office second-round sampling results logged (NRS-Y14-0238), Lendower School District heating part installed (0239), Rhovane Harbor Office Lemmick Cove site visit completed (0240), Lendower Municipal Council water-main flushing schedule (0241). Each names the Rhovane State Record.
+- **Triage flag cleared:** the real-world month names were only in the batch title; every entry is dated Year 14, Month 3. Keep batch titles to the in-world month too.
+- **Edited:** the sampling entry said the results were "recorded without a compliance finding", which reads as a clean result; it now says only that no finding was issued. Retitled it "second round" (the register calls these rounds, not quarters). Dropped "against the shoreline configuration" from the Lemmick Cove visit so it cannot hint at the access point. Cut the flushing notice's "changes no ... maintenance schedules" (it is one). Basis lines folded into the filing-body line as before.
+- **New canon:** the town's water service in Lendower (part of the town; unnamed).
+- **Quiet thread:** Lemmick Cove, site visit done, still under review. Let it rest for a few batches.
+- **Next time:** good batch. Try something that is not a completion of an open series: a new body or service away from the lake.
