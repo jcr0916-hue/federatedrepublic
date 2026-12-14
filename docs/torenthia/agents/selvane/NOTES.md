@@ -30,6 +30,6 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 
 - **Recorded** in `election-tracker/M16-BALLOT.md`; not canon and not published until John approves the batch (about December 20).
 - **Checked:** Weller County, Elm Ford and the Kelvant Road corridor are in the record (NRS 185, 289, 290; news 027); Selvane-3 as Thoss's former district matches news 027; Hadley is the only published Senate candidate; no State contest asserted. The new names have no exact collisions.
-- **For John's batch:** Halis Corwen is one letter from Corwin Hale (recommend another surname); Selvane-3 lists no incumbent (the record is silent on who has held Thoss's seat since Year 13 Month 9).
+- **For John's batch (resolved 2026-12-14):** the Senate candidate filed as Halis Corwen (one letter from Corwin Hale) is now **Halis Ashby**. Selvane-3's sitting member is **Greer Oakhurst** (she), elected in a special election in Year 13 Month 11 and not standing in the spring; the seat stays open on the ballot.
 - **Worked:** five Assembly and four Senate candidates with plain voter-guide lines, party labels kept as planning labels, Hadley reused.
 - **Next time:** file milestone ballot work as the assignment asks, short; a 900-word article isn't needed. Your M18 read waits until John approves this batch.

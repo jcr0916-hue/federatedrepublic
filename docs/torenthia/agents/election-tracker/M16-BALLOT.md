@@ -21,13 +21,13 @@ Internal planning only. Nothing here is canon or publishable until John approves
 | Tamsin Hadley (published: Pree Dispatch entry 1) | she | LRP | Continuity, constituent service, Selvane's place in the federal budget. Published background: a former county auditor in the next county over. |
 | Sera Lant | she | SDA | Teacher from a Weller County town; public schools, the social state, a Senate that answers to working families |
 | Dunn Erest | he | NRP | Former municipal finance officer; fiscal discipline, accountable spending, trimming the federal formula |
-| Halis Corwen | they | GRA (regional lean) | Farm conservation advocate; environment, rural renewal, water and soil |
+| Halis Ashby | they | GRA (regional lean) | Farm conservation advocate; environment, rural renewal, water and soil |
 
 **State contests:** none proposed. No State term-start dates or State electoral calendar are in the record, so the desk put nothing on the same day. Correct.
 
 **Editor's check (for John):**
 - No exact or near collision for Mellen, Prent, Corbe, Arland, Ondrell, Lant or Erest.
-- **Halis Corwen** is one letter from **Corwin Hale** (Dorven Ledger reporter, 25 mentions). Recommend a different surname before approval (for example, Halis Ashby, which is unused).
+- **Halis Ashby** was filed as Halis Corwen, one letter from **Corwin Hale** (Dorven Ledger reporter). Renamed by John's decision, 2026-12-14.
 - **Sera Lant** shares a first name with Sera Hallick (news 137, freight agent). Minor; fine to keep.
-- **Selvane-3 has no incumbent listed.** Thoss left the seat when she became Civic Consul (Year 13 Month 9); the record does not say whether it was filled. The proposal reads as an open seat. John to confirm, or the desk adds an incumbent.
+- **Selvane-3 incumbent (resolved 2026-12-14, John):** Greer Oakhurst (she) has held the seat since a §3.2(5) special election in Year 13 Month 11 and is not standing in the spring, so the open-seat ballot stands. She is canon but unpublished; a record or story may name her.
 - Hadley's party (LRP) is the desk's proposal; the published record gives her no party.
