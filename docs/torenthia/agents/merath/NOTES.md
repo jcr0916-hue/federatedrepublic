@@ -6,3 +6,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 
 - John marked the card GO on 2026-12-07: the General Assembly has designated **Reedford** as the seat of government by law (§12.4). The Reedford Municipal Office stays its own elected local government (§5.5), and hosting State institutions gives the town no authority over the State. Recorded in the story bible, the Merath profile and your brief's Established list.
 - Still open: the enabling law's title, date and number, and any property or transition arrangements. Your desk view's next fills (the Assembly's party balance, then the five Councillors) remain on the Missing list.
+
+## 2026-12-14 — MILESTONE M18: Merath election read (ACCEPTED as a count input; internal; inbox `ba1d1fef`)
+
+- **Worked:** shares sum to 100, the reasoning stays in Merath's own record (labor commonwealth, Westport freight, news 091), no nominee named, no Senate seat assumed.
+- **Recorded in M18-READS.md:** turnout 63%; Mak 31, Carrow 27, Sandris 24, Vael 18; the four transfer flows; about 60% confirm; party shares SDA 30, WSP 19, LRP 16, CRM 14, NRP 12, GRA 9; a conditional 55–45 Senate lean only if M16 puts Merath in the class.
+- **Triage flag cleared:** the paid election-day holiday is in Merath's State constitution (elections article, (c)); it is established, not new.
+- **Small fix for next time:** Vael is the Senator for Harren with a Varek/Harren northern voice; he is not "from Varek's borderlands".
+- **Next:** nothing from this read is canon.

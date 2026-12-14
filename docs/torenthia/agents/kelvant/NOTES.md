@@ -18,3 +18,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Edits made:** renamed Olenna Farr to Olenna Orrow (Lena Farr is a Korda resident in news 133), Tannis Rehl to Tannis Cobb (one letter from Casimir Rehn and Tomas Rell), Mael Kest to Mael Tarrow (near Kessa/Kessel) and the reporter Marl Dace to Joran Pike (one letter from Maren Dael); changed "State Assembly's nonpartisan legal staff" to "a lawyer who advises the State Assembly" (no such staff office is established); cut the "Silence is not an answer" line, the "That last point is the whole room" line and the closing "the argument has already begun" sentence, so it ends on the lists each office has started.
 - **New canon:** Joran Pike (reporter, *The Lakeland Gazette*), Mael Tarrow, Olenna Orrow, Tannis Cobb, Sora Iver (county counsel) and Lorvale County, all added to the registry (the county is not yet in KNOWN-NAMES; confirmed no twin among the listed counties).
 - **Next time:** keep Kelvant's approval open. Come back only when a published record moves the Korda ratification or a Kelvant body acts. Do not invent a committee, hearing or joint resolution; Tarrow's "joint resolution" is his view, not an established instrument.
+
+## 2026-12-14 — MILESTONE M18: Kelvant election read (ACCEPTED as a count input; internal; inbox `82fc26b9`)
+
+- **Worked:** grounded in the record (40 seats, news 003 lake security, news 148's open approval route, the Korda stances in news 085), names no Executive Monitor nominee, and keeps the Senate seat as an explicit assumption.
+- **Recorded in M18-READS.md:** turnout 61%; Sandris 28, Vael 26, Carrow 24, Mak 16, 6 uncommitted; the second-choice tendencies; about 70% confirm; Senate seat only if M16 puts Kelvant in the class (NRP lean).
+- **Adjusted:** the Assembly line was filed as a seat split, not vote shares; it is recorded as a hint for the count script, which sets seats. Next time give shares that sum to 100.
+- **Triage flags:** the length is fine for a read (the "finished article" flag is for pitches); the figures stay internal and never reach print.
+- **Next:** nothing from this read is canon. Your next open item is your choice of work.

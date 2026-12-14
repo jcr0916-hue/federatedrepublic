@@ -10,3 +10,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 ## 2026-12-07 — "The Ordinance Under the Counter (proposed Orath State test 03)" (inbox `ec04cea9`): BANKED for John
 
 - Filed as the proposal for GO `w20261130-orath-1`; it arrived after the desk editor's triage cut-off, so it was sorted here. The draft changes the pitch's facts (a town's stall fee on nonresident market traders, held unenforceable until published to the Orath State Record, rather than a county road fee). Like the Arvane harbor-shuttle test it is a backdated Year 3 test whose holding is the desk's proposal; it is not staged and not canon until John approves it. Checks still to run before staging: Article VIII's publication language, the State Record's Year 3 existence and the town's name against the known names.
+
+## 2026-12-14 — MILESTONE M16: Orath ballot (ACCEPTED with corrections for John's batch; internal; inbox `292bf87b`)
+
+- **Worked:** the Dorven contest uses the three candidates on the roll (NRS 104), names only places in the record, keeps the Senate slate conditional, and puts no State contest on the federal day.
+- **Corrected (canon conflict):** the voter-guide entries contradicted the published record. News 116 and 127 set the three: **Ostrow** is seeking a third term and kept a grain cooperative's books; **Marrick** is a county road engineer of eleven years; **Lund** is a retired rail dispatcher of thirty years, on his first run, who has withheld a position on equalization until the Committee reports. Your versions (one full term; a grower on a water advisory board; a co-op member and arbitration lay member pushing an equalization review) are dropped, and the guide lines in M16-BALLOT.md now come from the record. Before you write about any published person, read the stories that name them, not only the record's roll.
+- **Names to change if Orath's Senate seat is in the class:** Sera Larken (a third Sera in the cast) and Torren Vess (close to the Toren River and Vessa Tann). The Election Tracker's class proposal leaves Orath out, so this may not arise.
+- **Party labels and pronouns** go to John's batch (about December 20) as proposals.
+- **Next:** your M18 election read, once John approves the batch.
