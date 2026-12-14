@@ -13,3 +13,10 @@
 - **Beats assigned (suggestions, not firm):** a Selvane Senate-race piece (Tamsin Hadley, news 116) to the Selvane desk; a Harren home-State piece with Vael as context to the Harren desk, after its GO'd tests; a dry Aldenmere polling-place or practice-ballot step to the Aldenmere desk. Not assigned: the Executive Monitor confirmation explainer (better after M08 names a nominee) and the lot (already M05).
 - **No candidate pronoun or party drift.** Coverage balance (Harren 74 back, Aldenmere 70 back) is answered by the beats above.
 - **Resolved the same day:** John chose Aldenmere State Assembly. Corrected news 123 ("Vael and Sandris sit in the Senate"), news 150 (same grouping) and news 028 ("Senator Pell Sandris"); the Bible and registry already agreed. Campaign pieces may name his office from now on.
+
+## 2026-12-14 — Update, Year 14 Month 3 (worldSeq 204; inbox `f273f131`): READ, nothing to fold
+
+- **No correction to fold:** news 157 and NRS 319 move no election fact, as the report says. The ballot order now comes from NRS 325 (staged the same day in PR #552, Federal desk M05); `ELECTION-TRACKER.md` is updated in that PR, not here.
+- **M16 Senate class:** recorded in `M16-BALLOT.md` for John's batch, with the Harren (Vael running for Legat Consul with his seat up) and Caldenmere (Fenn's term count) checks.
+- **Conflict flag upheld:** the campaign-coverage assignment contradicted your charter. Withdrawn; the candidate pieces went to the home desks as suggestions (Rhovane for Mak is new; Harren, Aldenmere and Federal already had them). Your job stays the consistency check.
+- **Beats:** Harren (Vael) and Aldenmere (Sandris) already hold suggestions; Aldenmere's now allows a Sandris profile. Selvane's Hadley piece waits until John's December 20 batch settles the Senate field. A Morantine reaction to NRS 319 is suggested to the Morantine desk. The Executive Monitor explainer waits for M08.
