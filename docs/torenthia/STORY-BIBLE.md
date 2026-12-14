@@ -190,6 +190,7 @@ Sollis’s recurring students: **Deva**, **Orren**, and **Tor**.
 ### Civic Consul and ministers
 
 - **Elin Thoss** (she) — Civic Consul since Year 13, Month 9; formerly Assembly member for Selvane's third district.
+- **Greer Oakhurst** (she) — holds Thoss's former seat, Selvane-3, since a special election in Year 13, Month 11 (§3.2(5): special election within 90 days, no appointment; §2.6(2) vacated the seat when Thoss became Civic Consul). Former Elm Ford town council member; serves the remainder of the term and is not standing in the spring Year 14 election, so Selvane-3 is open. LRP affiliation is internal planning. Canon by John, 2026-12-14; not yet in a published record.
 - **Nadia Sorrel** (she) — Thoss's predecessor as Civic Consul; held the Aldenmere-9 Assembly seat before taking office; removed and replaced in one §2.6 vote, 274 to 198 (news 042). Not accused of any fault.
 - **Halden Rews** (he) — Minister for Territorial Infrastructure in the Thoss government; of Korda; ran the corridor authority that filed Korda's capacity requests for nine years (news 048).
 - **Renn Asdal** — RNN anchor (*The Asdal Report*); challenged Vael's Varek tributary speech on air.

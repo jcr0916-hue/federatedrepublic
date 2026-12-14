@@ -13,7 +13,7 @@ Selvane is the central heartland, a meeting place shaped by movement, exchange a
 
 ## Continuity cautions
 - The published Year 10, Month 3 appointment case names Governor Adela Renn and selected Administrator Leren Voss historically, not as verified current officeholders.
-- The bridge-maintenance reporting concerns Thoss's former Selvane-3 federal Assembly seat. Don't invent a State office for her; her federal office belongs to the Federal desk, though you may cover how Selvane sees her.
+- The bridge-maintenance reporting concerns Thoss's former Selvane-3 federal Assembly seat. Its sitting member is Greer Oakhurst (she), elected in a special election in Year 13 Month 11; she is not standing in the spring Year 14 election, so the seat is open. She is not yet in a published record. Don't invent a State office for her; her federal office belongs to the Federal desk, though you may cover how Selvane sees her.
 
 ## Established voices
 Ottoline Pree, a Weller County deputy registrar, writes dry, procedural Dispatches. Tamsin Hadley is the candidate for the open Selvane Senate seat. Your accepted candidate *Quiet Afternoon* shows the register.
