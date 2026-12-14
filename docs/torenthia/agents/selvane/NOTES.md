@@ -26,3 +26,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Routed:** idea-board as World-building; not edited. The constitutional anchors check out (State §25 Governor and Deputy Governor, §26 election, §27 political direction and professional administration, §28 Chief Administrator, §29 removal). The desk proposes Adela Renn (Governor) and Leren Voss (Chief Administrator) from the Year 10, Month 3 appointment case and Farren Kells (Deputy Governor) as new.
 - **For John at the card:** the two Year 10 names come from the Selvane State test page (a historical proposal, not a published record of sitting officers), so continuing them to Year 14 is the desk's proposal and not a continuity fact. The registry near-name check turns up two neighbors: Adela Renn is one letter from Adel Weyland (news 141), and the surname Voss is shared with Dara Voss (RNN). Both are unrelated people; if John says GO, either keep the first names as they are or move one of them. Use the existing "Office of the Chief Administrator" listing, not a parallel body. Nothing about party, term start or election is asserted.
 
+## 2026-12-13 — MILESTONE M16: PROFILE: Selvane ballot (inbox `4ca163ab`): ACCEPTED as a proposal for John's M16 batch
+
+- **Recorded** in `election-tracker/M16-BALLOT.md`; not canon and not published until John approves the batch (about December 20).
+- **Checked:** Weller County, Elm Ford and the Kelvant Road corridor are in the record (NRS 185, 289, 290; news 027); Selvane-3 as Thoss's former district matches news 027; Hadley is the only published Senate candidate; no State contest asserted. The new names have no exact collisions.
+- **For John's batch:** Halis Corwen is one letter from Corwin Hale (recommend another surname); Selvane-3 lists no incumbent (the record is silent on who has held Thoss's seat since Year 13 Month 9).
+- **Worked:** five Assembly and four Senate candidates with plain voter-guide lines, party labels kept as planning labels, Hadley reused.
+- **Next time:** file milestone ballot work as the assignment asks, short; a 900-word article isn't needed. Your M18 read waits until John approves this batch.

@@ -17,4 +17,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **New canon:** *The Verdmont Crier* (Territory outlet) and Sanne Korbas (reporter), both added to `_data/worldRegistry.json`; no near-names.
 - **Next time:** the GO asked for two candidates for the same Assembly seat and a dispatcher and shopkeeper; this draft used two outside candidates and no residents. It passed on a general question, but a follow-up should put a Verdmont resident or freight operator in front of the closure, and should not repeat candidate quotes. Verdmont has no qualified candidate in the record yet, and none may be created before a Panel notice.
 
+## 2026-12-13 — MILESTONE M18: Verdmont Territory election read (inbox `b76a9944`): ACCEPTED as a count input
+
+- **Recorded** in `election-tracker/M18-READS.md` for the M19 count; not published and not canon.
+- **Checked:** four federal Assembly seats (`_data/stats.js`), no Senate representation while a Territory (Compact Art. 12(1)), closures at first sustained snowfall (NRS-Y14-0029), no Verdmont candidate in the record (news 154). The nominee is not named. Nothing needed correcting.
+- **Held:** the four-seat sketch (GRA, LRP, NRP, SDA one each) is a hint for the script, not an allocation; the script and John's review of the totals decide seats.
+- **Worked:** a short, grounded read that labels every figure as the desk's input and asserts no second-choice majority.
+
 Records batches (the `verdmont-records` desk) are noted in [`RECORDS-NOTES.md`](RECORDS-NOTES.md), which is the file that desk reads. The 2026-12-01 and 2026-12-08 records notes moved there on 2026-12-13.
