@@ -32,7 +32,11 @@ Separate entries with a line `=== RECORD ===`. For each one give:
 - **Basis:** the authority in plain terms, citing a State constitutional section only where one applies (and keeping State and federal sections apart). Where the authority is ordinary administration under existing law, say so; never invent a statute, budget line or deadline.
 - **Record text:** 80–200 words in record voice: what was done, the quantities and identifiers that matter, what remains outstanding, and an explicit line on what the entry does **not** change. End with `End of record.`
 
+**Location** and **Basis** are for the editor's check and are never published: the editor removes both lines at staging, so a note saying they were dropped is routine, not a correction. Keep each to one line, and do not repeat them in the record text; the published page shows only the filing body, the record type and the record text.
+
 Do not assign reference numbers; the editor does.
+
+Each jurisdiction's records notes are in `RECORDS-NOTES.md` in its desk folder, which is the file this desk reads; the editor writes records decisions there, not in the story desk's `NOTES.md`.
 
 ## Before you file: check the register
 The returns this desk file most often are repeats. Before keeping an entry, find its series in `RECORDS-REGISTER.md` and in the published records you were given. If the newest line in that series already covers this month's step (a completion, a schedule, a calibration group, a quarterly return), the entry is a repeat: file the next step instead (for example the re-inspection the register lists for a later month), or file fewer entries. One or two good entries beat four with a repeat among them, and an empty batch with a note saying so is acceptable. Every entry carries its full record text; a title and blurb alone are returned. Use figures, award numbers, office names and place spellings only as a published record or the register gives them; if you need a new one, list it as proposed in your notes.

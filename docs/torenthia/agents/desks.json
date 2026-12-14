@@ -78,6 +78,7 @@
       ],
       "everyWeeks": 2,
       "records": {
+        "enabled": false,
         "days": [
           "thu"
         ]
