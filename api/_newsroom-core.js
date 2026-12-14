@@ -14,6 +14,8 @@ const GATEWAY_URL = 'https://ai-gateway.vercel.sh/v1/chat/completions';
 const KINDS = ['pitch', 'article', 'nrs-proposal', 'report', 'character', 'design', 'other'];
 const TRACKS = ['canon', 'idea', 'record'];
 const DAYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
+const KNOWN_NAMES_PATH = 'docs/torenthia/KNOWN-NAMES.md';
+const { nameFindings, storyPart, fixRequest } = require('./_newsroom-names.js');
 
 // A desk with "until": "YYYY-MM-DD" (temporary desks, such as the election tracker) stops
 // running after that UTC day. Without it a desk runs for as long as it is enabled.
@@ -368,6 +370,7 @@ async function runDesk(desk, { roster, env, fetchImpl, now, dryRun, ref = 'main'
   });
   usage.writer = { model, ...(w.usage || {}), ms: w.ms };
   let proposal;
+  let writerText = w.text;
   try { proposal = parseProposal(w.text); } catch (e) {
     // A reply that isn't valid JSON (an unescaped quote, a cut-off reply) used to fail the desk
     // outright, and a desk on a four-week cadence then lost its turn (Public Opinion, 2026-12-01).
@@ -381,9 +384,31 @@ async function runDesk(desk, { roster, env, fetchImpl, now, dryRun, ref = 'main'
       : 'Your reply could not be parsed as JSON. Send the same filing again as one valid JSON object with the same fields: escape every double quote and line break inside strings, no comments, no trailing commas. JSON only.' }];
     const w2 = await callModel(fetchImpl, { token, model, messages: repair, maxTokens, deskId: desk.id, timeoutMs: Math.min(left, WRITER_TIMEOUT_MAX_MS) });
     usage.writerRetry = { model, ...(w2.usage || {}), ms: w2.ms };
-    try { proposal = parseProposal(w2.text); } catch (e2) { throw new Error(`writer: ${why}; retry: ${e2.message}: ${w2.text.slice(0, 200)}`); }
+    try { proposal = parseProposal(w2.text); writerText = w2.text; } catch (e2) { throw new Error(`writer: ${why}; retry: ${e2.message}: ${w2.text.slice(0, 200)}`); }
   }
   if (proposal.skip) return { desk: desk.id, status: 'no-submission', reason: proposal.reason, usage };
+  if (proposal.kind === 'article') {
+    // Names check (ops review 2026-12-13): near-names, shared names and a missing byline were the
+    // editor's most common fix. One fix pass when the run has time; leftovers go to the editor.
+    if (!cache.has(KNOWN_NAMES_PATH)) cache.set(KNOWN_NAMES_PATH, await loadOptional(fetchImpl, KNOWN_NAMES_PATH, undefined, ref));
+    const knownNames = cache.get(KNOWN_NAMES_PATH) || '';
+    // Names already used in the desk's brief and sources (story bible, setup files) are established, not new.
+    // Notes are left out: they also record the names the editor rejected.
+    const knownText = [brief, ...deskSources.map((x) => x.text), ...writerSources.filter((x) => x.path !== KNOWN_NAMES_PATH).map((x) => x.text)].filter(Boolean).join('\n');
+    const check = (p) => nameFindings(storyPart(p.body), knownNames, { knownText });
+    let findings = check(proposal);
+    const left = RUN_BUDGET_MS - (Date.now() - startedMs);
+    if (findings.length && left >= WRITER_TIMEOUT_MIN_MS) {
+      const fix = [...writerMessages, { role: 'assistant', content: writerText.slice(0, 60000) }, { role: 'user', content: fixRequest(findings) }];
+      try {
+        const w3 = await callModel(fetchImpl, { token, model, messages: fix, maxTokens, deskId: desk.id, timeoutMs: Math.min(left, WRITER_TIMEOUT_MAX_MS) });
+        usage.namesFix = { model, ...(w3.usage || {}), ms: w3.ms, findings: findings.length };
+        const fixed = parseProposal(w3.text);
+        if (!fixed.skip && fixed.kind === proposal.kind) { proposal = fixed; findings = check(proposal); }
+      } catch { /* keep the first draft; the findings go to the editor */ }
+    }
+    if (findings.length) proposal.body = `${proposal.body}\n\nNames check (runner, before filing):\n${findings.map((f) => `- ${f}`).join('\n')}`.slice(0, 40000);
+  }
   if (ref !== 'main') proposal.sourceRefs = [`commit:${ref}`, ...proposal.sourceRefs].slice(0, 15);
   const receipt = await submitProposal(fetchImpl, { inboxUrl, key, proposal, authHeaders });
   return { desk: desk.id, status: 'submitted', id: receipt.id, key: receipt.key, title: proposal.title, kind: proposal.kind, usage };
@@ -450,7 +475,7 @@ function renderRunReport(result, now) {
   for (const r of [...rows].sort((a, b) => String(a.desk).localeCompare(String(b.desk)))) {
     const why = String(r.reason || r.error || '').replace(/\s+/g, ' ').slice(0, 500);
     const tokens = r.usage ? Object.values(r.usage).reduce((n, u) => n + (u && (u.completion_tokens || 0)), 0) : 0;
-    const secs = r.usage ? ['planner', 'plannerRetry', 'writer', 'writerRetry'].filter((k) => r.usage[k] && Number.isFinite(r.usage[k].ms)).map((k) => `${k} ${Math.round(r.usage[k].ms / 1000)} s`) : [];
+    const secs = r.usage ? ['planner', 'plannerRetry', 'writer', 'writerRetry', 'namesFix'].filter((k) => r.usage[k] && Number.isFinite(r.usage[k].ms)).map((k) => `${k} ${Math.round(r.usage[k].ms / 1000)} s`) : [];
     const meta = [tokens ? `${tokens} output tokens` : '', ...secs].filter(Boolean).join(', ');
     lines.push(`- **${r.desk}**: ${r.status}${r.title ? ` — ${r.title}` : ''}${why ? ` — ${why}` : ''}${meta ? ` (${meta})` : ''}`);
   }

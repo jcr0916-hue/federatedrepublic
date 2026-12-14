@@ -48,7 +48,7 @@ function fakeFetch({ planReply, writeReply, inboxStatus = 201, keyOk = true, exi
 
 const env = { AI_GATEWAY_API_KEY: 'gw', NEWSROOM_KEY_FEDERAL: 'fed-key' };
 const plan = { kind: 'article', workingTitle: 'T', angle: 'A', outline: ['one'], facts: [], newElements: [], cautions: [] };
-const draft = { kind: 'article', title: 'A Federal Story', summary: 'S', body: 'Body text.', sourceRefs: ['docs/torenthia/STORY-STATUS.md'], notesForEditor: 'New name: Ilse Marr.' };
+const draft = { kind: 'article', title: 'A Federal Story', summary: 'S', body: 'By Petra Vend · The Torenthian\n\nBody text.', sourceRefs: ['docs/torenthia/STORY-STATUS.md'], notesForEditor: 'New name: Ilse Marr.' };
 
 test('roster on main parses and every enabled desk has its files', () => {
   const roster = JSON.parse(fs.readFileSync(core.ROSTER_PATH, 'utf8'));
@@ -417,4 +417,57 @@ test('a planner that fails JSON twice fails the desk without a writer call', asy
   assert.match(out.results[0].error, /not JSON, twice/);
   assert.equal(calls.gateway.length, 2);
   assert.equal(calls.inbox.length, 0);
+});
+
+// Names check before filing (ops review 2026-12-13).
+const names = require('../api/_newsroom-names.js');
+const KNOWN = fs.readFileSync('docs/torenthia/KNOWN-NAMES.md', 'utf8');
+
+test('the names check flags near-names, shared names, avoided names and a missing byline', () => {
+  const f = names.nameFindings('Tannis Rehl met Director Lena Vane and Adela Renn.\nJorin Sandris waved.', KNOWN);
+  assert.match(f[0], /No byline/);
+  assert.ok(f.some((x) => /Tannis Rehl.*Casimir Rehn/.test(x)), 'one letter from a cast surname');
+  assert.ok(f.some((x) => /Lena Vane.*(shares|one letter)/.test(x)), 'shares a cast name');
+  assert.ok(f.some((x) => /Jorin Sandris.*avoid/.test(x)), 'avoided name');
+  assert.ok(!f.some((x) => /Adela Renn/.test(x)), 'a listed person is fine');
+});
+
+test('the names check leaves titles, bodies, possessives and headline words alone', () => {
+  const story = 'By Petra Vend · The Torenthian\n\nGovernor Rusk and Casimir Rehn’s office met the Calden Port Authority. Keeping Thoss in view, keeping the plan.';
+  assert.deepEqual(names.nameFindings(story, KNOWN), []);
+  assert.deepEqual(names.nameFindings('By Petra Vend\n\nTam Orrick spoke.', KNOWN, { knownText: 'Tam Orrick' }), [], 'a name the sources already use');
+});
+
+test('a story with a near-name gets one fix pass, and the fixed draft is filed', async () => {
+  const bad = { ...draft, body: 'By Petra Vend · The Torenthian\n\nTannis Rehl spoke.' };
+  const good = { ...draft, body: 'By Petra Vend · The Torenthian\n\nQuill Obrey spoke.', notesForEditor: 'Renamed Tannis Rehl to Quill Obrey.' };
+  let n = 0;
+  const { impl, calls } = fakeFetch({ planReply: plan, writeReply: null });
+  const wrapped = async (url, init = {}) => {
+    if (url.startsWith('https://ai-gateway.vercel.sh/')) {
+      const body = JSON.parse(init.body);
+      calls.gateway.push(body);
+      const isPlan = body.messages[1].content.includes('## Your task: plan, do not write');
+      const reply = isPlan ? plan : (n++ === 0 ? bad : good);
+      return Response.json({ choices: [{ message: { content: JSON.stringify(reply) } }], usage: { prompt_tokens: 10, completion_tokens: 5 } });
+    }
+    return impl(url, init);
+  };
+  const out = await core.runNewsroom({ env, fetchImpl: wrapped, now: MONDAY, only: 'federal' });
+  assert.equal(out.results[0].status, 'submitted');
+  assert.equal(calls.gateway.length, 3, 'planner, writer, one names fix');
+  assert.match(calls.gateway[2].messages.at(-1).content, /names check.*Tannis Rehl/s);
+  assert.equal(out.results[0].usage.namesFix.findings, 1);
+  const filed = calls.inbox[0].body.body;
+  assert.match(filed, /Quill Obrey/);
+  assert.doesNotMatch(filed, /Names check \(runner/);
+});
+
+test('findings the fix pass leaves are passed to the editor, and the desk still files', async () => {
+  const bad = { ...draft, body: 'Tannis Rehl spoke.' };
+  const { impl, calls } = fakeFetch({ planReply: plan, writeReply: bad });
+  const out = await core.runNewsroom({ env, fetchImpl: impl, now: MONDAY, only: 'federal' });
+  assert.equal(out.results[0].status, 'submitted');
+  assert.equal(calls.gateway.length, 3);
+  assert.match(calls.inbox[0].body.body, /Names check \(runner, before filing\):\n- No byline[\s\S]*Tannis Rehl/);
 });
