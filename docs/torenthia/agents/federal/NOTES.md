@@ -71,3 +71,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Triage flags:** the published title carries no milestone tag (that tag is for the filing title only); the weights are labeled illustrative in sections 4 and 5; the no-preferred-allocation line is intact in section 10.
 - **New canon:** the staff reference period, reference aggregate and illustrative weights, all as staff assumptions the Committee has not adopted.
 - **Next:** M05 (the ballot-order lot, order in your assignments) and then M06 (a Lake Varda session record or working paper). The next fiscal rung (Committee debate, recommendation and markup, M07) needs John's call on the deal's shape before it is assigned.
+
+## 2026-12-14 — Legat Consul Ballot-Order Lot Held and Order Recorded (MILESTONE M05; ACCEPTED with edits; NRS 325, NRS-Y14-0237; inbox `a24b60d2`)
+
+- **Worked:** exactly the order John's draw produced (Vael, Sandris, Mak, Carrow), cites only NRS 116 and NRS 302, and keeps the scope line tight. Leaving out §11.1(2) was right: this lot runs under the Panel's published standards, not as a constitutional selection lottery.
+- **Edits made:** recast in NRS 302's shape (two Whereas recitals with links, one numbered disposition, one scope paragraph); the numbered "Recitals / Operative disposition / Scope" headings folded into that form; trimmed the scope list (the "campaign-conduct status" item is not a thing any record has set).
+- **New canon:** the Legat Consul ballot order. Nothing else.
+- **Next:** M06 (a Lake Varda session record or delegation working paper) is now first, then M17 (the Panel's ballot form, listing the Legat Consul names in this order). M08 follows M06.

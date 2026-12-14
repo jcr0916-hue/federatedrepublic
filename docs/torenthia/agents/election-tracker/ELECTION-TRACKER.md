@@ -8,7 +8,7 @@ The living file for the Republic's election package. It records **only what has 
 
 - **Fictional date:** Year 14, Month 3, opened by the Elections Panel's first formal notice (NRS 302, NRS-Y14-0214). It does not advance further until a published record advances it.
 - **Electoral period and Election Day (NRS 302):** the spring Year 14 federal electoral period is opened by the Panel's notice; Election Day is **Year 14, Month 3, Day 24**. The notice prescribes no ballot form, casting method, polling hours or counting procedure.
-- **Ballot order:** not set. NRS 116 says it is "set by public lot" under the Panel's published standards; NRS 302 repeats that the lot is still to be held and sets no date, time or manner for it. A working worksheet at the Panel's counter lists the four qualified candidates above a blank "Order" column; staff disagree about how the blank should read, and no label rule exists (news 150).
+- **Ballot order (NRS 325, NRS-Y14-0237; staged 2026-12-14, pending John's merge):** the Panel records that the public lot under its published standards was held and fixes the Legat Consul order: **1. Tobias Vael, 2. Pell Sandris, 3. Seren Mak, 4. Ines Carrow.** Legat Consul contest only; no ballot form, casting method, polling hours, count or other contest's order. Before it, a working worksheet at the Panel's counter listed the four above a blank "Order" column (news 150). Order is not a preference or a forecast: never write it as one.
 - **Outcome:** none. No desk proposes or implies a winner; the Central Editor and John decide.
 
 ## Legat Consul race
@@ -38,7 +38,7 @@ The intended package (STORY-STATUS, bundled-ballot guardrail) is Assembly electi
 
 ## Open questions that block the full ballot
 
-1. The Legat Consul ballot-order lot: date, manner and result (milestone M05; John decided 2026-12-09 on a recorded random draw, already drawn and held in the Federal desk assignment until the lot record publishes).
+1. ~~The Legat Consul ballot-order lot~~: recorded in NRS 325 (staged 2026-12-14; milestone M05 done once merged).
 2. The Executive Monitor nominee (the Speakers' joint nomination or the lottery fallback, M08) and the Judicial Monitor's disclosure findings (M11).
 Settled by John (2026-12-10): Pell Sandris is an Aldenmere State Assembly member, not a federal Senator. News 123, 150 and 028 were corrected to match.
 

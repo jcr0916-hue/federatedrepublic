@@ -4,8 +4,6 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-- **MILESTONE M05 (after M04): the Legat Consul ballot-order lot, held and recorded (kind `nrs-proposal`, track `canon`).** Decided by John on 2026-12-09: the order is a recorded random draw. The Central Editor made the draw on 2026-12-09, and its result is the order to record: **1. Tobias Vael, 2. Pell Sandris, 3. Seren Mak, 4. Ines Carrow.** File one dry Elections Panel record that the public lot under the Panel's published standards (NRS 116, NRS 302) was held, stating that order for the Legat Consul ballot on Election Day. No ballot form, casting method or other contest's order; no comment on what the order means. (Milestone; assigned by the Central Editor 2026-12-09.)
-
 - **MILESTONE M06 (after M05): a Lake Varda conference session record or a delegation working paper (kind `nrs-proposal`, track `canon`).** The conference opened in Year 14, Month 1 with no agreed text. File one dry record of a working session, or a delegation's working paper, that moves the talks a step without agreeing a text, scheduling a signature or deciding ratification. Sunderland stays silent unless a published record says otherwise. (Milestone; assigned by the Central Editor 2026-12-09.)
 
 - **MILESTONE M08 (after M06): the Speakers' joint Executive Monitor nomination (kind `nrs-proposal`, track `canon`).** Decided by John on 2026-12-09: Assembly Speaker Marit Hosk and Senate Speaker Lucan Brandt jointly nominate **Edda Marsh** (she) from the Executive Monitor candidate pool (NRS 087; all seven found eligible in NRS 122) under §9.3. File one dry record filed jointly by both Speakers' offices, dated Year 14, Month 3, before Election Day (Day 24): the joint nomination, that the nominee goes to national confirmation on Election Day administered by the Elections Panel (NRS 302), and that the Judicial Monitor's findings on her disclosure record are published before the vote. It may say, in one plain line, that each office consulted the pool members and that the nomination is joint; do not publish either Speaker's earlier preference (Hosk leaned to Ilse Warrend, Brandt to Joren Tavish: background for later coverage, not for this record). Marsh is a career public auditor whose last post was chief examiner in a State audit office, never elected and never in a party role; give no State, age or policy view. No vacancy, no lottery (the fallback never starts), no disclosure findings, no ballot form. (Milestone; assigned by the Central Editor 2026-12-09.)
@@ -16,6 +14,7 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Done
 
+- MILESTONE M05, the Legat Consul ballot-order lot: filed 2026-12-14 as `a24b60d2`; staged as NRS 325 (NRS-Y14-0237), pending John's merge (see NOTES.md).
 - MILESTONE M04, the staff's comparable illustrations under NRS 127: filed 2026-12-11 as `3b6979f9`; staged as NRS 319 (NRS-Y14-0231).
 - MILESTONE M02, the Elections Panel's first formal notice: filed 2026-12-09 as `d944e78c`; staged as NRS 302 (NRS-Y14-0214), pending John's merge (see NOTES.md).
 - MILESTONE M01, the Joint Committee closes the source-table correction window: filed 2026-12-07 as `a871432f`; staged as NRS 272 (NRS-Y14-0184), pending John's merge (see NOTES.md).
