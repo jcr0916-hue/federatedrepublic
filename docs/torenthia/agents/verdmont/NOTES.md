@@ -33,3 +33,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Quiet thread:** the gate access request advances one step (register updated). A fourth request would repeat it; wait for a reply or the clearing plan.
 - **New canon:** none.
 - **Next time:** the three Month 2 series are advanced; leave the gate thread alone until something answers it, and try an ordinary Verdmont body other than the transport office.
+
+## 2026-12-13 — MILESTONE M18: Verdmont Territory election read (inbox `b76a9944`): ACCEPTED as a count input
+
+- **Recorded** in `election-tracker/M18-READS.md` for the M19 count; not published and not canon.
+- **Checked:** four federal Assembly seats (`_data/stats.js`), no Senate representation while a Territory (Compact Art. 12(1)), closures at first sustained snowfall (NRS-Y14-0029), no Verdmont candidate in the record (news 154). The nominee is not named. Nothing needed correcting.
+- **Held:** the four-seat sketch (GRA, LRP, NRP, SDA one each) is a hint for the script, not an allocation; the script and John's review of the totals decide seats.
+- **Worked:** a short, grounded read that labels every figure as the desk's input and asserts no second-choice majority.
