@@ -29,11 +29,11 @@ No law of this State, and no act of any State or local officer, may discriminate
 
 ### §1.4 Freedom of Expression, Conscience, and Assembly
 
-Every person may freely speak, write, and publish on all subjects. The people have the right peaceably to assemble and to petition the government for redress of grievances. The rights of conscience shall not be infringed, and no person shall be compelled to attend, erect, or support any place of worship, or to maintain any ministry, against their consent. These rights may not be restricted below the protections guaranteed by the Constitution of the Federated Republic.
+Every person may freely speak, write, and publish on all subjects. The people have the right peaceably to assemble and to petition the government for redress of grievances. The rights of conscience shall not be infringed, and no person shall be compelled to attend, erect, or support any place of worship, or to maintain any ministry, against their consent.
 
 ### §1.5 Right to Bear Arms
 
-Every person holds the right to keep and bear arms for lawful purposes including self-defense, consistent with the Constitution of the Federated Republic. The State may establish licensing and safety frameworks, provided that lawful ownership for self-defense remains available to every citizen and legal resident.
+Every person holds the right to keep and bear arms for lawful purposes including self-defense. The State may establish licensing and safety frameworks, provided that lawful ownership for self-defense remains available to every citizen and legal resident.
 
 ### §1.6 Security from Unreasonable Search and Seizure
 
@@ -53,11 +53,11 @@ Excessive bail shall not be required, nor excessive fines imposed, nor cruel or 
 
 ### §1.10 Property and Just Compensation
 
-Private property shall not be taken for public use without just compensation, determined by a process independent of the taking authority and consistent with the Constitution of the Federated Republic. No person shall be deprived of their property except by the judgment of their peers or the law of the land.
+Private property shall not be taken for public use without just compensation, determined by a process independent of the taking authority. No person shall be deprived of their property except by the judgment of their peers or the law of the land.
 
 ### §1.11 Freedom of Contract and Commerce
 
-The right to enter into lawful contracts, to engage in trade, and to pursue a lawful occupation is protected. The State may regulate commerce for the public health, safety, and welfare, but may not impose a burden on out-of-state goods, services, or persons greater than that imposed on its own, consistent with the Constitution of the Federated Republic.
+The right to enter into lawful contracts, to engage in trade, and to pursue a lawful occupation is protected. The State may regulate commerce for the public health, safety, and welfare, but may not impose a burden on out-of-state goods, services, or persons greater than that imposed on its own.
 
 ### §1.12 Labor Rights
 
@@ -65,7 +65,7 @@ Every worker in Corindal holds the right to organize, to bargain collectively th
 
 ### §1.13 Right to Transparency
 
-The people have the right to know how they are governed. All official acts of the State and its subdivisions shall be matters of public record. No governmental action shall be concealed from the people except upon grounds narrowly defined by law and subject to judicial review. The Corindal Register established in Article VIII gives effect to this right.
+The people have the right to know how they are governed. All official acts of the State and its subdivisions shall be matters of public record. No governmental action shall be concealed from the people except upon grounds narrowly defined by law and subject to judicial review.
 
 ### §1.14 Non-Derogation
 
@@ -143,7 +143,7 @@ The Governor shall:
 
 (b) During service as Acting Governor, a Senator's legislative and presiding powers are suspended, and that Senator shall not participate in State Senate proceedings. The State Senate shall elect another member to preside for that period.
 
-(c) The State Senate shall provide by law for further succession and for the determination and review of incapacity, consistent with the Constitution of the Federated Republic.
+(c) The State Senate shall provide by law for further succession and for the determination and review of incapacity.
 
 ### §2.7 Executive Departments
 
@@ -205,21 +205,19 @@ The legislative power of the State of Corindal is vested in the State Senate.
 
 (c) To be eligible for the State Senate, a person must be a qualified elector of the State, at least twenty-one years of age, and a resident of the district from which they seek election for at least one year prior to election.
 
-(d) Elections to the State Senate shall be held concurrently with elections for the federal Assembly, unless the State Senate by law establishes a different schedule consistent with the Constitution of the Federated Republic.
+(d) Elections to the State Senate shall be held concurrently with elections for the federal Assembly, unless the State Senate by law establishes a different schedule.
 
 ### §3.4 Organization
 
-(a) The Lieutenant Governor shall preside over the State Senate and shall have no vote except to break a tie.
+(a) The State Senate shall elect a President Pro Tempore from among its members, who shall preside in the absence of the Lieutenant Governor and shall serve as Acting Governor when the line of succession so requires.
 
-(b) The State Senate shall elect a President Pro Tempore from among its members, who shall preside in the absence of the Lieutenant Governor and shall serve as Acting Governor when the line of succession so requires.
+(b) A majority of the authorized membership constitutes a quorum to do business.
 
-(c) A majority of the authorized membership constitutes a quorum to do business.
+(c) The State Senate shall determine its own rules of procedure, may compel the attendance of absent members, and may punish its members for disorderly conduct.
 
-(d) The State Senate shall determine its own rules of procedure, may compel the attendance of absent members, and may punish its members for disorderly conduct.
+(d) The State Senate may, with the concurrence of two-thirds of its authorized membership, expel a member.
 
-(e) The State Senate may, with the concurrence of two-thirds of its authorized membership, expel a member.
-
-(f) For purposes of this Constitution, the authorized membership of the State Senate is the number of seats established under §3.2(b), whether or not every seat is filled. Unless this Constitution expressly provides otherwise, any requirement stated as a majority or fraction of the State Senate is calculated from that authorized membership. A member disqualified from voting in a particular proceeding does not thereby reduce a threshold expressly based on authorized membership.
+(e) For purposes of this Constitution, the authorized membership of the State Senate is the number of seats established under §3.2(b), whether or not every seat is filled. Unless this Constitution expressly provides otherwise, any requirement stated as a majority or fraction of the State Senate is calculated from that authorized membership. A member disqualified from voting in a particular proceeding does not thereby reduce a threshold expressly based on authorized membership.
 
 ### §3.5 Legislative Process
 
@@ -251,7 +249,7 @@ The legislative power of the State of Corindal is vested in the State Senate.
 
 ### §3.8 Campaign Finance
 
-The State Senate shall by law regulate campaign contributions and expenditures for State office, consistent with the disclosure and prohibition requirements of the Constitution of the Federated Republic.
+The State Senate shall by law regulate campaign contributions and expenditures for State office.
 
 ### §3.9 Investigations
 
@@ -339,8 +337,6 @@ The State recognizes that the prosperity of its people depends upon the wise dev
 
 (e) The Governor shall designate one member as Chair, who shall serve as Chair at the pleasure of the Governor.
 
-(f) The Commission may not be abolished except by constitutional amendment under Article VII.
-
 ### §5.3 Powers of the Commission
 
 The Commission may:
@@ -381,7 +377,7 @@ The Commission may:
 
 ### §5.6 Development Zones
 
-The State Senate may by law authorize counties and municipalities to offer tax incentives for economic development within their jurisdictions, and may authorize the Commission to designate Development Zones under general statutory standards. Each Development Zone shall be geographically and temporally defined and publicly designated. Special tax, regulatory, or infrastructure provisions within a Zone must be authorized by law and remain subject to this Constitution and the Constitution of the Federated Republic. The Commission may not waive or suspend State law except to the extent a law expressly authorizes the category and limits of such variation.
+The State Senate may by law authorize counties and municipalities to offer tax incentives for economic development within their jurisdictions, and may authorize the Commission to designate Development Zones under general statutory standards. Each Development Zone shall be geographically and temporally defined and publicly designated. Special tax, regulatory, or infrastructure provisions within a Zone must be authorized by law. The Commission may not waive or suspend State law except to the extent a law expressly authorizes the category and limits of such variation.
 
 ---
 
@@ -415,7 +411,7 @@ The State Senate may by law authorize counties and municipalities to offer tax i
 
 ### §6.4 Local Elections
 
-Elections for county and municipal offices shall be conducted by the State in accordance with uniform standards prescribed by law and the National Voting System requirements of the Constitution of the Federated Republic. Results and certifications shall be published to the Corindal Register, and election disputes shall be subject to judicial review.
+Elections for county and municipal offices shall be conducted by the State in accordance with uniform standards prescribed by law and the National Voting System requirements of the Constitution of the Federated Republic. Election disputes are subject to judicial review.
 
 ---
 
@@ -459,7 +455,7 @@ The following institutions may not be abolished, suspended, or materially displa
 
 ### §8.1 The Corindal Register
 
-(a) There shall be a Corindal Register, which shall be the permanent public repository of all official acts of the State and shall be maintained in a manner compatible with the National Registry System as required by the Constitution and laws of the Federated Republic.
+(a) There shall be a Corindal Register, which shall be the permanent public repository of all official acts of the State and shall be maintained in a manner compatible with the National Record System as required by the Constitution and laws of the Federated Republic.
 
 (b) The following shall be published to the Corindal Register:
 
