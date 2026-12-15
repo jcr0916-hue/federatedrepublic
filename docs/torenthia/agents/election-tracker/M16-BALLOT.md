@@ -70,3 +70,19 @@ Eight seats (about a third of 24; two per State, staggered, §3.5). **Locked by 
 - **Caldenmere**: Aldous Fenn has served eleven years; if this is his seat, the §3.5(2) two-term limit may apply. Confirm his class and term count before any piece names it.
 - **Count reads**: Varek and Kelvant both assumed a seat in their M18 reads; under this list both drop. Rhovane, Norvane, Arvane and Merath gave no Senate read and would need one.
 - Nothing about the class is canon until John approves it and a Panel record publishes it.
+
+## Solara (inbox `ee9b6a2f`, filed 2026-12-15)
+
+**Featured federal Assembly district: the Ostara district**, three seats (proportional ranked choice, §3.2): Ostara, its harbor wards and the nearer island settlements on the Ostara–Westport route. Five candidates qualified, in filing order (NRS 109); that is not the ballot order. Solara has 9 federal Assembly seats (`_data/stats.js`). No Senate seat while a Territory (Compact Article 2(6)), and no territorial contest on Election Day.
+
+| Candidate | Pronouns | Proposed party | Voter-guide line |
+|---|---|---|---|
+| Ilka Saremi (incumbent; news 119, 154) | she | SDA | Dependable ferry and island services, island public services, a steady hand on the Statehood path without promising an audit result |
+| Anse Dorvallo | he | LRP | Ostara waterfront commerce; port and transport infrastructure that doesn't overpromise; local fiscal capacity |
+| Mira Tollan | she | GRA | Coastal stewardship: marine ecology, the working harbor and fishing water; decisions made by island councils |
+| Joss Brenner | he | NRP | Maritime safety and harbor rules; established island institutions; close watch on the Territory's budget |
+| Teo Varrin | they | WSP | Ferry and port labor conditions; housing for island workers near the terminals; participatory local services |
+
+**Editor's check (for John):**
+- All five names are published (NRS 109); no collisions. Pronouns and parties are the desk's proposals. News 155 removed pronouns for Saremi because none was established, so "she" becomes canon only with the batch.
+- Recommend approving as filed. The Ostara race is the only multi-member featured contest, which gives the guide a proportional ranked-choice example beside the single-seat Dorven and Selvane-3 races.
