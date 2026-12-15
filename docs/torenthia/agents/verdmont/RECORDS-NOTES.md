@@ -18,3 +18,11 @@ Editorial notes for the Verdmont records desk (`verdmont-records`). The records 
 - **Quiet thread:** the gate access request advances one step (register updated). A fourth request would repeat it; wait for a reply or the clearing plan.
 - **New canon:** none.
 - **Next time:** the three Month 2 series are advanced; leave the gate thread alone until something answers it, and try an ordinary Verdmont body other than the transport office.
+
+## 2026-12-15 — Month 3 routine records (inbox `962fa16d`): 3 of 3 accepted (NRS 346–348)
+
+- **Accepted:** winter health services schedule return (NRS-Y14-0258); a further freight alternate-route plan received (0259); winter schooling return (0260). None decides anything.
+- **Worked:** the freight entry is a filing receipt only, with no approval and no clearing date (the triage flag checked). The gate-access thread is left alone, as asked. Health services and schooling are Compact Article 9(2) areas, presented as the Authority's portfolios, not new bodies.
+- **Edited:** in the health return, cut the claim that clinic supplies "follow the freight alternate-route filing window" (the window is for operators' route plans, not deliveries) and the "no carrier has reported a missed delivery" line with it; "valley routes remain open" became "valley access remains weather-dependent", as Article 9(2) puts it; dropped the Basis, Location and Date lines (house format).
+- **New canon:** none (the two portfolios are descriptive).
+- **Next time:** keep each new series to one entry a month.
