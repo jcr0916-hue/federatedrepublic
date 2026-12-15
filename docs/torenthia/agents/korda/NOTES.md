@@ -76,3 +76,9 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 ## 2026-12-13 — Korda records desk paused (weekly operations review)
 
 - The records desk never read these notes (it reads `RECORDS-NOTES.md`). John's 2026-12-10 ruling is now in [`RECORDS-NOTES.md`](RECORDS-NOTES.md), and the records desk is paused in `desks.json` until John rules again after the Korda vote.
+
+## 2026-12-15 — Pitch: "The Delegates' Work, Whatever Happened in the Corridors" (inbox `42c217c3`): CLEARED TO DRAFT (A12 reply)
+
+- **Worked:** the right answer to news 157 from Korda's side: the adopted text (NRS 086) and the delegates' published positions (news 107, 151), Korda voices at Varenne Station, no new quotes from Mire, Rell or Orin, and the rumor left open.
+- **Routing:** the triage sent it to the idea board, but John's A12 plan already calls for this optional reply, so it is cleared here rather than waiting for a Monday card. Draft it after the GO item now in ASSIGNMENTS ("Korda keeps its tables local"), which John marked GO on 2026-12-14.
+- **Fix in the draft:** the pitch says NRS 086 "is what the affected districts will be asked to ratify." The affected electorate and any vote are not set; say "if and when the affected voters are asked." No vote date, ballot wording, Kelvant approval or Senate step.

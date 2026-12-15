@@ -32,6 +32,8 @@ Document fields: `week` (the Monday, `YYYY-MM-DD`), `order` (number within the w
 
 Decisions and assignments, newest first, one line each: date, desk, idea, decision, what was assigned.
 
+- 2026-12-15 · Korda desk · The correction window closes; Korda keeps its tables local (`w20261214-korda-1`, inbox `24a11744`) · **GO** (John, 2026-12-14) · assigned to the Korda desk as a canon article with the ending updated for NRS 272 and NRS 319; the Fiscal Equalization Tracker notes it on publication. Separately, Korda's new pitch answering news 157 (inbox `42c217c3`) is A12 work John already planned, so it was cleared to draft instead of carded.
+
 - 2026-12-14 · Monday board: 1 new card, `w20261214-korda-1` (Korda, "The correction window closes; Korda keeps its tables local", inbox `24a11744`), noted as needing an updated ending now that NRS 319 is out. No GO cards awaiting assignment. The week's other desk filings were milestone work (M16, M18) routed to the editor, not the board.
 - 2026-12-10 · Corindal desk · publishable form for the audit reconstruction (inbox `e7e689ee`) · **GO** (John): the Corindal Register entry and the Monitors' reconstructed Year 9 §15.3(2) submission are assigned to the two desks as drafts for John's approval; the *Corindal Ledger* retrospective follows the Register entry.
 - 2026-12-10 · Caldenmere tests 02 and 03 (`w20261207-caldenmere-1`, inbox `0c72768a`) · full drafts **approved by John** and published as State tests, with the desk's §3.7 electorate reading (the certified roll on the day of the veto). New historical names: Galen Hurst, Ivo Thane.

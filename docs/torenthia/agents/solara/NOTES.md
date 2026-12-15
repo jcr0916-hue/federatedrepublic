@@ -21,3 +21,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Worked:** the desk's Round 1b reconciliation. It adopts the editor's two wording choices ("historic civic center"; "the federal Assembly seats", no nine-seat count), names no instrument, date, vote or signatory, leaves the capital bid and the Marisvia claim out and keeps the ferry records out. No conflict with the Round 3 draft.
 - **Recorded** in the Round log of `agents/COMPACT-BACKGROUND.md`; Solara's page still waits on John's Round 3 decision.
 - **Next time:** no further Compact background until John decides Round 3.
+
+## 2026-12-15 — MILESTONE M16: Solara ballot (LISTED for John's M16 batch; internal; inbox `ee9b6a2f`)
+
+- **Worked:** the Ostara three-seat contest uses the five candidates already published in NRS 109, in filing order and clearly not as ballot order; no Senate line (Compact Article 2(6)) and no territorial election on the day; the Statehood Audit is kept out of the ballot's reach, as Compact Article 11(2) has it. No new names.
+- **Listed in M16-BALLOT.md:** pronouns and party labels as proposed (Saremi she SDA; Dorvallo he LRP; Tollan she GRA; Brenner he NRP; Varrin they WSP), with the voter-guide lines trimmed to one line each. Party labels stay out of print until John approves them.
+- **Unchecked claim:** "the Territorial Assembly's own four-year cycle is fixed by territorial law" is not in the Compact's text; it stays out of any published guide.
+- **Next:** M18 (your election read) once John approves the batch.
