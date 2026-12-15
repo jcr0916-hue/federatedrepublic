@@ -40,7 +40,7 @@ No law of this State, and no act of any State or local officer, may discriminate
 
 ### §1.5 Freedom of Expression and Conscience
 
-Every person may freely speak, write, publish, and peaceably assemble. Freedom of conscience is inviolate; no person may be compelled to profess any belief or to support any religious institution. No State or local government may discriminate on the basis of viewpoint, belief, or lawful expression. Any otherwise lawful restriction affecting these freedoms is subject to §1.3.
+Every person may freely speak, write, publish, and peaceably assemble. Freedom of conscience is inviolate; no person may be compelled to profess any belief or to support any religious institution. No State or local government may discriminate on the basis of viewpoint, belief, or lawful expression.
 
 ### §1.6 Right to Keep and Bear Arms
 
@@ -52,11 +52,11 @@ Private property is inviolable. No property shall be taken for public use withou
 
 ### §1.8 Freedom of Contract
 
-Every person has the right to enter into lawful contracts and to have those contracts enforced. The State shall not impair the obligation of contracts. Parties are presumed to understand and accept the terms to which they agree. Government may interfere with a contract only under generally applicable law addressing fraud, duress, coercion, incapacity, illegality, or comparable abuse, and any such interference remains subject to §1.3.
+Every person has the right to enter into lawful contracts and to have those contracts enforced. The State shall not impair the obligation of contracts. Parties are presumed to understand and accept the terms to which they agree. Government may interfere with a contract only under generally applicable law addressing fraud, duress, coercion, incapacity, illegality, or comparable abuse.
 
 ### §1.9 Freedom of Commerce
 
-Every person has the right to engage in any lawful business, trade, occupation, or profession. Licensing or prior governmental permission may be required only where reasonably necessary to protect rights, health, safety, prevent fraud, or address comparable substantial public harm, and only through the least burdensome reasonably available means. Neutral registration, disclosure, or tax-filing requirements are not by themselves licensing, but remain subject to this Constitution. The State shall not create monopolies or grant exclusive privileges to favored enterprises.
+Every person has the right to engage in any lawful business, trade, occupation, or profession. Licensing or prior governmental permission may be required only where reasonably necessary to protect rights, health, safety, prevent fraud, or address comparable substantial public harm, and only through the least burdensome reasonably available means. Neutral registration, disclosure, or tax-filing requirements are not by themselves licensing. The State shall not create monopolies or grant exclusive privileges to favored enterprises.
 
 ### §1.10 Security from Unreasonable Search
 
@@ -76,7 +76,7 @@ The enumeration of certain rights in this Constitution shall not be construed to
 
 ### §1.14 Social State Floor
 
-The people of Arvane are entitled to access the social state systems of the Federated Republic as guaranteed by Article XII of the Republic's Constitution. Arvane honors that floor. This Constitution creates no additional State constitutional entitlement to social services beyond what the Republic requires; the people of Arvane prefer voluntary exchange and private charity where government provision is not constitutionally required.
+The people of Arvane are entitled to access the social state systems of the Federated Republic as guaranteed by Article XII of the Republic's Constitution. This Constitution creates no additional State constitutional entitlement to social services beyond what the Republic requires.
 
 ---
 
@@ -152,9 +152,7 @@ The legislative power of the State of Arvane is vested in a Legislature consisti
 
 (b) No bill may receive final passage until its full text has been available to members and the public for at least three days. A substantial amendment resets the period.
 
-(c) A bill passes by majority of votes cast while a quorum is present unless this Constitution requires a higher threshold.
-
-(d) Every enacted law shall be published to the Arvane State Record.
+(c) A bill passes as an ordinary question under §2.6(c) unless this Constitution requires a higher threshold.
 
 ### §2.8 Compensation
 
@@ -184,7 +182,7 @@ The Legislature may not:
 
 (b) An appropriation necessary for the current operation of government may take effect at an earlier date stated in the law.
 
-(c) By two-thirds of its full authorized membership, the Assembly may find an immediate public necessity and specify an earlier effective date. The finding shall be stated in the law and published to the Arvane State Record.
+(c) By two-thirds of its full authorized membership, the Assembly may find an immediate public necessity and specify an earlier effective date. The finding shall be stated in the law.
 
 ---
 
@@ -224,7 +222,7 @@ The Governor shall:
 
 (b) Within ten days of presentment, the Governor may sign the bill or return it with written objections. The objections shall be published to the Arvane State Record.
 
-(c) A returned bill becomes law if repassed by the vote otherwise required for its passage. The Governor's veto is advisory, not absolute.
+(c) A returned bill becomes law if repassed by the vote otherwise required for its passage.
 
 (d) If the Governor neither signs nor returns a bill within ten days, it becomes law without signature.
 
@@ -237,8 +235,6 @@ The Governor shall:
 (b) The Lieutenant Governor is a part-time constitutional officer. The office is principally civic and intergovernmental and shall coordinate communication and voluntary cooperation between the State and its counties as provided by law. The Lieutenant Governor has no authority to command a county except as expressly provided by this Constitution or valid law.
 
 (c) The Lieutenant Governor may perform ceremonial and representative duties assigned by law or delegated by the Governor.
-
-(d) The Lieutenant Governor has the limited legislative tie-breaking authority provided by §2.6(d).
 
 ### §3.6 Gubernatorial Succession and Incapacity
 
@@ -264,9 +260,9 @@ The Governor shall:
 
 (e) The Secretary of Elections administers State elections and performs the duties assigned by Article VI.
 
-(f) The State Treasurer administers the State Treasury, has custody of public funds, and performs the fiscal reporting duties assigned by Article VII.
+(f) The State Treasurer performs the duties assigned by Article VII.
 
-(g) The State Controller independently audits State accounts and expenditures, certifies constitutional fiscal calculations and compliance, and performs the duties assigned by Article VII.
+(g) The State Controller performs the duties assigned by Article VII.
 
 ### §3.8 Vacancies in Independently Elected Offices
 
@@ -412,7 +408,7 @@ The State recognizes and shall enforce lawful private arbitration agreements and
 
 (a) No local government may levy an income tax.
 
-(b) A local government may not regulate lawful commerce more restrictively than State law except where reasonably necessary to address a distinct local threat to health, safety, property, or rights. Any such regulation remains subject to Articles I and VIII.
+(b) A local government may not regulate lawful commerce more restrictively than State law except where reasonably necessary to address a distinct local threat to health, safety, property, or rights.
 
 (c) Local governments are subject to spending limitations equivalent in principle to those imposed on the State by Article VII, with calculation and administration provided by law.
 
@@ -423,8 +419,6 @@ The State recognizes and shall enforce lawful private arbitration agreements and
 (b) State business-tax benefits within a Free Port Zone shall be established by general law and may be granted for periods not exceeding ten years.
 
 (c) Benefits available within a Free Port Zone may not be granted as an exclusive privilege to a particular enterprise.
-
-(d) The purpose of this section is to attract trade and investment to Arvane through general and transparent rules.
 
 ---
 
@@ -452,7 +446,7 @@ The State recognizes and shall enforce lawful private arbitration agreements and
 
 ### §6.4 Secretary of Elections
 
-(a) The Secretary of Elections is the independently elected constitutional officer established by Article III and shall administer State elections, registration, ballot access, tabulation, and other routine electoral functions as provided by law and consistent with federal standards.
+(a) The Secretary of Elections shall administer State elections, registration, ballot access, tabulation, and other routine electoral functions as provided by law and consistent with federal standards.
 
 (b) The Secretary shall preside over the Elections Commission but is not a voting member except to break an ordinary tie. The Secretary's tie-breaking vote may not satisfy the three-fifths threshold required for redistricting under Article II.
 
@@ -463,8 +457,6 @@ The State recognizes and shall enforce lawful private arbitration agreements and
 (b) The Commission shall exercise the neutral functions assigned by this Constitution and law, including redistricting under Article II, statewide certification of election results, and election-integrity oversight. Routine election administration remains with the Secretary of Elections.
 
 (c) Statewide certification is ministerial as to accurately tabulated lawful results and may not be withheld for political or discretionary reasons. Disputes concerning eligibility, tabulation, or legality shall be resolved judicially as provided by law.
-
-(d) The Commission shall publish statewide certifications, redistricting decisions, and final integrity findings to the Arvane State Record.
 
 ---
 
@@ -502,7 +494,7 @@ The State may levy:
 
 (a) Total State appropriations for a fiscal year shall not exceed the prior fiscal year's appropriations adjusted for population growth and inflation according to law. The State Controller shall independently certify the calculation and compliance with the limitation.
 
-(b) The Assembly may exceed the limitation only by two-thirds of its full authorized membership. The same vote shall expressly find a fiscal emergency and state its nature, the amount of excess spending authorized, and the duration of the authorization. The finding and authorization shall be published to the Arvane State Record.
+(b) The Assembly may exceed the limitation only by two-thirds of its full authorized membership. The same vote shall expressly find a fiscal emergency and state its nature, the amount of excess spending authorized, and the duration of the authorization.
 
 (c) Revenue collected in excess of the spending limitation shall be returned to taxpayers or deposited in a reserve fund as provided by law.
 
@@ -548,7 +540,7 @@ The State shall not own or operate a commercial enterprise in competition with p
 
 (a) Regulation of private conduct is justified only to protect rights, health, safety, prevent fraud, or address comparable substantial public harm.
 
-(b) Every regulation shall employ the least burdensome reasonably available means adequate to achieve its lawful purpose and remains subject to Article I.
+(b) Every regulation shall employ the least burdensome reasonably available means adequate to achieve its lawful purpose.
 
 (c) Government shall prefer voluntary compliance, industry self-regulation, private certification, and market mechanisms where they can reasonably accomplish the lawful purpose without mandatory regulation.
 
@@ -592,7 +584,7 @@ The State shall maintain the Arvane State Record as the permanent public record 
 
 (a) Every enacted law, final executive action having legal effect, final judicial decision, regulation, and every constitutional finding, certification, referral, or formal notice required by this Constitution shall be published to the Record.
 
-(b) A law or regulation may not be enforced against a person before official publication to the Record, except a temporary emergency regulation under Article VIII, which shall be published as soon as practicable.
+(b) A law or regulation may not be enforced against a person before official publication to the Record, except a temporary emergency regulation under §8.3.
 
 (c) Failure to publish another governmental act as required by this Article constitutes a breach of the publication duty but does not by itself invalidate the act unless this Constitution makes publication a condition of effectiveness.
 
