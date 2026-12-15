@@ -2,7 +2,7 @@
 
 Federal bodies that have filed routine NRS records, and their series. The Central Editor updates this when records are published. Desks: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **319**, latest reference **NRS-Y14-0231** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **348**, latest reference **NRS-Y14-0260** (Year 14, Month 3).
 
 ## NRS Panel
 - **Administration / Records Administration.** Records-storage cabinet order **RP-13-118** (24 cabinets): contract modification (NRS-Y13-0707), first consignment of 12 accepted (0715), final 12 accepted (0722), final payment authorized with warranty in force (0728), placement and inventory tagging (0735). *Series complete; warranty open.*
@@ -10,6 +10,7 @@ Published frontier at last update: nrsSeq **319**, latest reference **NRS-Y14-02
 - Archive scanner maintenance, quarterly (0719; Y14 M2 service NRS-Y14-0050). *Next quarterly service due in a later quarter.*
 - Quarterly records imaging return, administrative archive series (0731; Y14 M2 return NRS-Y14-0100, nothing carried over). *Recurring quarterly; next return a quarter later.*
 - Archive environmental-control filter replacement, four archive rooms (0739; Y14 M2 cycle NRS-Y14-0061, Archive Room 3 humidity logger to be calibration-checked). *Recurring.*
+- Archive Room 3 humidity logger calibration check: out of tolerance, replaced from spares, replacement reads within band; nothing about stored records established (NRS-Y14-0245). *Closes the humidity-logger thread.*
 
 ## Public Record Access Service
 - Public reading-room catalogue reconciliation, link-and-index (NRS-Y14-0001; next sweep NRS-Y14-0064). *Recurring.*
@@ -68,9 +69,18 @@ Published frontier at last update: nrsSeq **319**, latest reference **NRS-Y14-02
 ## Department of Health (supply inventory)
 - Regional health office stationery and small-consumables inventory: no discrepancies, no reorders (NRS-Y14-0204). *One office, unnamed; no cadence established.*
 
+## Federal Environmental Laboratory Service (Month 3)
+- Calibration schedule notice for a further rotation group (NRS-Y14-0246), after the group of NRS-Y14-0151/0168. *Next ordinary step: that group's completion return. No cadence is established; name no stations.*
+
+## Public Record Access Service (reading-room catalogue)
+- Month 3 catalogue reconciliation: all entries reconcile, one finding-index cross-reference corrected (NRS-Y14-0247), after 0001 and 0064. *Monthly sweep.*
+
+## Department of Health (records schedule)
+- Second round of the departmental records schedule reconciliation: nothing overdue, transferred or destroyed (NRS-Y14-0248), after 0152. *No cadence established.*
+
 ## Quiet threads
 Details planted in routine records that might grow into storylines. The editor lists each accepted one here with the record that carries it. Continue an open thread only by small, ordinary steps.
 
-- **Archive Room 3 humidity logger** (NRS-Y14-0061). A brief reading above the normal band during filter work; the logger is to be checked for calibration before the next cycle. Next ordinary step: the calibration result, which may well be a faulty logger. Nothing about any record's condition is established.
+- **Archive Room 3 humidity logger** (NRS-Y14-0061). **Closed 2026-12-15:** the logger read out of tolerance and was replaced (NRS-Y14-0245). A brief reading above the normal band during filter work; the logger is to be checked for calibration before the next cycle. Next ordinary step: the calibration result, which may well be a faulty logger. Nothing about any record's condition is established.
 - **Unit S-4 spreader conveyor bearing (NRS-Y14-0150).** **Closed 2026-12-11:** replaced as scheduled at the next service cycle (NRS-Y14-0227). Within service limits, scheduled for replacement at the next service cycle. Next ordinary step: the replacement, reported in the next return. Anything beyond that (a deferral, a failure) needs a reason in the record and the editor.
 - **Archive Storage 7 retrievals (NRS-Y14-0193).** Two access events by the same departmental office in the quarter, both returned on schedule, nothing missing. Could grow into an ordinary records-retrieval question. Next ordinary step: the next quarterly reconciliation, which may simply show the same pattern or none. Nothing is decided and no wrongdoing is implied; do not name the office or add a finding.

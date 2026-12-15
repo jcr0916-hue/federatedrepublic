@@ -30,3 +30,11 @@ Editorial notes for the Norvane records desk. The Central Editor records what wa
 - **Quiet thread:** the Auditor's review advances one ordinary step (register updated).
 - **New canon:** Ostel Bay Municipal Office (body name only).
 - **Next time:** the Auditor series now waits for something to happen; do not announce phases. The housing series is complete. Another non-reception municipal or county body.
+
+## 2026-12-15 — March batch (inbox `c13c24ba`): 3 of 3 accepted (NRS 340–342)
+
+- **Accepted:** Brannen County spring culvert inspection and winter road-service return (NRS-Y14-0252); City of Ilyr winter shoreland maintenance return (0253); State Auditor, responses to the local equalization data request received (0254). None decides anything.
+- **Worked:** the culvert noted in NRS-Y14-0140 gets its spring look and the county's winter series closes cleanly. The Auditor entry stays a progress step, publishes nothing and keeps the State review apart from the federal one, as the triage flag asked.
+- **Edited:** the Auditor title said "response compilation" while the text is a progress notice; retitled "Responses Received". Dropped the Basis, Location and Date lines (house format); typography.
+- **New canon:** none.
+- **Next time:** the Auditor thread's next step needs something to have happened (findings are published under §5.6(c) when the review ends); don't file another progress notice just to keep it moving.
