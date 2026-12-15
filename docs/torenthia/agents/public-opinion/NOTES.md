@@ -15,7 +15,7 @@ Before this release there were no full releases. Before the first documented pol
   - Inbox disposition: HOLD (banked), not ARCHIVED, so it stays available if John later publishes poll reports. Recorded on the relay 2026-12-02: the desk editor's 2026-12-02 triage listed the filing again as a tracker pass-through, but John's 2026-12-01 decision stands; nothing from the release is published.
 
 ## Accepted canon
-- Polling firm: **Meridian Public Research Consortium (MPRC), Verentum**, accepted with news 158 (2026-12-15) and added to the registry as an outlet. Keep using it. Its director (Greta Ullman in the Month 3 notes) is not in the published text and stays proposed.
+- Pollster: **Pellingham University Public Opinion Center** (Pellingham University, a chartered university in Caldenmere under State §9.2, named for the Pellingham family, an old Calden finance family; John chose a Caldenmere university named for a family of note) runs the Torenthia Index; registry outlet. John chose a university poll on 2026-12-15, replacing the desk's proposed Meridian Public Research Consortium (MPRC), whose name echoed *The Meridian Standard*. Do not use MPRC again. No director is named; any name you propose stays proposed.
 
 ## 2026-12-08 — Torenthia Index Month 2, refiled (inbox `b132de90`): BANKED, nothing published
 
@@ -28,5 +28,5 @@ Before this release there were no full releases. Before the first documented pol
 
 - **Worked:** exactly the assignment: 46 (up two), clearly inside the margin of error, no trend claim, no `shiftCause`; Rehn steady; no party or Assembly-support question. The three issue questions follow what is published (NRS 302/303, 319, the Lake Varda conference), and the EM question names no nominee. Allocation and margin pass `check-polls`.
 - **Corrected:** "Civil Consul" to Civic Consul. The release quoted itself saying observers "may note" a first upward reading and then that the firm "makes no such claim"; rewritten so observers may say it and the firm doesn't. Lake Varda: tied to the conference opening (NRS 092) with no agreed text published. Cut Cael Nessen's line that the equalization formula "decides whether the landing keeps its winter crew" (Korda's winter schedule is the Territorial Administration's; news 139, 145). Moved the poll block into the record's `worldPoll` front matter and put the results table in the page.
-- **New canon:** MPRC (accepted); Cael Nessen (Varenne Station stallholder, Korda), Joleen Darv (retired bridge tender, Elm Ford, Selvane), Halle Rourke (Lendower, Rhovane): no pronouns are given in the text, so none are set.
-- **Next time:** the Month 4 poll measures against 46 and 64. MPRC shares "Meridian" with *The Meridian Standard*; keep the full firm name or "MPRC" so readers don't link the two.
+- **New canon:** the pollster, replaced by John's choice of a university poll (Pellingham University Public Opinion Center; see Accepted canon); Cael Nessen (Varenne Station stallholder, Korda), Joleen Darv (retired bridge tender, Elm Ford, Selvane), Halle Rourke (Lendower, Rhovane): no pronouns are given in the text, so none are set.
+- **Next time:** the Month 4 poll measures against 46 and 64, from the Pellingham University Public Opinion Center.

@@ -3,7 +3,7 @@
   "about": "Machine-readable cast, outlets and threads for the World. Seeded from docs/torenthia/STORY-BIBLE.md and published bylines. The publish check (npm run check:world-registry) reads this file; the story bible stays the authority for prose. A pronouns value is a lock only when pronounsLocked is true; locks were seeded from published text (see pronounEvidence) and John may correct them. A person appears on the visitor Who's Who page (torenthia-people.html) only when they have a chart entry: place (a State, a Territory, or Republic), group, and line, a visitor-safe one-liner with nothing internal; portrait is optional.",
   "outlets": [
     { "name": "The Torenthian", "kind": "national" },
-    { "name": "Meridian Public Research Consortium", "aliases": ["MPRC"], "kind": "national" },
+    { "name": "Pellingham University Public Opinion Center", "aliases": ["Pellingham University"], "kind": "national" },
     { "name": "RNN", "aliases": ["Republic News Network"], "kind": "national" },
     { "name": "The Korda Press", "aliases": ["Korda Press"], "kind": "territory" },
     { "name": "TNB Caldenmere", "kind": "state" },
