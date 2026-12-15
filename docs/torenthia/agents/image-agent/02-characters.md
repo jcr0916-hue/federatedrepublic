@@ -48,6 +48,14 @@ Registry pronouns: he. Portrait: `Aldous-Fenn.png`. Unrelated to the journalist 
 Registry pronouns: she. Portrait: `Dessa-Orin.png`.
 **Prompt block:** a woman who appears in her forties or fifties, dark hair pulled back, tan skin, level serious gaze, wearing a charcoal blazer over a navy t-shirt, seated on a plain chair with her arms crossed, plain warm gray backdrop.
 
+### Jalen Mire — Korda delegate, lake-corridor district
+Registry pronouns: he. Portrait: `Jalen-Mire.png` (queue P-001, added 2026-12-15).
+**Prompt block:** a Black man who appears in his late thirties or forties, close-cropped black hair, short dark beard and mustache, dark brown eyes, calm level gaze with a faint closed-mouth smile, wearing an olive-green field jacket open over a light blue chambray shirt with an open collar, plain cool gray backdrop.
+
+### Tomas Rell — Korda delegate, inland agricultural district
+Registry pronouns: he. Portrait: `Tomas-Rell.png` (queue P-002, added 2026-12-15).
+**Prompt block:** a white man who appears in his early sixties, weathered and lined face with ruddy skin, unruly short gray hair, short gray beard, pale blue eyes, steady direct gaze, wearing an oatmeal crew-neck wool sweater over a faded blue work shirt, plain warm gray backdrop.
+
 ---
 
 ## Monitors and judiciary
@@ -127,6 +135,10 @@ Registry pronouns: she. Portrait: `Lenne-Akar.png`.
 Registry pronouns: he. Portrait: `Corwin-Hale.png`.
 **Prompt block:** a man who appears in his seventies, thin gray hair, wire-rimmed glasses pushed up on his forehead, deeply lined face, wry half-smile, wearing a green and blue plaid collared shirt with the sleeves rolled, plain warm gray backdrop.
 
+### Mara Iset — Korda Press writer
+Registry pronouns: she (locked 2026-12-15 from the portrait and her published profile). Portrait: `Mara-Iset.png` (queue P-003, added 2026-12-15).
+**Prompt block:** an East Asian woman who appears in her thirties, straight shoulder-length black hair parted slightly off center, dark brown eyes, composed expression with a slight closed-mouth smile, wearing a black zip jacket over a plain white t-shirt with a white lanyard and a blank white badge, holding a black spiral notebook against her side, plain light gray backdrop.
+
 ---
 
 ## Dispatch voices
@@ -148,7 +160,7 @@ Six portrait files were deleted from the library on the editor's direction (Nov 
 
 ## People with no portrait yet
 
-Every other registry person (for example Nella Rusk, Mara Iset, Aleth Fenn, Neris Vann, Ottoline Pree, Jalen Mire, Tomas Rell, Bern Calloway, and the local Dispatch voices) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file.
+Every other registry person (for example Nella Rusk, Aleth Fenn, Neris Vann, Ottoline Pree, Bern Calloway, and the local Dispatch voices) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file. A line in the editor's picture queue (IDs like P-001) counts as that description and as approval to design the person.
 
 ## When the editor asks for "a person" with no name
 

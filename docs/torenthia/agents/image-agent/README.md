@@ -35,6 +35,14 @@ Run these first. Compare each result with the existing image.
 
 If the faces drift or the look departs from the library, tell Claude. The fix is in the training files, or in switching the plugin to another image model. The instructions work with any image model.
 
+## Working from the picture queue
+
+The list of pictures still needed is a numbered queue (P-001, P-002, ...) in the project's picture list (`pictures/FR-picture-list-2026-12-01.md` in the Claude project files, not in this repo). Each item has a planned filename and a one-line prompt.
+
+1. Paste the queue's style block and table into a chat with the agent and say "next."
+2. Save each picture you keep into the Claude-FR folder on the Mac, named by ID and filename (for example `P-001-Jalen-Mire.png`).
+3. Tell Claude "new pictures are in." Claude adds them to the site, updates the trackers and checks them off in one PR.
+
 ## After a picture is accepted
 
 Send it to Claude (the Central Editor). Claude commits it to `images/`, makes the display version, and adds any new person to `02-characters.md` and the cast registry.
