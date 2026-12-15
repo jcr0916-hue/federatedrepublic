@@ -33,11 +33,11 @@ No law of this State, and no act of any State or local officer, may discriminate
 
 ### §1.4 Expression, Conscience, Assembly, and Petition
 
-Every person may freely speak, write, and publish on all subjects; peaceably assemble; petition government for redress of grievances; and exercise freedom of conscience. No religious test shall be imposed for public right or office. These protections supplement and do not limit the corresponding rights secured by the Federated Republic Constitution.
+Every person may freely speak, write, and publish on all subjects; peaceably assemble; petition government for redress of grievances; and exercise freedom of conscience. No religious test shall be imposed for public right or office.
 
 ### §1.5 Right to Bear Arms
 
-Every person holds the right to keep and bear arms for lawful purposes, including self-defense, consistent with the Federated Republic Constitution. The State may establish lawful licensing and safety frameworks consistent with that right.
+Every person holds the right to keep and bear arms for lawful purposes, including self-defense. The State may establish lawful licensing and safety frameworks consistent with that right.
 
 ### §1.6 Security from Unreasonable Search and Seizure
 
@@ -75,7 +75,7 @@ Excessive bail shall not be required, excessive fines imposed, nor cruel or unus
 
 ### §1.12 Labor Rights
 
-Every worker holds the right to organize, bargain collectively through representatives of their choosing, and engage in lawful and peaceable collective action. No person shall be unlawfully discriminated or retaliated against solely because of lawful membership or non-membership in a labor organization. Detailed labor relations shall be governed by law consistent with this Constitution and the Federated Republic Constitution.
+Every worker holds the right to organize, bargain collectively through representatives of their choosing, and engage in lawful and peaceable collective action. No person shall be unlawfully discriminated or retaliated against solely because of lawful membership or non-membership in a labor organization. Detailed labor relations shall be governed by law.
 
 ### §1.13 Lakeshore and Navigable-Water Access
 
@@ -97,7 +97,7 @@ Every worker holds the right to organize, bargain collectively through represent
 
 ### §1.15 Right to Local Petition
 
-Every resident of a county or municipality may petition the local governing body directly. The governing body shall provide a public written response within sixty days unless law provides a shorter period. This section creates no right to a particular outcome.
+Every resident of a county or municipality may petition the local governing body directly. The governing body shall provide a public written response within sixty days unless law provides a shorter period.
 
 ### §1.16 Transparency and Anti-Retaliation
 
@@ -189,7 +189,7 @@ The Governor shall:
 
 (b) While acting as Governor, the Speaker's legislative vote and decisional authority are suspended and another Deputy shall exercise the duties of Speaker.
 
-(c) The Legislature shall provide by law for further succession and for voluntary and involuntary determinations of temporary or permanent incapacity, restoration to office, and neutral resolution of disputes. No oath or administrative formality shall delay a succession that occurs by operation of this Constitution.
+(c) The Legislature shall provide by law for further succession and for voluntary and involuntary determinations of temporary or permanent incapacity, restoration to office, and neutral resolution of disputes.
 
 ### §2.8 Executive Departments and Confirmation
 
@@ -304,8 +304,6 @@ No named organization owns a nomination right. Law shall provide a neutral fallb
 (c) At the end of the period, the Chamber may pass the bill by three-fifths of its authorized membership. The bill is then deemed passed by the Legislature and shall be presented to the Governor.
 
 (d) This override may not be used to alter the Constitution, the composition or selection of the Estate Council, or the constitutional amendment and convention process.
-
-(e) The Estate Council may originate, amend, reject, and delay legislation, but may not enact a bill over the ultimate rejection of the Chamber of Deputies.
 
 ### §3.7 Budget and Appropriation
 
@@ -429,7 +427,7 @@ Counties and municipalities may exercise temporary emergency powers granted by l
 
 ### §6.1 Public Trust
 
-The Lake Varda public trust established in Article I is a continuing constitutional obligation of the State. Its protection is a function of government and shall not depend upon the continued importance of any particular industry, occupation, or method of using the lake.
+Protection of the Lake Varda public trust established in §1.14 is a function of government and shall not depend upon the continued importance of any particular industry, occupation, or method of using the lake.
 
 ### §6.2 Stewardship Function
 
@@ -511,7 +509,7 @@ A Constitutional Convention shall convene automatically every tenth year followi
 
 ### §8.3 Delegate Qualifications and Public Pools
 
-(a) Qualifications for Convention delegates shall be established by statute and published before applications open. They shall be objective, reasonable, generally attainable by ordinary citizens, and consistent with this Constitution and the Federated Republic Constitution.
+(a) Qualifications for Convention delegates shall be established by statute and published before applications open. They shall be objective, reasonable, generally attainable by ordinary citizens.
 
 (b) No qualification may depend upon wealth, property ownership, ancestry, hereditary status, political affiliation, ideology, occupation, membership in a favored private organization, or another arbitrary class distinction.
 
@@ -537,7 +535,7 @@ A Constitutional Convention shall convene automatically every tenth year followi
 
 (b) At-large delegates shall be selected by public and auditable lot from a separate statewide pool of qualified applicants. Law shall provide alternates selected in the same drawing and a neutral order of succession.
 
-(c) No geographic quota shall apply to the at-large pool; county representation is secured by §8.4.
+(c) No geographic quota shall apply to the at-large pool.
 
 ### §8.6 Preparation and Constituent Review
 
@@ -564,8 +562,6 @@ A Constitutional Convention shall convene automatically every tenth year followi
 (b) The Convention may establish committees, receive testimony, deliberate, draft, revise, and vote upon proposed amendments.
 
 (c) Proceedings, votes, draft proposals, testimony, and final proposals shall be preserved in and made publicly accessible through the State Record, subject only to narrow protections established by law.
-
-(d) The Convention may propose any number of amendments, including none.
 
 ### §8.9 Limits and Termination
 
@@ -603,9 +599,9 @@ State sponsorship decisions shall identify the governing rule and, upon denial, 
 
 ## ARTICLE X — GENERAL PROVISIONS
 
-### §10.1 State Record and National Records System
+### §10.1 State Record and National Record System
 
-(a) There shall be a State Record serving as Rhovane's authoritative public record within or through the National Records System established by the Federated Republic Constitution.
+(a) There shall be a State Record serving as Rhovane's authoritative public record within or through the National Record System established by the Federated Republic Constitution.
 
 (b) The State Record shall include laws; executive orders and proclamations; High Court opinions and major orders; administrative rules; budgets and appropriations; legislative proceedings and recorded votes; formal Council of State recommendations; constitutional commission and board records; Convention applications, proceedings, reports, votes, and proposals; and other matters required by law.
 

@@ -24,7 +24,7 @@ In addition to the federal floor, every person within the jurisdiction of Norvan
 
 (b) **Humane Reception Conditions.** Every person received into a facility operated, funded, contracted, licensed for that purpose, or substantially controlled by the State for arrival processing, temporary shelter, or humanitarian intake is entitled to conditions consistent with human dignity, including adequate shelter, nutrition, medical care, sanitation, and protection from harm. The State may not evade this duty by delegating operation of such a facility to a private or local entity.
 
-(c) **Freedom from Unlawful Confinement in Reception.** Reception, sheltering, humanitarian intake, or public-health processing does not by itself authorize involuntary confinement. Any material restriction on a person's freedom of movement must rest on lawful State authority consistent with the Constitution of the Federated Republic and is subject to prompt judicial review.
+(c) **Freedom from Unlawful Confinement in Reception.** Reception, sheltering, humanitarian intake, or public-health processing does not by itself authorize involuntary confinement. Any material restriction on a person's freedom of movement must rest on lawful State authority and is subject to prompt judicial review.
 
 (d) **Non-Discrimination in Public Services.** No person shall be denied access to State or local public services, benefits, or accommodations on the basis of national origin, immigration status, asylum status, language, ethnicity, religion, or any classification protected under the Constitution of the Federated Republic. This subsection does not require provision of a benefit to which a person is not otherwise entitled under law.
 
@@ -46,7 +46,7 @@ Rights declared in this Article shall be construed generously. Their enumeration
 
 The supreme executive power of the State of Norvane is vested in a Governor, who is the chief executive officer of the State and commander-in-chief of its organized State forces while they remain under State authority. The Governor shall take care that the laws of the State are faithfully executed and shall direct the civil administration of the State.
 
-The Governor serves as the State constitutional authority whose consent is required for assistance within Norvane by State forces requested by the Civic Consul under Article XIV §14.5 of the Constitution of the Federated Republic. Such consent may be given or withdrawn by the Governor and shall be published promptly to the Norvane State Record. Federal call-up, federal command during lawful call-up, and all limitations on State forces remain governed by the Constitution and laws of the Federated Republic.
+The Governor serves as the State constitutional authority whose consent is required for assistance within Norvane by State forces requested by the Civic Consul under Article XIV §14.5 of the Constitution of the Federated Republic. Such consent may be given or withdrawn by the Governor and shall be published promptly to the Norvane State Record.
 
 ### Section 2.2 — Election and Qualifications
 
@@ -66,9 +66,9 @@ The Governor has the following powers and duties:
 
 (b) **Removal.** The Governor may remove an officer appointed by the Governor or a predecessor at pleasure unless this Constitution or a law enacted before the appointment provides otherwise. This authority does not displace lawful civil-service protections or constitutional guarantees of institutional independence.
 
-(c) **Executive Orders.** The Governor may issue executive orders consistent with this Constitution and State law. Orders directing executive administration may rest on the Governor's constitutional executive authority. An order imposing duties, restrictions, or legal consequences outside the executive branch must rest on authority granted by this Constitution or by statute. Every executive order shall be published upon issuance. An executive order remains effective until revoked, superseded, or its legal authority expires; an emergency order is governed by Article VI.
+(c) **Executive Orders.** The Governor may issue executive orders consistent with this Constitution and State law. Orders directing executive administration may rest on the Governor's constitutional executive authority. An order imposing duties, restrictions, or legal consequences outside the executive branch must rest on authority granted by this Constitution or by statute. An executive order remains effective until revoked, superseded, or its legal authority expires; an emergency order is governed by Article VI.
 
-(d) **Pardons and Reprieves.** The Governor may grant reprieves, commutations, and pardons for offenses against State law, except in cases of impeachment or where clemency would violate the Constitution of the Federated Republic. The Governor shall report and publish every grant of clemency. The Governor shall not act in a clemency matter in which the Governor has a direct personal or financial interest; law shall provide a neutral temporary mechanism for such a case.
+(d) **Pardons and Reprieves.** The Governor may grant reprieves, commutations, and pardons for offenses against State law, except in cases of impeachment or where clemency would violate the Constitution of the Federated Republic. The Governor shall report every grant of clemency. The Governor shall not act in a clemency matter in which the Governor has a direct personal or financial interest; law shall provide a neutral temporary mechanism for such a case.
 
 (e) **Information and Recommendations.** The Governor shall deliver to the Assembly at the opening of each regular session an address on the state of the State and may recommend measures the Governor judges necessary and expedient.
 
@@ -80,7 +80,7 @@ The Governor has the following powers and duties:
 
 ### Section 2.4 — The Budget Proposal
 
-The Governor shall submit a proposed budget for the ensuing fiscal year by the date established by law. The proposal shall be prepared in good faith and shall account for constitutional obligations, legally binding debt, required federal obligations, essential public services, and continuing statutory commitments unless the Governor simultaneously proposes their lawful repeal or modification. The proposal constitutes the framework within which the Assembly exercises its appropriations power under Article V.
+The Governor shall submit a proposed budget for the ensuing fiscal year by the date established by law. The proposal shall be prepared in good faith and shall account for constitutional obligations, legally binding debt, required federal obligations, essential public services, and continuing statutory commitments unless the Governor simultaneously proposes their lawful repeal or modification.
 
 ### Section 2.5 — Veto
 
@@ -94,7 +94,7 @@ The Governor shall submit a proposed budget for the ensuing fiscal year by the d
 
 ### Section 2.6 — Delegation by the Assembly
 
-The Assembly may by statute delegate regulatory, administrative, or emergency-preparedness authority to the Governor within defined subject matter, purpose, duration, and intelligible standards. The Assembly may not transfer its essential legislative power. Delegated authority may be withdrawn by resolution of the Assembly at any time; withdrawal is effective upon publication and does not require the Governor's assent.
+The Assembly may by statute delegate regulatory, administrative, or emergency-preparedness authority to the Governor within defined subject matter, purpose, duration, and intelligible standards. Delegated authority may be withdrawn by resolution of the Assembly at any time; withdrawal is effective upon publication and does not require the Governor's assent.
 
 ### Section 2.7 — Publication Obligations
 
@@ -161,7 +161,7 @@ The legislative power of the State of Norvane is vested in the Norvane Assembly.
 
 (a) Members of the Assembly shall be elected by qualified electors at general elections held concurrently with elections to the federal Assembly.
 
-(b) The electoral system shall provide meaningful geographic representation and produce representation substantially proportional to the statewide vote, as provided by law and consistent with the Constitution of the Federated Republic.
+(b) The electoral system shall provide meaningful geographic representation and produce representation substantially proportional to the statewide vote, as provided by law.
 
 (c) The number of members, electoral method, and district structure shall be established by law. Geographic districts shall be drawn by an independent redistricting body or equivalent independent process and shall satisfy federal requirements for population equality, contiguity, non-discrimination, protection against intentional dilution of voting power, and reasonable compactness. Maps may not be designed for partisan manipulation and remain subject to federal constitutional review and any federal review or interim-map process.
 
@@ -231,7 +231,7 @@ The legislative power of the State of Norvane is vested in the Norvane Assembly.
 
 ### Section 4.8 — Delegation of Legislative Authority
 
-The Assembly may authorize executive, administrative, local, regional, or independent bodies to adopt rules within authority and intelligible standards established by law. The Assembly may not transfer its essential legislative power. Delegated rules remain subject to judicial review and publication requirements.
+The Assembly may authorize executive, administrative, local, regional, or independent bodies to adopt rules within authority and intelligible standards established by law. The Assembly may not transfer its essential legislative power.
 
 ---
 
@@ -275,7 +275,7 @@ All public money received by the State, from whatever source, shall be deposited
 
 ### Section 5.4 — Taxation and Fees
 
-(a) The Assembly may levy taxes by general law subject to the Constitution of the Federated Republic.
+(a) The Assembly may levy taxes by general law.
 
 (b) Every tax law shall state the object of the tax. A general-revenue tax may support lawful State functions generally; where a law dedicates revenue to a particular purpose, the proceeds shall be used consistently with that dedication.
 
@@ -294,8 +294,6 @@ All public money received by the State, from whatever source, shall be deposited
 (c) The Auditor shall annually review and report on State receipts, disbursements, emergency expenditures, procurement, public debt, equalization transfers, and other material fiscal obligations.
 
 (d) The Auditor has access to State records, accounts, and personnel reasonably necessary to perform constitutional duties. Protected information supplied to the Auditor does not become public merely by reason of the audit. Public reports shall protect lawful privacy, privilege, security, and personally identifying information while disclosing governmental findings and fiscal consequences.
-
-(e) Final audit reports shall be published to the Norvane State Record.
 
 ### Section 5.6 — Local Fiscal Equalization
 
@@ -343,7 +341,7 @@ The Assembly may terminate a declared emergency, or any particular authority act
 
 (a) Emergency authority remains subject to the Constitution of the Federated Republic and to the rights guaranteed by Article I of this Constitution.
 
-(b) A federal constitutional right may be limited or derogated only to the extent the federal Constitution permits. Federally non-derogable rights remain non-derogable.
+(b) A federal constitutional right may be limited or derogated only to the extent the federal Constitution permits.
 
 (c) State-specific rights remain enforceable during an emergency except to the extent a limitation is expressly authorized by this Constitution, established by law, reasonably necessary to address the emergency, and consistent with the federal Constitution.
 
@@ -379,7 +377,7 @@ No emergency measure adopted solely under emergency authority may outlast the de
 
 ### Section 7.1 — Judicial Power
 
-The judicial power of the State of Norvane is vested in a Norvane Supreme Court, a Norvane Court of Appeals, and such trial courts as the Assembly establishes by law. The courts have jurisdiction over matters arising under this Constitution and State law, subject to the Constitution of the Federated Republic.
+The judicial power of the State of Norvane is vested in a Norvane Supreme Court, a Norvane Court of Appeals, and such trial courts as the Assembly establishes by law. The courts have jurisdiction over matters arising under this Constitution and State law.
 
 ### Section 7.2 — Judicial Nominations and Appointments
 
@@ -421,7 +419,7 @@ The judicial power of the State of Norvane is vested in a Norvane Supreme Court,
 
 ### Section 7.6 — Standing
 
-Any inhabitant of Norvane alleging a direct and present injury arising from violation of this Constitution has standing to bring a claim. The Assembly may broaden standing by law but may not narrow it below this minimum. Special standing and expedition rules for emergency matters remain governed by Articles I and VI.
+Any inhabitant of Norvane alleging a direct and present injury arising from violation of this Constitution has standing to bring a claim. The Assembly may broaden standing by law but may not narrow it below this minimum.
 
 ### Section 7.7 — Recusal and Judicial Continuity
 
@@ -489,9 +487,9 @@ Subject to State law, local governments may exercise authority over local roads,
 
 (a) Shorelands of Lake Varda within Norvane are held in public trust. The State shall ensure reasonable public access consistent with environmental protection, public safety, critical infrastructure, and lawful private-property interests.
 
-(b) The State shall coordinate with Rhovane and Kelvant in stewardship of Lake Varda consistent with the Constitution of the Federated Republic.
+(b) The State shall coordinate with Rhovane and Kelvant in stewardship of Lake Varda.
 
-(c) The Assembly may establish a Lake Varda Shorelands Commission and delegate bounded regulatory authority concerning water quality, shore protection, public access, environmental stewardship, or related lake functions. The Commission possesses no general legislative or taxing power except as expressly authorized consistent with this Constitution.
+(c) The Assembly may establish a Lake Varda Shorelands Commission and delegate bounded regulatory authority concerning water quality, shore protection, public access, environmental stewardship, or related lake functions. The Commission possesses no general legislative or taxing power except as expressly authorized.
 
 ### Section 8.8 — Local Transparency and State Facilities
 
@@ -509,7 +507,7 @@ This Constitution is subordinate to the Constitution of the Federated Republic i
 
 ### Section 9.2 — State Emergency Powers and Federal Supremacy
 
-No emergency power under Article VI or delegated authority under Section 2.6 may displace, obstruct, or contravene lawful federal authority. The Governor may coordinate with federal authorities concerning asylum reception, public-health logistics, civil transport, emergency sheltering, and related State functions without assuming or interfering with federal border, coercive, asylum-determination, removal, or deportation powers.
+No emergency power under Article VI or delegated authority under Section 2.6 may displace, obstruct, or contravene lawful federal authority.
 
 ### Section 9.3 — The Norvane State Record
 
@@ -549,7 +547,7 @@ No emergency power under Article VI or delegated authority under Section 2.6 may
 
 (g) Once federal legal residency vests following State sponsorship and federal certification, Norvane's sponsorship stage has completed its constitutional function. The State may not revoke, impair, or condition the resulting federal residency status.
 
-(h) Sponsorship criteria, regulations, aggregate reporting, and significant precedential State decisions shall be published consistent with this Article. Individual applicant records remain protected by lawful privacy requirements.
+(h) Sponsorship criteria, regulations, aggregate reporting, and significant precedential State decisions shall be published to the Norvane State Record. Individual applicant records remain protected by lawful privacy requirements.
 
 ### Section 9.6 — Duty of Constitutional Refusal
 

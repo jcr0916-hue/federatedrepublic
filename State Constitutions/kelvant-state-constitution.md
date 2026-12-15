@@ -36,7 +36,7 @@ The rights of expression, thought, conscience, religion, assembly, petition, and
 
 ### §1.5 Right to Bear Arms and the State Militia
 
-(a) Every person holds the right to keep and bear arms for lawful purposes including self-defense, subject to lawful licensing and safety frameworks consistent with the Constitution of the Federated Republic.
+(a) Every person holds the right to keep and bear arms for lawful purposes including self-defense, subject to lawful licensing and safety frameworks.
 
 (b) A well-regulated militia being necessary to the security of a free state, Kelvant may organize and maintain a State Militia. The Legislature shall provide by law for its organization, discipline, equipment, training, funding, and activation. The State Militia is at all times subordinate to civil authority.
 
@@ -90,7 +90,7 @@ The executive power of the State of Kelvant is vested in the Governor.
 
 ### §2.2 Election and Term
 
-(a) The Governor is elected by the qualified electors of the State at large for a term of four years by ranked-choice ballot administered consistent with federal election standards.
+(a) The Governor is elected by the qualified electors of the State at large for a term of four years by ranked-choice ballot.
 
 (b) No person may serve more than two consecutive terms as Governor. After sitting out one full term, a former Governor may again seek the office.
 
@@ -102,7 +102,7 @@ The Governor shall:
 
 (a) faithfully execute the laws of Kelvant;
 
-(b) serve as Commander-in-Chief of the State Militia, subject to §1.5 and the Constitution of the Federated Republic;
+(b) serve as Commander-in-Chief of the State Militia under §1.5(c);
 
 (c) appoint the heads of executive departments, with the advice and consent of the Senate;
 
@@ -114,7 +114,7 @@ The Governor shall:
 
 (g) deliver to the Legislature information on the state of the State and recommend measures the Governor considers necessary and expedient;
 
-(h) represent Kelvant in relations with other States, the federal government, and local governments, subject to the constitutional authority of the Federated Republic;
+(h) represent Kelvant in relations with other States, the federal government, and local governments;
 
 (i) prepare and submit an annual proposed budget to the Legislature; and
 
@@ -166,7 +166,7 @@ The Governor, Lieutenant Governor, and other civil officers of the State may be 
 
 (d) Activation alone does not confer ordinary police authority. Any domestic law-enforcement function of the Militia must be specifically authorized by law and remains subject to civilian command, constitutional rights, judicial review, and the federal duty of refusal applicable to unlawful orders.
 
-(e) The Governor may consent on behalf of Kelvant to a request by the Civic Consul for assistance of the State Militia within Kelvant under the Constitution of the Federated Republic, and may withdraw that consent as federal law permits. Federal call-up into federal service is governed exclusively by the Constitution of the Federated Republic.
+(e) The Governor may consent on behalf of Kelvant to a request by the Civic Consul for assistance of the State Militia within Kelvant under the Constitution of the Federated Republic, and may withdraw that consent as federal law permits.
 
 ---
 
@@ -194,7 +194,7 @@ The legislative power of the State is vested in a Senate and an Assembly. For pu
 
 ### §3.4 Apportionment and Districting
 
-Following each federal census, districts shall be reapportioned to reflect population change and comply with federal and State constitutional standards. The Legislature shall establish by law an independent commission or equivalent body, independent of the Legislature and Governor in the drawing and adoption of maps. Plans shall be public and subject to judicial review. Districts may not be drawn primarily to favor political affiliation, voting history, incumbency, or racial composition, and shall satisfy lawful equality, contiguity, minority-vote protection, and reasonable compactness requirements.
+Following each federal census, districts shall be reapportioned to reflect population change. The Legislature shall establish by law an independent commission or equivalent body, independent of the Legislature and Governor in the drawing and adoption of maps. Plans shall be public and subject to judicial review. Districts may not be drawn primarily to favor political affiliation, voting history, incumbency, or racial composition, and shall satisfy lawful equality, contiguity, minority-vote protection, and reasonable compactness requirements.
 
 ### §3.5 Sessions
 
@@ -202,7 +202,7 @@ The Legislature shall meet annually as provided by law. The Governor may convene
 
 ### §3.6 Officers
 
-The Assembly shall choose a Speaker. The Lieutenant Governor is President of the Senate, subject to Article II. The Senate shall choose a President Pro Tempore and such other officers as it deems necessary.
+The Assembly shall choose a Speaker. The Senate shall choose a President Pro Tempore and such other officers as it deems necessary.
 
 ### §3.7 Quorum and Rules
 
@@ -217,8 +217,6 @@ A majority of the authorized membership of each house constitutes a quorum. Each
 (c) Bills may originate in either house and may be amended by the other.
 
 (d) No bill becomes law unless it receives a majority of the authorized membership of each house, unless this Constitution requires a higher threshold.
-
-(e) Every enacted law shall be published to the Kelvant State Record and interfaced with the National Record System where federal law requires.
 
 ### §3.9 Compensation
 
@@ -246,7 +244,7 @@ The Legislature shall establish by law the conditions, limits, organization, fun
 
 ### §4.1 Judicial Power
 
-The judicial power of Kelvant is vested in a Supreme Court, Court of Appeals, Circuit Courts, and such other courts as the Legislature establishes by law. Federal judicial authority applies as provided by the Constitution of the Federated Republic.
+The judicial power of Kelvant is vested in a Supreme Court, Court of Appeals, Circuit Courts, and such other courts as the Legislature establishes by law.
 
 ### §4.2 The Supreme Court
 
@@ -324,7 +322,7 @@ State elections shall use ranked-choice or other majority-producing methods as p
 
 ### §6.3 State Election Commission
 
-The Legislature shall establish an independent State Election Commission with fixed terms and removal only for cause. The Commission shall be independent of the Governor and Legislature in counting, recounting, and certification. Major rules, final results, certifications, and recount determinations shall be published to the Kelvant State Record. Final certification disputes are subject to prompt judicial review.
+The Legislature shall establish an independent State Election Commission with fixed terms and removal only for cause. The Commission shall be independent of the Governor and Legislature in counting, recounting, and certification. Final certification disputes are subject to prompt judicial review.
 
 ### §6.4 Ballot Access
 
@@ -340,7 +338,7 @@ Humanitarian reception, temporary assistance, submission of an immigration spons
 
 ### §7.1 Taxing and Appropriations Power
 
-The Legislature has exclusive authority to levy State taxes and make appropriations, subject to the Constitution of the Federated Republic. Taxes may not unlawfully discriminate against goods, services, or persons of another State or Territory.
+The Legislature has exclusive authority to levy State taxes and make appropriations. Taxes may not unlawfully discriminate against goods, services, or persons of another State or Territory.
 
 ### §7.2 The State Treasury
 
@@ -356,7 +354,7 @@ State debt must be authorized by law and serve a public purpose. Long-term debt 
 
 ### §7.5 Independent Audit
 
-The Legislature shall establish an independent financial and performance audit function with access to State accounts. Regular audit reports shall be published to the Kelvant State Record.
+The Legislature shall establish an independent financial and performance audit function with access to State accounts.
 
 ### §7.6 Local Taxation
 

@@ -24,7 +24,7 @@ This Constitution belongs to the workers of Merath and to all who make their hom
 
 ### §1.1 Supremacy of the Federated Republic's Constitution
 
-Nothing in this Article, or in this Constitution, may be construed to diminish, limit, or fall below any right guaranteed under Article I of the Federated Republic's Constitution. Where this Article is silent, the Republic's Constitution governs directly and of its own force. Where this Article speaks further than the Republic's Constitution, the greater protection applies within Merath. The Federated Republic Constitution establishes the minimum protection applicable within Merath; this Constitution may provide greater protection but never less.
+Nothing in this Article, or in this Constitution, may be construed to diminish, limit, or fall below any right guaranteed under Article I of the Federated Republic's Constitution. Where this Article is silent, the Republic's Constitution governs directly and of its own force. Where this Article speaks further than the Republic's Constitution, the greater protection applies within Merath.
 
 ### §1.2 Inherent Dignity and Equality
 
@@ -32,7 +32,7 @@ All persons possess inherent dignity and are entitled to equal respect. No law o
 
 ### §1.3 Freedom of Expression and Assembly
 
-Every person may freely speak, write, publish, and assemble. The rights of workers to meet, to organize, to publish, and to advocate for their interests are specially protected as essential to the democratic character of the State. No law shall criminalize peaceful labor advocacy or treat collective action by workers as conspiracy. Nothing in this section protects violence, threats, or coercion otherwise lawfully prohibited consistent with the Federated Republic Constitution.
+Every person may freely speak, write, publish, and assemble. The rights of workers to meet, to organize, to publish, and to advocate for their interests are specially protected as essential to the democratic character of the State. No law shall criminalize peaceful labor advocacy or treat collective action by workers as conspiracy. Nothing in this section protects violence, threats, or coercion otherwise lawfully prohibited.
 
 ### §1.4 Right to Organize
 
@@ -64,7 +64,7 @@ Every person has the right to education. The State shall provide free public edu
 
 ### §1.10 Worker Participation in Enterprise
 
-Workers have the right to participate in decisions affecting their working lives. The General Assembly shall establish by law frameworks for worker representation in enterprise governance, which may include works councils, board representation, or other mechanisms appropriate to the size and nature of the enterprise. This right supplements and does not replace the right to organize under §1.4.
+Workers have the right to participate in decisions affecting their working lives. The General Assembly shall establish by law frameworks for worker representation in enterprise governance, which may include works councils, board representation, or other mechanisms appropriate to the size and nature of the enterprise.
 
 ### §1.11 Security from Unreasonable Search
 
@@ -116,7 +116,7 @@ The executive power of the State of Merath is vested in an Executive Council of 
 
 (a) Popular Councillors serve six-year terms, staggered so that one seat is filled at each biennial general election.
 
-(b) Election is by ranked-choice ballot administered consistent with the National Voting System standards.
+(b) Election is by ranked-choice ballot.
 
 (c) No person may serve more than two terms as Popular Councillor, whether consecutive or not.
 
@@ -134,7 +134,7 @@ The executive power of the State of Merath is vested in an Executive Council of 
 
 (e) No person may serve more than eight cumulative years as Assembly Councillor.
 
-(f) A member of the General Assembly elected as an Assembly Councillor may not exercise legislative voting or decisional authority while serving on the Executive Council, consistent with the separation-of-branch requirements of the Federated Republic Constitution.
+(f) A member of the General Assembly elected as an Assembly Councillor may not exercise legislative voting or decisional authority while serving on the Executive Council.
 
 ### §2.5 Council Procedures and Continuity
 
@@ -236,7 +236,7 @@ The Executive Council shall:
 
 (f) Employment, an offer of employment, union membership, cooperative membership, private sponsorship assistance, healthcare, shelter, emergency assistance, or humanitarian aid does not itself constitute State sponsorship, federal certification, or legal residency.
 
-(g) Sponsorship criteria, regulations, and significant precedential decisions shall be published to the Merath State Record consistent with Article X. Individual applicant records remain subject to lawful privacy protections.
+(g) Sponsorship criteria, regulations, and significant precedential decisions shall be published to the Merath State Record. Individual applicant records remain subject to lawful privacy protections.
 
 ### §2.13 Emergency Authority
 
@@ -298,8 +298,6 @@ The legislative power of the State of Merath is vested in a unicameral General A
 
 (c) Bills pass by majority of the authorized membership, unless this Constitution requires a higher threshold.
 
-(d) Every enacted law shall be published to the Merath State Record.
-
 ### §3.7 Election of Assembly Councillors
 
 (a) The General Assembly elects the two Assembly Councillors as provided in Article II.
@@ -326,11 +324,11 @@ The legislative power of the State of Merath is vested in a unicameral General A
 
 (b) Members shall disclose direct and material financial interests as provided by law and shall recuse where a direct personal financial interest substantially impairs impartial judgment. An interest shared with a broad class, including status as a worker, union member, tenant, pensioner, consumer, or recipient of a generally available public program, does not by itself require recusal.
 
-(c) The Assembly shall establish an independent ethics body with authority to investigate and impose sanctions other than expulsion, subject to due process. Expulsion remains governed by §3.5.
+(c) The Assembly shall establish an independent ethics body with authority to investigate and impose sanctions other than expulsion, subject to due process.
 
 ### §3.10 Electoral Districts
 
-(a) Geographic Assembly districts shall be drawn by an independent redistricting body established by law and shall comply with the Federated Republic Constitution.
+(a) Geographic Assembly districts shall be drawn by an independent redistricting body established by law.
 
 (b) Districts shall be substantially equal in population, contiguous, reasonably compact, nondiscriminatory, and drawn without intentional dilution of protected voting power or partisan manipulation.
 
@@ -338,7 +336,7 @@ The legislative power of the State of Merath is vested in a unicameral General A
 
 ### §3.11 Delegation of Rulemaking
 
-The General Assembly may not transfer its essential legislative power. It may authorize the Executive Council, departments, local governments, industrial districts, or independent bodies to adopt rules within authority and intelligible standards established by law. All such rules remain subject to judicial review and the publication requirements of Article X.
+The General Assembly may not transfer its essential legislative power. It may authorize the Executive Council, departments, local governments, industrial districts, or independent bodies to adopt rules within authority and intelligible standards established by law.
 
 ---
 
@@ -396,7 +394,7 @@ The judicial power of the State of Merath is vested in a High Court, District Co
 
 (a) The courts of Merath shall be open to all persons without regard to ability to pay.
 
-(b) The State shall fund legal aid sufficient to ensure that no person is denied meaningful access to justice by reason of poverty. The specific right to appointed counsel in proceedings involving substantial deprivation is governed by §1.12.
+(b) The State shall fund legal aid sufficient to ensure that no person is denied meaningful access to justice by reason of poverty.
 
 (c) Court fees may not be set at levels that effectively deny access to persons of limited means.
 
@@ -478,8 +476,6 @@ Local governments are entitled to sufficient lawful fiscal capacity to carry out
 
 (c) Candidates accepting public financing shall be subject to spending limits as provided by law. Acceptance of public financing is not compulsory.
 
-(d) The purpose of this section is to ensure that wealth does not determine who may effectively seek office.
-
 ### §6.4 State Election Commission
 
 (a) An independent State Election Commission shall administer elections within federal standards and perform such redistricting functions as law assigns consistent with §3.10.
@@ -522,9 +518,7 @@ Law may provide temporary alternative polling arrangements, delayed certificatio
 
 (a) Essential utilities — including water, electricity, and public transit — may be owned and operated by the State or by municipalities for the benefit of the public.
 
-(b) Acquisition of private property for public ownership remains subject to the just-compensation requirement of §1.15.
-
-(c) Where utilities are privately operated, they are subject to regulation ensuring universal access, fair pricing, adequate service, labor protections, and other lawful public obligations.
+(b) Where utilities are privately operated, they are subject to regulation ensuring universal access, fair pricing, adequate service, labor protections, and other lawful public obligations.
 
 ### §7.4 Economic Planning
 
@@ -546,7 +540,7 @@ Concentrations of economic power that threaten competition, violate labor or con
 
 ### §8.1 The Social State
 
-Merath is a social state. The State bears responsibility for ensuring that every person has access to the conditions of a dignified life, including employment or support, housing, healthcare, and education. This responsibility is fulfilled through the programs established in this Article and through the rights guaranteed in Article I.
+Merath is a social state. The State bears responsibility for ensuring that every person has access to the conditions of a dignified life, including employment or support, housing, healthcare, and education.
 
 ### §8.2 Healthcare
 
@@ -554,23 +548,15 @@ Merath is a social state. The State bears responsibility for ensuring that every
 
 (b) The system may include public provision, public insurance, or regulated private insurance, as the General Assembly provides by law, so long as universal access is achieved.
 
-(c) Healthcare appropriations are subject to the social-state funding protections of §9.6.
-
 ### §8.3 Housing
 
 (a) The State shall pursue policies ensuring the availability of adequate, affordable housing for all persons.
 
 (b) The State may build, finance, or subsidize housing; regulate rents; and take other measures to prevent homelessness and housing insecurity.
 
-(c) No person shall be evicted into homelessness by State action without provision for alternative shelter.
-
 ### §8.4 Education
 
-(a) The State shall provide free public education from early childhood through secondary school.
-
-(b) The State shall ensure that higher education and vocational training are accessible to all qualified persons, with financial barriers progressively eliminated.
-
-(c) Education appropriations are subject to the social-state funding protections of §9.6.
+The State shall provide the education required by §1.9.
 
 ### §8.5 Social Insurance
 
@@ -620,8 +606,6 @@ Merath is a social state. The State bears responsibility for ensuring that every
 
 (c) Thresholds, valuation methods, dispute procedures, and any installment or hardship mechanisms shall be established by law and are subject to judicial review.
 
-(d) The purpose of such taxes is to prevent the excessive concentration of wealth across generations and to fund the social state.
-
 ### §9.4 Corporate Taxation
 
 (a) The State may levy taxes on corporate profits and on the privilege of doing business in Merath.
@@ -664,7 +648,7 @@ Municipalities retain sufficient lawful taxing and revenue authority within thei
 
 (a) The State shall maintain an independent public audit function with authority to audit State revenues, expenditures, debt, material social-program finances, and public enterprises where public funds or liabilities are substantially implicated.
 
-(b) The auditor or audit body shall be independent of the Executive Council and the institutions being audited. Final reports shall be published to the Merath State Record.
+(b) The auditor or audit body shall be independent of the Executive Council and the institutions being audited.
 
 ### §9.10 Public Enterprises
 
@@ -756,7 +740,7 @@ All official records are public records except as provided by law through narrow
 
 (b) Continuity measures may preserve essential functions and permit temporary procedural adjustments but may not alter the constitutional allocation of power, create a single executive in place of the Executive Council, suspend constitutional accountability, or extend elected terms except for the period strictly necessary to conduct and certify a lawful election.
 
-(c) No emergency suspends this Constitution. Rights may be limited or derogated only as Article I and the Federated Republic Constitution permit.
+(c) No emergency suspends this Constitution.
 
 (d) Constitutional bodies may temporarily meet or operate away from the ordinary seat of government where necessity requires without impairing the validity of lawful governmental acts.
 

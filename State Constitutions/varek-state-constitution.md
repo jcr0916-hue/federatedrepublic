@@ -46,13 +46,9 @@ Where this Constitution conflicts with the Constitution of the Federated Republi
 
 (d) No office, acting designation, coordinating position, or statutory arrangement may accumulate authority substantially equivalent to that of a general executive.
 
-(e) Any person within Varek has standing to challenge an alleged violation of this section as provided by Article II.
-
 ## §1.4 Institutional Continuity
 
 Varek shall continuously maintain functioning democratic elections, courts capable of enforcing law and constitutional rights, and institutions sufficient to carry out the lawful obligations of State government.
-
-The Varek Monitor shall report upon the condition of those institutions as provided by Article XI.
 
 ## §1.5 Supremacy Within Varek
 
@@ -75,8 +71,6 @@ Where this Constitution provides greater protection than the applicable federal 
 ## §2.1 Incorporation of Federal Rights
 
 Every right guaranteed by the Constitution of the Federated Republic is enforceable in Varek as a right under this Constitution.
-
-No Varek statute, County ordinance, Directorate act, or other exercise of State or local authority may diminish the federal constitutional floor.
 
 ## §2.2 Right to Local Participation
 
@@ -313,8 +307,6 @@ Counties possess authority over matters principally local in character, includin
 (a) The Assembly may establish statewide minimum standards where necessary to protect constitutional rights, election integrity, fiscal integrity, statewide systems, cross-County interests, or other matters properly within State authority.
 
 (b) The State may not convert County institutions into ordinary instruments of State administration by directing their day-to-day operation for matters outside constitutionally valid statewide requirements.
-
-(c) Statewide regulation establishes law; it does not erase the constitutional distinction between State and County government.
 
 ## §5.4 Fiscal Capacity
 
@@ -556,7 +548,7 @@ Counties may choose the electoral systems governing their own institutions subje
 
 ## §8.5 Campaign Finance
 
-Campaign finance and disclosure requirements shall be established by law consistent with the Constitution of the Federated Republic.
+Campaign finance and disclosure requirements shall be established by law.
 
 ## §8.6 Election Accessibility
 
@@ -582,7 +574,7 @@ Counties retain local taxing authority within their constitutional sphere.
 
 ## §9.2 Budget Preparation
 
-(a) Because Varek has no general executive, the Assembly's Finance Committee shall prepare the State budget from public Directorate submissions, revenue information, County fiscal information, and other lawful sources.
+(a) The Assembly's Finance Committee shall prepare the State budget from public Directorate submissions, revenue information, County fiscal information, and other lawful sources.
 
 (b) The Finance Committee proposes the budget but exercises no administrative spending authority.
 
@@ -624,7 +616,7 @@ No State expenditure may occur without lawful appropriation or emergency authori
 
 ## §9.8 Audit
 
-State finances shall be independently audited and the results published to the Varek Record System.
+State finances shall be independently audited.
 
 The Varek Monitor may examine and report upon fiscal compliance but possesses no spending authority.
 
@@ -660,9 +652,9 @@ The VRS shall include, at minimum:
 - Monitor reports;
 - public financial and audit records.
 
-## §10.3 Relationship to the National Records System
+## §10.3 Relationship to the National Record System
 
-The VRS shall synchronize with or publish through the National Records System where federal constitutional or statutory law requires.
+The VRS shall synchronize with or publish through the National Record System where federal constitutional or statutory law requires.
 
 Varek retains administration of records that remain exclusively within State authority.
 
@@ -888,8 +880,6 @@ It may not alter or suppress the citizen proposal.
 must expressly identify that structural consequence in the amendment text and official ballot description.
 
 (c) A structural change may not occur by implication or concealed amendment.
-
-(d) Every amendment remains subject to the Constitution of the Federated Republic.
 
 ## §13.5 Effect
 
