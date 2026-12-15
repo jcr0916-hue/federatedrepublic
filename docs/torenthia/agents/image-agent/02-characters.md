@@ -56,6 +56,14 @@ Registry pronouns: he. Portrait: `Jalen-Mire.png` (queue P-001, added 2026-12-15
 Registry pronouns: he. Portrait: `Tomas-Rell.png` (queue P-002, added 2026-12-15).
 **Prompt block:** a white man who appears in his early sixties, weathered and lined face with ruddy skin, unruly short gray hair, short gray beard, pale blue eyes, steady direct gaze, wearing an oatmeal crew-neck wool sweater over a faded blue work shirt, plain warm gray backdrop.
 
+### Marit Hosk — Assembly Speaker
+Registry pronouns: she. Portrait: `Marit-Hosk.png` (queue P-006, added 2026-12-15).
+**Prompt block:** a white woman who appears in her late fifties or sixties, chin-length silver-gray bob parted at the side, light blue eyes, composed level gaze with a faint closed-mouth smile, wearing a charcoal suit jacket over a plain white top with a very fine silver necklace, plain neutral gray backdrop.
+
+### Lucan Brandt — Senate Speaker
+Registry pronouns: he. Portrait: `Lucan-Brandt.png` (queue P-007, added 2026-12-15).
+**Prompt block:** a Black man who appears in his mid sixties, short close-cropped gray hair, trimmed full gray beard and mustache, dark brown eyes, serious steady gaze, wearing a dark charcoal suit, white shirt and a deep burgundy tie, plain dark slate backdrop.
+
 ---
 
 ## Monitors and judiciary
@@ -75,6 +83,10 @@ Registry pronouns: she. Portrait: `Kessa-Vray.png`.
 ### Herbert Sole — retired Selvane federal appellate judge; counsel for corridor petitioners
 Registry pronouns: he. Portrait: `Herbert-Sole.png`. A future Supreme Court nomination is an internal intention and must not be hinted at in any picture.
 **Prompt block:** a man who appears in his seventies, swept-back silver-gray hair, gray mustache, lined face, gentle knowing half-smile, wearing a dark jacket over a gray vest and gray shirt with a loosened gray tie, plain warm beige backdrop, face turned slightly.
+
+### Edda Marsh — career public auditor; Executive Monitor nominee (not yet published)
+Registry pronouns: she. Portrait: `Edda-Marsh.png` (queue P-008, added 2026-12-15). Held: not on Who's Who until her nomination record (M08) publishes.
+**Prompt block:** a woman of North African or Middle Eastern appearance who appears in her mid fifties, graying dark curly hair loosely pinned back with a few loose strands, thin rimless reading glasses, light olive skin, quiet direct gaze with a slight closed-mouth smile, wearing a dark green knit cardigan over a cream blouse, plain warm gray backdrop.
 
 ### The Supreme Court bench
 All nine justices have portraits (added 2026-12-01). Group picture: `Supreme-Court-Bench.png` (1536x1024, all nine). Published pages call the associate justices by surname only.
@@ -117,6 +129,26 @@ Registry pronouns: he. Portrait: `Idris-Mevra.png`.
 
 ---
 
+## State officials
+
+### Elian Rusk — Governor of Kelvant
+Registry pronouns: he. Portrait: `Elian-Rusk.png` (queue P-010, added 2026-12-15).
+**Prompt block:** an East Asian man who appears in his late fifties or sixties, short swept-back black hair graying at the sides, thin rimless glasses, serious composed gaze, wearing a navy suit, white shirt and a dark teal tie, plain dark slate backdrop.
+
+### Hollis Grant — Lieutenant Governor of Kelvant
+Registry pronouns: he. Portrait: `Hollis-Grant.png` (queue P-009, added 2026-12-15).
+**Prompt block:** a white man who appears in his early forties, short wavy brown hair swept back, clean-shaven, blue-gray eyes, confident direct gaze with a faint smile, wearing a navy suit jacket over a white open-collar shirt with no tie, plain neutral gray backdrop.
+
+### Rilla Wexler — Kelvant State senator, Rhondel district
+Registry pronouns: she. Portrait: `Rilla-Wexler.png` (queue P-005, added 2026-12-15).
+**Prompt block:** a Latina woman who appears in her early fifties, dark brown hair streaked with gray pulled back loosely, small pearl stud earrings, warm brown eyes, composed direct gaze with a faint closed-mouth smile, wearing a navy blazer over a cream top, plain neutral gray backdrop.
+
+### Adela Renn — Governor of Selvane
+Registry pronouns: she (locked 2026-12-15 from the portrait). Portrait: `Adela-Renn.png` (queue P-011, added 2026-12-15).
+**Prompt block:** a Black woman who appears in her mid sixties, short natural gray hair, dark brown eyes, calm assured gaze with a slight closed-mouth smile, wearing a deep green blazer over a cream top, plain warm gray backdrop.
+
+---
+
 ## Press and broadcast
 
 ### Petra Vend — main political correspondent (straight reporting)
@@ -139,6 +171,10 @@ Registry pronouns: he. Portrait: `Corwin-Hale.png`.
 Registry pronouns: she (locked 2026-12-15 from the portrait and her published profile). Portrait: `Mara-Iset.png` (queue P-003, added 2026-12-15).
 **Prompt block:** an East Asian woman who appears in her thirties, straight shoulder-length black hair parted slightly off center, dark brown eyes, composed expression with a slight closed-mouth smile, wearing a black zip jacket over a plain white t-shirt with a white lanyard and a blank white badge, holding a black spiral notebook against her side, plain light gray backdrop.
 
+### Aleth Fenn — northern correspondent, The Torenthian
+Registry pronouns: he (locked 2026-12-15 from the portrait). Portrait: `Aleth-Fenn.png` (queue P-004, added 2026-12-15). No relation to Aldous Fenn; keep the two faces distinct.
+**Prompt block:** a South Asian man who appears in his early thirties, short tousled black hair, short dark stubble beard and mustache, dark brown eyes, relaxed direct gaze with a slight smile, wearing a dark green hooded weatherproof jacket half-zipped over a gray t-shirt, plain dark slate backdrop.
+
 ---
 
 ## Dispatch voices
@@ -160,7 +196,7 @@ Six portrait files were deleted from the library on the editor's direction (Nov 
 
 ## People with no portrait yet
 
-Every other registry person (for example Nella Rusk, Aleth Fenn, Neris Vann, Ottoline Pree, Bern Calloway, and the local Dispatch voices) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file. A line in the editor's picture queue (IDs like P-001) counts as that description and as approval to design the person.
+Every other registry person (for example Nella Rusk, Neris Vann, Ottoline Pree, Bern Calloway, and the local Dispatch voices) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file. A line in the editor's picture queue (IDs like P-001) counts as that description and as approval to design the person.
 
 ## When the editor asks for "a person" with no name
 
