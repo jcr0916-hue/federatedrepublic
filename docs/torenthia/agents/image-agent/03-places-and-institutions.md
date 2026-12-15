@@ -45,9 +45,24 @@ For any place, the editor can attach the existing image to the chat. When attach
 - **Existing image:** `ostara.png` — aerial of a Mediterranean-style coastal city climbing a mountainside, a walled old town on a rocky peninsula with a church tower, a harbor with a small cruise ship, blue water.
 - **Proposal sequence (on hold):** `ostara-civic-plan.png` (a master plan sheet), `ostara-civic-proposal.png` and `ostara-civic-realized.png` (a civic center of a domed concert hall, two long government buildings, a tall monument and a waterfront ferry terminal). These show a proposal and a version of how it might look built. Never describe the proposal as built. Do not make new images in this sequence without the editor.
 
+### Ilyr (Norvane)
+- **Existing image:** `ilyr-lakeshore.png` (queue P-016, added 2026-12-15) — a lakeside town on a calm morning: a stone clock tower and older stone and stucco buildings above a tree-lined shoreline walkway, wooden boat landings, sailboats and a small passenger launch, a boatyard crane, snow-capped mountains behind with low cloud.
+- **Keep:** shoreland walkway and public boat landings, mountains close behind, settled stone town, clear northern light.
+- **Avoid:** calling it the State capital (no published record says so); readable boat names or signs.
+
 ## Territories
 
-Korda and Morantine have no place images yet. Korda is lake-corridor and inland agricultural country; Morantine is a small-town, hardware-store, territorial-works place. Ask the editor for a description before making an image of either.
+Verdmont has no place image yet. Ask the editor for a description before making one.
+
+### Korda: Varenne Station
+- **Existing image:** `korda-varenne-station.png` (queue P-014, added 2026-12-15) — a small working ferry landing under gray sky: a flat-deck ferry at a timber pier on a stone quay, a covered waiting shelter, a plain green-gray station hut, crates and pallets, a shore road curving past fields and stone walls, low hills.
+- **Keep:** gray daylight, working landing, modest scale, a few unposed people.
+- **Avoid:** crowds, coast-guard or emergency activity, anything that reads as the Lake Varda incident.
+
+### Morantine: the Valedon road outside Tessom
+- **Existing image:** `morantine-tessom-road.png` (queue P-015, added 2026-12-15) — a two-lane road through dry hill country: a weathered false-front feed store with a tin porch, stacked feed sacks and pallets, wire fencing, culvert pipe and an excavator at road works, a farmhouse and a silo beyond.
+- **Keep:** small-town border country, dry grass and low hills, territorial road works.
+- **Avoid:** any store sign or name; Sarn Supply and Yelka Sarn are never shown.
 
 ## Rivers, lakes, landscapes
 
