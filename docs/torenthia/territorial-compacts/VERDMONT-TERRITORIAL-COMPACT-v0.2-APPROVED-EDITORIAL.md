@@ -24,14 +24,14 @@
 2. Each section elects **two members** to the Territorial Executive Council, regardless of its share of territorial population. Each eligible elector has equal voting rights *within* that elector's section.
 3. Boundaries must be coherent and grounded in geography, accessibility, settlement patterns and continuing communities; they must not be manipulated to privilege a party, family, extractive operator or particular incumbent.
 4. A regular independent boundary review examines population changes, travel barriers and representational effects. Any actual change to section boundaries requires public consultation and the Compact's enhanced amendment process, together with all applicable federal approvals.
-5. The deliberate *between-section* representational imbalance is designed to protect sparsely populated regions. It remains subject to constitutional equality and rights review, and this Compact asserts no exemption from the equality guarantees of the Constitution.
+5. The *between-section* representational imbalance remains subject to constitutional equality and rights review.
 
 ## Article 4 — Territorial Executive Council: election and composition
 
 1. Verdmont's executive authority within its delegated competence is exercised **collectively** by a **Territorial Executive Council of eight elected councillors**: two from each of the four sections.
 2. Councillors are directly elected within each section for **four-year terms** by a locally lawful ranked-choice method designed to fill both seats; the election method, ordinary timing and vacancy-election procedure must be specified in implementing rules consistent with constitutional guarantees.
 3. A councillor may not simultaneously sit in the People's Assembly. Councillors owe duties to the *whole Territory*, not merely their section, while remaining directly answerable to electors of that section.
-4. The Council is **not a Senate or second legislative chamber**; its eight seats do not convey federal Senate representation, and no councillor may legislate independently by executive resolution.
+4. The Council is **not a Senate or second legislative chamber**, and no councillor may legislate independently by executive resolution.
 5. The Council administers territorial departments and implements Assembly legislation and budgets; the exercise of delegated authority must be publicly recorded and judicially reviewable.
 
 ## Article 5 — Council Chair and administrative portfolios
@@ -40,7 +40,7 @@
 2. The Chair is **first among equals**, not a separate Chief Minister, President or unilateral executive. The Chair retains one ordinary Council vote but receives **no casting vote** in ties.
 3. The Chair serves a **one-year renewable coordinating term** unless replaced by five Council votes. Chair replacement does not remove the person as a directly elected councillor.
 4. Portfolios (for example transport and winter access, community services, land and extraction oversight, finance and public administration) may be allocated among councillors by Council resolution. Portfolio responsibility does **not** independently confer power to enact laws, spend unappropriated funds, bind another government or overrule collective Council decisions.
-5. Senior civil servants administer routine operations under published law, delegated authority and ordinary conflict-of-interest rules; they do not become a shadow unelected executive.
+5. Senior civil servants administer routine operations under published law, delegated authority and ordinary conflict-of-interest rules.
 
 ## Article 6 — Collective decisions, quorum and stalemate
 
@@ -48,7 +48,7 @@
 2. A meeting requires at least **six councillors present**, including at least one from three distinct sections, except for narrowly defined emergency continuity meetings authorized by law. The five-vote substantive threshold remains unchanged.
 3. A four–four split, incomplete quorum or failure to secure five affirmative votes means **no new collective decision**. It is not permission for the Chair or a portfolio holder to act alone.
 4. When Council agreement fails, lawful existing services and previously authorized decisions continue under ordinary administration. The Council must publicly report the unresolved question and may request a neutral review, further evidence or a reconvened vote. It cannot use stalemate to suspend constitutional rights.
-5. Emergency administrative steps may be taken only as existing law specifically permits, for strictly necessary duration, subject to later public Council review, Assembly oversight and judicial remedies. This is **not** a general emergency decree power.
+5. Emergency administrative steps may be taken only as existing law specifically permits, for strictly necessary duration, subject to later public Council review, Assembly oversight and judicial remedies.
 
 ## Article 7 — Legislative and financial accountability
 
@@ -56,7 +56,7 @@
 2. The Council cannot veto enacted lawful appropriations or independently withdraw funds, impose taxes or force expenditures not authorized by statute.
 3. The Assembly may question councillors, hold public committee inquiries, subpoena records within lawful powers, and pass resolutions of censure or requests for policy reconsideration. **An ordinary censure does not remove directly elected councillors.**
 4. Members of the Assembly cannot use the budget to dissolve the Council, redraw sections by ordinary law or penalize a section for electing dissenting councillors.
-5. If an annual budget is delayed, essential services continue temporarily on a narrowly bounded previous-law basis subject to audit; this creates no new entitlement to federal money or major project approval.
+5. If an annual budget is delayed, essential services continue temporarily on a narrowly bounded previous-law basis subject to audit.
 
 ## Article 8 — Terms, vacancies, removal and continuity
 
@@ -76,7 +76,7 @@
 ## Article 10 — Individual rights and plural identities
 
 1. All people in Verdmont enjoy the rights secured by the Constitution regardless of section, migration history, occupation, political affiliation or opinion of Varek's earlier institutions.
-2. Geographic equality **among the four executive sections** must be balanced with individual voting rights, access to public services and meaningful legal remedies. The population-based Assembly provides a distinct, territorial-wide representative check.
+2. Geographic equality **among the four executive sections** must be balanced with individual voting rights, access to public services and meaningful legal remedies.
 3. Residents from Varek and their descendants may disagree about its institutional history; neither affection for nor opposition to Varek's earlier government is a constitutional prerequisite to office.
 4. Elections and public information must be accessible across seasonal road disruptions and remote communities, consistent with applicable law.
 
@@ -90,11 +90,11 @@
 
 1. Verdmont is represented in the federal Assembly and has **no federal Senate representation** while it remains a Territory. The eight-person Executive Council is not a federal chamber.
 2. This Compact establishes no audit, result, Statehood entitlement or Senate election.
-3. Future Statehood proceedings remain governed exclusively by §15.2 of the Constitution and competent independent institutions. This Compact cannot predetermine the outcome.
+3. Future Statehood proceedings remain governed exclusively by §15.2 of the Constitution and competent independent institutions.
 
 ## Article 13 — Amendment and transition
 
-1. Changes to this governing framework require public notice, consultation, a **two-thirds vote of the People's Assembly (16 of 24)** and **six affirmative votes of the eight-member Executive Council**, plus any federal approval or legal steps required by §15.1 and applicable law.
+1. Changes to this governing framework require public notice, consultation, **2/3 of the People's Assembly (16 of 24)** and **six affirmative votes of the eight-member Executive Council**, plus any federal approval or legal steps required by §15.1 and applicable law.
 2. Replacing equal two-per-section executive representation, changing section boundaries, or transferring legislative authority to the Council additionally requires independent constitutional-equality review; an ordinary Assembly statute or Council resolution cannot accomplish those changes.
 3. Where there is conflict with the Constitution, its requirements prevail.
 
@@ -126,3 +126,5 @@
 - Published records stand independently: the Year 14 high-pass closure schedule (NRS-Y14-0029, `torenthia/nrs/torenthia-nrs-117.html`) and the Statehood position (no audit initiated).
 
 **Source references:** `docs/torenthia/STORY-BIBLE.md`; `_data/stats.js`; `torenthia/nrs/torenthia-nrs-117.html`; the President's design note of 2026-11-03.
+
+**Language review, 2026-12-15** (wording only; no provision's meaning changed, nothing renumbered). Cut explanatory or repeated text: the purpose and "no exemption" clauses in 3(5); the Senate-representation clause in 4(4) (12(1) states it); the last clauses of 5(5), 6(5) and 7(5); 10(2) last sentence; 12(3) last sentence (12(2) covers it). Articles 9(2) and 12(1), cited by news 154 and 155, are unchanged. Federal wording conventions applied, since the Compact is a federal statute: "2/3 of the People's Assembly (16 of 24)" (13(1)).

@@ -9,21 +9,21 @@
 1. Morantine is a Territory of the Federated Republic. The Constitution, applicable federal law made within federal competence, and this Compact govern its institutions and territorial authority. In this Compact, "this Compact" means the standard statutory framework established under §15.1, not a separately ratified founding instrument. It was adopted during the founding period of the Republic and has been in force since.
 2. The Republic holds the governing authority over Morantine. This Compact establishes an elected, accountable territorial government over matters of local concern, consistently with §15.1 and the principles of local capacity and subsidiarity in §§15.8–15.8.a.
 3. Territorial authority is neither the sovereignty of a State nor an independent power to alter the Republic's external boundaries. Territorial law may not displace the Constitution or valid controlling federal law.
-4. All rights in Article I of the Constitution apply throughout Morantine. No provision creates an exception to non-derogable rights or to the lawful jurisdiction of the courts and independent constitutional institutions.
+4. All rights in Article I of the Constitution apply throughout Morantine.
 5. Morantine is a Territory recognized from Day Zero under §19.6(2) of the Constitution. This Compact supplies its framework of government under §15.1.
 
 ## Article 2 — Territorial Assembly
 
 1. The **Morantine Territorial Assembly** is a unicameral elected local governing authority with **36 members**.
 2. Members are chosen for **four-year terms** by proportional ranked-choice voting (single transferable vote) in multi-member territorial constituencies defined by territorial legislation, subject to applicable national voting standards and review. Constituencies should respect communities, population, practical access and fair representation. They are independent of the Territory's federal Assembly district boundaries.
-3. The Assembly elects a Speaker by absolute majority of its full membership and establishes its own standing orders, committees and scrutiny processes. Its members are not, by virtue of that office, members of the federal Assembly.
+3. The Assembly elects a Speaker by absolute majority of its full membership and establishes its own standing orders, committees and scrutiny processes.
 4. The Assembly enacts territorial legislation; appropriates territorial funds; authorizes lawful territorial taxation; reviews administration; may demand documents, hear ministers and investigate public-service performance within territorial competence.
-5. The Assembly must publish enacted laws, votes and official instruments where publication is required by Article X of the Constitution and applicable law. It cannot command the federal Legislature, Monitors, Elections Panel, Judiciary, Legat Consul or another jurisdiction.
-6. Electoral boundaries and timing are governed by applicable law and must be administered consistently with the constitutional authority of the Elections Panel; this Compact creates no new federal electoral mandate.
+5. The Assembly cannot command the federal Legislature, Monitors, Elections Panel, Judiciary, Legat Consul or another jurisdiction.
+6. Electoral boundaries and timing are governed by applicable law and must be administered consistently with the constitutional authority of the Elections Panel.
 
 ## Article 3 — Chief Minister and Territorial Administration
 
-1. The Territorial Administration is responsible for executing territorial law and maintaining ordinary public services. It is headed by a **Chief Minister** who is the political executive of the Territory, not a federal consul.
+1. The Territorial Administration is responsible for executing territorial law and maintaining ordinary public services. It is headed by a **Chief Minister** who is the political executive of the Territory.
 2. After a general territorial election, the Territorial Assembly elects the Chief Minister by absolute majority of its full membership (**19 votes** while membership is 36). Procedures for nominations and successive ballots are provided by territorial law.
 3. The Chief Minister appoints and dismisses ministers responsible for distinct portfolios, subject to lawful qualifications, conflict-of-interest rules and Assembly scrutiny. Portfolios may include local works, rural services, finance, transport, health and education; territorial law sets their titles.
 4. The Chief Minister proposes territorial budgets, directs administration within law and reports to the Assembly on public-service performance. Neither Chief Minister nor ministers may negotiate or ratify international agreements on the Republic's behalf, control external military operations, certify federal elections, or adjudicate Statehood qualification.
@@ -33,7 +33,7 @@
 
 1. The Assembly may replace the Chief Minister only through a **constructive vote of no confidence** simultaneously electing a named eligible successor by absolute majority of the full Assembly. A policy disagreement, failed amendment or rejected spending proposal is not a resignation or a vacancy.
 2. Upon death, resignation, permanent incapacity or disqualification, an eligible minister designated by a publicly established territorial succession order serves as Acting Chief Minister. If none can act, the Assembly may elect a temporary acting executive by absolute majority.
-3. The Assembly must elect a permanent successor within **30 days** of a permanent vacancy. This period is a rule of this Compact and not a federal deadline. Acting service remains limited to lawful continuity and does not create new powers.
+3. The Assembly must elect a permanent successor within **30 days** of a permanent vacancy. Acting service remains limited to lawful continuity and does not create new powers.
 4. A caretaker administration may preserve essential services and implement existing lawful commitments, but may not use a vacancy to alter the Compact, claim federal power or take irreversible constitutional action.
 5. Judicial review remains available for questions concerning a vacancy, election or succession's legality and procedure.
 
@@ -49,7 +49,7 @@
 1. Subject to lawful competence, Morantine administers ordinary local roads, drainage, municipal infrastructure, local public buildings, education and health delivery, and other assigned territorial services.
 2. The Administration may prepare technical studies, maintenance registers and procurement proposals within existing authority. A study is not an appropriation, a construction authorization, an award of contract or a finding of constitutional failure.
 3. New expenditure, taxation and commitments of public money require authorization through applicable budget and appropriations law. Administrative officials may not promise an unappropriated infrastructure outcome.
-4. Official works notices and completed studies are published as required by law. An incomplete register may identify factual measurements without establishing an engineering recommendation.
+4. Official works notices and completed studies are published as required by law.
 
 ## Article 7 — Border and External Relations
 
@@ -62,19 +62,19 @@
 
 1. The federal judicial system and applicable constitutional allocation of jurisdiction control in Morantine.
 2. Local courts and administrative tribunals may be organized only to the extent authorized by valid Republic law. Their procedures, selection and tenure must secure the rights guaranteed by Article I of the Constitution and independent, impartial review.
-3. Morantine shall not claim a separate territorial supreme court or final authority to interpret the federal Constitution.
-4. Territorial administrative decisions affecting rights must supply legally required reasons, notice and review opportunities. Federal appellate and Supreme Court jurisdictions remain intact.
+3. Morantine may not claim a separate territorial supreme court or final authority to interpret the federal Constitution.
+4. Territorial administrative decisions affecting rights must supply legally required reasons, notice and review opportunities.
 
 ## Article 9 — Territorial Finance, Taxation and Equalization
 
 1. The Territorial Assembly may enact territorial budgets, appropriations, taxes and fees within Morantine's lawful jurisdiction, subject to §§12.3 and 12.5, Article I of the Constitution and applicable law.
 2. Territorial revenue and funds are accounted for separately from the Republic's National Revenue Fund. Federal appropriations and disbursements require federal legal authority; the Territory cannot command an allocation through its own budget.
-3. Morantine may present evidence and advocate before federal institutions concerning the fiscal-equalization mechanism under §12.6, but the federal Legislature establishes any formula by lawful statute. A territorial submission does not itself establish entitlement, allocation priority, breach or a committee recommendation.
-4. Local financial oversight and publication must respect the Executive Monitor's independent constitutional mandate. No expenditure preference alone establishes constitutional dereliction.
+3. Morantine may present evidence and advocate before federal institutions concerning the fiscal-equalization mechanism under §12.6, but the federal Legislature establishes any formula by statute.
+4. Local financial oversight and publication must respect the Executive Monitor's independent constitutional mandate.
 
 ## Article 10 — Public Records and Accountability
 
-1. The National Record System is the authoritative publication system for official territorial legal records under Article X of the Constitution. Morantine shall submit its laws, regulations and official acts as required by law.
+1. The National Record System is the authoritative publication system for official territorial legal records under Article X of the Constitution. Morantine must submit its laws, regulations and official acts as required by law.
 2. Local administrative offices may maintain technical files, working registers and routine records; these do not supersede the NRS as the authoritative legal record.
 3. Territorial government must publish decisions and reasons as law requires, while respecting protected information and due process.
 4. This Compact does not create a competing sovereign record system or authorize the Territory to assign national NRS identifiers.
@@ -82,15 +82,14 @@
 ## Article 11 — Statehood
 
 1. Morantine's path from Territory to State is governed solely by the requirements and procedures of §15.2 and applicable law. A Territorial Assembly resolution or eligible citizen petition may initiate an audit proceeding in accordance with §15.2(1), but no local official may declare Statehood unilaterally.
-2. The three Monitors provide their independent constitutionally defined portions of each completed Statehood Audit; the responsible legislative chamber determines compliance under §15.2.a. A first affirmative determination does not itself make the Territory a State.
+2. The three Monitors provide their independent constitutionally defined portions of each completed Statehood Audit; the responsible legislative chamber determines compliance under §15.2.a.
 3. The second qualifying audit must independently satisfy §15.2, and Statehood follows immediately by constitutional operation only upon the relevant affirmative legislative determination and any applicable remainder-viability requirement.
-4. Upon Statehood, the territorial framework yields to the Constitution's provisions for States and to appropriate lawful continuity arrangements. The Compact cannot create Senate seats ahead of that event.
+4. Upon Statehood, the territorial framework yields to the Constitution's provisions for States and to appropriate lawful continuity arrangements.
 
 ## Article 12 — Amendment
 
-1. Changes to this governing framework require procedures valid under §15.1 and federal law, including federal legislative action where the standard statutory framework requires it, and meaningful participation by the elected territorial governing authority.
+1. Changes to this governing framework require procedures valid under §15.1 and federal law, including a federal statute where the standard statutory framework requires one, and meaningful participation by the elected territorial governing authority.
 2. Ordinary territorial administrative policies, budgets and local statutes may change without a Compact amendment where this framework permits them to change.
-3. Nothing in this Article impairs the supremacy of the Constitution.
 
 ## Article 13 — Interpretation and Severability
 
@@ -134,3 +133,5 @@
 - Citizen voice: `torenthia/dispatches/torenthia-dispatch-sarn.html`.
 
 **History.** The President approved Compact v0.2 as an editorial governing reference on November 3, 2026 (real-world editorial date), including the 36-member Assembly, proportional ranked-choice voting, four-year terms, the Assembly-elected Chief Minister (19 votes), constructive no-confidence and the 30-day succession period.
+
+**Language review, 2026-12-15** (wording only; no provision's meaning changed). Cut sentences that explained or restated another provision or the Constitution: 1(4) second sentence (13(2) covers it); 2(3) last sentence; 2(5) publication sentence (Article 10); "this Compact creates no new federal electoral mandate" in 2(6); "not a federal consul" in 3(1); the "not a federal deadline" sentence in 4(3); 6(4) second sentence; 8(4) last sentence (8(1) covers it); 9(3) and 9(4) last sentences; 11(2) and 11(4) last sentences (restated §15.2); 12(3) (13(1) covers it). Article 6, cited by NRS 209 and 262, keeps its rules unchanged. Federal wording conventions applied, since the Compact is a federal statute: "must" or "may not" for "shall" (8(3), 10(1)); "by statute" (9(3)); "a federal statute" (12(1)).
