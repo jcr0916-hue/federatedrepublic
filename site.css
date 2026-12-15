@@ -404,6 +404,10 @@ html,body { background:#e8e2d4; color:var(--text); font-family:'Jost',sans-serif
    The Dorven Ledger (034) - small Orath paper
    Those seven are EXCLUDED; properties that would reach them are withheld. --- */
 .article-body p { color:#1a1a1a; font-family:'Georgia',serif; font-size:1rem; line-height:1.95; margin-bottom:1.4rem; }
+.article-body .poll-table { width:100%; border-collapse:collapse; margin:0 0 1.4rem; font-size:0.95rem; }
+.article-body .poll-table th, .article-body .poll-table td { border-bottom:1px solid #d8d8d8; padding:0.45rem 0.6rem; text-align:left; }
+.article-body .poll-table th { font-weight:600; }
+.article-body .poll-table td + td, .article-body .poll-table th + th { text-align:right; }
 .article-byline { align-items:baseline; border-bottom:1px solid var(--border); border-top:1px solid var(--border); display:flex; flex-wrap:wrap; gap:.75rem; margin-bottom:1.75rem; padding:.75rem 0; }
 .article-deck { color:var(--muted); font-family:'Cormorant Garamond',serif; font-size:1.1rem; line-height:1.65; margin-bottom:1.25rem; }
 .article-headline { color:var(--navy); font-family:'Cormorant Garamond',serif; font-size:clamp(1.8rem,4vw,2.6rem); font-weight:700; line-height:1.15; margin-bottom:.75rem; }
