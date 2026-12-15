@@ -24,7 +24,7 @@ This Constitution belongs to the people of Harren. It is adopted, and may be ame
 
 ### §1.1 Supremacy of the Federated Republic's Constitution
 
-Nothing in this Article, or in this Constitution, may be construed to diminish, limit, or fall below any right guaranteed by the Constitution of the Federated Republic. Where this Article is silent, the Republic's Constitution governs directly and of its own force. Where this Article speaks further than the Republic's Constitution, the greater protection applies within Harren. The Constitution of the Federated Republic establishes the minimum protection of rights within Harren; this Constitution may secure greater protection but never less.
+Nothing in this Article, or in this Constitution, may be construed to diminish, limit, or fall below any right guaranteed by the Constitution of the Federated Republic. Where this Article is silent, the Republic's Constitution governs directly and of its own force. Where this Article speaks further than the Republic's Constitution, the greater protection applies within Harren.
 
 ### §1.2 Inherent Rights
 
@@ -32,7 +32,7 @@ All persons are by nature free and independent, and have certain inherent rights
 
 ### §1.3 Equality Before the Law
 
-No law of this State, and no act of any State or local officer, may discriminate against any person on the basis of race, ethnicity, sex, sexual orientation, gender identity, religion, national origin, disability, age, or economic status, consistent with the equality guarantees of the Federated Republic Constitution. All political power is inherent in the people, and all free governments are founded on their authority and instituted for their benefit.
+No law of this State, and no act of any State or local officer, may discriminate against any person on the basis of race, ethnicity, sex, sexual orientation, gender identity, religion, national origin, disability, age, or economic status. All political power is inherent in the people, and all free governments are founded on their authority and instituted for their benefit.
 
 ### §1.4 Freedom of Expression, Conscience, and Assembly
 
@@ -40,7 +40,7 @@ Every person may freely speak, write, and publish on all subjects, and no law sh
 
 ### §1.5 Right to Bear Arms
 
-Every person holds the right to keep and bear arms for lawful purposes including self-defense, consistent with the Federated Republic Constitution. The State may establish licensing and safety frameworks, provided that lawful ownership for self-defense remains available to every citizen and legal resident.
+Every person holds the right to keep and bear arms for lawful purposes including self-defense. The State may establish licensing and safety frameworks, provided that lawful ownership for self-defense remains available to every citizen and legal resident.
 
 ### §1.6 Security from Unreasonable Search
 
@@ -60,11 +60,11 @@ Excessive bail shall not be required, nor excessive fines imposed, nor cruel or 
 
 ### §1.10 Property and Just Compensation
 
-Private property shall not be taken for public use without just compensation, determined by a process independent of the taking authority, consistent with the Federated Republic Constitution. No person shall be deprived of their property except by the judgment of their peers or the law of the land.
+Private property shall not be taken for public use without just compensation, determined by a process independent of the taking authority. No person shall be deprived of their property except by the judgment of their peers or the law of the land.
 
 ### §1.11 Freedom of Contract and Commerce
 
-The right to enter into lawful contracts, to engage in trade, and to pursue a lawful occupation is protected. The State may regulate commerce for the public health, safety, and welfare, but may not impose a burden on out-of-state goods, services, or persons greater than that imposed on its own, consistent with the Federated Republic Constitution.
+The right to enter into lawful contracts, to engage in trade, and to pursue a lawful occupation is protected. The State may regulate commerce for the public health, safety, and welfare, but may not impose a burden on out-of-state goods, services, or persons greater than that imposed on its own.
 
 ### §1.12 Labor Rights
 
@@ -72,13 +72,13 @@ Every worker in Harren holds the right to organize, to bargain collectively thro
 
 ### §1.13 Right to Transparency
 
-The people have the right to know how they are governed. All official acts of the State and its subdivisions shall be matters of public record, and no governmental action shall be concealed from the people except upon grounds narrowly defined by law and subject to judicial review. This right is the foundation of the State Record established in Article IX.
+The people have the right to know how they are governed. All official acts of the State and its subdivisions shall be matters of public record, and no governmental action shall be concealed from the people except upon grounds narrowly defined by law and subject to judicial review.
 
 ### §1.14 Non-Derogation
 
 (a) A right guaranteed by the Constitution of the Federated Republic may be suspended, limited, or derogated only to the extent permitted by that Constitution and never below its non-derogable floor.
 
-(b) A right guaranteed independently or more broadly by this Constitution may be limited only by law, for a legitimate constitutional purpose, and only to the extent reasonably necessary and consistent with this Constitution. No such limitation may reduce protection below the federal constitutional floor.
+(b) A right guaranteed independently or more broadly by this Constitution may be limited only by law, for a legitimate constitutional purpose, and only to the extent reasonably necessary and consistent with this Constitution.
 
 (c) The enumeration of certain rights shall not be construed to deny or disparage others retained by the people.
 
@@ -96,7 +96,7 @@ The people have the right to know how they are governed. All official acts of th
 
 ### §2.2 The Governor — Office and Election
 
-(a) The Governor is elected by the qualified electors of the State at large for a term of four years, by ranked-choice ballot administered consistent with National Voting System standards.
+(a) The Governor is elected by the qualified electors of the State at large for a term of four years, by ranked-choice ballot.
 
 (b) No person may serve more than two consecutive terms as Governor. After sitting out one full term, a former Governor may again seek the office.
 
@@ -134,7 +134,7 @@ The Governor shall:
 
 (d) During the temporary incapacity of the Governor, the Lieutenant Governor serves as Acting Governor until the Governor is able to resume the duties of office.
 
-(e) While exercising the powers of Governor or Acting Governor, the Lieutenant Governor's powers as President of the Senate, including any presiding or tie-breaking authority, are suspended. The President Pro Tempore shall preside during that period.
+(e) While exercising the powers of Governor or Acting Governor, the Lieutenant Governor's powers as President of the Senate, including any presiding or tie-breaking authority, are suspended.
 
 (f) The Lieutenant Governor shall perform such other duties within the Governor's sphere as the Governor may assign.
 
@@ -146,7 +146,7 @@ The Governor shall:
 
 (c) If the Governor neither signs nor returns a bill within ten business days of presentment, it becomes law without the Governor's signature. If adjournment prevents physical return, the Governor may within the same period file the bill and written objections in the Harren State Record, and the bill shall be treated as returned to the house of origin for purposes of reconsideration.
 
-(d) The Governor may not exercise a line-item veto on appropriation bills; the budget is the province of the State Administrator and the Legislature.
+(d) The Governor may not exercise a line-item veto on appropriation bills.
 
 ### §2.6 The State Administrator — Office and Selection
 
@@ -154,7 +154,7 @@ The Governor shall:
 
 (b) Election requires an absolute majority of the authorized membership of the Legislature sitting jointly. If no candidate receives a majority on the first ballot, the two candidates receiving the most votes proceed to a runoff, and balloting shall continue between those candidates until one receives the required majority.
 
-(c) No person may serve more than one term as State Administrator. The term is non-renewable to ensure both continuity and eventual rotation.
+(c) No person may serve more than one term as State Administrator.
 
 (d) To hold the office of State Administrator, a person must be a citizen of the Federated Republic, a resident of Harren for at least seven years, and at least thirty-five years of age at the time of taking office.
 
@@ -292,7 +292,7 @@ The State Administrator shall:
 
 (a) The Assembly shall choose a Speaker from among its members and such other officers as it deems necessary.
 
-(b) The Lieutenant Governor is President of the Senate, subject to Article II §2.4. The Senate shall choose a President Pro Tempore from among its members to preside in the absence or suspension of the Lieutenant Governor's Senate authority, and such other officers as it deems necessary.
+(b) The Senate shall choose a President Pro Tempore from among its members to preside in the absence or suspension of the Lieutenant Governor's Senate authority, and such other officers as it deems necessary.
 
 ### §3.7 Quorum and Rules
 
@@ -312,8 +312,6 @@ The State Administrator shall:
 
 (d) No law shall be enacted except by bill, and no bill shall become law unless it receives a majority vote of the authorized membership of each house, unless this Constitution requires a higher threshold.
 
-(e) Every enacted law shall be published to the Harren State Record.
-
 ### §3.9 Election of the State Administrator
 
 (a) The Legislature sitting jointly shall elect the State Administrator as provided in Article II §2.6.
@@ -322,7 +320,7 @@ The State Administrator shall:
 
 (c) The Speaker of the Assembly shall preside over the joint session for this purpose.
 
-(d) Failure to elect a successor before expiration of a term or within the vacancy period does not extend the incumbent's term. Caretaker administration shall continue under Article II §2.9 until a successor is elected and qualified.
+(d) Failure to elect a successor before expiration of a term or within the vacancy period does not extend the incumbent's term.
 
 ### §3.10 Compensation
 
@@ -412,7 +410,7 @@ The judicial power of the State of Harren is vested in a High Court, District Co
 
 ### §4.7 Recognition of Judgments
 
-Judgments of Harren's courts are entitled to recognition throughout the Republic, and Harren recognizes the judgments of every other State and Territory, consistent with the Federated Republic Constitution.
+Judgments of Harren's courts are entitled to recognition throughout the Republic, and Harren recognizes the judgments of every other State and Territory.
 
 ---
 
@@ -436,21 +434,21 @@ Judgments of Harren's courts are entitled to recognition throughout the Republic
 
 ### §5.3 Home Rule
 
-(a) Any county or municipality may adopt a home-rule charter by majority vote of its qualified electors, establishing its own form of local government, provided the charter maintains democratic accountability and does not conflict with this Constitution or the Federated Republic Constitution.
+(a) Any county or municipality may adopt a home-rule charter by majority vote of its qualified electors, establishing its own form of local government, provided the charter maintains democratic accountability.
 
 (b) A home-rule unit may exercise any power and perform any function pertaining to its government and affairs. Such power may be limited by this Constitution or expressly by general State law where uniform State regulation is reasonably necessary to address a substantial statewide interest.
 
-(c) Subject to State and federal constitutional requirements, a home-rule charter may establish the local executive and legislative form, administrative organization, local electoral arrangements, and procedures of local self-government.
+(c) A home-rule charter may establish the local executive and legislative form, administrative organization, local electoral arrangements, and procedures of local self-government.
 
 ### §5.4 Protection of Local Government
 
-(a) Local governments are the primary points of contact between the people and their government. The State shall not systematically defund or disempower local governments to achieve centralization of State functions.
+(a) The State shall not systematically defund or disempower local governments to achieve centralization of State functions.
 
-(b) This principle, first established in Harren and later reflected in the constitutional structure of the Federated Republic, shall be construed to preserve meaningful local self-government while permitting State action on genuine statewide concerns.
+(b) This section shall be construed to preserve meaningful local self-government while permitting State action on genuine statewide concerns.
 
 ### §5.5 Local Elections
 
-All local elections shall be conducted consistent with the election standards established in Article VI of this Constitution. Final results and certifications shall be published to the Harren State Record and are subject to judicial review.
+All local elections shall be conducted consistent with the election standards established in Article VI. Final results and certifications are subject to judicial review.
 
 ### §5.6 Intergovernmental Cooperation
 
@@ -470,7 +468,7 @@ Counties, municipalities, and other governmental units may contract with one ano
 
 ### §6.2 Elections
 
-(a) State elections shall be conducted using ranked-choice or majority-vote methods as the Legislature provides by law, consistent with the Federated Republic Constitution and National Voting System standards.
+(a) State elections shall be conducted using ranked-choice or majority-vote methods as the Legislature provides by law, consistent with National Voting System standards.
 
 (b) General elections shall be held in even-numbered years at such time as provided by law.
 
@@ -510,7 +508,7 @@ All public money received by the State shall be deposited into the State Treasur
 
 (b) The State Administrator shall submit to the Legislature, at such time as provided by law, a proposed budget for the ensuing fiscal year. The budget shall contain a complete plan of proposed expenditures and anticipated revenues and shall identify material departures from the Governor's published fiscal priorities.
 
-(c) The Legislature shall enact appropriations by law. No money shall be paid out of the State Treasury except pursuant to lawful appropriation or the continuity authority of subsection (e).
+(c) The Legislature shall enact appropriations by law.
 
 (d) The State Administrator shall execute the budget as enacted; the Governor has no line-item veto over appropriations.
 
@@ -530,7 +528,7 @@ Counties and municipalities retain independent taxing authority within their jur
 
 ### §7.6 Independent Audit
 
-The accounts, revenues, expenditures, debt, and material financial operations of the State shall be subject to regular independent financial and performance audit by an officer or body established by law and protected from direction by the officers whose conduct is being audited. Audit reports shall be published to the Harren State Record.
+The accounts, revenues, expenditures, debt, and material financial operations of the State shall be subject to regular independent financial and performance audit by an officer or body established by law and protected from direction by the officers whose conduct is being audited.
 
 ---
 
@@ -538,7 +536,7 @@ The accounts, revenues, expenditures, debt, and material financial operations of
 
 ### §8.1 Public Education
 
-(a) The State shall provide for the establishment and maintenance of a system of free public schools sufficient to give every child an education adequate to enable full civic participation, consistent with the Federated Republic Constitution.
+(a) The State shall provide for the establishment and maintenance of a system of free public schools sufficient to give every child an education adequate to enable full civic participation.
 
 (b) The public school system shall provide substantially equitable access to educational opportunity throughout the State. This requirement does not mandate identical institutions, programs, or per-pupil expenditures where differing means satisfy the constitutional educational floor.
 
@@ -558,7 +556,7 @@ The State recognizes and supports its public institutions of higher learning and
 
 ### §9.1 Establishment
 
-The State shall maintain the Harren State Record as the permanent public record of governmental action in Harren. The Record shall be freely accessible to every inhabitant at no cost and shall maintain permanence, accessibility, and interoperability consistent with the National Registry System of the Federated Republic.
+The State shall maintain the Harren State Record as the permanent public record of governmental action in Harren. The Record shall be freely accessible to every inhabitant at no cost and shall maintain permanence, accessibility, and interoperability consistent with the National Record System of the Federated Republic.
 
 ### §9.2 Publication Requirement
 
@@ -572,7 +570,7 @@ The State shall maintain the Harren State Record as the permanent public record 
 
 ### §9.3 Federal Interface
 
-The Harren State Record shall maintain protocols compatible with the National Registry System so that federally required records and disclosures are available to authorized federal oversight, audit, and registry functions without unreasonable delay or reformatting burden.
+The Harren State Record shall maintain protocols compatible with the National Record System so that federally required records and disclosures are available to authorized federal oversight, audit, and registry functions without unreasonable delay or reformatting burden.
 
 ---
 
