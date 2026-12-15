@@ -24,3 +24,4 @@ This folder is internal documentation in `docs/**`, not a publishing feed. The T
 - Source: `/Torenthia/Agent Governance/VERDMONT-TERRITORIAL-COMPACT-v0.2-APPROVED-EDITORIAL.md` (18,226 UTF-8 bytes).
 - Exact-copy source comparison and byte-count validation performed when importing. No changes made to Korda's existing approved document.
 - Edits to these approved references need an explicit reviewed version change, not incidental copyediting during other site work.
+- Language review, 2026-12-15: all four Compacts trimmed of explanatory and restated text without changing any provision's meaning, and the federal wording conventions ("must", "by statute", "2/3") applied, since each Compact is a federal instrument. Each file's editorial notes list the changes.
