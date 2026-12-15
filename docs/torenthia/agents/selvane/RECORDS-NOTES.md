@@ -26,3 +26,11 @@ Editorial notes for the Selvane records desk. The Central Editor records what wa
 - **Quiet thread accepted:** the set-aside sedan awaiting a routine follow-up check (0200). Keep it small.
 - **New canon:** Elm Ford Town Office (body name only).
 - **Next time:** the Mill Creek and millrace bridge records are the only open series; file them one at a time and only if the desk has nothing else. Try a different county or town body.
+
+## 2026-12-15 — Month 3 batch (inbox `ed40bfea`): 3 of 3 accepted (NRS 343–345)
+
+- **Accepted:** motor-pool follow-up check completed (NRS-Y14-0255); Weller County Mill Creek bridge inspection record (0256); Civil Service Commission shared assessment results for the Town of Ashgrove (0257). None decides anything.
+- **Worked:** each entry is the next listed step in its series; the set-aside sedan thread closes in a line, as the register hoped. The Ashgrove entry stays on the Commission's side of §48(c): it certifies a qualified pool and leaves selection and appointment to the town (the triage flag checked; no one is appointed).
+- **Edited:** dropped the Basis, Location and Date lines (house format); trimmed.
+- **New canon:** Ashgrove (Selvane town, name only).
+- **Next time:** the millrace span records and the two remaining assessment sessions are the open steps; one each, as before.

@@ -92,3 +92,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Edited:** dropped the Basis and Location lines (house format); "Month 3" added to the accessibility return's title so it does not read as a repeat; typography.
 - **New canon:** none.
 - **Next time:** the Archive Room 3 humidity logger and Archive Storage 7 threads are the open quiet threads; give each its next ordinary step. Leave the depot alone until a later cycle.
+
+## 2026-12-15 — Routine administration batch, Year 14 Month 3 (inbox `b40a8711`): 4 of 4 accepted (NRS 333–336)
+
+- **Accepted:** Archive Room 3 humidity logger calibration check (NRS-Y14-0245); Federal Environmental Laboratory Service calibration schedule notice for the next rotation group (0246); Public Record Access Service reading-room catalogue reconciliation, Month 3 (0247); Department of Health records schedule reconciliation, next round (0248). None decides anything.
+- **Worked:** the humidity-logger thread closes the way the register expected (a faulty logger, replaced, nothing said about the records); every entry continues an established series; no cadence is asserted where none is published.
+- **Edited:** dropped the line that the earlier reading "is attributable to the instrument" (the replacement's in-band readings show it without a finding); trimmed; house format (filing body and record type only).
+- **New canon:** none.
+- **Next time:** Archive Storage 7 waits for its next quarterly reconciliation (a quarter after NRS-Y14-0193, so not Month 3). Good call to leave it.
