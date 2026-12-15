@@ -102,11 +102,11 @@ We therefore establish a republic in which power remains contestable, public adv
 
 ## §9. Federal Rights Floor
 
-All rights guaranteed by Article I of the Constitution of the Federated Republic are rights enforceable against the State of Selvane. No act of Selvane may abridge, dilute, or condition a federal constitutional right. Federal law prevails to the extent of any conflict.
+All rights guaranteed by Article I of the Constitution of the Federated Republic are rights enforceable against the State of Selvane. No act of Selvane may abridge, dilute, or condition a federal constitutional right.
 
 ## §10. Additional State Rights
 
-Selvane may recognize rights beyond the federal constitutional floor. No provision of this Constitution shall be interpreted to diminish any right otherwise available under federal law.
+Selvane may recognize rights beyond the federal constitutional floor.
 
 ## §11. Non-Discrimination
 
@@ -126,15 +126,13 @@ Selvane may recognize rights beyond the federal constitutional floor. No provisi
 
 ## §13. Equal Access to Public Competition
 
-Every person lawfully eligible for public employment has the right to compete under published and relevant standards on equal terms. This right guarantees fair access to competition, not appointment to a particular office.
+Every person lawfully eligible for public employment has the right to compete under published and relevant standards on equal terms.
 
 ## §14. Enforcement
 
 (a) Any person whose rights under this Constitution have been infringed by State action may seek effective remedy in the courts of Selvane.
 
 (b) The State may not assert sovereign immunity as a bar to a claim seeking remedy for violation of this Constitution.
-
-(c) Where a federal constitutional right is implicated, the federal judicial architecture remains available as provided by the Constitution of the Federated Republic.
 
 ---
 
@@ -319,7 +317,7 @@ The Assembly shall maintain access to a permanent nonpartisan research and legis
 
 (a) Executive orders, appointments, removals, emergency declarations, final directives of general application, and other acts designated by law shall be published to the State Record within the period established by law.
 
-(b) Failure to publish is a constitutional compliance violation and has the additional legal consequence, if any, expressly assigned to that class of act by this Constitution or valid law. Publication shall not be treated as a universal condition of validity where no such consequence is stated.
+(b) Failure to publish is a constitutional compliance violation and has the additional legal consequence, if any, expressly assigned to that class of act by this Constitution or valid law.
 
 (c) No executive officer may use appointment, contracting, sponsorship, licensing, or public employment authority to confer a personal benefit on a close relative, donor, business associate, or political supporter contrary to public criteria and conflict-of-interest law.
 
@@ -365,7 +363,7 @@ The Legislature shall establish by structural law the appointment, tenure, and q
 
 ## §40. Jurisdiction of the Constitutional Court
 
-The Constitutional Court has final authority on questions arising under this Constitution, including disputes concerning the powers of State institutions, the constitutional merit system, elections and amendment procedures, State constitutional rights, and the validity of State law. Federal constitutional questions remain subject to the federal judicial architecture.
+The Constitutional Court has final authority on questions arising under this Constitution, including disputes concerning the powers of State institutions, the constitutional merit system, elections and amendment procedures, State constitutional rights, and the validity of State law.
 
 ## §41. Judicial Conduct Commission
 
@@ -537,7 +535,7 @@ The Constitution of the Federated Republic and valid federal law are supreme. Th
 
 ## §62. State Record and the NRS
 
-(a) Selvane shall maintain a permanent public State Record integrated with or published through the National Records System as federal law and this Constitution require.
+(a) Selvane shall maintain a permanent public State Record integrated with or published through the National Record System as federal law and this Constitution require.
 
 (b) The State Record shall include enacted laws, constitutional amendments, election certifications, executive acts required by law, appointments and removals required by law, final Constitutional Court decisions, final commission findings required by law, and other official records designated by statute.
 
