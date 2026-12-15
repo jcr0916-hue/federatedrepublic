@@ -34,3 +34,4 @@ The draft is the inbox submission (its JSON, or the story text saved to a file).
 | news 155 · Partisan Media · What Can a Federal Member Promise a Territory? | 724 | 670 | 63 | 9 | 12 | 5% |
 | news 156 · Morantine · A Clinic Freezer, Long Pending in Tessom | 547 | 516 | 50 | 19 | 16 | 7% |
 | news 157 · partisan-media · The Rumor Running Through Verentum | 681 | 645 | 84 | 48 | 18 | 10% |
+| news 158 · public-opinion · Torenthia Index, Year 14 Month 3 | 1059 | 643 | 492 | 76 | 68 | 33% |

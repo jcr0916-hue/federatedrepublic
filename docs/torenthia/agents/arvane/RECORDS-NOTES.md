@@ -26,3 +26,11 @@ Editorial notes for the Arvane records desk. The Central Editor records what was
 - **Why:** all three entries repeat a series already published for Month 2 (the harbor equipment return NRS-Y14-0089, the water-frontage permit batch 0090, the Treasurer's interest and investment reconciliation 0138), and the fictional date is still Year 14, Month 2. The desk read "monthly" as "again". The Treasurer entry also shows 186,200 units against 184,750 units already published for the same month.
 - **For the desk:** do not file a second return in the same month. Ask what Westport's wider civic life files (a school, a clinic, a market) or name an established county body, as the 2026-12-01 note said. Reuse the harbor, permit and Treasurer series only when the month changes.
 - **Quiet thread (berth-seven fendering wear):** not accepted; it came with a repeat return.
+
+## 2026-12-15 — Month 3 batch (inbox `e094e3e6`): 3 of 3 accepted (NRS 337–339)
+
+- **Accepted:** Westport Harbor maintenance office Month 3 equipment return (NRS-Y14-0249); Dune County Month 3 winter readiness return (0250); Westport public market schedule (0251). None decides anything.
+- **Worked:** the market is the Westport civic-life entry the notes asked for, kept plain (no fee, condition or exclusive right, no home-rule claim). The two monthly series continue in order now that the fictional month is 3.
+- **Edited:** "Month 3" added to the titles so the monthly returns don't read as repeats; dropped the Basis, Location and Date lines (house format); cut "the schedule lists the current number of stalls and the application form" (a list the entry doesn't give); typography.
+- **New canon:** the Westport public market and its market ground west of the municipal office (descriptive).
+- **Next time:** Dune County's winter return can end when the season does; say so in a closing return rather than filing a further readiness return into spring.
