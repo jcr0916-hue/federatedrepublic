@@ -29,7 +29,7 @@ No law or public act of Orath may discriminate contrary to §1.6 of the Republic
 Every person and lawful enterprise in Orath holds a right of reasonable access to water for household, community, and productive use, administered under Article X. This right guarantees no fixed quantity and is subject to lawful allocation during scarcity. Allocation shall give due priority to human consumption and sanitation, ecological and public-health minimums, essential community needs, and essential productive use. Water rights may be regulated or transferred by law but may not be administered so as to extinguish reasonable basic access, create unlawful monopoly control, or punish conduct unrelated to lawful water use.
 
 ### §1.5 Cooperative Participation
-A person who has lawfully and substantially labored within a cooperative enterprise for the continuous period established by statute is entitled to fair consideration of a petition for membership or participation on terms no less favorable than those applied to similarly situated applicants. A denial shall state its grounds in writing and is reviewable for compliance with this Constitution, the cooperative charter, and applicable law. This section creates a right to fair consideration, not an automatic right to membership.
+A person who has lawfully and substantially labored within a cooperative enterprise for the continuous period established by statute is entitled to fair consideration of a petition for membership or participation on terms no less favorable than those applied to similarly situated applicants. A denial shall state its grounds in writing and is reviewable for compliance with this Constitution, the cooperative charter, and applicable law.
 
 ### §1.6 Labor Rights
 All persons who labor in Orath, regardless of citizenship, residency status, occupation, or duration of employment, hold the right to:
@@ -38,8 +38,6 @@ All persons who labor in Orath, regardless of citizenship, residency status, occ
 (c) organize and bargain collectively;
 (d) withhold labor, subject only to narrowly tailored continuity measures established by law where a genuine emergency threatens life, essential public services, food supply, or critical infrastructure, and only where effective dispute resolution remains available; and
 (e) access an impartial forum for the resolution of labor disputes under Article IV.
-
-Slavery, involuntary servitude, and forced labor are prohibited to the full extent required by the Republic's Constitution §1.4.
 
 ### §1.7 Local Self-Government
 The people of Orath hold the right to meaningful local self-government through counties, municipalities where incorporated, and such other public local bodies as this Constitution and law establish. Local authority is subject to Article V, the rights guaranteed by this Constitution, and valid State and federal law.
@@ -51,7 +49,7 @@ No person lawfully present in Orath may be barred from settling, working, or tra
 Every person may seek timely and effective remedy in the courts and tribunals of Orath for injury to person, property, livelihood, or constitutional right. Procedure, distance, or inability to pay may not be used to make that remedy illusory. The State shall provide legal assistance where necessary to preserve effective access in proceedings involving serious threats to liberty, housing, livelihood, or protected rights, as provided by law.
 
 ### §1.10 Environmental Stewardship
-The State and its local governments hold an obligation, consistent with the Republic's Constitution, to take genuine and proportionate action against environmental harms arising from their own conduct or from conduct they license. Particular attention shall be given to air, water, soil, watershed health, ecosystem integrity, and long-term habitability. This section requires genuine governmental action proportionate to identified harms and guarantees no particular environmental outcome.
+The State and its local governments hold an obligation to take genuine and proportionate action against environmental harms arising from their own conduct or from conduct they license. Particular attention shall be given to air, water, soil, watershed health, ecosystem integrity, and long-term habitability. This section guarantees no particular environmental outcome.
 
 ### §1.11 Geographic Access to Government
 Public services and institutions of Orath shall remain reasonably accessible notwithstanding distance or low population density. The State and its local governments shall provide, as appropriate and as established by law, reasonable access to transportation networks, emergency response, education, courts, public administration, communications, elections, and public records. No particular technology or delivery model is constitutionally required.
@@ -63,7 +61,7 @@ No public authority, employer exercising a right or privilege granted by the Sta
 A cooperative or other non-State body exercising authority delegated by law over public rights, public resources, or nonvoluntary obligations shall provide notice, an opportunity to be heard, written grounds for material adverse action, and access to judicial review appropriate to the nature of the authority exercised.
 
 ### §1.14 Rights Reserved
-The enumeration of rights in this Article is not exhaustive. All rights guaranteed by the Constitution of the Federated Republic apply in full within Orath whether or not restated here.
+The enumeration of rights in this Article is not exhaustive.
 
 ---
 
@@ -82,13 +80,11 @@ The legislative power of Orath is vested in a single house, the **Orath General 
 (a) Geographic districts shall be drawn by an independent Orath Districting Commission.
 (b) Districts shall comply with the federal requirements of population equality, contiguity, non-discrimination, prohibition of intentional minority vote dilution, and reasonable compactness. Political affiliation, voting history, incumbent residence, and racial composition may not be used as primary districting criteria except to the extent federal law requires consideration of a protected characteristic to prevent unlawful dilution.
 (c) Subject to those controlling criteria, the Commission may consider counties, municipalities, transportation corridors, watersheds, economically connected regions, and established rural communities as secondary communities of interest.
-(d) All maps remain subject to the review and fallback processes required by the Republic's Constitution.
 
 ### §2.4 Elections and Eligibility
-(a) Every voting citizen of Orath and every legal resident of the Republic whose principal residence is in Orath, eighteen years of age or older, may vote in State and local elections, subject to lawful registration requirements.
+(a) The franchise in State and local elections is governed by §7.2.
 (b) A candidate for the General Assembly must be at least twenty-one years of age, be lawfully eligible to participate in Orath elections, have resided in Orath for at least one year, and, for a geographic seat, reside in the district sought.
 (c) Legal residents who are not citizens of the Republic may serve in the General Assembly and in ordinary local elected office. Eligibility for Steward and High Court justice is governed separately by Articles III and IV.
-(d) Federal voting and federal officeholding remain governed exclusively by federal law.
 
 ### §2.5 Officers, Quorum, and Authorized Membership
 (a) The General Assembly elects a Speaker from among its members by majority of authorized membership.
@@ -111,21 +107,20 @@ The General Assembly may:
 (a) Every bill shall address a single, clearly defined subject.
 (b) The full text of a bill shall be public for at least ten days before final passage. In a genuine emergency, two-thirds of authorized membership may waive this period by a published finding stating the urgent necessity.
 (c) With quorum present, ordinary legislation passes by majority of members present and voting unless this Constitution requires a higher threshold.
-(d) Enacted laws shall be published promptly to the Orath State Record under Article VIII.
-(e) Material participation in legislative proceedings may be conducted securely by remote means where severe weather, geographic isolation, disability, or comparable circumstances make physical attendance unreasonably difficult, as provided by law.
+(d) Material participation in legislative proceedings may be conducted securely by remote means where severe weather, geographic isolation, disability, or comparable circumstances make physical attendance unreasonably difficult, as provided by law.
 
 ### §2.8 Legislative Ethics
 An independent ethics body established by law shall administer disclosure and conflict rules. A member shall disclose a direct and particularized material financial interest and shall not participate where that interest creates a substantial conflict. An interest shared generally with a broad class of residents or workers does not by itself require recusal.
 
 ### §2.9 Emergency Sessions
-The Steward or one-third of authorized membership may call an emergency session. Emergency procedure creates no power to suspend constitutional rights beyond what the Republic's Constitution and this Constitution lawfully permit.
+The Steward or one-third of authorized membership may call an emergency session.
 
 ---
 
 ## ARTICLE III — THE EXECUTIVE BRANCH: THE STEWARD
 
 ### §3.1 Establishment
-The executive power of Orath is vested in the **Steward of Orath**. The title reflects the State's tradition that executive authority is held in trust for those it serves and carries the full authority assigned by this Constitution.
+The executive power of Orath is vested in the **Steward of Orath**.
 
 ### §3.2 Selection, Formation, and Term
 (a) At the opening of each General Assembly term, the Assembly shall elect as Steward a sitting Assembly member who is a citizen of the Republic and a voting citizen of Orath.
@@ -144,7 +139,7 @@ The executive power of Orath is vested in the **Steward of Orath**. The title re
 The Steward shall:
 (a) faithfully execute the laws of Orath;
 (b) appoint and supervise executive department heads, with departments established by law; ordinary department heads require no confirmation unless statute provides otherwise, while independent, adjudicative, or constitutionally protected offices remain subject to the appointment safeguards applicable to them;
-(c) prepare and submit an annual proposed budget, which the General Assembly is not bound to adopt;
+(c) prepare and submit an annual proposed budget;
 (d) grant clemency for State offenses except where the Steward has a direct personal, financial, familial, or other material interest, in which case the function passes to the neutral officer or body designated by law;
 (e) represent Orath in lawful relations with the federal government, other States and Territories, and Orath's local governments; and
 (f) exercise such other executive powers as this Constitution and law provide.
@@ -160,7 +155,7 @@ The Steward shall:
 (a) The Steward may veto a bill within ten business days of passage by returning written objections.
 (b) The General Assembly may override by two-thirds of authorized membership.
 (c) A bill neither signed nor returned within ten business days becomes law.
-(d) No pocket veto exists. Constitutional obligations remain enforceable by the courts whether or not legislation implementing them has been vetoed.
+(d) Constitutional obligations remain enforceable by the courts whether or not legislation implementing them has been vetoed.
 
 ### §3.7 Limits and Duty of Lawful Execution
 The Steward may exercise only authority granted by this Constitution or law and may not:
@@ -168,8 +163,6 @@ The Steward may exercise only authority granted by this Constitution or law and 
 (b) interfere with individual State sponsorship determinations except through generally applicable lawful policy;
 (c) remove judges or protected adjudicators outside the processes established by Article IV; or
 (d) exercise power committed exclusively to the federal government.
-
-The general duty of refusal and protection against unlawful orders is established in Article XIII.
 
 ---
 
@@ -184,7 +177,6 @@ The judicial power of Orath is vested in the **Orath High Court**, **District Co
 (c) The Steward appoints one person from the shortlist, subject to confirmation by majority of authorized General Assembly membership.
 (d) A High Court justice must be a citizen of the Republic and a voting citizen of Orath at appointment and must possess substantial legal experience, demonstrated competence, integrity, and freedom from disqualifying conflicts. Law may establish reasonable minimum professional qualifications.
 (e) The High Court has appellate jurisdiction as provided by law and original jurisdiction over disputes concerning allocation of constitutional authority between the State and its local governments or among local governments.
-(f) Federal constitutional questions are reviewed, referred, or appealed only as permitted by the Constitution and law of the Federated Republic.
 
 ### §4.3 District Courts
 (a) District Courts hear civil and criminal matters arising under Orath law and such appeals from inferior tribunals as law provides.
@@ -210,7 +202,7 @@ The judicial power of Orath is vested in the **Orath High Court**, **District Co
 (b) Where recusal or vacancy would otherwise prevent the High Court from acting, the required number of senior qualified District judges shall sit temporarily by objective order of continuous judicial service. Such service is temporary judicial substitution and not appointment to the High Court.
 
 ### §4.7 Recognition of Judgments
-Orath recognizes judgments, official records, and authenticated documents of the Republic's other jurisdictions in the manner required by the Republic's Constitution §4.6. Orath judgments receive the same federal protection.
+Orath recognizes judgments, official records, and authenticated documents of the Republic's other jurisdictions in the manner required by the Republic's Constitution §4.6.
 
 ---
 
@@ -245,7 +237,6 @@ Counties and municipalities are constitutionally protected territorial governmen
 ### §5.6 Fiscal Protection and Unfunded Mandates
 (a) The State may not systematically deprive counties or municipalities of fiscal capacity in order to achieve de facto centralization or make assigned functions impossible to perform.
 (b) Where the State imposes a significant new mandatory local function that materially increases cost, it shall provide reasonable funding unless the requirement is a generally applicable minimum standard, the locality voluntarily accepts the function, or a genuine emergency or comparable public necessity justifies temporary unfunded compliance.
-(c) Detailed taxing and equalization rules are governed by Article IX.
 
 ### §5.7 Geographic Access and Regional Cooperation
 (a) Counties and municipalities shall maintain reasonable administrative access for remote residents through regional offices, circuit or mobile services, secure remote filing or participation, or other effective methods established by law.
@@ -320,7 +311,6 @@ The Elections Office shall ensure that distance, low population density, disabil
 (a) The Steward has no authority to postpone, cancel, or manipulate the scheduling of a State, local, or federal election.
 (b) Where flood, fire, severe weather, road failure, communications outage, or comparable disruption prevents voting in a limited area, the Elections Office may relocate polling places, extend access in the affected area, preserve ballots, or provide substitute access as law permits, subject to expedited judicial review.
 (c) Statewide postponement requires certification by the Elections Office that the election cannot reasonably proceed and concurrence of the High Court or a judicial panel established by law. Any postponement shall be for the minimum period necessary.
-(d) Federal election scheduling remains exclusively governed by federal law.
 
 ### §7.5 Campaigns and Ballot Access
 (a) State and local campaigns are subject to public disclosure of material contributions and expenditures, anti-corruption rules, and a prohibition on foreign contributions.
@@ -373,12 +363,12 @@ The State shall ensure reasonable access to the Orath State Record for persons w
 ### §9.1 Taxing and Revenue Authority
 (a) The General Assembly may levy State taxes. Counties and municipalities may levy reasonable local taxes and charges under law and their charters.
 (b) Cooperatives may impose dues, member assessments, service charges, and internal contributions under their charters; these are not general public taxes.
-(c) Taxation shall be public, administered consistently, and subject to this Constitution, the Republic's Constitution, and lawful fiscal purposes.
+(c) Taxation shall be public, administered consistently, and for lawful fiscal purposes.
 
 ### §9.2 Orath Revenue Fund and Comptroller
 (a) State revenue shall be deposited in the **Orath Revenue Fund** and expended only under lawful appropriation or an automatic continuity provision of this Article.
 (b) An independent State Comptroller shall audit State accounts, transfers to local governments, major public grants, and such other public expenditures as law provides.
-(c) The Comptroller shall serve a fixed term, may be removed only for cause, shall have full lawful audit access, and shall publish reports to the Orath State Record.
+(c) The Comptroller shall serve a fixed term, may be removed only for cause, and shall have full lawful audit access.
 
 ### §9.3 Currency
 Neither Orath nor any local government or cooperative may issue an instrument intended to function as legal tender contrary to the Republic's exclusive currency framework.
@@ -402,16 +392,12 @@ Neither Orath nor any local government or cooperative may issue an instrument in
 (a) State transfers to local governments shall account for the actual cost of delivering constitutionally and statutorily required services and may consider population, geographic area, road miles, population density, service distance, emergency-response cost, infrastructure condition, and local tax capacity.
 (b) Low population may not by itself justify depriving a community of reasonable access to essential public services.
 (c) The Comptroller or another independent fiscal body shall periodically review equalization formulas and publish whether they systematically underfund particular geographic categories.
-(d) Orath may receive federal fiscal equalization as provided by the Republic's Constitution and federal law.
 
 ### §9.8 Regulation of Essential Economic Access
-Subject to federal law, Orath may regulate insurance, lending, unfair contract practices, market concentration, and abusive control of essential infrastructure where reasonably necessary to protect competitive access, productive independence, or community continuity. This section creates no constitutional price control.
+Orath may regulate insurance, lending, unfair contract practices, market concentration, and abusive control of essential infrastructure where reasonably necessary to protect competitive access, productive independence, or community continuity. This section creates no constitutional price control.
 
 ### §9.9 Budget Continuity
 If a new budget is not enacted before existing appropriations expire, lawful appropriations for existing programs, constitutional obligations, debt service, and essential public services continue automatically at the baseline established by law. No new program or material expansion may be created through this fallback. The General Assembly may replace continuity funding at any time through ordinary appropriation.
-
-### §9.10 Transparency
-Major public contracts, subsidies, grants, stabilization awards, and borrowing instruments shall be published as required by Article VIII and law.
 
 ---
 
@@ -438,7 +424,7 @@ Orath's land and water are foundational resources serving households, communitie
 (c) Compensation is required where a taking occurs under the Republic's Constitution; ordinary regulation does not create compensation merely because it affects land value.
 
 ### §10.5 Concentration and Essential Access
-Subject to federal law, Orath may regulate abusive concentration or monopoly control over water delivery, essential storage, freight access, utilities, or other infrastructure where such control materially threatens competitive access or productive independence. Detailed remedies are established by law.
+Orath may regulate abusive concentration or monopoly control over water delivery, essential storage, freight access, utilities, or other infrastructure where such control materially threatens competitive access or productive independence. Detailed remedies are established by law.
 
 ### §10.6 Local Land Use and Statewide Effects
 Counties and municipalities retain primary authority over ordinary local land use under Article V. The State may establish minimum standards or intervene where land use materially affects interstate waters, statewide infrastructure, constitutional environmental baselines, or substantial cross-boundary interests.
@@ -454,7 +440,7 @@ The State and Water Board shall periodically publish assessments of water availa
 ## ARTICLE XI — EDUCATION
 
 ### §11.1 Right and State Responsibility
-Every child in Orath holds the right to education adequate to enable full civic participation, consistent with the Republic's Constitution. The State remains ultimately responsible for ensuring that education is genuinely available regardless of remoteness, population density, disability, transportation barriers, or local tax capacity.
+Every child in Orath holds the right to education adequate to enable full civic participation. The State remains ultimately responsible for ensuring that education is genuinely available regardless of remoteness, population density, disability, transportation barriers, or local tax capacity.
 
 ### §11.2 Local and Regional Governance
 (a) Public education shall remain locally accountable and provide meaningful representation of affected communities.
@@ -539,7 +525,7 @@ Nothing in this Constitution authorizes Orath to exercise authority committed ex
 ### §13.6 Construction
 This Constitution shall be construed to preserve Orath as a strong, self-governing State of dispersed communities, productive independence, local democracy, equal citizenship, cooperation, and stewardship of land and resources. Its principles do not require continuation of any particular industry, settlement pattern, or economic structure. Agricultural and cooperative traditions may inform Orath's institutions but do not create permanent constitutional privilege for any occupation or sector.
 
-State law shall not be construed to displace authority protected to counties or municipalities unless the law expressly does so or displacement is reasonably necessary to perform a valid statewide function. Federal supremacy remains controlling in all cases.
+State law shall not be construed to displace authority protected to counties or municipalities unless the law expressly does so or displacement is reasonably necessary to perform a valid statewide function.
 
 ### §13.7 Severability
 If any provision or application of this Constitution is held invalid, the remainder remains in force unless the surviving text cannot function in the manner this Constitution plainly requires.
