@@ -148,7 +148,7 @@ Six portrait files were deleted from the library on the editor's direction (Nov 
 
 ## People with no portrait yet
 
-Every other registry person (for example Nella Rusk, Mara Iset, Aleth Fenn, Neris Vann, Ottoline Pree, Jalen Mire, Tomas Rell, Bern Calloway, and the local Dispatch voices) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file.
+Every other registry person (for example Nella Rusk, Mara Iset, Aleth Fenn, Neris Vann, Ottoline Pree, Jalen Mire, Tomas Rell, Bern Calloway, and the local Dispatch voices) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file. A line in the editor's picture queue (IDs like P-001) counts as that description and as approval to design the person.
 
 ## When the editor asks for "a person" with no name
 
