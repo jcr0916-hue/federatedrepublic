@@ -467,7 +467,9 @@
   "publicUrl": "/Edda-Marsh.png",
   "renderedRefs": {},
   "sha": "c1dd8355d78e",
-  "sourceRefs": [],
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
   "sparkleMark": false,
   "width": 1254
  },
@@ -625,6 +627,46 @@
   ],
   "sparkleMark": false,
   "width": 1024
+ },
+ {
+  "bytes": 14282,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {},
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Farren-Kells.png",
+  "path": "images/Farren-Kells-face.webp",
+  "publicUrl": "/Farren-Kells-face.webp",
+  "renderedRefs": {},
+  "sha": "fa988dc62584",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2417072,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {},
+  "duplicateOf": [],
+  "faceDerivative": "images/Farren-Kells-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Farren-Kells.png",
+  "publicUrl": "/Farren-Kells.png",
+  "renderedRefs": {},
+  "sha": "026c569308f9",
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
+  "sparkleMark": false,
+  "width": 1254
  },
  {
   "bytes": 27314,
@@ -948,6 +990,46 @@
   "publicUrl": "/Lenne-Akar.png",
   "renderedRefs": {},
   "sha": "9fb0fb3cb08e",
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
+  "sparkleMark": false,
+  "width": 1254
+ },
+ {
+  "bytes": 8094,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {},
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Leren-Voss.png",
+  "path": "images/Leren-Voss-face.webp",
+  "publicUrl": "/Leren-Voss-face.webp",
+  "renderedRefs": {},
+  "sha": "ef8c5e594192",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2122609,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {},
+  "duplicateOf": [],
+  "faceDerivative": "images/Leren-Voss-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Leren-Voss.png",
+  "publicUrl": "/Leren-Voss.png",
+  "renderedRefs": {},
+  "sha": "f7761a1174f5",
   "sourceRefs": [
    "_data/worldRegistry.json"
   ],
@@ -2194,6 +2276,27 @@
   "width": 1536
  },
  {
+  "bytes": 3301421,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {},
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/ilyr-lakeshore.png",
+  "publicUrl": "/ilyr-lakeshore.png",
+  "renderedRefs": {},
+  "sha": "dfad5351f9eb",
+  "sourceRefs": [
+   "torenthia-state-norvane.html"
+  ],
+  "sparkleMark": false,
+  "width": 1536
+ },
+ {
   "bytes": 1175470,
   "cardDerivative": null,
   "caseCollision": [],
@@ -2211,6 +2314,27 @@
   "sourceRefs": [
    "state-constitution-kelvant.html",
    "torenthia-state-kelvant.html"
+  ],
+  "sparkleMark": false,
+  "width": 1536
+ },
+ {
+  "bytes": 2913260,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {},
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/korda-varenne-station.png",
+  "publicUrl": "/korda-varenne-station.png",
+  "renderedRefs": {},
+  "sha": "799bb4ee78c7",
+  "sourceRefs": [
+   "territory-korda.html"
   ],
   "sparkleMark": false,
   "width": 1536
@@ -2296,6 +2420,27 @@
   "sourceRefs": [],
   "sparkleMark": false,
   "width": 1254
+ },
+ {
+  "bytes": 3047944,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {},
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/morantine-tessom-road.png",
+  "publicUrl": "/morantine-tessom-road.png",
+  "renderedRefs": {},
+  "sha": "a423025984e5",
+  "sourceRefs": [
+   "territory-morantine.html"
+  ],
+  "sparkleMark": false,
+  "width": 1536
  },
  {
   "bytes": 1204606,

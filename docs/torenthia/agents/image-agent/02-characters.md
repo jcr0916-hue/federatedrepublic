@@ -147,6 +147,14 @@ Registry pronouns: she. Portrait: `Rilla-Wexler.png` (queue P-005, added 2026-12
 Registry pronouns: she (locked 2026-12-15 from the portrait). Portrait: `Adela-Renn.png` (queue P-011, added 2026-12-15).
 **Prompt block:** a Black woman who appears in her mid sixties, short natural gray hair, dark brown eyes, calm assured gaze with a slight closed-mouth smile, wearing a deep green blazer over a cream top, plain warm gray backdrop.
 
+### Farren Kells — Deputy Governor of Selvane
+Registry pronouns: he (locked 2026-12-15 from the portrait). Portrait: `Farren-Kells.png` (queue P-012, added 2026-12-15).
+**Prompt block:** a Latino man who appears in his mid forties, thick dark wavy hair worn a little long, light stubble with a short mustache, dark brown eyes, relaxed direct gaze with a faint closed-mouth smile, wearing a charcoal gray suit jacket over a pale open-collar shirt with no tie, plain light gray backdrop.
+
+### Leren Voss — Chief Administrator of Selvane
+Registry pronouns: she (locked 2026-12-15 from the portrait). Portrait: `Leren-Voss.png` (queue P-013, added 2026-12-15). Not Dara Voss (no relation); keep the faces distinct.
+**Prompt block:** a Southeast Asian woman who appears in her late thirties or early forties, black hair pulled back in a low bun, dark brown eyes, calm reserved expression with a faint closed-mouth smile, wearing a plain black blazer over a white crew-neck top, plain neutral gray backdrop.
+
 ---
 
 ## Press and broadcast
