@@ -69,11 +69,9 @@ Each department is led by a Secretary appointed by the Governor and confirmed by
 
 Where the office of Secretary is vacant or a nominee is pending confirmation, an otherwise qualified State civil-service employee of that department serves as Acting Secretary as provided by law. Absent such law, the qualified employee with the longest continuous service in the department serves as Acting Secretary; where continuous service is equal, the oldest qualified employee serves. Acting service ends when a permanent Secretary takes office.
 
-### §2.4 — Legislative Veto
+### §2.4 — Veto
 
 The Governor may veto any bill passed by the Legislature by returning it within ten business days of passage with a written statement of objections. The Legislature may override the veto by a 2/3 vote of both chambers.
-
-Where the Governor neither signs nor vetoes a bill within ten business days of passage, the bill becomes law by operation of this Constitution.
 
 ### §2.5 — Line-Item Veto
 
@@ -93,10 +91,10 @@ Where none of the Governor, Lieutenant Governor, or Speaker of the Assembly is a
 Where a permanent vacancy in the office of Governor reaches the acting succession provided by this subsection, a special gubernatorial election shall be held within the period established by law, or, absent such law, within 120 days. The person elected serves the remainder of the term.
 
 **(d) Lieutenant Governor Vacancy**  
-A vacancy in the office of Lieutenant Governor shall be filled as provided by law. Until filled, the succession provisions of this section operate as though the office were vacant.
+A vacancy in the office of Lieutenant Governor shall be filled as provided by law.
 
 **(e) Incapacity**  
-The determination and termination of temporary incapacity, and the determination of permanent incapacity, are governed by law. Restoration from temporary incapacity ends acting authority automatically.
+The determination and termination of temporary incapacity, and the determination of permanent incapacity, are governed by law.
 
 **(f) Separation of Offices**  
 A person serving as Acting Governor may not exercise the powers of another public office while acting, but retains the underlying office unless otherwise provided by this Constitution. A Speaker who becomes Governor under subsection (b) vacates both the office of Speaker and their Assembly seat.
@@ -127,8 +125,6 @@ Assembly districts are redrawn every ten years following the State census. Distr
 - Reasonably compact;
 - Drawn without intentional dilution of minority voting power.
 
-The State Redistricting Commission, established under §3.7, draws all Assembly district maps.
-
 **(c) Term**  
 Assembly members serve two-year terms. No term limits apply.
 
@@ -142,8 +138,6 @@ The Senate consists of members elected from multi-member regional districts. The
 
 **(b) Apportionment**  
 Senate representation shall be apportioned so that the population represented by each Senate seat is approximately equal throughout the State. Senate districts must be geographically contiguous, reasonably compact, and drawn without intentional dilution of minority voting power. Changes to the number of Senate districts or seats per district take effect only with the next regularly scheduled redistricting.
-
-The State Redistricting Commission, established under §3.7, draws all Senate district maps.
 
 **(c) Term**  
 Senators serve four-year staggered terms. At the first seating of the Senate under this Constitution, half of all senators are assigned by lot to initial two-year terms; thereafter all Senate terms are four years. No term limits apply.
@@ -184,10 +178,7 @@ The Legislature must pass the annual budget before the start of the fiscal year.
 
 ### §3.6 — Confirmation Authority
 
-The Senate holds exclusive authority to confirm or reject:
-- All executive department Secretaries by simple majority;
-- All judges of the Supreme Court and appellate courts by 2/3 vote;
-- Members of independent boards and commissions as specified by statute.
+The Senate holds exclusive authority to confirm or reject executive department Secretaries under §2.3, judges under §4.2 and §4.3, and members of independent boards and commissions as specified by statute.
 
 ### §3.7 — State Redistricting Commission
 
@@ -303,7 +294,7 @@ No money may be withdrawn from the State Treasury except by legislative appropri
 ### §5.3 — Debt and Borrowing
 
 **(a) General Obligation Bonds**  
-The State may issue general obligation bonds for capital projects with 2/3 approval of both chambers of the Legislature.
+The State may issue general obligation bonds for capital projects with 2/3 approval of both chambers.
 
 **(b) Debt Ceiling**  
 Total outstanding State debt may not exceed 10% of the State's annual Gross Domestic Product as certified by the State Auditor.
@@ -314,7 +305,7 @@ General obligation bonds exceeding $100 million, adjusted for inflation every fi
 ### §5.4 — The State Auditor
 
 **(a) Selection**  
-The State Auditor is elected by 2/3 vote of each chamber of the Legislature from qualified candidates meeting requirements established by law and serves a single non-renewable term of six years.
+The State Auditor is elected by 2/3 vote of both chambers from qualified candidates meeting requirements established by law and serves a single non-renewable term of six years.
 
 **(b) Independence**  
 The Auditor may be removed only for cause by 2/3 vote of both chambers. The Auditor's appropriation may not be reduced below the prior year's inflation-adjusted level without 2/3 vote of both chambers.
@@ -323,7 +314,7 @@ The Auditor may be removed only for cause by 2/3 vote of both chambers. The Audi
 Where the office of State Auditor is vacant, a qualified employee of the Auditor's office serves as Acting Auditor as provided by law. Absent such law, the qualified employee with the longest continuous service in the office serves; where continuous service is equal, the oldest qualified employee serves. The Acting Auditor exercises all constitutional functions of the office until a permanent Auditor takes office.
 
 **(d) Mandate**  
-The Auditor audits all State expenditures and revenues, certifies projected revenue for purposes of §3.5(a), and publishes an annual fiscal compliance report. The report must include:
+The Auditor audits all State expenditures and revenues and publishes an annual fiscal compliance report. The report must include:
 - Total revenue and expenditures;
 - Outstanding debt and debt service obligations;
 - Compliance with the balanced budget requirement of §3.5(a);
@@ -366,7 +357,7 @@ Every child in Aldenmere has the right to a free public education adequate to en
 
 ### §7.2 — Public School System
 
-The Legislature shall establish and fund a public school system providing free education from kindergarten through grade twelve. The system must meet standards of adequacy established by statute.
+The Legislature shall establish a public school system providing free education from kindergarten through grade twelve. The system must meet standards of adequacy established by statute.
 
 ### §7.3 — Funding Obligation
 
@@ -421,13 +412,15 @@ Any State action or licensed private action that may have significant environmen
 
 ### §10.1 — Amendment Process
 
-This Constitution may be amended by:
+An amendment may be proposed by:
 
 **(a) Legislative Proposal**  
-2/3 vote of both chambers of the Legislature, followed by ratification in a State referendum achieving simple majority with at least 40% voter participation; or
+2/3 vote of both chambers; or
 
 **(b) Citizen Initiative**  
-Petition signed by 10% of registered voters, followed by ratification in a State referendum achieving simple majority with at least 40% voter participation.
+Petition signed by 10% of registered voters.
+
+A proposed amendment is ratified in a State referendum by simple majority with at least 40% voter participation.
 
 ### §10.2 — Effective Date
 
@@ -459,7 +452,7 @@ The Legislature shall provide by law for continuity of State government during c
 
 ### §11.5 — Constitutional Voting Thresholds
 
-Where this Constitution requires a majority, supermajority, or other fractional vote of a collegial body, the threshold is calculated from the full authorized membership of that body unless this Constitution expressly provides otherwise. A vacancy does not reduce the required constitutional threshold.
+Where this Constitution requires a majority, supermajority, or other fractional vote of a collegial body, the threshold is calculated from the full authorized membership of that body, vacant seats included, unless this Constitution expressly provides otherwise.
 
 ### §11.6 — State Immigration Sponsorship
 
