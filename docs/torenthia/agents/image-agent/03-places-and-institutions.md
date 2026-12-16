@@ -15,7 +15,7 @@ For any place, the editor can attach the existing image to the chat. When attach
 - **Existing image:** `verentum.png` — high aerial at golden hour over a planned capital district: low, formal civic buildings in warm stone, tree-lined avenues, a long green mall, a river curving past, brown hills and low mountains behind.
 - **Keep:** planned avenues, restrained modern civic architecture, trees, river, hills, warm evening light.
 - **Avoid:** old-world towers, steamships, medieval streets, domes that read as a famous real capital. No Assembly or Senate interior (on hold).
-- **Wide view: covered (editor, 2026-12-16).** `verentum.png` already shows the capital district with the modern city spreading around it to the river and hills; it is the reference for any wider Verentum view. The "broader" image approved in conversation was never committed and is not needed. Do not make a second wide Verentum view that could disagree with it.
+- **Main image (editor, 2026-12-16):** `verentum-four-founders-card.webp` (repo root, 1400x788, live on the Torenthia home page) — the Four Founders flag on a pole in the foreground, a long boulevard lined with Four Founders banners running to a domed Assembly building, modern stone and glass civic buildings, a river with arched bridges on the left, the wider modern city and green hills behind, clear daylight. This is THE wide Verentum view and the reference for any Verentum picture. Do not make a second wide view that could disagree with it. (`verentum.png`, the older golden-hour aerial above, is held and secondary.)
 
 ## States and cities
 
