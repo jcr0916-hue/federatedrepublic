@@ -126,10 +126,7 @@ All seven are 560×420 (4:3) with explicit dimensions — a consistent, well-for
 | `images/varek-mountain-landscape.png` | PNG | 2.99 | Known | `torenthia.html` visual tour (Varek) |
 | `images/lake-varda-crossing.png` | PNG | 1.76 | Known | `torenthia.html` visual tour; draft PR #369 |
 | `images/ostara-card.webp` | WEBP | 0.08 | Known | `torenthia.html` visual tour (Solara/Ostara); draft PR #368; 560×420 |
-| `images/verentum-four-founders-card.webp` | WEBP | 0.31 | Known | `torenthia.html` visual tour (capital district); **1400×788 (16:9 outlier)** |
-| `images/verentum.png` | PNG | 2.53 | Not assessed | Capital master |
-| `images/verentum-card.webp` | WEBP | 0.06 | Known | `torenthia/news/torenthia-news-071.html` inline figure + `worldImage`; 560×420 |
-| `images/verentum-civic-campus-card.webp` | WEBP | 0.08 | Known | Ref not confirmed; 560×420 |
+| `verentum-four-founders-card.webp` (repo root) | WEBP | 0.31 | Known | `torenthia.html` visual tour + `torenthia/news/torenthia-news-071.html`; THE Verentum image. Older `verentum.png`, `verentum-card.webp`, `verentum-civic-campus-card.webp` removed 2026-12-16 (John); **1400×788 (16:9 outlier)** |
 | `images/Terenne-cIvic-campus.png` | PNG | 3.22 | No indexed match | **Terenne** civic campus (legacy name `verentum-cIvic-campus.png`) — do **not** use as Verentum |
 | `images/Terenne-street-level.png` | PNG | 2.22 | Known | `torenthia-state-aldenmere.html` inline figure (legacy name `verentum-street-level.png`) |
 | `images/calden-cityscape.png` | PNG | 2.65 | No indexed match | Caldenmere/Calden; reuse candidate (PR #390) |

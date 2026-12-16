@@ -12,10 +12,9 @@ For any place, the editor can attach the existing image to the chat. When attach
 
 ### Verentum
 - **Canon:** a deliberately modern, purpose-built federal capital that grew around its capital district. A functioning city, not an old core. Named districts in the record include the South Loop.
-- **Existing image:** `verentum.png` — high aerial at golden hour over a planned capital district: low, formal civic buildings in warm stone, tree-lined avenues, a long green mall, a river curving past, brown hills and low mountains behind.
 - **Keep:** planned avenues, restrained modern civic architecture, trees, river, hills, warm evening light.
 - **Avoid:** old-world towers, steamships, medieval streets, domes that read as a famous real capital. No Assembly or Senate interior (on hold).
-- **Gap:** a newer approved "broader modern Verentum around the capital district" image was approved in conversation but has not been committed to the repository. Do not claim it is live. If the editor asks you to remake it, make a wider aerial that shows the planned district at the center with an unplanned modern city spreading around it.
+- **Main image (editor, 2026-12-16):** `verentum-four-founders-card.webp` (repo root, 1400x788, live on the Torenthia home page) — the Four Founders flag on a pole in the foreground, a long boulevard lined with Four Founders banners running to a domed Assembly building, modern stone and glass civic buildings, a river with arched bridges on the left, the wider modern city and green hills behind, clear daylight. This is THE wide Verentum view and the reference for any Verentum picture. Do not make a second wide view that could disagree with it. The older Verentum files (`verentum.png`, `verentum-card.webp`, `verentum-civic-campus-card.webp`) were removed 2026-12-16 so they can't be mistaken for canon.
 
 ## States and cities
 
