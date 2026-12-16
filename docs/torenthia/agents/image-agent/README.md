@@ -4,13 +4,14 @@ This folder is everything the picture agent needs. Nothing here changes the site
 
 ## What is in the folder
 
-| File | Where it goes in Typing Mind |
+| File | What it is |
 | --- | --- |
-| `SYSTEM-INSTRUCTIONS.md` | Paste the part below the line into the agent's system instructions. |
-| `01-house-look-and-canon-rules.md` | Training file. |
-| `02-characters.md` | Training file. |
-| `03-places-and-institutions.md` | Training file. |
-| `04-prompt-recipes-and-return.md` | Training file. |
+| `SYSTEM-INSTRUCTIONS.md` | The agent's rules (read from the repo; see below). |
+| `01-house-look-and-canon-rules.md` | Reference file the agent reads. |
+| `02-characters.md` | Reference file the agent reads. |
+| `03-places-and-institutions.md` | Reference file the agent reads. |
+| `04-prompt-recipes-and-return.md` | Reference file the agent reads. |
+| `PICTURE-QUEUE.md` | The numbered list of pictures to make next, with the style block. |
 
 ## Setup checklist
 
@@ -19,8 +20,8 @@ Menu names in Typing Mind may differ slightly from these; use the closest match.
 1. **Plugin.** Plugins tab, GPT Image 2.6. Open its Settings and paste your OpenAI API key. Leave the model on the default (GPT Image 2.6 Flare). Leave "SVG Model" blank.
 2. **New agent.** Agents tab, create an agent. Name it "Torenthia Pictures".
 3. **Model.** Choose Claude Sonnet 5.5. Haiku 5.5 is the cheaper fallback. The image quality comes from the plugin, not from this model; the model only follows the rules and writes the prompt.
-4. **System instructions.** Paste the part of `SYSTEM-INSTRUCTIONS.md` below the line.
-5. **Training files.** Upload files 01 to 04. Keep the names. The system instructions refer to them by name.
+4. **System instructions.** Paste the short repo-reading text from "The agent reads its rules from the repo" below.
+5. **Training files.** None needed: the agent reads them from the repo. (Fallback if repo access fails: upload files 01 to 04 and `PICTURE-QUEUE.md`, keeping their names.)
 6. **Plugins for the agent.** Turn on GPT Image 2.6 for this agent. It does nothing unless it is on for the chat.
 7. **Temperature.** Low (around 0.3). The agent follows rules; it should not improvise.
 8. **Reference images (optional but recommended).** When you want a known person or a known place, attach its existing image from the `images/` folder to the chat with your request. The plugin can edit an attached image, and that keeps the face the same far better than words can.
@@ -35,13 +36,15 @@ Run these first. Compare each result with the existing image.
 
 If the faces drift or the look departs from the library, tell Claude. The fix is in the training files, or in switching the plugin to another image model. The instructions work with any image model.
 
-## Working from the picture queue
+## The agent reads its rules from the repo (since 2026-12-16)
 
-The list of pictures still needed is a numbered queue (P-001, P-002, ...) in the project's picture list (`pictures/FR-picture-list-2026-12-01.md` in the Claude project files, not in this repo). Each item has a planned filename and a one-line prompt.
+The agent has read access to this repository, so the files in this folder are its live instructions. Change a file here, merge it, and the agent's next chat uses it. Nothing needs uploading or pasting again.
 
-1. Paste the queue's style block and table into a chat with the agent and say "next."
-2. Save each picture you keep into the Claude-FR folder on the Mac, named by ID and filename (for example `P-001-Jalen-Mire.png`).
-3. Tell Claude "new pictures are in." Claude adds them to the site, updates the trackers and checks them off in one PR.
+**One-time setup.** Replace the agent's system instructions in Typing Mind with this short text, and remove the old training files (they would go stale):
+
+> At the start of every chat, read these files from the `main` branch of the federatedrepublic repository, in this order, and follow them: `docs/torenthia/agents/image-agent/SYSTEM-INSTRUCTIONS.md`, `01-house-look-and-canon-rules.md`, `02-characters.md`, `03-places-and-institutions.md`, `04-prompt-recipes-and-return.md` and `PICTURE-QUEUE.md`, all in that folder. Where the "training files" are named in them, these repo files are meant. If you cannot read them, say so and stop; do not work from memory.
+
+**Making pictures.** Start a chat and type **"Read the picture queue and make the next open item"** (or "start at P-0xx"). Save each picture you keep into the Claude-FR folder on the Mac under its planned filename, then say **"next."** Tell Claude **"new pictures are in"**: Claude adds them to the site, updates every tracker, marks the items done in `PICTURE-QUEUE.md` and sends one PR.
 
 ## After a picture is accepted
 
