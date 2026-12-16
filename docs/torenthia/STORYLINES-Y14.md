@@ -72,6 +72,41 @@
 2. Y14 M2 — Text agreed ad referendum. NRS publication; the CC's consultation response on shore services.
 3. Y14 M3 — Senate ratification vote. 2/3 is a real hurdle in campaign season; recommend it passes narrowly, with dissent recorded on Sunderland's absence.
 4. Y14 M4 — Election-week coverage treats the accord as Carrow's record whether she wants it or not.
+5. Added 2026-12-16 (John): the accord leaves an **open seat**, an accession clause any authority actually governing the Sunderland shore may later sign. The accord itself stays civilian; the security question is §D2.
+
+---
+
+## D2. The Sunderland Table — backchannel talks and a stabilization force (John, 2026-12-16)
+
+**Premise.** Behind the civilian accord, Torenthia's Directorate of Foreign Affairs runs backchannel talks with several warring parties in Sunderland. Their understanding: they will come to a ceasefire table if an outside force keeps the peace. Separate backchannel talks with neighboring countries work out what that force would look like: its timing, how long it stays, who leads it and how quickly it must deploy. Lake Varda is **not** resolved before the Legat Consul handover; the new LC inherits a prepared file, not a blank one.
+
+**Settled picks (John, 2026-12-16).**
+- **Three warring parties:** the (publicly silent) Sunderland Interim Authority, a faction holding the Sunderland lake shore, and a breakaway region in the east. The desks propose names; John approves.
+- **Valedon leads** the force (neutral, already the conference host). Torenthia contributes lake and logistics units, not command. Caldris contributes, which brings friction over its upstream dam. Other contributors are open.
+- **Mandate:** twelve months, renewable, with the orderly-withdrawal plan §14.2 requires.
+- **Speed:** deployment within sixty days of ratification; the parties' offer is fragile.
+- No foreign desk now. John will decide foreign desk(s) for the peace talks at the post-election desk evaluation.
+
+**Record rule (John, 2026-12-16).** Until the negotiations conclude, published records show only:
+- each briefing as a "briefing on Lake Varda regarding Sunderland";
+- each backchannel meeting as a "meeting with representatives of [country]".
+
+Everything else is classified. The ground stated at classification (§10.2) is temporary classification for ongoing diplomatic negotiations, and the whole record is released once the negotiations conclude. Publicly, the Interim Authority stays silent; its part in the backchannel is classified.
+
+**Who knows what before the election.**
+- All four LC candidates (Carrow, Mak, Vael, Sandris) receive classified briefings on the file. Carrow also works it as Director of Foreign Affairs; institutional separation still bars her from campaigning on it in that capacity.
+- The Legat Consul (Rehn) briefs the Senate Speaker and Senate leadership, and the Civic Consul, regularly.
+- The Civic Consul (Thoss) briefs the **Assembly Speaker and leadership** (not the whole Assembly) on the basics and the likely domestic and fiscal effects.
+
+**Machinery.** A pure peacekeeping mandate does not meet §14.1, which allows force only to protect the Republic's territory, citizens or treaty allies, or (with authorization stating the grounds) to respond to crimes against humanity. The planned route is a multinational force treaty under §14.4: two-thirds of the full seated Senate (§3.6), Assembly appropriations (Article XII), Senate reporting and termination (§14.2), Executive Monitor audit of spending. The framing fight (border and citizen protection, and possibly a crimes-against-humanity finding) is the test of the military powers. §2.2 stays available only for an actual attack on the lake.
+
+**Beats.**
+1. **Now to Election Day (Y14 M3, Day 24; real Jan 20):** hidden, with hints. Dry NRS entries in the record-rule form; Valedon's delegation stays on after the session with no reason given; at most one rumor piece about "talks beyond the lake" and an official non-denial. The civilian accord runs as planned (M09, M13).
+2. **After the election, before the handover:** the reveal. Valedon, as host, announces a framework: ceasefire talks if a multinational force is in place. Rehn and the LC-elect appear together, so the plan visibly survives the handover.
+3. **The new LC's first months:** the force treaty is signed and goes to the Senate; the §14.1 framing debate; Assembly funding; deployment within sixty days.
+4. **Then the table:** ceasefire talks open; the accord's open seat waits for whoever ends up governing the shore. On conclusion, the classified records are released.
+
+**Arc row:** A18 in STORY-CLOCK.
 
 ---
 
@@ -95,5 +130,6 @@
 
 - **Activate now (Y13 M12):** C (EM succession — first records are dry NRS notices) and B (housing bill introduction).
 - **Activate with the conference (Y14 M1):** D.
+- **Seed before the election, reveal after it (from Y14 M3):** D2.
 - **Run through the campaign:** A, as election coverage rather than separate set pieces.
 - **Seed lightly:** E (one petition-filing record) when cadence allows.

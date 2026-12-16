@@ -335,6 +335,8 @@ merely records it. This is the slowest burn in the World and should remain mostl
 
 - **Lake Varda / Sunderland:** refugee crossings, coast-guard pressure, intelligence/redaction,
   diplomatic non-response, and the emerging regional conference are distinct but interacting layers.
+  From Year 14 Month 3 a classified backchannel (talks with Sunderland's warring parties and with
+  neighbors over a Valedon-led stabilization force) is a further layer; see STORYLINES-Y14 §D2.
 - **Toren River:** the Year 4 framework and unresolved dispute-resolution gap remain a separate
   Caldris relationship from Lake Varda diplomacy.
 - **Fiscal Equalization (§12.6):** the Constitution requires the EM to publish its findings to the
