@@ -3405,65 +3405,6 @@
   "width": 1536
  },
  {
-  "bytes": 63002,
-  "cardDerivative": null,
-  "caseCollision": [],
-  "deployed": {},
-  "duplicateOf": [],
-  "faceDerivative": null,
-  "format": "webp",
-  "height": 420,
-  "isDerivative": true,
-  "master": "images/verentum.png",
-  "path": "images/verentum-card.webp",
-  "publicUrl": "/verentum-card.webp",
-  "renderedRefs": {},
-  "sha": "1ed0ee93b2a0",
-  "sourceRefs": [
-   "torenthia/news/torenthia-news-071.html"
-  ],
-  "sparkleMark": false,
-  "width": 560
- },
- {
-  "bytes": 81498,
-  "cardDerivative": null,
-  "caseCollision": [],
-  "deployed": {},
-  "duplicateOf": [],
-  "faceDerivative": null,
-  "format": "webp",
-  "height": 420,
-  "isDerivative": true,
-  "master": null,
-  "path": "images/verentum-civic-campus-card.webp",
-  "publicUrl": "/verentum-civic-campus-card.webp",
-  "renderedRefs": {},
-  "sha": "dcda4a0ea831",
-  "sourceRefs": [],
-  "sparkleMark": false,
-  "width": 560
- },
- {
-  "bytes": 2651207,
-  "cardDerivative": "images/verentum-card.webp",
-  "caseCollision": [],
-  "deployed": {},
-  "duplicateOf": [],
-  "faceDerivative": null,
-  "format": "png",
-  "height": 941,
-  "isDerivative": false,
-  "master": null,
-  "path": "images/verentum.png",
-  "publicUrl": "/verentum.png",
-  "renderedRefs": {},
-  "sha": "9503a5af7423",
-  "sourceRefs": [],
-  "sparkleMark": false,
-  "width": 1672
- },
- {
   "bytes": 2946955,
   "cardDerivative": null,
   "caseCollision": [],
@@ -3853,7 +3794,8 @@
   "sourceRefs": [
    "_data/currentFiles.json",
    "eleventy.config.mjs",
-   "torenthia.html"
+   "torenthia.html",
+   "torenthia/news/torenthia-news-071.html"
   ],
   "sparkleMark": false,
   "width": 1400
