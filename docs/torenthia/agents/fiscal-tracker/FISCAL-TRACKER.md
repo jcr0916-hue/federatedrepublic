@@ -6,7 +6,7 @@ The living file for the §12.6 fiscal equalization review. It records **only wha
 
 ## Status
 
-- **Fictional date:** Year 14, Month 3 once the Elections Panel's first formal notice (NRS 302, NRS-Y14-0214) publishes; until then Year 14, Month 2. It does not advance until a published record advances it.
+- **Fictional date:** Year 14, Month 3, opened by the Elections Panel's first formal notice (NRS 302, NRS-Y14-0214). It does not advance until a published record advances it.
 - **Estimates, formula, weights, bill, markup date:** staff illustrations with illustrative weights only (NRS 319); no adopted formula, weights, envelope, bill or markup date. NRS 128 (NRS-Y14-0040) opened a source-table correction and submission window and gave none of these; NRS 272 (NRS-Y14-0184) closed the window effective on publication and adopted none of them either.
 - **Executive Monitor, Year 13 certification (NRS 018, NRS-Y13-0402):** no noncompliance found, so no ninety-day legislative response clock is running under the reporting statute implementing §12.6. The certification did publish the widening gap between Territory and disadvantaged-State request-to-funding times: the Territory median rose from 2.1 years (Year 10) to 4.4 years (Year 13), while the disadvantaged-State median went from 1.8 to 2.0 years, so the gap widened from 0.3 to 2.4 years. It is context for the Legislature, not a failure finding.
 - **Joint Committee on Fiscal Equalization:** nine members across both chambers; chair Assemblymember Renata Kell of Orath. Senator Aldous Fenn of Caldenmere is a Senate appointee (news 046). It reconvened in Year 13, Month 12 (NRS 046, NRS-Y13-0710).
@@ -20,7 +20,7 @@ The living file for the §12.6 fiscal equalization review. It records **only wha
 - **Direction to staff (NRS 127, NRS-Y14-0039):** comparable distributional illustrations on a common reference period and a stated funding envelope, with illustrative weights labeled as staff assumptions and shown with sensitivity, plus a list of evidence gaps and a correction procedure.
 - **Staff illustrations (NRS 319, NRS-Y14-0231):** the comparison NRS 127 requested, on a common reference period and staff reference aggregate (not an envelope); illustrative weights B 1.25 (1.0 to 1.5) and C 50/50 (40/60, 60/40); allocation by request category, no jurisdiction named; four evidence gaps; written error notices that do not reopen the window. Received, not adopted.
 - **Correction window:** opened by NRS 128 (NRS-Y14-0040); closed effective on publication by NRS 272 (NRS-Y14-0184), which acknowledges corrected tables without naming any filer.
-- **Related stories:** news 020, 025, 040, 041, 043, 044, 045, 046, 049, 062, 068, 093, 100, 111, 127, 128, 129, 136, 140, 141. News 025 carries Pell Sandris on the formula deferral; news 046 gives the committee's composition.
+- **Related stories:** news 020, 025, 040, 041, 043, 044, 045, 046, 049, 062, 068, 093, 100, 111, 127, 128, 129, 136, 140, 141, 156, 158. News 156 is the Territory named-person story (the Tessom clinic, Morantine); news 158 is the Month 3 Torenthia Index (41% want major changes to equalization, 31% minor, 12% none; no trend claimed). News 025 carries Pell Sandris on the formula deferral; news 046 gives the committee's composition.
 
 ## The cast (see `_data/worldRegistry.json` for locked pronouns)
 
@@ -43,7 +43,7 @@ John's direction: fiscal equalization should be settled in the story before the 
 ### The ladder (proposals; each step needs its own published record)
 
 1. Correction window closes (NRS 128 opened it). **Done: NRS 272 (NRS-Y14-0184), published December 7, 2026, closes the window effective on publication.** It acknowledges corrected tables from State and Territory administrations without naming any, adopts or validates no table, and publishes no estimates, formula, weights, funding envelope, recommendation or markup date (milestone M01).
-2. Staff publish the comparable illustrations NRS 127 directed. **Staged December 11, 2026 as NRS 319 (NRS-Y14-0231)** (milestone M04); a step only once it merges. Illustrative staff weights only (B 1.25, C 50/50, with sensitivity); nothing adopted.
+2. Staff publish the comparable illustrations NRS 127 directed. **Done: NRS 319 (NRS-Y14-0231), published December 11, 2026** (milestone M04); received by the Committee, not adopted. Illustrative staff weights only (B 1.25, C 50/50, with sensitivity); nothing adopted.
 3. The Committee debates, narrows to a recommendation and holds markup.
 4. Statutory text is introduced.
 5. Assembly and Senate votes. Qualified success: it passes, with a visible price.

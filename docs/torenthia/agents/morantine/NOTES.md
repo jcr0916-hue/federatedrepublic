@@ -2,6 +2,14 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-16 — MILESTONE M18: Morantine election read (ACCEPTED as a count input; internal; inbox `ff95cee3`)
+
+- **Worked:** honest about having no baseline; turnout reasoned from the statehood process and the equalization file (NRS 048, 319) without putting statehood on this ballot; no nominee named; 15 federal seats and no Senate line, both right (`_data/stats.js`).
+- **Recorded in M18-READS.md:** turnout 57%; Carrow 27, Mak 26, Sandris 24, Vael 13, uncommitted 10; the transfer flows as filed; 67 yes / 22 no / 11 undecided; the seat sketch SDA 5, LRP 4, GRA 2, CRM 2, NRP 1, WSP 1, which the count treats as a hint.
+- **Gap:** party lean was filed as seats, not vote shares. The script will derive shares from the sketch; next time give shares as well.
+- **Note:** "Morantine's federal districts must be drawn by the Elections Panel under §3.3" goes beyond the record: §3.2(1) and §3.3 leave district arrangements and maps to the jurisdiction, and no record has the Panel drawing them. It is internal and changes no figure, but don't repeat it in print.
+
+
 ## 2026-11-25 — Compact background, Round 1 (USE as a working account; inbox `4e94d399`)
 
 - **Worked:** the account keeps to the standard statutory route (§15.1), cites §19.6(2), §19.3 and §19.5 for the carryover, and names no statute, date, vote or signatory. Its description of the Compact (36 members, four-year terms, 19 of 36 for a Chief Minister, constructive no-confidence, 30-day succession) matches v0.2. It leaves the second Statehood Audit, §12.6, the Kessel survey and any prior election open.
