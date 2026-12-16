@@ -72,3 +72,14 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
   - Dropped the trailing "Opinion" line (the section label carries it); linked the 28–5 vote to news 108.
 - **New canon:** none.
 - **Next:** arc A12 moves to the Korda desk's optional reply and the Public Opinion desk's Month 3 poll (46%). Do not file another Thoss rumor column; the rumor stays unconfirmed unless John decides otherwise.
+
+## 2026-12-16 — "The Draw Is Done. The Campaign Is Not." (ACCEPTED with edits; inbox `20df7781`; staged as news 159)
+
+- **Worked:** a real development to answer (NRS 325, two days old), a clear argument (rankings, not rows), and strict neutrality on the four candidates. Byline and outlet are the registered ones (Selden Marek, *The Meridian Standard*).
+- **Edited:**
+  - "its Lake Varda commitments" became "its Lake Varda talks": no Lake Varda agreement or commitment exists (NRS 092).
+  - "the ballot form the Panel still has to publish" became "the ballot form, which no record has yet prescribed": NRS 302 and 325 leave the form open, and no record obliges the Panel to publish one by a date.
+  - "what the Meridian Standard does" became "what it always does" (the paper naming itself in its own column); NRS 325 linked in the first paragraph; light trims.
+- **Checked:** NRS 325 (order Vael, Sandris, Mak, Carrow; the notice assesses nothing about the order); ranked-choice voting for all federal elections (Constitution §7.2(2)); "the first count rarely settles anything" is news 123's own line; Election Day Y14 M3 D24 (NRS 302).
+- **New canon:** none.
+- **Next time:** the next lot column has nothing new to say. The campaign stretch wants pieces that move: a candidate's published position, a contest with a person in it.
