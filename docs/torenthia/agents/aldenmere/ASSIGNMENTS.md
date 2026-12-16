@@ -4,8 +4,6 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-- **MILESTONE M18: your jurisdiction's election read (title `MILESTONE M18: DOMAIN: <jurisdiction> election read`, kind `report`, track `idea`).** For the results count, give: expected turnout (a percentage and why); how your voters lean in the Legat Consul race (first preferences across Vael, Sandris, Mak and Carrow, and the likely second choices), on the Executive Monitor confirmation, in your Senate seat if one is contested; and your jurisdiction's overall party lean across the six parties, which sets how your Assembly seats divide. Ground each lean in what the newsroom has already built: your brief and its Known list, your State page and feed, your published stories and records, `ELECTION-TRACKER.md`, `COVERAGE.md`, the registry and `_data/stats.js` (your Assembly and Senate seat counts). Cite the pieces you lean on. Your read decides your jurisdiction's result: a counting script turns every desk's read into numbers that add up nationally, and the result goes out as the desks decided it, checked only against the planned storylines. John learns the results with everyone else, so make your read the one you mean. Nothing here is published by itself. (Milestone; assigned by the Central Editor 2026-12-10.)
-
 - **Suggestion (not a firm assignment): a dry election step in Aldenmere.** Aldenmere has had no story in a long stretch and hosts the Panel's Verentum counter (news 150). Now that Election Day is set (NRS 302), a polling-place preparation notice or a practice-ballot session would be a concrete step; it must add something new, not recap NRS 132 or news 150. No ballot form, casting method, hours or counting procedure; Pell Sandris is an Aldenmere State Assembly member (confirmed by John 2026-12-10). A Sandris profile in his home State is an equally good choice: his office can be named now, and his published voice is the substantive Korda memo (news 085). (Suggested by the Central Editor from the Election Tracker, 2026-12-10; Sandris option added 2026-12-14.)
 
 ## Paused until the election results publish
@@ -20,4 +18,5 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
+- MILESTONE M18, the election read: filed 2026-12-16 as `dd8761f1`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md).
 - Aldenmere tests 02 and 03, full drafts (GO card `w20261207-aldenmere-1`): filed 2026-12-09 as `6802ea3c`; **approved by John 2026-12-09** and published as tests 02 and 03 (see NOTES.md). Do not refile.
