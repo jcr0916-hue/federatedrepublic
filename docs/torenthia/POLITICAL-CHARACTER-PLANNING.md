@@ -117,7 +117,7 @@ Long-range goal: State storylines should have **real local autonomy** and someti
 
 **Approved editorial planning, not yet necessarily canonical or published:** Six-party national framework and broad profiles; relative prominence of LRP and CRM; Thoss's conservative LRP identity as formalized here; Varek's likely GRA tendency; Thoss's planned future nomination of Herbert Sole; the possibility of a slightly left-shifted Assembly and renewed coalition; a five-to-eight-year developmental horizon; potential eventual need to address the public directly; editorial independence of the Rehn/Corindal arc; State-agent pilot.
 
-**Not established / do not invent as fact:** Current party seat totals or vote percentages; polling baseline; official election date or result; a confirmed post-election coalition; current live confidence-vote count; Thoss's definitive tenure length; nomination and confirmation dates/outcome for Sole; a Corindal arc conclusion; the full roster of national parties' leaders; any State-agent system already running.
+**Not established / do not invent as fact:** Current party seat totals or vote percentages; polling baseline; official election date or result; a confirmed post-election coalition; current live confidence-vote count; Thoss's definitive tenure length (author plan, not canon: at least three to five more real-world years, John 2026-12-16, STORY-CLOCK A17); nomination and confirmation dates/outcome for Sole; a Corindal arc conclusion; the full roster of national parties' leaders; any State-agent system already running.
 
 ## 9. Integration and source review — 31 October 2026
 
