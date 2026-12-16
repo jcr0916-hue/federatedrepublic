@@ -56,6 +56,10 @@ Registry pronouns: he. Portrait: `Jalen-Mire.png` (queue P-001, added 2026-12-15
 Registry pronouns: he. Portrait: `Tomas-Rell.png` (queue P-002, added 2026-12-15).
 **Prompt block:** a white man who appears in his early sixties, weathered and lined face with ruddy skin, unruly short gray hair, short gray beard, pale blue eyes, steady direct gaze, wearing an oatmeal crew-neck wool sweater over a faded blue work shirt, plain warm gray backdrop.
 
+### Sorene Vell — Korda Territorial Assembly member, southern lakefront
+Registry pronouns: she (locked 2026-12-16; matches published text). Portrait: `Sorene-Vell.png` (queue P-026, added 2026-12-16).
+**Prompt block:** a white woman who appears in her early forties, thick wavy auburn hair to the shoulders, freckles, gray-green eyes, level direct gaze, wearing an olive-green hooded rain jacket half-zipped over a gray t-shirt, plain neutral gray backdrop.
+
 ### Marit Hosk — Assembly Speaker
 Registry pronouns: she. Portrait: `Marit-Hosk.png` (queue P-006, added 2026-12-15).
 **Prompt block:** a white woman who appears in her late fifties or sixties, chin-length silver-gray bob parted at the side, light blue eyes, composed level gaze with a faint closed-mouth smile, wearing a charcoal suit jacket over a plain white top with a very fine silver necklace, plain neutral gray backdrop.
@@ -155,6 +159,14 @@ Registry pronouns: he (locked 2026-12-15 from the portrait). Portrait: `Farren-K
 Registry pronouns: she (locked 2026-12-15 from the portrait). Portrait: `Leren-Voss.png` (queue P-013, added 2026-12-15). Not Dara Voss (no relation); keep the faces distinct.
 **Prompt block:** a Southeast Asian woman who appears in her late thirties or early forties, black hair pulled back in a low bun, dark brown eyes, calm reserved expression with a faint closed-mouth smile, wearing a plain black blazer over a white crew-neck top, plain neutral gray backdrop.
 
+### Dannick Rove — former Corindal State senator, Halvard County
+Registry pronouns: he (locked 2026-12-16 from the portrait). Portrait: `Dannick-Rove.png` (queue P-027, added 2026-12-16).
+**Prompt block:** a white man who appears about seventy, bald with a fringe of short white hair, pale blue eyes, deeply lined face, stern composed gaze, wearing a brown herringbone tweed jacket, cream shirt and a dark green knit tie, plain warm gray backdrop.
+
+### Brea Callen — former Corindal State senator, Thornwood County
+Registry pronouns: she (locked 2026-12-16 from the portrait). Portrait: `Brea-Callen.png` (queue P-028, added 2026-12-16).
+**Prompt block:** a Black woman who appears in her late sixties, short curly silver-white hair with reading glasses pushed up on her head, small pearl earrings, warm brown eyes, kind direct gaze with a gentle smile, wearing a burgundy cardigan over a cream blouse with a Peter Pan collar, plain warm gray backdrop.
+
 ---
 
 ## Press and broadcast
@@ -182,6 +194,10 @@ Registry pronouns: she (locked 2026-12-15 from the portrait and her published pr
 ### Aleth Fenn — northern correspondent, The Torenthian
 Registry pronouns: he (locked 2026-12-15 from the portrait). Portrait: `Aleth-Fenn.png` (queue P-004, added 2026-12-15). No relation to Aldous Fenn; keep the two faces distinct.
 **Prompt block:** a South Asian man who appears in his early thirties, short tousled black hair, short dark stubble beard and mustache, dark brown eyes, relaxed direct gaze with a slight smile, wearing a dark green hooded weatherproof jacket half-zipped over a gray t-shirt, plain dark slate backdrop.
+
+### Renn Asdal — RNN anchor (The Asdal Report)
+Registry pronouns: he (locked 2026-12-16 from the portrait). Portrait: `Renn-Asdal.png` (queue P-025, added 2026-12-16).
+**Prompt block:** a Middle Eastern man who appears about forty, short dark hair graying slightly at the temples, neatly trimmed dark beard and mustache, dark brown eyes, confident direct gaze with a faint closed-mouth smile, wearing a navy suit, white shirt and a blue tie with a small lavalier microphone clipped to the tie, plain dark slate backdrop.
 
 ---
 
