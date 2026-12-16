@@ -29,3 +29,11 @@ Editorial notes for the Orath records desk. The Central Editor records what was 
 - **Quiet thread accepted:** the culvert beneath Gresham County Road 14, noted for spring re-inspection (0212). Next ordinary step: the spring re-inspection result. No defect, closure or cost is established.
 - **New canon:** Gresham County (an existing county, per John's 2026-12-01 rule) and its County Road 14.
 - **Next time:** Eastmoor and Linden have now both filed a meeting notice in the month; try a different kind of record next.
+
+## 2026-12-16 — Orath Month 3 batch (inbox `c34e4cfc`; NRS-Y14-0271 to 0273)
+
+- **Accepted (3 of 3):** Toren Tributary Water Board Month 3 quarterly reconciliation (0271), Gresham County spring road condition return (0272), Dorven Municipal Council seasonal inspection completion (0273). Nothing decided.
+- **Edited:** the desk left the County Road 14 culvert out of the spring return "to leave the thread closed," but the winter return (NRS-Y14-0212) promised a spring re-inspection, so silence would leave it hanging. One clause now says it was re-inspected with the others and showed no blockage, which closes the thread. Dorven's shed roof patch was "before the winter season" (it is spring); it is now listed for the next routine maintenance round. "Freight-yard area" became "near the freight depot," the place NRS-Y14-0161 names. Basis, Location and Date lines dropped.
+- **Quiet threads:** Gresham County Road 14 culvert closed (0272). The pending water-transfer application stays pending (0271); still never a Board decision.
+- **New canon:** none.
+- **Next time:** the Records Officer, the Sponsorship Office or a county assembly; Dorven has filed in each of the last two months.

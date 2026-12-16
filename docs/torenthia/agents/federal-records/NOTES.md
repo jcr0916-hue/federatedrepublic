@@ -100,3 +100,12 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Edited:** dropped the line that the earlier reading "is attributable to the instrument" (the replacement's in-band readings show it without a finding); trimmed; house format (filing body and record type only).
 - **New canon:** none.
 - **Next time:** Archive Storage 7 waits for its next quarterly reconciliation (a quarter after NRS-Y14-0193, so not Month 3). Good call to leave it.
+
+## 2026-12-16 — Routine administration batch, Year 14 Month 3 (inbox `f408ddf8`): 4 of 4 accepted (NRS 349–352)
+
+- **Accepted:** Federal Environmental Laboratory Service calibration completion return for the rotation group of NRS-Y14-0246 (0261); Calden harbor entrance markers, Month 3 service return (0262); Council of Ministers Month 3 session summary (0263); Department of Health consumables reorder after the NRS-Y14-0204 inventory (0264). None decides anything.
+- **Worked:** each entry is the next ordinary step in a listed series, and the desk correctly left Archive Storage 7 for its quarterly reconciliation.
+- **Edited:** dropped the Basis, Location and Date lines (house format); "torqued" became "tightened"; "Month 3" added to the Calden and Council titles so they don't read as repeats; the reorder entry no longer says "following the preceding inventory" without the reference (NRS-Y14-0204 linked in the text); the Council summary keeps the house closing line under §2.14 only.
+- **Quiet thread accepted:** the conductivity meter adjusted and kept in service, listed for a follow-up check (0261). Next ordinary step: that check. No station, finding or drift.
+- **New canon:** none.
+- **Next time:** the Westport Month 3 round is done (0226); the outer western approaches are seasonal. Try a Public Record Access Service or Federal Public Access Administration return next.

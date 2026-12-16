@@ -28,3 +28,12 @@ Editorial notes for the Kelvant records desk. The Central Editor records what wa
 - **Quiet thread accepted:** the repeated recount-equipment verification with a spare-parts count (0205). Next ordinary step: a later verification that is routine, or none. Never a date, a recount, a fault or a reason.
 - **New canon:** Cleven County (an existing inland county, per John's 2026-12-01 county rule; no apportionment change), its county hall, school grounds and the county road serving them; two public mooring fields (north and south) and two small-craft approaches on the Rhondel city shore.
 - **Next time:** Cleven's docket mirrors Lorvale's (a speed review on a county road); give the next county a different kind of petition.
+
+## 2026-12-16 — Kelvant Month 3 batch (inbox `aa399eb1`; NRS-Y14-0265 to 0267)
+
+- **Accepted (3 of 3):** State Treasury Month 3 receipt reconciliation (0265), Cleven County Month 3 petition responses (0266), State Election Commission Month 3 filing-log reconciliation and equipment verification (0267). Nothing decided.
+- **Worked:** Cleven's Month 3 petitions are a different kind from Month 2 (a crossing and a culvert, not office hours and speeds), as the last note asked; the Commission entry states plainly that it sets no date and certifies nothing.
+- **Edited:** dropped the Basis, Location and Date lines; State §§7.2, 9.3 and 1.13 kept in the text with "State" before each (the release check passed); "manufacturer's checklist" became "its checklist"; trimmed.
+- **Quiet thread closed:** the repeated recount-equipment verification (0205) closes with a single routine verification (0267).
+- **New canon:** none (the farm road and culvert stay unnamed).
+- **Next time:** the Superintendent's quarterly return or Rhondel Shore Services are the next ordinary steps; keep Lorvale, the shore landings and the settlement out.
