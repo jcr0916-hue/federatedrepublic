@@ -28,3 +28,12 @@ Editorial notes for the Merath records desk. The Central Editor records what was
 - **Quiet threads:** none new. The Reedford rail-side culvert request stays queued for Month 3.
 - **New canon:** Osford (municipality; Osford Municipal Office).
 - **Next time:** the fictional date moves to Month 3 when the Elections Panel notice merges. Osford's Month 3 flushing completion return and the Reedford culvert inspection are natural next steps.
+
+## 2026-12-16 — Merath Month 3 batch (inbox `e7867efb`; NRS-Y14-0268 to 0270)
+
+- **Accepted (3 of 3):** industrial inspection office Month 3 calendar (0268), Reedford rail-side culvert second inspection return (0269), Osford water distribution winter maintenance completion return (0270). Nothing decided.
+- **Worked:** both open steps the register listed (the Reedford second inspection and the Osford completion return) are filed and close cleanly.
+- **Edited:** cut "carrying forward the facility visited twice in Month 2" from the calendar: the second visit was for a Month 1 facility and closed in NRS-Y14-0208, so nothing carries forward. The Osford return is now the completion of the *winter* schedule NRS-Y14-0210 posted (the desk called it a "Month 3 schedule," which 0210 is, but the title keeps the series name). Basis, Location and Date lines dropped.
+- **Quiet thread closed:** the Reedford rail-side culvert crossing (0157) closes: serviceable, no repair (0269).
+- **New canon:** none.
+- **Next time:** the Month 3 inspection completion return is the one open step. Otherwise try a body that hasn't filed since Month 1 (Department of Industry, the Assembly Committee on Industry).

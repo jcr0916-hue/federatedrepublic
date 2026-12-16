@@ -2,11 +2,12 @@
 
 Merath bodies that have filed routine entries to the Merath State Record (the State Record in the State constitution), and their series. The Merath State Record and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **303**, latest reference **NRS-Y14-0215** (Year 14, Month 3; routine Month 2 entries end at NRS-Y14-0213).
+Published frontier at last update: nrsSeq **361**, latest reference **NRS-Y14-0273** (Year 14, Month 3).
 
 ## Merath industrial inspection office (State §2.11(a), Department of Labor)
 - Inspection completion return for the Month 1 calendar (NRS-Y14-0011): all listed inspections done, one on a second visit, no penalty, no emergency order (NRS-Y14-0104). *Follow-up visits will be reported in their own returns.*
 - Month 2 follow-up visit at that facility: no penalty, no emergency order, no new violation; stays on the standing calendar (NRS-Y14-0208). *Not a compliance finding.*
+- Month 3 inspection calendar: facilities and loading yards scheduled, no violation, closure or order (NRS-Y14-0268). *Next: the Month 3 completion return.*
 
 ## Department of Industry (State §2.11(a))
 - Calibration service return: freight-scale and load-testing equipment; one load cell sent to its manufacturer for recalibration and replaced (NRS-Y14-0105).
@@ -15,7 +16,7 @@ Published frontier at last update: nrsSeq **303**, latest reference **NRS-Y14-02
 - Periodic disclosure of routine contracts and governance votes (NRS-Y14-0106). *New body, proposed name. No enabling law, governing body, officer or member municipality is established: do not invent one. Powers are only those granted by law (§5.3(b)).*
 
 ## Reedford Municipal Office (State §5.3)
-- Winter road maintenance return: three bridge crossings, northern service road culverts, four sand and salt bins; no closure, no emergency declaration (NRS-Y14-0157). *New municipality, name proposed. No mayor, officer or council is established: do not invent one.*
+- Winter road maintenance return: three bridge crossings, northern service road culverts, four sand and salt bins; no closure, no emergency declaration (NRS-Y14-0157); rail-side culvert crossing second inspection, serviceable, no repair, request satisfied (NRS-Y14-0269). *New municipality, name proposed. No mayor, officer or council is established: do not invent one.*
 
 ## General Assembly Committee on Industry (State §3.8(a))
 - Public meeting notice: regular open meeting, Department of Industry's administrative report, no legislation, no vote (NRS-Y14-0158). *New committee, name proposed. No chair or members are established; the notice never schedules a hearing on a law.*
@@ -27,7 +28,7 @@ Published frontier at last update: nrsSeq **303**, latest reference **NRS-Y14-02
 - State vehicle fleet winter maintenance: brakes, tires, heating, windscreens, emergency lighting; all returned to duty, no replacements requested (NRS-Y14-0209).
 
 ## Osford Municipal Office (State §5.1, §5.5(a))
-- Water distribution winter maintenance schedule for Month 3: hydrant inspection and flushing, then gate valves; notice to affected addresses (NRS-Y14-0210). *New municipality, name proposed by the desk and now canon. No officer, council or charter established. Next: the completion return.*
+- Water distribution winter maintenance schedule for Month 3: hydrant inspection and flushing, then gate valves; notice to affected addresses (NRS-Y14-0210); completion return, no interruption of service (NRS-Y14-0270). *New municipality, name proposed by the desk and now canon. No officer, council or charter established. Series complete.*
 
 ## Quiet threads
-- **Reedford rail-side culvert crossing (NRS-Y14-0157).** A written request for a second inspection is queued for Month 3. Next ordinary step: a Month 3 return recording the inspection. No defect is established; a finding needs the desk and the editor.
+- **Reedford rail-side culvert crossing (NRS-Y14-0157).** **Closed 2026-12-16:** inspected, serviceable, no repair (NRS-Y14-0269). A written request for a second inspection is queued for Month 3. Next ordinary step: a Month 3 return recording the inspection. No defect is established; a finding needs the desk and the editor.
