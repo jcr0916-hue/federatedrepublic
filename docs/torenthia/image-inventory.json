@@ -2078,6 +2078,27 @@
   "width": 1254
  },
  {
+  "bytes": 3479832,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {},
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/corindal-border-farmland.png",
+  "publicUrl": "/corindal-border-farmland.png",
+  "renderedRefs": {},
+  "sha": "7d3b811d9a20",
+  "sourceRefs": [
+   "torenthia-state-corindal.html"
+  ],
+  "sparkleMark": false,
+  "width": 1536
+ },
+ {
   "bytes": 1895111,
   "cardDerivative": null,
   "caseCollision": [],
@@ -2252,6 +2273,27 @@
   ],
   "sparkleMark": false,
   "width": 900
+ },
+ {
+  "bytes": 3122358,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {},
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/hadrin-civic-quarter.png",
+  "publicUrl": "/hadrin-civic-quarter.png",
+  "renderedRefs": {},
+  "sha": "6e53562a2c88",
+  "sourceRefs": [
+   "torenthia-state-harren.html"
+  ],
+  "sparkleMark": false,
+  "width": 1536
  },
  {
   "bytes": 1213652,
@@ -2665,6 +2707,27 @@
   "width": 1254
  },
  {
+  "bytes": 2890227,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {},
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/rhovane-lendower-shore.png",
+  "publicUrl": "/rhovane-lendower-shore.png",
+  "renderedRefs": {},
+  "sha": "6468a9bec872",
+  "sourceRefs": [
+   "torenthia-state-rhovane.html"
+  ],
+  "sparkleMark": false,
+  "width": 1536
+ },
+ {
   "bytes": 2967676,
   "cardDerivative": null,
   "caseCollision": [],
@@ -2834,6 +2897,27 @@
   "width": 500
  },
  {
+  "bytes": 3202201,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {},
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/selvane-bridge-town.png",
+  "publicUrl": "/selvane-bridge-town.png",
+  "renderedRefs": {},
+  "sha": "c7a0a3ba35b9",
+  "sourceRefs": [
+   "torenthia-state-selvane.html"
+  ],
+  "sparkleMark": false,
+  "width": 1536
+ },
+ {
   "bytes": 1228817,
   "cardDerivative": null,
   "caseCollision": [],
@@ -2999,6 +3083,27 @@
   "width": 1254
  },
  {
+  "bytes": 3110996,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {},
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/verdmont-mountain-coast.png",
+  "publicUrl": "/verdmont-mountain-coast.png",
+  "renderedRefs": {},
+  "sha": "3e57dbd1bd08",
+  "sourceRefs": [
+   "territory-verdmont.html"
+  ],
+  "sparkleMark": false,
+  "width": 1536
+ },
+ {
   "bytes": 63002,
   "cardDerivative": null,
   "caseCollision": [],
@@ -3056,6 +3161,27 @@
   "sourceRefs": [],
   "sparkleMark": false,
   "width": 1672
+ },
+ {
+  "bytes": 2946955,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {},
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/westport-freight-terminal.png",
+  "publicUrl": "/westport-freight-terminal.png",
+  "renderedRefs": {},
+  "sha": "7ea431269b57",
+  "sourceRefs": [
+   "torenthia-state-arvane.html"
+  ],
+  "sparkleMark": false,
+  "width": 1536
  },
  {
   "bytes": 76478,
