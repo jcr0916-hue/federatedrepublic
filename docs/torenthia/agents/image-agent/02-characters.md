@@ -167,6 +167,10 @@ Registry pronouns: he (locked 2026-12-16 from the portrait). Portrait: `Dannick-
 Registry pronouns: she (locked 2026-12-16 from the portrait). Portrait: `Brea-Callen.png` (queue P-028, added 2026-12-16).
 **Prompt block:** a Black woman who appears in her late sixties, short curly silver-white hair with reading glasses pushed up on her head, small pearl earrings, warm brown eyes, kind direct gaze with a gentle smile, wearing a burgundy cardigan over a cream blouse with a Peter Pan collar, plain warm gray backdrop.
 
+### Selda Wren — former Corindal State senator, Brackett County
+Registry pronouns: she (locked 2026-12-16 from the portrait). Portrait: `Selda-Wren.png` (queue P-029, added 2026-12-16). A generation younger than Rove and Callen.
+**Prompt block:** a South Asian woman who appears in her mid forties, long black hair with a few gray strands in a single side braid over her shoulder, dark brown eyes, composed direct gaze with a faint closed-mouth smile, wearing a black blazer over a deep teal top, plain neutral gray backdrop.
+
 ---
 
 ## Press and broadcast
@@ -214,13 +218,21 @@ Registry pronouns: not recorded. The portrait shows a woman. Portrait: `Yelka-Sa
 
 ---
 
+### Neris Vann — Calden harbor pilot (Dispatch)
+Registry pronouns: he (locked 2026-12-16 from the portrait). Portrait: `Neris-Vann.png` (queue P-030, added 2026-12-16).
+**Prompt block:** a Pacific Islander man who appears in his early thirties, short thick curly black hair, dark brown eyes, sun-weathered skin, calm steady gaze, wearing a navy zip work jacket with a chest pocket and no insignia over a gray t-shirt, plain cool gray backdrop.
+
+### Ottoline Pree — Weller County deputy registrar, Selvane (Dispatch)
+Registry pronouns: she (locked 2026-12-16 from the portrait). Portrait: `Ottoline-Pree.png` (queue P-031, added 2026-12-16).
+**Prompt block:** a white woman who appears in her late twenties, chin-length light brown hair, round thin-rimmed glasses, light freckles, friendly direct gaze with a slight smile, wearing a gray knit cardigan over a white t-shirt and a fine pendant necklace, plain neutral gray backdrop.
+
 ## Removed portraits
 
 Six portrait files were deleted from the library on the editor's direction (Nov 29, PR #437): the five that belonged to no registry entry (Halden Rews, Ivenne Casta, Nadia Sorrel, Renata Kell, Thomas Verel) and the file for the removed character Rosalind Kade. Do not look for them, describe them or recreate them. **Rosalind Kade stays on the avoid list:** the name must never appear. The civics teacher is Maren Sollis.
 
 ## People with no portrait yet
 
-Every other registry person (for example Nella Rusk, Neris Vann, Ottoline Pree, Bern Calloway, and the local Dispatch voices) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file. A line in the editor's picture queue (IDs like P-001) counts as that description and as approval to design the person.
+Every other registry person (for example Nella Rusk, Bern Calloway, and the local Dispatch voices) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file. A line in the editor's picture queue (IDs like P-001) counts as that description and as approval to design the person.
 
 ## When the editor asks for "a person" with no name
 
