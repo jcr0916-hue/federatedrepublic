@@ -75,6 +75,11 @@ For any place, the editor can attach the existing image to the chat. When attach
 - **Keep:** ordinary farm towns and fields, warm late light.
 - **Avoid:** maps, district lines, audit or election imagery.
 
+### Reedford (Merath)
+- **Existing image:** `reedford-cityscape.png` (queue P-022, added 2026-12-16; first try rejected for a 1940s look) — elevated overcast view of a present-day manufacturing town: large modern factory sheds with semi-trailers, a rail yard with a diesel locomotive, tank cars and steel coils, a modest pale-stone civic building with a glass front, a concrete river bridge, brick houses with solar panels in front.
+- **Keep:** working manufacturing interior, freight and rail, modest civic hall, present-day vehicles.
+- **Avoid:** vintage trucks, steam, smoking stacks as the main feature; readable signs.
+
 ## Territories
 
 ### Verdmont: mountain passes to the coast
