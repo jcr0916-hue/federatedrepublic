@@ -2803,6 +2803,27 @@
   "width": 1327
  },
  {
+  "bytes": 3078341,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {},
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "png",
+  "height": 1024,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/reedford-cityscape.png",
+  "publicUrl": "/reedford-cityscape.png",
+  "renderedRefs": {},
+  "sha": "c7be3c25c816",
+  "sourceRefs": [
+   "torenthia-state-merath.html"
+  ],
+  "sparkleMark": false,
+  "width": 1536
+ },
+ {
   "bytes": 518372,
   "cardDerivative": null,
   "caseCollision": [],
