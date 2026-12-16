@@ -211,6 +211,8 @@ Still open:
 
 Do not make the Sunderland Interim Authority suddenly communicative without a story reason; its pattern of non-response is established characterization.
 
+Planned, not yet published (John, 2026-12-16): a classified backchannel with Sunderland's warring parties and neighbors over a multinational stabilization force (STORYLINES-Y14 §D2, arc A18). Until it concludes, records show only "briefing on Lake Varda regarding Sunderland" or "meeting with representatives of [country]", classified for ongoing diplomatic negotiations. The Interim Authority stays publicly silent.
+
 ### Argent Ridge — LIVE, slow background thread
 
 Varek: consent. Norvane: refusal tied to northern-arrival housing needs. Trust designation: blocked. Citizen repeal: still running independently.
