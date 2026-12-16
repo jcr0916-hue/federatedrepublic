@@ -50,9 +50,37 @@ For any place, the editor can attach the existing image to the chat. When attach
 - **Keep:** shoreland walkway and public boat landings, mountains close behind, settled stone town, clear northern light.
 - **Avoid:** calling it the State capital (no published record says so); readable boat names or signs.
 
+### Rhovane: Lake Varda's upper-western shore
+- **Existing image:** `rhovane-lendower-shore.png` (queue P-017, added 2026-12-16) — an overcast lakeside town: older brick and timber houses and a church bell tower along a shoreline path, reeds, a pebble beach with rowboats, a small wooden jetty, wooded hills behind.
+- **Keep:** open public shoreline and water (the lake is a public trust), quiet small-town scale, soft gray light.
+- **Avoid:** naming the town in captions until a record places Lendower on this shore; private-looking fenced waterfront.
+
+### Selvane: heartland crossroads town
+- **Existing image:** `selvane-bridge-town.png` (queue P-018, added 2026-12-16) — autumn aerial of a farm town at a road junction: a concrete grain elevator and steel bins, a red-brick main-street block, a white church, a fuel stop, flat fields to the horizon, a modest concrete road bridge over a brown river in front.
+- **Keep:** flat farmland, crossroads scale, working grain infrastructure.
+- **Avoid:** presenting any bridge as the one in the Kelvant Road formula story; readable lettering on buildings.
+
+### Westport (Arvane)
+- **Existing image:** `westport-freight-terminal.png` (queue P-019, added 2026-12-16) — golden-hour elevated view of a container terminal: ship-to-shore cranes, two loaded container ships, a tug, stacked containers, straddle carriers and trucks, a rail yard in front, the city and dry hills behind.
+- **Keep:** busy commercial freight port, modern equipment, warm low sun.
+- **Avoid:** readable container or ship lettering, logos; the body is the Westport Harbor (never "Westport Port").
+
+### Hadrin (Harren)
+- **Existing image:** `hadrin-civic-quarter.png` (queue P-020, added 2026-12-16) — street level on a wet autumn day: a cobbled square with a stone fountain, a large columned civic building, a long stone hall with tall arched windows, a clock-towered building, market stalls, a glass bus shelter, a few people with umbrellas.
+- **Keep:** old settled stone civic buildings, gray autumn light, ordinary people.
+- **Avoid:** calling Hadrin the capital (Hadrin vs Casten is unresolved); readable signs.
+
+### Corindal: toward the Valedon border
+- **Existing image:** `corindal-border-farmland.png` (queue P-021, added 2026-12-16) — late-afternoon farm country: a tilled field with an old tractor and disc harrow, a tin machinery shed, a white farmhouse, a road into a small town with a brick hall, a church spire and a silo, rolling dry hills and distant mountains.
+- **Keep:** ordinary farm towns and fields, warm late light.
+- **Avoid:** maps, district lines, audit or election imagery.
+
 ## Territories
 
-Verdmont has no place image yet. Ask the editor for a description before making one.
+### Verdmont: mountain passes to the coast
+- **Existing image:** `verdmont-mountain-coast.png` (queue P-023, added 2026-12-16) — a wet mountain road with a guardrail winding down through spruce forest to a small coastal settlement on a fjord-like inlet, fishing boats at a wharf, a quarry and processing plant on the slope above, low cloud on the peaks.
+- **Keep:** steep passes, coastal communities, resource-extraction works, cool overcast light.
+- **Avoid:** readable signs; any real fjord landmark.
 
 ### Korda: Varenne Station
 - **Existing image:** `korda-varenne-station.png` (queue P-014, added 2026-12-15) — a small working ferry landing under gray sky: a flat-deck ferry at a timber pier on a stone quay, a covered waiting shelter, a plain green-gray station hut, crates and pallets, a shore road curving past fields and stone walls, low hills.
