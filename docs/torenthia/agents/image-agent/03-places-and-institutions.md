@@ -15,7 +15,7 @@ For any place, the editor can attach the existing image to the chat. When attach
 - **Existing image:** `verentum.png` — high aerial at golden hour over a planned capital district: low, formal civic buildings in warm stone, tree-lined avenues, a long green mall, a river curving past, brown hills and low mountains behind.
 - **Keep:** planned avenues, restrained modern civic architecture, trees, river, hills, warm evening light.
 - **Avoid:** old-world towers, steamships, medieval streets, domes that read as a famous real capital. No Assembly or Senate interior (on hold).
-- **Gap:** a newer approved "broader modern Verentum around the capital district" image was approved in conversation but has not been committed to the repository. Do not claim it is live. If the editor asks you to remake it, make a wider aerial that shows the planned district at the center with an unplanned modern city spreading around it.
+- **Wide view: covered (editor, 2026-12-16).** `verentum.png` already shows the capital district with the modern city spreading around it to the river and hills; it is the reference for any wider Verentum view. The "broader" image approved in conversation was never committed and is not needed. Do not make a second wide Verentum view that could disagree with it.
 
 ## States and cities
 
