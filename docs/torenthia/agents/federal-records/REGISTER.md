@@ -2,7 +2,7 @@
 
 Federal bodies that have filed routine NRS records, and their series. The Central Editor updates this when records are published. Desks: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **348**, latest reference **NRS-Y14-0260** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **361**, latest reference **NRS-Y14-0273** (Year 14, Month 3).
 
 ## NRS Panel
 - **Administration / Records Administration.** Records-storage cabinet order **RP-13-118** (24 cabinets): contract modification (NRS-Y13-0707), first consignment of 12 accepted (0715), final 12 accepted (0722), final payment authorized with warranty in force (0728), placement and inventory tagging (0735). *Series complete; warranty open.*
@@ -52,7 +52,7 @@ Published frontier at last update: nrsSeq **348**, latest reference **NRS-Y14-02
 
 ## Office of the Civic Consul / Council of Ministers
 - Quarterly ministry reporting calendar under the executive transparency duty (NRS-Y14-0015). *Ministries file on that calendar.*
-- Council of Ministers session summary, Year 14 Month 2: informational budget-calendar review, no decision (NRS-Y14-0046); a further session summary, informational reporting-calendar review and a cross-domain coordination item, no decision (NRS-Y14-0087). Informational review of scheduled maintenance and reporting items across ministries, no decision, lead or dispute (NRS-Y14-0170). *Summaries only; never record a decision, a lead designation or a dispute.*
+- Council of Ministers session summary, Year 14 Month 2: informational budget-calendar review, no decision (NRS-Y14-0046); a further session summary, informational reporting-calendar review and a cross-domain coordination item, no decision (NRS-Y14-0087). Informational review of scheduled maintenance and reporting items across ministries, no decision, lead or dispute (NRS-Y14-0170). Month 3 session: coming quarter's reporting calendar and maintenance items, no decision (NRS-Y14-0263). *Summaries only; never record a decision, a lead designation or a dispute.*
 
 ## Federal Maritime Maintenance Service
 - Winter service return for the outer western approach markers, a group distinct from the Westport harbor series (NRS-Y14-0002, 0053, 0088): all serviceable, one lens cleaned and re-seated, nothing carried over (NRS-Y14-0191). *Seasonal; do not repeat in Month 2.*
@@ -64,13 +64,13 @@ Published frontier at last update: nrsSeq **348**, latest reference **NRS-Y14-02
 - Quarterly archive storage-area access-log reconciliation; every entry authorized, Archive Storage 7 shows two retrievals by one departmental office, returned on schedule (NRS-Y14-0193). *Quarterly; next a quarter later.*
 
 ## Federal Maritime Maintenance Service (Calden harbor)
-- Calden harbor entrance markers, inspection and service return: all serviceable, one lens cleaned and re-seated, nothing removed or carried over (NRS-Y14-0203). *A group distinct from Westport (0002, 0053, 0088) and the outer western approaches (0191).*
+- Calden harbor entrance markers, inspection and service return: all serviceable, one lens cleaned and re-seated, nothing removed or carried over (NRS-Y14-0203); Month 3 round, outer lamp cleaned and lens re-seated, inner lantern fasteners tightened, nothing carried over (NRS-Y14-0262). *A group distinct from Westport (0002, 0053, 0088) and the outer western approaches (0191).*
 
 ## Department of Health (supply inventory)
-- Regional health office stationery and small-consumables inventory: no discrepancies, no reorders (NRS-Y14-0204). *One office, unnamed; no cadence established.*
+- Regional health office stationery and small-consumables inventory: no discrepancies, no reorders (NRS-Y14-0204); a later resupply order, three consumables below their reorder points ordered at established levels (NRS-Y14-0264). *One office, unnamed; no cadence established.*
 
 ## Federal Environmental Laboratory Service (Month 3)
-- Calibration schedule notice for a further rotation group (NRS-Y14-0246), after the group of NRS-Y14-0151/0168. *Next ordinary step: that group's completion return. No cadence is established; name no stations.*
+- Calibration schedule notice for a further rotation group (NRS-Y14-0246), after the group of NRS-Y14-0151/0168; completion return, one meter adjusted on its conductivity channel and kept in service, follow-up check at the next group's visit (NRS-Y14-0261). *No cadence is established; name no stations.*
 
 ## Public Record Access Service (reading-room catalogue)
 - Month 3 catalogue reconciliation: all entries reconcile, one finding-index cross-reference corrected (NRS-Y14-0247), after 0001 and 0064. *Monthly sweep.*
@@ -83,4 +83,5 @@ Details planted in routine records that might grow into storylines. The editor l
 
 - **Archive Room 3 humidity logger** (NRS-Y14-0061). **Closed 2026-12-15:** the logger read out of tolerance and was replaced (NRS-Y14-0245). A brief reading above the normal band during filter work; the logger is to be checked for calibration before the next cycle. Next ordinary step: the calibration result, which may well be a faulty logger. Nothing about any record's condition is established.
 - **Unit S-4 spreader conveyor bearing (NRS-Y14-0150).** **Closed 2026-12-11:** replaced as scheduled at the next service cycle (NRS-Y14-0227). Within service limits, scheduled for replacement at the next service cycle. Next ordinary step: the replacement, reported in the next return. Anything beyond that (a deferral, a failure) needs a reason in the record and the editor.
+- **Conductivity meter adjusted (NRS-Y14-0261).** One sampling meter read outside tolerance on its conductivity channel, was adjusted and stays in service; it is listed for a follow-up check at the next rotation group's visit. Next ordinary step: that check, which may simply read within band. No station, finding or drift is established.
 - **Archive Storage 7 retrievals (NRS-Y14-0193).** Two access events by the same departmental office in the quarter, both returned on schedule, nothing missing. Could grow into an ordinary records-retrieval question. Next ordinary step: the next quarterly reconciliation, which may simply show the same pattern or none. Nothing is decided and no wrongdoing is implied; do not name the office or add a finding.

@@ -2,6 +2,15 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-16 — MILESTONE M18: Aldenmere election read (ACCEPTED as a count input; internal; inbox `dd8761f1`)
+
+- **Worked:** every lean is reasoned from the record: Sandris as the home-State candidate (news 150), Carrow's office (NRS 072, 092), no nominee named for the Executive Monitor, ballot order (NRS 325) expressly not read as a preference cue, and no Senate seat asserted without a record. Party shares add to 100.
+- **Recorded in M18-READS.md:** turnout 74%; Sandris 36, Carrow 30, Mak 19, Vael 15; the four transfer flows as filed; about 63% to confirm; LRP 27, CRM 23, SDA 15, NRP 13, GRA 12, WSP 10; no Senate line (the tracker's Year 15 class proposal leaves Aldenmere out, as you read it).
+- **Corrected:** the seat split (60 seats) used the State Assembly's 40–80 band (State §3.2(a)). Aldenmere has **47 federal** Assembly seats (`_data/stats.js`); the count uses your shares, not the split.
+- **Triage flags:** the length is fine for a read (the "finished article" flag is for pitches); party names stay out of print until John's M16 batch.
+- **Next time:** for federal seats, read `_data/stats.js`; if it isn't in your sources, give shares only.
+
+
 ## 2026-12-02 — State tests 02 and 03 (pitch; inbox `bbff5ca7`; held for the Monday board)
 
 - **Routing:** an idea, not canon; the desk editor's triage did not list it, so it was sorted here. Held for the 2026-12-07 board, like the Harren tests of 2026-12-01.
