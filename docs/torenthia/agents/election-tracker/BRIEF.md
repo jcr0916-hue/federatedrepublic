@@ -19,7 +19,7 @@ Every run, submit **one update** as kind `report`, track `record`, importance no
 
 ## Rules
 - Report what has been published. Mark every proposal as a proposal.
-- Never invent a date, a poll, a ballot order, a result or a candidate position. Never imply who will win. The outcome is for the Central Editor and John to decide.
+- Never invent a date, a poll, a ballot order, a result or a candidate position. Never imply who will win before the results publish. The outcome comes from the desks' election reads (STORY-CLOCK M18 and M19), checked only against the planned storylines; John learns it with everyone else (John, 2026-12-16).
 - Do not advance the fictional date. Year 14, Month 2 stands until a published record changes it.
 - Keep the real-world pacing target (mid-January 2027 for the payoff, a plan for Year 14 Month 3 in the story) inside your report as editorial planning, never as something a character or institution knows.
 - If you notice an error in the tracker file itself, say so in section 6 and give the correction with its source; the Central Editor edits the file.
