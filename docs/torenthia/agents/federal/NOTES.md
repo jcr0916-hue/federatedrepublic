@@ -78,3 +78,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Edits made:** recast in NRS 302's shape (two Whereas recitals with links, one numbered disposition, one scope paragraph); the numbered "Recitals / Operative disposition / Scope" headings folded into that form; trimmed the scope list (the "campaign-conduct status" item is not a thing any record has set).
 - **New canon:** the Legat Consul ballot order. Nothing else.
 - **Next:** M06 (a Lake Varda session record or delegation working paper) is now first, then M17 (the Panel's ballot form, listing the Legat Consul names in this order). M08 follows M06.
+
+## 2026-12-16 — Valedon Conference: Torenthian Delegation Working Paper on Common Hazard Reporting Formats (MILESTONE M06; ACCEPTED with edits; NRS 362, NRS-Y14-0274; inbox `6553bc3c`)
+
+- **Worked:** exactly the dry step the milestone asked for: a paper presented and discussed, no text agreed, no next date, no signature or ratification step, no account of past incidents, and Sunderland recorded as absent in NRS 092's own terms. Choosing a working paper inside the registered subjects keeps the talks moving without settling anything.
+- **Edits made:** "the parties' maritime authorities" became "the participating governments' civilian navigation and rescue services" (no record establishes a maritime authority for any of the three; the triage flag checked); the paper is tied to NRS 092's registered subjects (rescue coordination, risk reduction); the Whereas recitals became a short numbered record in NRS 319's shape; NRS 092 and 072 cited by registry reference (NRS-Y14-0004, NRS-Y13-0736) and linked; Carrow's office kept, her name left out (the record does not need it in campaign season, and NRS 092 already names her).
+- **Triage flags:** the published title carries no milestone tag (that tag is for the filing title only); the NRS number and reference are assigned here.
+- **New canon:** the working paper "Common Hazard Reporting Formats" (title and subject only; nothing adopted).
+- **Next:** M08 (the Speakers' joint nomination of Edda Marsh) is now first, then M17 (the Panel's ballot form). M09 (Lake Varda text agreed ad referendum, or a recorded stall) waits on John's call.
