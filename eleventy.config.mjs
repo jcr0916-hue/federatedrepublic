@@ -9,6 +9,8 @@ import {renderCompactBody} from './lib/territorial-compact-display.mjs';
 
 import {currentSite, rewriteHtmlLinks, pruneOtherSite, sitemapXml, siteOfPath} from './lib/sites.mjs';
 import {readLedger, areaActivity, LIT_HOURS} from './lib/world-published.mjs';
+import {siteHead, robotsTxt, rssItems} from './lib/site-head.mjs';
+import matter from 'gray-matter';
 import {torenthiaHead, firstSentence, roleLine, recentAreas} from './lib/torenthia-look.mjs';
 import {withPolls} from './lib/polls.mjs';
 import {mapOverlaySvg} from './lib/map-overlay.mjs';
@@ -385,6 +387,18 @@ export default function (eleventyConfig) {
     return siteOfPath(rel) === "torenthia" ? torenthiaHead(content) : content;
   });
 
+  // Canonical address, description and link-preview tags for every page (lib/site-head.mjs).
+  const blurbs=new Map();
+  const blurbOf=(input)=>{ if(!blurbs.has(input)){ let b; try{ b=matter(fs.readFileSync(input,'utf8')).data.worldBlurb; }catch{} blurbs.set(input,b); } return blurbs.get(input); };
+  eleventyConfig.on('eleventy.before', () => blurbs.clear());
+  eleventyConfig.addFilter("rssItems", rssItems);
+  eleventyConfig.addTransform("siteHead", function (content) {
+    const out = this.page.outputPath || "";
+    if (!out.endsWith(".html")) return content;
+    const rel = path.relative(lookOut, path.resolve(out)).split(path.sep).join("/");
+    return siteHead(content, rel, { blurb: blurbOf(this.page.inputPath) });
+  });
+
   // ---- SISTER SITES (docs/torenthia/SISTER-SITE-PLAN.md, phase 2) ----------
   // With SITE unset the build is the single site and nothing below runs. With
   // SITE=framework or SITE=torenthia the build keeps only that site's pages, sends
@@ -407,6 +421,7 @@ export default function (eleventyConfig) {
       });
       walk(out);
       fs.writeFileSync(path.join(out, "sitemap.xml"), sitemapXml(site, pages));
+      fs.writeFileSync(path.join(out, "robots.txt"), robotsTxt(site));
     });
   }
 

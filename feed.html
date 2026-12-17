@@ -1,0 +1,23 @@
+---
+permalink: /feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Torenthia: new records</title>
+<link>https://torenthia.org/</link>
+<atom:link href="https://torenthia.org/feed.xml" rel="self" type="application/rss+xml"/>
+<description>News, court rulings, dispatches and National Record System filings from Torenthia, a fictional country running on the Federated Republic constitution.</description>
+<language>en</language>
+{%- for item in collections.world | rssItems(worldPublished, 50) %}
+<item>
+<title>{{ item.title }}</title>
+<link>{{ item.link }}</link>
+<guid isPermaLink="true">{{ item.link }}</guid>
+<pubDate>{{ item.pubDate }}</pubDate>
+<description>{{ item.description }}</description>
+</item>
+{%- endfor %}
+</channel>
+</rss>

@@ -83,7 +83,7 @@ only as a *lookup*; the older documents retain their value as dated reasoning an
 | `images/world-map-card.webp` | WEBP | 0.07 | Known | News `worldImage` metadata; updates fallback; 560×315 (16:9) |
 | `images/region-map-tier2-temporary.webp` | WEBP | 2.06 | Known | **Main context map** (`_data/geography.js`) — `torenthia.html`, State profiles, `republic-at-a-glance.html`. Filename says "temporary"; quality/accuracy check pending |
 | `images/region-map-tier2-base.webp` | WEBP | 0.49 | Known | Preserved older map master; 1536×1024 |
-| `images/seal.png` | PNG | 1.47 | Known | **Site identity** — hero, nav, `og:image`, service worker cache. Dachshund-on-a-hill seal adopted 2026-12-01; 1024×1024 RGBA, transparent outside the circle; favicons and touch icon cut from it |
+| `images/seal.png` | PNG | 1.47 | Known | **Site identity** — hero, nav, `og:image`, service worker cache. Dachshund-on-a-hill seal adopted 2026-12-01; 1024×1024 RGBA, transparent outside the circle; favicons and touch icon cut from it. `images/seal-share.png` (1200×630, seal on navy with the site name) is the link-preview card for every framework page since 2026-12-17 |
 | `images/archive/seal-network-2026-11.png` | PNG | 1.97 | Known | **Retired** node-network seal (motto "IN APERTO, IN PERPETUUM"), site seal until 2026-12-01; kept on file, not referenced |
 | `images/seal.svg` | SVG | — | Known | Seal vector source; viewBox 500×500, no intrinsic size |
 | `images/seal-card.webp` | WEBP | 0.02 | Known | Carousel fallback; 560×420; remade from the new seal 2026-12-01 |
@@ -122,9 +122,9 @@ All seven are 560×420 (4:3) with explicit dimensions — a consistent, well-for
 
 | Path | Format | Size | Status | Use / note |
 | --- | --- | ---: | --- | --- |
-| `images/rhondel-cityscape.png` | PNG | 2.74 | Known | `torenthia.html` visual tour (Rhondel) |
-| `images/varek-mountain-landscape.png` | PNG | 2.99 | Known | `torenthia.html` visual tour (Varek) |
-| `images/lake-varda-crossing.png` | PNG | 1.76 | Known | `torenthia.html` visual tour; draft PR #369 |
+| `images/rhondel-cityscape.png` | PNG | 2.74 | Known | Master. Pages use `rhondel-cityscape.webp` (0.21 MiB, same pixels) since 2026-12-17: `torenthia.html` visual tour and lead file, Kelvant page |
+| `images/varek-mountain-landscape.png` | PNG | 2.99 | Known | Master. Pages use `varek-mountain-landscape.webp` (0.25 MiB) since 2026-12-17: `torenthia.html` visual tour, Varek page |
+| `images/lake-varda-crossing.png` | PNG | 1.76 | Known | Master. Pages use `lake-varda-crossing.webp` (0.04 MiB) since 2026-12-17: `torenthia.html` visual tour, Lake Varda dossier; draft PR #369 |
 | `images/ostara-card.webp` | WEBP | 0.08 | Known | `torenthia.html` visual tour (Solara/Ostara); draft PR #368; 560×420 |
 | `verentum-four-founders-card.webp` (repo root) | WEBP | 0.31 | Known | `torenthia.html` visual tour + `torenthia/news/torenthia-news-071.html`; THE Verentum image. Older `verentum.png`, `verentum-card.webp`, `verentum-civic-campus-card.webp` removed 2026-12-16 (John); **1400×788 (16:9 outlier)** |
 | `images/terenne-civic-campus.png` | PNG | 3.22 | No indexed match | **Terenne** civic campus (legacy name `verentum-cIvic-campus.png`) — do **not** use as Verentum |
