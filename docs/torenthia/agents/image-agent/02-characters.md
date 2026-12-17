@@ -70,6 +70,14 @@ Registry pronouns: he. Portrait: `Lucan-Brandt.png` (queue P-007, added 2026-12-
 
 ---
 
+### Nadia Sorrel — former Civic Consul (until Year 13, Month 9)
+Registry pronouns: she (locked 2026-12-17 from the portrait). Portrait: `Nadia-Sorrel.png` (deleted in PR #437 before she was registered; restored from git 2026-12-17).
+**Prompt block:** a woman who appears in her mid fifties, shoulder-length dark brown hair worn loose with a side part, warm olive skin, brown eyes, faint composed smile, small pearl drop earrings and a fine pendant necklace, wearing a navy blazer over a white V-neck blouse, dark charcoal mottled backdrop.
+
+### Halden Rews — Minister for Territorial Infrastructure
+Registry pronouns: he (locked 2026-12-17 from the portrait). Portrait: `Halden-Rews.png` (deleted in PR #437 before he was registered; restored from git 2026-12-17). Of Korda.
+**Prompt block:** a man who appears in his early fifties, short dark brown hair graying at the temples and receding slightly, fair skin, hazel eyes, serious level gaze with a closed mouth, wearing a navy suit, pale blue shirt and a dark navy pin-dot tie, plain light warm gray backdrop.
+
 ## Monitors and judiciary
 
 ### Reya Solt — Executive Monitor
@@ -228,7 +236,7 @@ Registry pronouns: she (locked 2026-12-16 from the portrait). Portrait: `Ottolin
 
 ## Removed portraits
 
-Six portrait files were deleted from the library on the editor's direction (Nov 29, PR #437): the five that belonged to no registry entry (Halden Rews, Ivenne Casta, Nadia Sorrel, Renata Kell, Thomas Verel) and the file for the removed character Rosalind Kade. Do not look for them, describe them or recreate them. **Rosalind Kade stays on the avoid list:** the name must never appear. The civics teacher is Maren Sollis.
+Six portrait files were deleted from the library on the editor's direction (Nov 29, PR #437): the five that belonged to no registry entry (Halden Rews, Ivenne Casta, Nadia Sorrel, Renata Kell, Thomas Verel) and the file for the removed character Rosalind Kade. Halden Rews and Nadia Sorrel were registered on Dec 5 and their portraits were restored on Dec 17 (look-sheets above). Do not look for, describe or recreate the other four. **Rosalind Kade stays on the avoid list:** the name must never appear. The civics teacher is Maren Sollis.
 
 ## People with no portrait yet
 

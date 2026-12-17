@@ -30,13 +30,13 @@ For any place, the editor can attach the existing image to the chat. When attach
 - **Avoid:** adding a weighbridge or co-operative building as if it were the one in a published story. The image shows the town, not a story's scene.
 
 ### Rhondel (capital of Kelvant)
-- **Existing image:** `rhondel-cityscape.png` — overcast aerial over a lake or bay waterfront: a plain working harbor, a white ferry or small ship at the quay, low industrial sheds, a road along the shore, a modest downtown on the far side.
+- **Existing image:** `rhondel-cityscape.png` — overcast aerial over a lake or bay waterfront: a plain working harbor, a white ferry or small ship at the quay, low industrial sheds, a road along the shore, a modest downtown on the far side. On the home page rail and, since 2026-12-17, the Kelvant State page.
 - **Keep:** gray daylight, working waterfront, modest scale.
 - **Avoid:** glamor, sunset glow, skylines.
 
 ### Terenne (capital of Aldenmere)
-- **Existing images:** `Terenne-cIvic-campus.png` — civic campus aerial: domed hall, formal lawns, a fountain, blue banners on the buildings, mountains behind, people on the paths. `Terenne-street-level.png` — an arcaded stone plaza with a glass tower behind and crowds of ordinary people walking.
-- **Note:** the repository's older filenames for these two said Verentum. They are Terenne. Terenne is the State capital of Aldenmere, not the federal capital.
+- **Existing images:** `terenne-civic-campus.png` (was `Terenne-cIvic-campus.png`, renamed 2026-12-17) — civic campus aerial: domed hall, formal lawns, a fountain, blue banners on the buildings, mountains behind, people on the paths. `terenne-street-level.png` (was `Terenne-street-level.png`; live on the Aldenmere State page) — an arcaded stone plaza with a glass tower behind and crowds of ordinary people walking.
+- **Note:** both files once had Verentum names; they were renamed for Terenne (lowercase since 2026-12-17). They are Terenne. Terenne is the State capital of Aldenmere, not the federal capital.
 - **Keep:** neoclassical stone mixed with one modern glass tower, daytime light, a busy civic square, people in everyday clothes.
 - **Avoid:** making Terenne look like the planned federal capital.
 
@@ -107,10 +107,10 @@ For any place, the editor can attach the existing image to the chat. When attach
 - **Existing image:** `lake-varda-incident.png` — a rainy night pier: responders in dark jackets, survivors wrapped in silver foil blankets, a rescue boat, floodlights in mist. A filename is not proof of a published event. Make nothing like it unless the editor names the event.
 
 ### Varek mountain landscape
-- **Existing image:** `varek-mountain-landscape.png` — a deep alpine valley, snow on high ridges, a braided river along the floor, hillside settlements. Varek has no governor or executive; do not add one to a caption.
+- **Existing image:** `varek-mountain-landscape.png` — a deep alpine valley, snow on high ridges, a braided river along the floor, hillside settlements. Varek has no governor or executive; do not add one to a caption. On the home page rail and, since 2026-12-17, the Varek State page.
 
 ### Riverglow
-- **Existing images:** `riverglow.png`, `riverglow-alt.png`, `riverglow-3.png` — a mountain valley at sunset, a river in braided channels glowing gold. Treat as atmosphere. No canon event attached.
+- **Existing image:** `riverglow.png` (the one kept, John 2026-12-17; its card is on news 038 and 039; `riverglow-alt.png` and `riverglow-3.png` moved to `images/archive/`) — a mountain valley at sunset, a river in braided channels glowing gold. Treat as atmosphere. No canon event attached.
 
 ## Neighboring countries
 

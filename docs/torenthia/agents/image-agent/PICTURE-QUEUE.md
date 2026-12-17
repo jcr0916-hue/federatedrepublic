@@ -2,7 +2,7 @@
 
 The picture agent's work list (started 2026-12-15; moved into the repo 2026-12-16 so the agent can read it directly). The ranked reasoning behind it (weekend tiers) and the full picture list stay in the project's picture list file.
 
-One numbered list of every new picture we want, in the order to make them. It was built from the picture list's Weekend priorities (tiers 1 to 4).
+One numbered list of every new picture we want, in the order to make them. Round 1 (P-001 to P-031, all done 2026-12-16) was built from the picture list's Weekend priorities (tiers 1 to 4). Round 2 (P-032 onward, added 2026-12-17) takes the people still showing initials on the Who's Who chart from the picture list's remaining tiers.
 
 ## How it works
 
@@ -60,6 +60,16 @@ Status: open unless marked done. Pronouns come from the registry.
 | P-029 ✅ done 2026-12-16 | `Selda-Wren.png` | Selda Wren, former Corindal State senator: South Asian woman, early 40s (she led her bloc in her early thirties), dark hair in a braid, dark jacket, neutral gray backdrop | Pronouns locked "she" |
 | P-030 ✅ done 2026-12-16 | `Neris-Vann.png` | Neris Vann, Calden harbor pilot: Pacific Islander man, early 30s, sun-weathered, navy pilot's jacket with no insignia, cool gray backdrop | Pronouns locked "he" |
 | P-031 ✅ done 2026-12-16 | `Ottoline-Pree.png` | Ottoline Pree, county deputy registrar in Selvane: white woman, mid 20s, round glasses, short hair, cardigan, neutral gray backdrop | Pronouns locked "she" |
+| P-032 | `Elian-Brask.png` | Elian Brask, inland Korda market farmer outside the corridor districts: Indigenous woman, early 50s, weathered face, long dark hair with gray in a low braid, canvas work jacket over a flannel shirt, warm gray backdrop | Round 2 starts here. Pronouns: picture decides. Unrelated to Governor Elian Rusk; must not resemble him |
+| P-033 | `Selda-Marr.png` | Selda Marr (she), Governor of Caldenmere in Year 9: Black woman, late 50s, shoulder-length gray locs, deep plum jacket, small gold earrings, neutral gray backdrop | Historical Governor (Who's Who). Must not resemble Selda Wren or Brea Callen |
+| P-034 | `Oren-Halvek.png` | Oren Halvek (he), Governor of Corindal in Year 10: white man, mid 60s, thinning white hair, wire-rimmed glasses, gray suit and burgundy tie, warm gray backdrop | Historical Governor (Who's Who). Clearly a different man from Dannick Rove |
+| P-035 | `Aric-Vane.png` | Aric Vane (he), Governor of Harren in Year 11: South Asian man, late 40s, salt-and-pepper hair, clean-shaven, navy suit, white shirt, no tie, dark slate backdrop | Historical Governor (Who's Who) |
+| P-036 | `Nella-Rusk.png` | Nella Rusk, opinion writer for The Torenthian: Latina woman, early 30s, curly dark hair to the shoulders, mustard cardigan over a black top, neutral gray backdrop | Author photo. Pronouns: picture decides. Unrelated to Elian Rusk |
+| P-037 | `Halen-Druse.png` | Halen Druse, opinion writer for The Verentum Review: East Asian man, early 60s, white hair swept back, no glasses, tweed blazer over an open-collar shirt, warm gray backdrop | Author photo. Pronouns: picture decides. Must not resemble Elian Rusk or Halden Rews |
+| P-038 | `Ilsa-Varn.png` | Ilsa Varn, opinion writer for The Common Interest: white woman, late 20s, short dark pixie cut, small hoop earrings, olive bomber jacket, cool gray backdrop | Author photo. Pronouns: picture decides |
+| P-039 | `Selden-Marek.png` | Selden Marek, opinion writer for The Meridian Standard (right of center): Black man, mid 40s, shaved head, black-rimmed glasses, dark turtleneck under a charcoal blazer, dark slate backdrop | Author photo. Pronouns: picture decides. Clearly a different look from Lucan Brandt |
 
-Ages revised 2026-12-16 for John's age-mix note (bell curve, young clearly present): P-025, P-026, P-029, P-030 and P-031 now run 20s to early 40s. Opinion writers (Nella Rusk, Halen Druse, Ilsa Varn, Selden Marek) are left off until the outlets get author photos; when they are added, make at least two of them under 35. Tier 5 stays off the queue.
+Ages revised 2026-12-16 for John's age-mix note (bell curve, young clearly present): P-025, P-026, P-029, P-030 and P-031 now run 20s to early 40s. Round 2 ages (2026-12-17) follow the bell curve: two under 35 (Rusk, Varn), four middle-aged (Brask, Marr, Vane, Marek), two older (Halvek, Druse). The opinion writers (P-036 to P-039) are the author photos the picture list was waiting for; they fill the Opinion squares on the Who's Who chart.
+
+Not in round 2: Edda Marsh (portrait already made; held until she is on the M08 chart), Greer Oakhurst (not on the chart until a record names her), and tier 5 (bylines with no face, one-time story people, the founding generation, government interiors, the Lake Varda incident, the Ostara sequence). Every State and Territory page now has a place picture, so round 2 has no places. The remaining place and seal items on the picture list (`seal.svg`, the parchment, possible Consul-branch seals) are editor decisions or edits, not new pictures. Riverglow (`riverglow.png` kept) and the old seal watermark (stored) were settled 2026-12-17.
 
