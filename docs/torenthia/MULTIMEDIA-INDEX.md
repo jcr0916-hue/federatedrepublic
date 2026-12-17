@@ -87,7 +87,7 @@ only as a *lookup*; the older documents retain their value as dated reasoning an
 | `images/archive/seal-network-2026-11.png` | PNG | 1.97 | Known | **Retired** node-network seal (motto "IN APERTO, IN PERPETUUM"), site seal until 2026-12-01; kept on file, not referenced |
 | `images/seal.svg` | SVG | — | Known | Seal vector source; viewBox 500×500, no intrinsic size |
 | `images/seal-card.webp` | WEBP | 0.02 | Known | Carousel fallback; 560×420; remade from the new seal 2026-12-01 |
-| `images/seal-watermark.png` | PNG | 0.28 | Known | Protected watermark — **but actually JPEG data**; 1024×1024; shows the **retired** seal design since 2026-12-01 |
+| `images/archive/seal-watermark-2026-11.png` | PNG | 0.28 | Archived | Retired seal watermark, moved to storage 2026-12-17 (John); not shipped |
 | `images/torenthia-consul-seal.png` | PNG | 0.28 | Known | **Consul office seal** (not a national emblem): gull over waves and a green headland, "TORENTHIA / Consul of the Republic", rope border. John's design, adopted 2026-12-02. Used only for Consul office content: `torenthia.html` State of play (beside the two Consuls). 512×512 RGBA, transparent outside the rope; sky flattened (blurry clouds painted out) |
 | `images/favicon-32.png` | PNG | — | Known | Favicon; 32×32 RGBA |
 | `images/apple-touch-icon.png` | PNG | 0.07 | Known | Apple touch icon; 180×180 RGBA |
@@ -137,8 +137,8 @@ All seven are 560×420 (4:3) with explicit dimensions — a consistent, well-for
 | `images/sunderland-shoreline.png` | PNG | 1.78 | No indexed match | Conditional foreign context |
 | `images/lake-varda-incident.png` | PNG | 2.24 | No indexed match | **HOLD** — event-specific label; verify chronology before use |
 | `images/riverglow.png` | PNG | 2.38 | No indexed match | Likely draft/alternative |
-| `images/riverglow-alt.png` | PNG | 2.69 | No indexed match | Likely draft/alternative |
-| `images/riverglow-3.png` | PNG | 2.83 | No indexed match | Likely draft/alternative |
+| `images/archive/riverglow-alt.png` | PNG | 2.69 | Archived | Alternative; moved to storage 2026-12-17 (John kept `riverglow.png`) |
+| `images/archive/riverglow-3.png` | PNG | 2.83 | Archived | Alternative; moved to storage 2026-12-17 (John kept `riverglow.png`) |
 | `images/riverglow-card.webp` | WEBP | 0.05 | Known | Ref not confirmed; 560×420 |
 | `images/ostara.png` | PNG | 3.03 | Not assessed | Ostara master |
 

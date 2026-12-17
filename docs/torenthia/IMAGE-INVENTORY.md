@@ -25,7 +25,10 @@ Columns: size in pixels; MiB; **Dep** is where the file is deployed (F framework
 | `images/Aleth-Fenn.png` | 1254x1254 | 2.12 | - | / | 1 | has `-face.webp` (Who's Who portrait) |
 | `images/apple-touch-icon.png` | 180x180 | 0.06 | - | / | 6 |  |
 | `images/archive/Elin-Thoss-Press-Conference-old-seal.png` | 1024x1024 | 1.36 | - | / | 0 |  |
+| `images/archive/riverglow-3.png` | 1915x821 | 2.83 | - | / | 0 |  |
+| `images/archive/riverglow-alt.png` | 1536x1024 | 2.69 | - | / | 0 |  |
 | `images/archive/seal-network-2026-11.png` | 1024x1024 | 1.97 | - | / | 0 |  |
+| `images/archive/seal-watermark-2026-11.png` | 1024x1024 | 0.28 | - | / | 0 |  |
 | `images/Brea-Callen-face.webp` | 400x400 | 0.01 | - | / | 0 | derivative of `images/Brea-Callen.png` |
 | `images/Brea-Callen.png` | 1254x1254 | 2.31 | - | / | 1 | has `-face.webp` (Who's Who portrait) |
 | `images/calden-cityscape.png` | 1254x1254 | 2.65 | - | / | 1 |  |
@@ -140,14 +143,11 @@ Columns: size in pixels; MiB; **Dep** is where the file is deployed (F framework
 | `images/rhovane-lendower-shore.png` | 1536x1024 | 2.76 | - | / | 1 |  |
 | `images/Rilla-Wexler-face.webp` | 400x400 | 0.01 | - | / | 0 | derivative of `images/Rilla-Wexler.png` |
 | `images/Rilla-Wexler.png` | 1254x1254 | 2.08 | - | / | 1 | has `-face.webp` (Who's Who portrait) |
-| `images/riverglow-3.png` | 1915x821 | 2.83 | - | / | 0 |  |
-| `images/riverglow-alt.png` | 1536x1024 | 2.69 | - | / | 0 |  |
 | `images/riverglow-card.webp` | 560x420 | 0.05 | - | / | 2 | derivative of `images/riverglow.png` |
 | `images/riverglow.png` | 1672x941 | 2.38 | - | / | 0 | has `-card.webp` |
 | `images/Sabine-Corse-face.webp` | 400x400 | 0.01 | - | / | 0 | derivative of `images/Sabine-Corse.png` |
 | `images/Sabine-Corse.png` | 1024x1024 | 1.51 | - | / | 1 | has `-face.webp` (Who's Who portrait) |
 | `images/seal-card.webp` | 560x420 | 0.02 | - | / | 1 | derivative of `images/seal.png` |
-| `images/seal-watermark.png` | 1024x1024 | 0.28 | - | / | 2 | **sparkle mark** |
 | `images/seal.png` | 1024x1024 | 1.47 | - | / | 6 | has `-card.webp` |
 | `images/seal.svg` | 500x500 | 0.00 | - | / | 1 | has `-card.webp` |
 | `images/Selda-Wren-face.webp` | 400x400 | 0.01 | - | / | 0 | derivative of `images/Selda-Wren.png` |

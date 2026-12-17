@@ -110,7 +110,7 @@ For any place, the editor can attach the existing image to the chat. When attach
 - **Existing image:** `varek-mountain-landscape.png` — a deep alpine valley, snow on high ridges, a braided river along the floor, hillside settlements. Varek has no governor or executive; do not add one to a caption. On the home page rail and, since 2026-12-17, the Varek State page.
 
 ### Riverglow
-- **Existing images:** `riverglow.png`, `riverglow-alt.png`, `riverglow-3.png` — a mountain valley at sunset, a river in braided channels glowing gold. Treat as atmosphere. No canon event attached.
+- **Existing image:** `riverglow.png` (the one kept, John 2026-12-17; its card is on news 038 and 039; `riverglow-alt.png` and `riverglow-3.png` moved to `images/archive/`) — a mountain valley at sunset, a river in braided channels glowing gold. Treat as atmosphere. No canon event attached.
 
 ## Neighboring countries
 
