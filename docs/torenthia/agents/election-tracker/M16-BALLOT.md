@@ -86,3 +86,39 @@ Eight seats (about a third of 24; two per State, staggered, §3.5). **Locked by 
 **Editor's check (for John):**
 - All five names are published (NRS 109); no collisions. Pronouns and parties are the desk's proposals. News 155 removed pronouns for Saremi because none was established, so "she" becomes canon only with the batch.
 - Recommend approving as filed. The Ostara race is the only multi-member featured contest, which gives the guide a proportional ranked-choice example beside the single-seat Dorven and Selvane-3 races.
+
+## Caldenmere (inbox `12cdfb09`, filed 2026-12-17)
+
+**Featured federal Assembly district: the proposed "Calden Harbor District"**, single seat (majority ranked choice, §3.2): the Calden waterfront, docks, fish-processing plants and boatyards, and the harbor towns east and north of the city. Proposed new places: **Kallow** (east of Calden) and **Bredon** (north). Onna Brell's unnamed harbor town and The Green Ebb café (news 143) fall inside it. News 120 already says Maddox "is one of four candidates in his district", so four is the right number. Caldenmere has 44 federal Assembly seats (`_data/stats.js`).
+
+| Candidate | Pronouns | Proposed party | Voter-guide line |
+|---|---|---|---|
+| Halsey Maddox (published: news 120, 143) | he | WSP | Crane operator at the Calden terminal; the working waterfront on the federal agenda; the §8.4 equal initial allocation; regular, predictable waterfront hours |
+| Cordel Wainwright | he | LRP | Port-finance and logistics executive, twenty years in cargo; port competitiveness, predictable tariffs, lower turnaround costs; the port's voice in Verentum |
+| Hester Tarrant | she | GRA | Former fisher, now on a harbor-town council; shoreline ecology under the State's stewardship duty (State §1.11), services for the fishing towns, wary of port expansion |
+| Jonas Welby | he | independent | Small-boatyard owner and former merchant officer; harbor working conditions, pilotage costs, Calden's decisions made in Calden |
+
+**Senate, only if Caldenmere is in the Year 15 class:**
+
+| Candidate | Pronouns | Proposed party | Voter-guide line |
+|---|---|---|---|
+| Vera Lorn | she | LRP | Proposed as the sitting senator seeking another term; federal maritime and commerce policy |
+| Kester Dray | he | SDA | Fishing-boat captain and waterfront union representative; federal attention to working waterfronts |
+
+**State contests:** none. The State constitution puts no State election on the federal date of its own force (Governor four-year term, State Senate appointed for life); whether the House of Districts' two-year cycle overlaps it is not established. Correct.
+
+**Editor's check (for John):**
+- **Renamed by the Central Editor (John's standing permission, 2026-12-17):** the desk's Cordel Ashe is now **Cordel Wainwright** (Ashe was one letter from Halis Ashby in the Selvane slate), and Selia Tarrant is now **Hester Tarrant** (Selia repeated Selia Kars, Harren State Administrator in Harren test 01). Neither new name collides with the registry, KNOWN-NAMES, the record or the State tests. Recommend approving the Assembly contest as renamed.
+- Welby's line trimmed: "wary of what both parties promise" implies a two-party system; it now reads "wary of party promises".
+- **The Senate slate conflicts with the Election Tracker's reckoning.** The tracker counts Aldous Fenn's eleven years as two terms ending in Year 15, which would make Caldenmere's class seat Fenn's and an open seat (§3.5(2) two-term limit). The desk instead invents a second sitting senator, Vera Lorn, and runs her for re-election. Both can't hold. Recommend: if Caldenmere is in the class, the seat is Fenn's, he is term-limited, the race is open, and Lorn is dropped as an incumbent (she could run as a newcomer or not at all). **Vera Lorn** is also close to **Janna Lorne** (Ostara Register reporter, news 146): rename her if she stays.
+- **Kester Dray:** no collision.
+- New names here are proposals only; none is canon until the batch.
+
+## Year 15 Senate class: the Election Tracker's refiled list (inbox `80b0a441`, filed 2026-12-17)
+
+The tracker's December 17 report proposes a **different** eight from its December 14 list, without saying why: **Selvane, Corindal, Harren, Caldenmere, Varek, Orath, Kelvant, Rhovane** (dropping Norvane, Arvane and Merath for Varek, Orath and Kelvant).
+
+**Editor's check (for John):**
+- The tracker also asks whether the class should be eight or ten to eleven, counting "sixteen named States". That premise is wrong: there are twelve States (`_data/stats.js`; the other four places are Territories with no senators), so 24 seats and about eight in a class. Eight stands.
+- The two lists differ only in four States. The new one fits the M18 reads (Varek and Kelvant assumed a seat; Orath already filed a conditional slate). The December 14 one leaves Orath's weaker slate (two near-collisions) off the ballot. Either works; John picks one list at the batch.
+- Unchanged in both: Selvane and Corindal (locked by NRS 302), Harren (Vael's double race) and Caldenmere (Fenn's term count, above).
