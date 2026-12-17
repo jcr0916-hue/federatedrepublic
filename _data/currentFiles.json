@@ -24,7 +24,7 @@
       "torenthia-news-083",
       "torenthia-nrs-040"
     ],
-    "image": "rhondel-cityscape.png",
+    "image": "rhondel-cityscape.webp",
     "imageAlt": "Cityscape of Rhondel on Lake Varda",
     "caption": "Rhondel, Kelvant's principal city on Lake Varda."
   },
@@ -52,7 +52,7 @@
       "torenthia-nrs-052",
       "torenthia-news-094"
     ],
-    "image": "lake-varda-crossing.png",
+    "image": "lake-varda-crossing.webp",
     "imageAlt": "Crossing near Lake Varda",
     "caption": "A crossing near Lake Varda."
   },
@@ -101,7 +101,7 @@
       "torenthia-news-069",
       "torenthia-news-076"
     ],
-    "image": "varek-mountain-landscape.png",
+    "image": "varek-mountain-landscape.webp",
     "imageAlt": "Mountain landscape in Varek",
     "caption": "The mountains of Varek."
   }

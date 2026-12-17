@@ -10,6 +10,8 @@ The system deliberately separates **editorial judgment** from **automation**. Me
 
 For downloaded files, use the preview-first [local Republic ingest workflow](../operations/REPUBLIC-INGEST.md). It validates deterministic imports and stops before commit; it never overwrites existing files.
 
+Placement includes the RSS feed (`torenthia.org/feed.xml`, built by `feed.html`): it lists the 50 newest records by their real publication time in `_data/worldPublished.json`, using `worldTitle`, `worldOutlet` and `worldBlurb`. A record's `worldBlurb` is also its page description for search engines and link previews when the page has none of its own (`lib/site-head.mjs`).
+
 ---
 
 ## 0. Build an AI authoring source packet when using a model
