@@ -41,7 +41,7 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 
 - **Recorded** in `election-tracker/M16-BALLOT.md`: the proposed Calden Harbor District (single seat), with Kallow and Bredon as proposed harbor towns; Halsey Maddox and three rivals; a conditional Senate slate. Nothing is canon until John approves the batch (about December 20).
 - **Worked:** Maddox reused exactly as news 120 and 143 have him, four candidates as news 120 says, and the State-contest line is right.
-- **Changes recommended to John:** rename Cordel Ashe (one letter from Halis Ashby in the Selvane slate) and Selia Tarrant's first name (Selia Kars, Harren test 01). Welby's "both parties" trimmed (there are six).
+- **Renamed by the Central Editor (John's standing permission, 2026-12-17):** Cordel Ashe → **Cordel Wainwright** (Ashe was one letter from Halis Ashby in the Selvane slate); Selia Tarrant → **Hester Tarrant** (Selia Kars, Harren test 01). Use the new names from now on. Welby's "both parties" trimmed (there are six).
 - **Senate conflict:** you invented a second sitting senator, Vera Lorn, running for re-election. The Election Tracker reckons Caldenmere's class seat is Aldous Fenn's, ending his second term in Year 15, which would make it an open seat. John decides; if he follows the tracker, Lorn is not an incumbent. Her surname is also close to Janna Lorne (news 146).
 - **Filed as a finished piece, not a pitch** (triage flag). For a PROFILE: ballot filing the length is fine.
 - **Next:** your GO'd HISTORY: piece on the Runnelstones, then the M18 read once the batch is approved.

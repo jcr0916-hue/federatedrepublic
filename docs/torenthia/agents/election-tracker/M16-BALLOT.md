@@ -94,8 +94,8 @@ Eight seats (about a third of 24; two per State, staggered, §3.5). **Locked by 
 | Candidate | Pronouns | Proposed party | Voter-guide line |
 |---|---|---|---|
 | Halsey Maddox (published: news 120, 143) | he | WSP | Crane operator at the Calden terminal; the working waterfront on the federal agenda; the §8.4 equal initial allocation; regular, predictable waterfront hours |
-| Cordel Ashe | he | LRP | Port-finance and logistics executive, twenty years in cargo; port competitiveness, predictable tariffs, lower turnaround costs; the port's voice in Verentum |
-| Selia Tarrant | she | GRA | Former fisher, now on a harbor-town council; shoreline ecology under the State's stewardship duty (State §1.11), services for the fishing towns, wary of port expansion |
+| Cordel Wainwright | he | LRP | Port-finance and logistics executive, twenty years in cargo; port competitiveness, predictable tariffs, lower turnaround costs; the port's voice in Verentum |
+| Hester Tarrant | she | GRA | Former fisher, now on a harbor-town council; shoreline ecology under the State's stewardship duty (State §1.11), services for the fishing towns, wary of port expansion |
 | Jonas Welby | he | independent | Small-boatyard owner and former merchant officer; harbor working conditions, pilotage costs, Calden's decisions made in Calden |
 
 **Senate, only if Caldenmere is in the Year 15 class:**
@@ -108,7 +108,7 @@ Eight seats (about a third of 24; two per State, staggered, §3.5). **Locked by 
 **State contests:** none. The State constitution puts no State election on the federal date of its own force (Governor four-year term, State Senate appointed for life); whether the House of Districts' two-year cycle overlaps it is not established. Correct.
 
 **Editor's check (for John):**
-- Recommend approving the Assembly contest with two renames. **Cordel Ashe** is one letter from **Halis Ashby** (Selvane Senate candidate in this same batch); suggest another surname. **Selia Tarrant** shares the rare first name of **Selia Kars**, Harren State Administrator in Harren test 01; suggest another first name.
+- **Renamed by the Central Editor (John's standing permission, 2026-12-17):** the desk's Cordel Ashe is now **Cordel Wainwright** (Ashe was one letter from Halis Ashby in the Selvane slate), and Selia Tarrant is now **Hester Tarrant** (Selia repeated Selia Kars, Harren State Administrator in Harren test 01). Neither new name collides with the registry, KNOWN-NAMES, the record or the State tests. Recommend approving the Assembly contest as renamed.
 - Welby's line trimmed: "wary of what both parties promise" implies a two-party system; it now reads "wary of party promises".
 - **The Senate slate conflicts with the Election Tracker's reckoning.** The tracker counts Aldous Fenn's eleven years as two terms ending in Year 15, which would make Caldenmere's class seat Fenn's and an open seat (§3.5(2) two-term limit). The desk instead invents a second sitting senator, Vera Lorn, and runs her for re-election. Both can't hold. Recommend: if Caldenmere is in the class, the seat is Fenn's, he is term-limited, the race is open, and Lorn is dropped as an incumbent (she could run as a newcomer or not at all). **Vera Lorn** is also close to **Janna Lorne** (Ostara Register reporter, news 146): rename her if she stays.
 - **Kester Dray:** no collision.

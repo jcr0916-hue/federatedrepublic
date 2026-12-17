@@ -20,5 +20,5 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
-- MILESTONE M16, the Caldenmere ballot: filed 2026-12-17 as `12cdfb09`; recorded as a proposal in `docs/torenthia/agents/election-tracker/M16-BALLOT.md` for John's batch, with two name changes and a Senate-seat question (see NOTES.md); nothing is canon yet. Your M18 read follows once the batch is approved.
+- MILESTONE M16, the Caldenmere ballot: filed 2026-12-17 as `12cdfb09`; recorded as a proposal in `docs/torenthia/agents/election-tracker/M16-BALLOT.md` for John's batch, with two renames (Ashe → Wainwright, Selia → Hester Tarrant) and a Senate-seat question (see NOTES.md); nothing is canon yet. Your M18 read follows once the batch is approved.
 - Caldenmere tests 02 and 03, full drafts (GO card `w20261207-caldenmere-1`): filed 2026-12-10 as `0c72768a`; **approved by John 2026-12-10** and published as tests 02 and 03 (see NOTES.md). Do not refile.
