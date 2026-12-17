@@ -30,3 +30,10 @@ Editorial notes for the Solara records desk. The Central Editor records what was
 - **Edited:** ferry: cut "sets no summer timetable and authorizes no additional sailing" (the last notes asked for no summer-timetable mention at all). Small trims. Tagged `worldJurisdictions: ["Solara"]` so the entries show as Territory records on the Solara page (PUBLISHING.md, Territory feed since PR #520).
 - **No quiet thread this batch.**
 - **Next time:** the bracket replacement is the next ferry step; report it only once it is done. The Port Archive's next quarterly extract (0112 thread) is open.
+
+## 2026-12-17 — bracket replacement / extract / index (inbox `44a7a96a`): 2 of 3 accepted (NRS 367–368)
+
+- **Accepted:** transport office starboard rail bracket replacement (NRS-Y14-0279, follows 0219; the step the 2026-12-10 note asked for, now done) and Port Archive quarterly vessel register index reconciliation (0280, follows 0012). Both in the National Record System, tagged Solara.
+- **Edited:** ferry: cut "sets no summer timetable" again (the last two notes asked for no summer-timetable mention), kept "the posted winter timetable continues". Index: cited 0012.
+- **Returned:** the Port Archive cargo-booking extract. NRS-Y14-0112 already records the next (fourth) extract in preparation; a second "begun preparation of a further extract … the fourth" duplicates it. The next step on that quiet thread is that extract's completion and forwarding to the transport office, stated plainly and citing 0112, with no reason for the request.
+- **No new quiet thread.** The cargo-booking extract thread stays open at 0112.
