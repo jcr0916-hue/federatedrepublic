@@ -33,3 +33,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Checks:** consistent with the approved Round 3 account. One correction: the basis is §8.1(b)(vi) (Senate proceedings including votes) and §8.1(a); §8.1(d) is about corrections and preserving original entries, not compilations, so the entry should not lean on it. It would be published in Year 14 with historical content; it is not "backdated."
 - **Sent to John** with the Monitors' side still to choose (their reconstructed Year 9 §15.3(2) submission). The desk files nothing on this matter until he picks a form.
 - **Superseded the same day:** John chose both forms (GO, PR #533). See the entry above and ASSIGNMENTS.md; the §8.1 correction here applies to the draft.
+
+## 2026-12-17 — MILESTONE M18: Corindal election read (inbox `1be6f813`): ACCEPTED (internal)
+
+- **Recorded** in `election-tracker/M18-READS.md` for the seeded count: 11 Assembly seats (`_data/stats.js`), 62% turnout, Legat Consul Vael 30 / Mak 27 / Sandris 23 / Carrow 20 with transfer tendencies, Executive Monitor about 58 yes, party lean LRP 28, CRM 23, SDA 20, NRP 12, GRA 10, WSP 7. Never published.
+- **Worked:** the shares come straight from the three canon audit blocs, and you kept the Executive Monitor line generic.
+- **Corrected:** you wrote that Corindal's Year 15-class seat "is vacant". The seat whose term ended in Year 11 went unfilled; the Year 15-class seat is simply not contested (§15.1.a; NRS 302). No Senate line either way.
+- Party names stay out of any print piece until John's M16 approval.

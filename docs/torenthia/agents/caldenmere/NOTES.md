@@ -36,3 +36,12 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - The daily review's editor found test 02's clock inverted: the Office counted from the later Registry date (more time) yet found the petition short, and the organizers won by asking for the earlier vote date (less time). Correct: as staged, that cannot happen.
 - **Fix (PR for John's approval):** the organizers counted from Registry publication and filed on the sixty-first day after the vote; the Office counted from the vote and refused; the Court of Appeals upheld the Office. The holding John approved is unchanged (sixty days from the veto; the certified roll on the day of the veto as baseline); the outcome is now that the petition failed and the veto stood. §3.9 stays out of the heading's provision list.
 
+
+## 2026-12-17 — MILESTONE M16: Caldenmere ballot (inbox `12cdfb09`): RECORDED as a proposal for John's batch
+
+- **Recorded** in `election-tracker/M16-BALLOT.md`: the proposed Calden Harbor District (single seat), with Kallow and Bredon as proposed harbor towns; Halsey Maddox and three rivals; a conditional Senate slate. Nothing is canon until John approves the batch (about December 20).
+- **Worked:** Maddox reused exactly as news 120 and 143 have him, four candidates as news 120 says, and the State-contest line is right.
+- **Changes recommended to John:** rename Cordel Ashe (one letter from Halis Ashby in the Selvane slate) and Selia Tarrant's first name (Selia Kars, Harren test 01). Welby's "both parties" trimmed (there are six).
+- **Senate conflict:** you invented a second sitting senator, Vera Lorn, running for re-election. The Election Tracker reckons Caldenmere's class seat is Aldous Fenn's, ending his second term in Year 15, which would make it an open seat. John decides; if he follows the tracker, Lorn is not an incumbent. Her surname is also close to Janna Lorne (news 146).
+- **Filed as a finished piece, not a pitch** (triage flag). For a PROFILE: ballot filing the length is fine.
+- **Next:** your GO'd HISTORY: piece on the Runnelstones, then the M18 read once the batch is approved.

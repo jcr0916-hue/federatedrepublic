@@ -20,3 +20,11 @@
 - **M16 Senate class:** recorded in `M16-BALLOT.md` for John's batch, with the Harren (Vael running for Legat Consul with his seat up) and Caldenmere (Fenn's term count) checks.
 - **Conflict flag upheld:** the campaign-coverage assignment contradicted your charter. Withdrawn; the candidate pieces went to the home desks as suggestions (Rhovane for Mak is new; Harren, Aldenmere and Federal already had them). Your job stays the consistency check.
 - **Beats:** Harren (Vael) and Aldenmere (Sandris) already hold suggestions; Aldenmere's now allows a Sandris profile. Selvane's Hadley piece waits until John's December 20 batch settles the Senate field. A Morantine reaction to NRS 319 is suggested to the Morantine desk. The Executive Monitor explainer waits for M08.
+
+## 2026-12-17 — Update, Year 14 Month 3 (worldSeq 210; inbox `80b0a441`): FOLDED IN
+
+- **Folded into `ELECTION-TRACKER.md`:** NRS 325 is published, so the ballot-order line and open question 1 no longer say "staged, pending merge"; the Updated stamp moves to worldSeq 210 (news 157–163, NRS 319 and 362 move no election fact; the polls ask no candidate preference). Confirmed against `torenthia/nrs/torenthia-nrs-325.html` and news 160–163.
+- **M16 Senate class:** your refiled list (Selvane, Corindal, Harren, Caldenmere, Varek, Orath, Kelvant, Rhovane) differs from your December 14 list in four States and gives no reason. Both are in `M16-BALLOT.md` for John to pick one. Next time, say why when a proposal changes.
+- **Arithmetic corrected:** there are twelve States, not sixteen (`_data/stats.js`; the four Territories have no senators), so 24 seats and about eight in a class. Eight stands; nothing for John to decide there.
+- **Caldenmere check:** your Fenn reckoning (eleven years, two terms ending Year 15) conflicts with the Caldenmere desk's ballot filing, which invents a sitting senator Vera Lorn seeking re-election. Put to John in `M16-BALLOT.md`.
+- **Beats:** all five are already held as suggestions (Harren/Vael and Selvane/Hadley after the December 20 batch; Aldenmere/Sandris; Rhovane/Mak; Federal). Nothing new assigned. No candidate drift.

@@ -2,13 +2,13 @@
 
 The living file for the Republic's election package. It records **only what has been published**, with the record that established each fact. The Election Tracker desk reads it, recommends corrections and beats each Monday and Thursday, and the Central Editor edits it in the notes PR. Story numbers are file numbers (`torenthia-news-123.html` is "news 123"); `COVERAGE.md` counts in worldSeq, the running order of all World records.
 
-**Seeded:** November 19, 2026, from the published record through worldSeq 189 (news 142, NRS 141). **Updated:** December 10, 2026, through worldSeq 203: NRS 302 and 303 are published (merged 2026-12-09); news 155 and 156 move no election fact. Previously December 9, 2026, for the staged M02 and M03 records; previously December 7, 2026, through worldSeq 198 (news 151, NRS 271; Pree's second Dispatch is entry 2 on its page and takes no new worldSeq). Since the last update: news 148 and 151 (Kelvant's open approval question, read from Korda) and news 149 (Executive Monitor succession, opinion) move no election fact; news 150 (the Panel's counter worksheet) is the one election story.
+**Seeded:** November 19, 2026, from the published record through worldSeq 189 (news 142, NRS 141). **Updated:** December 17, 2026, through worldSeq 210: NRS 325 is published (the ballot-order lot); news 157–163 and NRS 319 and 362 move no election fact (news 158 and 160–163 are polls that ask no candidate preference). Previously December 10, 2026, through worldSeq 203: NRS 302 and 303 are published (merged 2026-12-09); news 155 and 156 move no election fact. Previously December 9, 2026, for the staged M02 and M03 records; previously December 7, 2026, through worldSeq 198 (news 151, NRS 271; Pree's second Dispatch is entry 2 on its page and takes no new worldSeq). Since the last update: news 148 and 151 (Kelvant's open approval question, read from Korda) and news 149 (Executive Monitor succession, opinion) move no election fact; news 150 (the Panel's counter worksheet) is the one election story.
 
 ## Status
 
 - **Fictional date:** Year 14, Month 3, opened by the Elections Panel's first formal notice (NRS 302, NRS-Y14-0214). It does not advance further until a published record advances it.
 - **Electoral period and Election Day (NRS 302):** the spring Year 14 federal electoral period is opened by the Panel's notice; Election Day is **Year 14, Month 3, Day 24**. The notice prescribes no ballot form, casting method, polling hours or counting procedure.
-- **Ballot order (NRS 325, NRS-Y14-0237; staged 2026-12-14, pending John's merge):** the Panel records that the public lot under its published standards was held and fixes the Legat Consul order: **1. Tobias Vael, 2. Pell Sandris, 3. Seren Mak, 4. Ines Carrow.** Legat Consul contest only; no ballot form, casting method, polling hours, count or other contest's order. Before it, a working worksheet at the Panel's counter listed the four above a blank "Order" column (news 150). Order is not a preference or a forecast: never write it as one.
+- **Ballot order (NRS 325, NRS-Y14-0237; published):** the Panel records that the public lot under its published standards was held and fixes the Legat Consul order: **1. Tobias Vael, 2. Pell Sandris, 3. Seren Mak, 4. Ines Carrow.** Legat Consul contest only; no ballot form, casting method, polling hours, count or other contest's order. Before it, a working worksheet at the Panel's counter listed the four above a blank "Order" column (news 150). Order is not a preference or a forecast: never write it as one.
 - **Outcome:** none. No desk proposes or implies a winner; the Central Editor and John decide.
 
 ## Legat Consul race
@@ -38,7 +38,7 @@ The intended package (STORY-STATUS, bundled-ballot guardrail) is Assembly electi
 
 ## Open questions that block the full ballot
 
-1. ~~The Legat Consul ballot-order lot~~: recorded in NRS 325 (staged 2026-12-14; milestone M05 done once merged).
+1. ~~The Legat Consul ballot-order lot~~: recorded in NRS 325 (published; milestone M05 done).
 2. The Executive Monitor nominee (the Speakers' joint nomination or the lottery fallback, M08) and the Judicial Monitor's disclosure findings (M11).
 Settled by John (2026-12-10): Pell Sandris is an Aldenmere State Assembly member, not a federal Senator. News 123, 150 and 028 were corrected to match.
 
