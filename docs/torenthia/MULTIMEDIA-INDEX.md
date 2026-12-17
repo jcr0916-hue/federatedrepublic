@@ -127,8 +127,8 @@ All seven are 560×420 (4:3) with explicit dimensions — a consistent, well-for
 | `images/lake-varda-crossing.png` | PNG | 1.76 | Known | `torenthia.html` visual tour; draft PR #369 |
 | `images/ostara-card.webp` | WEBP | 0.08 | Known | `torenthia.html` visual tour (Solara/Ostara); draft PR #368; 560×420 |
 | `verentum-four-founders-card.webp` (repo root) | WEBP | 0.31 | Known | `torenthia.html` visual tour + `torenthia/news/torenthia-news-071.html`; THE Verentum image. Older `verentum.png`, `verentum-card.webp`, `verentum-civic-campus-card.webp` removed 2026-12-16 (John); **1400×788 (16:9 outlier)** |
-| `images/Terenne-cIvic-campus.png` | PNG | 3.22 | No indexed match | **Terenne** civic campus (legacy name `verentum-cIvic-campus.png`) — do **not** use as Verentum |
-| `images/Terenne-street-level.png` | PNG | 2.22 | Known | `torenthia-state-aldenmere.html` inline figure (legacy name `verentum-street-level.png`) |
+| `images/terenne-civic-campus.png` | PNG | 3.22 | No indexed match | **Terenne** civic campus (legacy name `verentum-cIvic-campus.png`) — do **not** use as Verentum |
+| `images/terenne-street-level.png` | PNG | 2.22 | Known | `torenthia-state-aldenmere.html` inline figure (legacy name `verentum-street-level.png`) |
 | `images/calden-cityscape.png` | PNG | 2.65 | No indexed match | Caldenmere/Calden; reuse candidate (PR #390) |
 | `images/dorven-cityscape.png` | PNG | 2.49 | No indexed match | Orath/Dorven; reuse candidate (PR #390) |
 | `images/marisvia-cityscape.png` | PNG | 2.68 | No indexed match | Foreign city; Atlas subsection candidate |
@@ -204,10 +204,10 @@ portrait to a bylined news event by default.
 | Verdict | Assets |
 | --- | --- |
 | **Retain — active** | All State flags, national flag, maps (`region-map-tier2-temporary.webp`, `world-map-tier1.*`), seal family, all logos in the Record source gallery, published portraits (Thoss, Carrow, Mak, Vael), homepage visual-tour images |
-| **Reuse (pending visual review)** | `calden-cityscape.png`, `dorven-cityscape.png`, `Terenne-street-level.png` (State profiles, PR #390); `marisvia-cityscape.png`, `valedon-cityscape.png`, `caldris-landscape.png` (Atlas); `lake-varda-crossing.png` (dossier); `ostara-card.webp` (Solara profile) |
+| **Reuse (pending visual review)** | `calden-cityscape.png`, `dorven-cityscape.png`, `terenne-street-level.png` (State profiles, PR #390); `marisvia-cityscape.png`, `valedon-cityscape.png`, `caldris-landscape.png` (Atlas); `lake-varda-crossing.png` (dossier); `ostara-card.webp` (Solara profile) |
 | **Hold** | `torenthia-assembly-chamber.png`, `senate-chamber.png`, `council-of-ministers-meetingroom.png` (replacement pending); Ostara plan/proposal/realized group; `lake-varda-incident.png`; 20 unplaced portraits |
 | **Conditional** | `logos/supreme-court-logo.svg` (verify canon before court use) |
-| **Do not use as named** | `Terenne-cIvic-campus.png` / `Terenne-street-level.png` (are Terenne, not Verentum) |
+| **Do not use as named** | `terenne-civic-campus.png` / `terenne-street-level.png` (are Terenne, not Verentum) |
 
 ## Open work-in-progress (PRs)
 
