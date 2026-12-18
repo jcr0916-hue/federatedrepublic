@@ -41,3 +41,11 @@ Editorial notes for the Morantine records desk. The Central Editor records what 
 - **Edited:** house format; Basis and Location lines out of the published text; typography.
 - **New canon:** none.
 - **Next time:** the pressure recheck is the thread's next small step, when it comes. A border-crossing office is still open to you.
+
+## 2026-12-18 — Morantine Month 3 batch (inbox `9ef1d35c`): 3 of 3 accepted (NRS 375–377)
+
+- **Accepted:** Tessom hydrant and water-system inspection results (0287); Kessel culvert survey second measurement sheets (0288); Valedon road pressure recheck, holding at the prior level (0289). Each is the next ordinary step the register listed.
+- **Edited:** house format; record references cited inside the text (NRS-Y14-0176, -0069, -0032, -0045, -0230); small trims.
+- **Quiet thread:** the Valedon road reading holds low; the next step is the reading at the next regular cycle. No repair, finding or expenditure until a record has a reason.
+- **New canon:** none.
+- **Next time:** the Kessel survey waits for its report; don't file another sheet entry.
