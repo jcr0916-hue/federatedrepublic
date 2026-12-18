@@ -20,3 +20,7 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Triage flags:** the length is fine for a read (the assignment asks for reasoning); the figures are labeled desk estimates, not published results, which answers the third flag.
 - **Seat count:** Rhovane has 21 Assembly seats (`_data/stats.js`).
 - **Next time:** refresh only if the Year 15 Senate class (M16) puts a Rhovane seat on the ballot.
+
+## 2026-12-18 — "In Vardenmere, Mak Brings the National Race Home to the Lakeshore" (inbox `5d0e9dba`): BANKED
+
+- **Banked** on the triage's call: a well-made town-hall scene with Seren Mak in her home district that adds no new step. It is a good fit for the campaign stretch the Story Clock desk says should start (the Legat candidates have had no campaign-facing coverage lately); it can be pulled once the ballot form (M17) or another campaign record gives it a hook. Check it then against the ballot order (NRS 325) and Mak's published positions before staging.
