@@ -162,11 +162,11 @@
   "publicUrl": "/favicon.ico",
   "renderedRefs": {
    "framework": {
-    "count": 83,
+    "count": 84,
     "examples": [
      "404.html",
-     "annotated.html",
-     "constitutional-history-archive.html"
+     "about.html",
+     "annotated.html"
     ]
    },
    "torenthia": {
@@ -181,7 +181,7 @@
    "_includes/state-constitution.njk",
    "_includes/state-profile.njk",
    "_includes/territorial-compact.njk",
-   "annotated.html"
+   "about.html"
   ],
   "sparkleMark": false,
   "width": 48
@@ -457,7 +457,7 @@
   "width": 1254
  },
  {
-  "bytes": 9838,
+  "bytes": 11690,
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
@@ -484,13 +484,13 @@
     ]
    }
   },
-  "sha": "e201a61313c2",
+  "sha": "8e060be32a77",
   "sourceRefs": [],
   "sparkleMark": false,
   "width": 400
  },
  {
-  "bytes": 2114383,
+  "bytes": 2351706,
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
@@ -515,7 +515,7 @@
     "examples": []
    }
   },
-  "sha": "254593a07dae",
+  "sha": "fe925692c4eb",
   "sourceRefs": [
    "_data/worldRegistry.json"
   ],
@@ -4277,11 +4277,11 @@
   "publicUrl": "/apple-touch-icon.png",
   "renderedRefs": {
    "framework": {
-    "count": 82,
+    "count": 83,
     "examples": [
      "404.html",
-     "annotated.html",
-     "constitutional-history-archive.html"
+     "about.html",
+     "annotated.html"
     ]
    },
    "torenthia": {
@@ -4292,11 +4292,11 @@
   "sha": "f7f000041f11",
   "sourceRefs": [
    "404.html",
+   "about.html",
    "annotated.html",
    "atlas.html",
    "constitutional-history-archive.html",
-   "constitutional-history.html",
-   "contact.html"
+   "constitutional-history.html"
   ],
   "sparkleMark": false,
   "width": 180
@@ -4746,11 +4746,11 @@
   "publicUrl": "/favicon-32.png",
   "renderedRefs": {
    "framework": {
-    "count": 82,
+    "count": 83,
     "examples": [
      "404.html",
-     "annotated.html",
-     "constitutional-history-archive.html"
+     "about.html",
+     "annotated.html"
     ]
    },
    "torenthia": {
@@ -4761,11 +4761,11 @@
   "sha": "6d94bdf19d49",
   "sourceRefs": [
    "404.html",
+   "about.html",
    "annotated.html",
    "atlas.html",
    "constitutional-history-archive.html",
-   "constitutional-history.html",
-   "contact.html"
+   "constitutional-history.html"
   ],
   "sparkleMark": false,
   "width": 32
@@ -5915,11 +5915,11 @@
   "publicUrl": "/seal-share.png",
   "renderedRefs": {
    "framework": {
-    "count": 85,
+    "count": 86,
     "examples": [
+     "about.html",
      "ai-features.html",
-     "annotated.html",
-     "before-the-republic.html"
+     "annotated.html"
     ]
    },
    "torenthia": {
@@ -5954,11 +5954,11 @@
   "publicUrl": "/seal.png",
   "renderedRefs": {
    "framework": {
-    "count": 85,
+    "count": 86,
     "examples": [
      "404.html",
-     "ai-features.html",
-     "annotated.html"
+     "about.html",
+     "ai-features.html"
     ]
    },
    "torenthia": {
