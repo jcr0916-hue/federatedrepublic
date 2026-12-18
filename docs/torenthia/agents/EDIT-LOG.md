@@ -36,3 +36,4 @@ The draft is the inbox submission (its JSON, or the story text saved to a file).
 | news 157 · partisan-media · The Rumor Running Through Verentum | 681 | 645 | 84 | 48 | 18 | 10% |
 | news 158 · public-opinion · Torenthia Index, Year 14 Month 3 | 1059 | 643 | 492 | 76 | 68 | 33% |
 | news 159 · Partisan Media · The Draw Is Done. The Campaign Is Not. | 523 | 509 | 36 | 22 | 19 | 6% |
+| news 164 · korda · The Correction Window Closes; Korda Keeps Its Tables Local | 431 | 425 | 32 | 26 | 18 | 7% |

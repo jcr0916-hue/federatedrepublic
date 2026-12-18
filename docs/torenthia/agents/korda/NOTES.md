@@ -82,3 +82,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Worked:** the right answer to news 157 from Korda's side: the adopted text (NRS 086) and the delegates' published positions (news 107, 151), Korda voices at Varenne Station, no new quotes from Mire, Rell or Orin, and the rumor left open.
 - **Routing:** the triage sent it to the idea board, but John's A12 plan already calls for this optional reply, so it is cleared here rather than waiting for a Monday card. Draft it after the GO item now in ASSIGNMENTS ("Korda keeps its tables local"), which John marked GO on 2026-12-14.
 - **Fix in the draft:** the pitch says NRS 086 "is what the affected districts will be asked to ratify." The affected electorate and any vote are not set; say "if and when the affected voters are asked." No vote date, ballot wording, Kelvant approval or Senate step.
+
+## 2026-12-18 — "The Correction Window Closes; Korda Keeps Its Tables Local" (inbox `99da9e2c`): ACCEPTED with edits, staged as news 164
+
+- **Worked:** exactly the GO piece, with the ending updated as asked. Rina Ovelle at her desk is the right scale, the record is quoted accurately (NRS 272 names no submitter; NRS 319's three approaches, 1.25 and 50/50 as illustrative weights), and her line "I can tell you what I corrected. I can't tell you it was counted" carries the story without deciding anything.
+- **Corrected:** Compact Article 10(2) says ordinary internal records *may* be kept locally; the draft said Korda "keeps" them, as if required (also in the last line, "where the Compact keeps them"). NRS 319 does not say "no State or Territory named"; it says no State or Territory gets a preferred allocation (§10), so the line now says that. Records cited by registry reference (NRS-Y14-0184, -0039, -0231) with links.
+- **New canon names:** Rina Ovelle (reconciliation clerk, Korda Territorial Administration; pronouns she/her from the text). Clear of the known names.
+- **Next:** the cleared A12 reply ("The Delegates' Work, Whatever Happened in the Corridors") is now your first open item.
