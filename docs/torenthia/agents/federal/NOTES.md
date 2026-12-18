@@ -86,3 +86,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Triage flags:** the published title carries no milestone tag (that tag is for the filing title only); the NRS number and reference are assigned here.
 - **New canon:** the working paper "Common Hazard Reporting Formats" (title and subject only; nothing adopted).
 - **Next:** M08 (the Speakers' joint nomination of Edda Marsh) is now first, then M17 (the Panel's ballot form). M09 (Lake Varda text agreed ad referendum, or a recorded stall) waits on John's call.
+
+## 2026-12-18 — MILESTONE M08: Joint Nomination of the Executive Monitor General (inbox `67c62779`): ACCEPTED with edits, staged as NRS 369
+
+- **Worked:** exactly the milestone: a dry joint record, Marsh nominated from the pool, confirmation on Election Day under NRS 302, the Judicial Monitor's findings still to come, no Speaker preference, no vacancy or lottery, no ballot form. Keeping out "career public auditor" was a fair call.
+- **Corrected:** the draft cited records by site sequence number (NRS 087, 122, 302, 303); published records cite the registry reference (NRS-Y13-0754, NRS-Y14-0034, -0214, -0215), now with links, and the consultation notice (NRS-Y14-0035) is added to the references. "Judicial Monitor's findings" is now "audit findings" (§9.3's words). Signatures moved to the end as names only.
+- **Title:** the triage flagged that the title lacked "MILESTONE M08:"; next time start a milestone title with it so the triage ranks it first.
+- **New canon:** Edda Marsh as the joint nominee (Who's Who chart entry added). No new names.
+- **Next:** M07 still needs John's call on the deal's shape; M09 (Lake Varda text agreed ad referendum) and M17 (ballot form) are your next open milestones.

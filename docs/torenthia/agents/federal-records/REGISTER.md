@@ -39,7 +39,7 @@ Published frontier at last update: nrsSeq **361**, latest reference **NRS-Y14-02
 
 ## Federal Public Access Administration
 - Municipal service-desk accessibility equipment return (0741; Month 2 return NRS-Y14-0086, nothing removed from service; Month 3 return NRS-Y14-0228). *Recurring.*
-- Public counter queue-system maintenance returns (0744; NRS-Y14-0052, one display unit replaced from spares).
+- Public counter queue-system maintenance returns (0744; NRS-Y14-0052, one display unit replaced from spares; Month 3 round, all serviceable, nothing carried over, NRS-Y14-0282).
 - District records office public-counter equipment renewal (NRS-Y14-0005).
 - Spare display-unit order restoring the spare-stock level, nothing installed (NRS-Y14-0136). *Series closed for Month 2; the next return needs a new round or a different system.*
 
@@ -59,6 +59,9 @@ Published frontier at last update: nrsSeq **361**, latest reference **NRS-Y14-02
 
 ## Federal Public Access Administration
 - District Records Office public-counter equipment renewal (NRS-Y14-0005); delivery and installation completed (NRS-Y14-0192). *Series complete.*
+
+## Judicial Monitor (equipment service only)
+- Parallel authentication system (§10.1(7)) service and integrity return: all checks pass, no part replaced, continuous operation (NRS-Y14-0283). *New series; no cadence established. Service checks only: never a finding, assessment or migration.*
 
 ## NRS Panel — Records Administration (access control)
 - Quarterly archive storage-area access-log reconciliation; every entry authorized, Archive Storage 7 shows two retrievals by one departmental office, returned on schedule (NRS-Y14-0193). *Quarterly; next a quarter later.*

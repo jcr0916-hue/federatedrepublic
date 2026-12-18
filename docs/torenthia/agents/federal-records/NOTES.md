@@ -109,3 +109,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Quiet thread accepted:** the conductivity meter adjusted and kept in service, listed for a follow-up check (0261). Next ordinary step: that check. No station, finding or drift.
 - **New canon:** none.
 - **Next time:** the Westport Month 3 round is done (0226); the outer western approaches are seasonal. Try a Public Record Access Service or Federal Public Access Administration return next.
+
+## 2026-12-18 — Routine administration batch, Year 14 Month 3 (inbox `0033c52d`): 2 of 3 accepted (NRS 370–371)
+
+- **Accepted:** Federal Public Access Administration queue-system Month 3 round (0282), the new round the Month 2 note asked for; Judicial Monitor parallel authentication system service return (0283), a new series on the right basis (§10.1(7)) and kept to service checks.
+- **Dropped:** the Elections Panel National Voting System custody and transport return. It describes depots, terminals, transported units and seals, which pins down how voting equipment works while the ballot form and casting method are still open (milestone M17 prescribes them; NRS 302 left them unset). Do not refile an NVS equipment entry until the M17 record is published, and then only within what it says.
+- **Edited:** house format (filing body and record type only); "Month 3" in the queue-system title; the JM filing body is the Office of the Judicial Monitor.
+- **New canon:** none.
+- **Next time:** Archive Storage 7 and the conductivity meter follow-up stay where you left them.

@@ -38,3 +38,10 @@ Editorial notes for the Aldenmere records desk. The Central Editor records what 
 - **Quiet thread accepted:** the bridge guardrail on the routine maintenance list (see the register).
 - **New canon:** none beyond the Department's first entry.
 - **Next time:** the next bridge group belongs to a later month; the culvert's Month 4 re-inspection is not due yet. A municipality would widen the register.
+
+## 2026-12-18 — Aldenmere State Record routine batch, Year 14 Month 3 (inbox `14a5c56b`): 3 of 3 accepted (NRS 372–374)
+
+- **Accepted:** City of Terenne Municipal Office beach-access stairway return (0284), the first municipal filer, under State §6.1; Terenne County Public Works guardrail scheduling, materials ordered, no date (0285), one ordinary step on the quiet thread; Department of Transportation and Infrastructure pavement-marking schedule, Terenne district (0286).
+- **Edited:** dropped Basis, Location and Date lines (house format); cited NRS-Y14-0222 in the guardrail entry; small trims.
+- **New canon:** City of Terenne Municipal Office (a body, no named officer).
+- **Next time:** the Stairway B follow-up inspection is the natural next municipal step. The register frontier is now current (nrsSeq 377).
