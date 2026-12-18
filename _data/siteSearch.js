@@ -54,6 +54,7 @@ export default function () {
     ['Torenthia, our fictional world', 'torenthia.html', 'A country that runs on this Constitution', 'fiction country world news'],
     ['Design History & Change Log', 'constitutional-history.html', 'How the Constitution changed over time', 'history changes amendments log'],
     ['Download the Constitution (PDF)', 'constitution-current.pdf', 'The current text as a PDF', 'pdf download print'],
+    ['About the Project', 'about.html', 'What the project is, its numbers and milestones', 'about project milestones timeline stats numbers history follow'],
     ['Sources & Inspiration', 'sources.html', 'What the framework draws on', 'sources bibliography inspiration'],
     ['Contact', 'contact.html', 'Get in touch', 'email feedback'],
     ['AI Features & Privacy', 'ai-features.html', 'How the optional AI tools work and what they keep', 'ai privacy navigator'],

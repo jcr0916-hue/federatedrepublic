@@ -25,6 +25,7 @@
   {
     "label": "About",
     "links": [
+      ["About the Project", "about.html"],
       ["Design History & Change Log", "constitutional-history.html"],
       ["Sources & Inspiration", "sources.html"],
       ["AI Features & Privacy", "ai-features.html"],
