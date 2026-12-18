@@ -11,9 +11,8 @@ in-world stats stay on Republic at a Glance (`_data/stats.js`).
 
 ## Changes and artifacts
 - `about.html`: intro, "By the numbers", "Milestones", "Follow along" (Bluesky, Facebook, RSS, Contact).
-- `_data/site.js`: build-time counts (articles, provisions, quick sheets, design-history entries,
-  State Constitutions, Compacts, State tests, registry people, outlets). Record counts come from
-  `collections.world` and `collections.narrativeWorld`.
+- `_data/site.js`: build-time counts of the framework only (articles, provisions, quick sheets,
+  design-history entries; scenarios and diagrams already counted there).
 - `_data/milestones.json`: real-world milestones; dates taken from first commits in the repository history.
 - Linked from the About menu (`_data/navigation.json`), framework footer, and site search (`_data/siteSearch.js`);
   noted in `docs/README.md`.
@@ -22,6 +21,7 @@ in-world stats stay on Republic at a Glance (`_data/stats.js`).
 - `npm run build` and the site checks pass locally; page checked at desktop and phone widths.
 
 ## Decisions and lessons
+- John (2026-12-18): no Torenthia statistics. Torenthia is a separate site and counts would take away from its nature; a first draft with a Torenthia row (records, people, State documents) was removed.
 - The author is not named on the page, matching `sources.html`.
 - Milestones before 2026-05-06 (revisions 1-117) are *not established* in the repository and are left out.
 - Not included: a support/funding section (planned later) and the January 2027 election (not yet canon).
