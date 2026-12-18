@@ -457,6 +457,72 @@
   "width": 1254
  },
  {
+  "bytes": 9838,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Aric-Vane.png",
+  "path": "images/Aric-Vane-face.webp",
+  "publicUrl": "/Aric-Vane-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
+   }
+  },
+  "sha": "e201a61313c2",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2114383,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "faceDerivative": "images/Aric-Vane-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Aric-Vane.png",
+  "publicUrl": "/Aric-Vane.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "254593a07dae",
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
+  "sparkleMark": false,
+  "width": 1254
+ },
+ {
   "bytes": 14054,
   "cardDerivative": null,
   "caseCollision": [],
@@ -925,6 +991,72 @@
   "width": 1254
  },
  {
+  "bytes": 19248,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Elian-Brask.png",
+  "path": "images/Elian-Brask-face.webp",
+  "publicUrl": "/Elian-Brask-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
+   }
+  },
+  "sha": "a05017002131",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2781359,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "faceDerivative": "images/Elian-Brask-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Elian-Brask.png",
+  "publicUrl": "/Elian-Brask.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "f85dfd33b28d",
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
+  "sparkleMark": false,
+  "width": 1254
+ },
+ {
   "bytes": 10222,
   "cardDerivative": null,
   "caseCollision": [],
@@ -1344,6 +1476,72 @@
   "width": 1254
  },
  {
+  "bytes": 20626,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Halen-Druse.png",
+  "path": "images/Halen-Druse-face.webp",
+  "publicUrl": "/Halen-Druse-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
+   }
+  },
+  "sha": "27e22580265e",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2629043,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "faceDerivative": "images/Halen-Druse-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Halen-Druse.png",
+  "publicUrl": "/Halen-Druse.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "2fd9f98db195",
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
+  "sparkleMark": false,
+  "width": 1254
+ },
+ {
   "bytes": 8824,
   "cardDerivative": null,
   "caseCollision": [],
@@ -1544,6 +1742,72 @@
   ],
   "sparkleMark": false,
   "width": 1024
+ },
+ {
+  "bytes": 10824,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Ilsa-Varn.png",
+  "path": "images/Ilsa-Varn-face.webp",
+  "publicUrl": "/Ilsa-Varn-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
+   }
+  },
+  "sha": "0400b78717b3",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2105952,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "faceDerivative": "images/Ilsa-Varn-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Ilsa-Varn.png",
+  "publicUrl": "/Ilsa-Varn.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "547fbb0cc0fb",
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
+  "sparkleMark": false,
+  "width": 1254
  },
  {
   "bytes": 9304,
@@ -2332,6 +2596,72 @@
   "width": 1254
  },
  {
+  "bytes": 16596,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Nella-Rusk.png",
+  "path": "images/Nella-Rusk-face.webp",
+  "publicUrl": "/Nella-Rusk-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
+   }
+  },
+  "sha": "c564619b49c6",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2553280,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "faceDerivative": "images/Nella-Rusk-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Nella-Rusk.png",
+  "publicUrl": "/Nella-Rusk.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "1ffc098fe413",
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
+  "sparkleMark": false,
+  "width": 1254
+ },
+ {
   "bytes": 8874,
   "cardDerivative": null,
   "caseCollision": [],
@@ -2532,6 +2862,72 @@
   ],
   "sparkleMark": false,
   "width": 1024
+ },
+ {
+  "bytes": 11366,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Oren-Halvek.png",
+  "path": "images/Oren-Halvek-face.webp",
+  "publicUrl": "/Oren-Halvek-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
+   }
+  },
+  "sha": "e1c9e5b8c775",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2393951,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "faceDerivative": "images/Oren-Halvek-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Oren-Halvek.png",
+  "publicUrl": "/Oren-Halvek.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "e4e2d63510c7",
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
+  "sparkleMark": false,
+  "width": 1254
  },
  {
   "bytes": 16748,
@@ -3141,6 +3537,72 @@
   "width": 1024
  },
  {
+  "bytes": 15350,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Selda-Marr.png",
+  "path": "images/Selda-Marr-face.webp",
+  "publicUrl": "/Selda-Marr-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
+   }
+  },
+  "sha": "bc4de322bd10",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2554482,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "faceDerivative": "images/Selda-Marr-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Selda-Marr.png",
+  "publicUrl": "/Selda-Marr.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "ebf628be4fa9",
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
+  "sparkleMark": false,
+  "width": 1254
+ },
+ {
   "bytes": 10166,
   "cardDerivative": null,
   "caseCollision": [],
@@ -3200,6 +3662,72 @@
    }
   },
   "sha": "067deb533ca8",
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
+  "sparkleMark": false,
+  "width": 1254
+ },
+ {
+  "bytes": 7862,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Selden-Marek.png",
+  "path": "images/Selden-Marek-face.webp",
+  "publicUrl": "/Selden-Marek-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
+   }
+  },
+  "sha": "e0b8e8f5d912",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2301020,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "faceDerivative": "images/Selden-Marek-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Selden-Marek.png",
+  "publicUrl": "/Selden-Marek.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "f072f00ee8f8",
   "sourceRefs": [
    "_data/worldRegistry.json"
   ],
@@ -5401,7 +5929,9 @@
   },
   "sha": "5c228b818fce",
   "sourceRefs": [
-   "index.html"
+   "index.html",
+   "lib/site-head.mjs",
+   "scripts/site-head.test.mjs"
   ],
   "sparkleMark": false,
   "width": 1200
