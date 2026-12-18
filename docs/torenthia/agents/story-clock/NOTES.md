@@ -24,3 +24,11 @@ The Central Editor records what was folded into `STORY-CLOCK.md` and `DESK-CLOCK
 - **Arcs:** A13 (Corindal audit reconstruction, open) added from John's December 10 choice of forms. A14 (remote voting after the election) added as parked: it comes from John's November 19 conversation in the election tracker, so it is a stated plan. A15 (documented poll) added as an `idea` for John to keep or drop. The §8.4 levy idea stays unlisted, as you recommended.
 - **Beats:** none added. M04 came in today (a day ahead of your plan), M05 and M06 are already the Federal desk's next milestones, M16 is assigned to all five desks, A12's rumor piece is with Partisan Media, and the Corindal drafts are already joint assignments after M08 and M11.
 - **Next time:** good report. Your frontier said nrsSeq 309 while STORY-STATUS still listed 303 in places; keep reading the frontier line, which is the one the editor maintains.
+
+## 2026-12-18 — Story clock update, first arcs review (inbox `317f7721`): folded in
+
+- **Folded into STORY-CLOCK.md:** the Updated line; row 2 (lot recorded in NRS 325, ballot form next); row 4 (NRS 362 no longer staged); a watch item for the December 30 cluster and M07.
+- **Folded into DESK-CLOCK.md:** Order of steps (NRS 319, 325 and 362 published; next the Committee's recommendation and the ballot form); fiscal thread (illustrations published, next the Committee's debate); election and Lake Varda next steps. Your unresolved point is settled: NRS 362 and news 160–163 are merged.
+- **Advice taken:** the December 30 cluster is eased because M08 filed today (staged as NRS 369). M07 waits on John's decision on the deal's shape, so it is not assigned yet. A16 (Caldenmere HISTORY), the A12 Korda reply and A18 stage 1 are already open on those desks' lists, so nothing new was added.
+- **Not taken:** the proposed A19 row (Varda Crossing redaction petition). The Arcs table records storylines John has stated; the petition is an open clock already tracked in `_data/worldClocks.json` with no timed obligation, so it stays there.
+- **Next time:** the "For John" line said none, but M07 needs his call on the deal's shape before December 22. List a milestone whose "John decides" column is still open as a decision for John.
