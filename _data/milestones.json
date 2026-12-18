@@ -1,17 +1,13 @@
 {
-  "_note": "Real-world project milestones for about.html. Dates come from the repository history; add a row when a milestone ships. Fictional Torenthian dates do not belong here.",
+  "_note": "Real-world milestones of the Constitution project for about.html (the FR site is for the Constitution only; no Torenthia milestones, John 2026-12-18). Dates come from the repository history; add a row when a milestone ships.",
   "items": [
     {"date": "2026-05-06", "label": "May 2026", "title": "The project goes public", "text": "The Constitution, then at its 118th revision, goes online with its first scenarios and a scenario tester. Earlier drafts predate the public record."},
+    {"date": "2026-05-23", "label": "May 2026", "title": "The Scenario Library", "text": "The scenarios are rebuilt into a library of 46 stories across 14 categories, each testing specific provisions."},
     {"date": "2026-06-01", "label": "June 2026", "title": "Outside review", "text": "Two rounds of peer review lead to a dozen constitutional changes and corrected scenarios."},
     {"date": "2026-06-24", "label": "June 2026", "title": "Article-by-article consolidation", "text": "Every article is reworked to remove overlap, cutting the text from 173 provisions to 158."},
-    {"date": "2026-06-26", "label": "June 2026", "title": "Torenthia begins", "text": "A fictional country starts running on the Constitution, with its first news story and first entry in its National Record System."},
-    {"date": "2026-07-03", "label": "July 2026", "title": "The Atlas", "text": "An interactive map of Torenthia, its States and its neighbors."},
-    {"date": "2026-07-23", "label": "July 2026", "title": "State Constitutions", "text": "Each of Torenthia's twelve States gets its own constitution, written within the limits the federal text sets."},
-    {"date": "2026-09-26", "label": "September 2026", "title": "State historical tests", "text": "Episodes from State histories test specific provisions in a lived setting."},
-    {"date": "2026-11-01", "label": "November 2026", "title": "The newsroom desks", "text": "AI editorial desks, each responsible for a place or a beat, begin reporting on Torenthia every day under human editorial control."},
-    {"date": "2026-11-28", "label": "November 2026", "title": "Torenthia gets its own site", "text": "The fictional country moves to torenthia.org; this site keeps the Constitution, scenarios and guides."},
-    {"date": "2026-11-30", "label": "November 2026", "title": "Territorial Compacts", "text": "The agreements between the Republic and its four Territories are published as readable pages."},
-    {"date": "2026-12-05", "label": "December 2026", "title": "Who's Who", "text": "A guide to the people of Torenthia, with profiles and name cards across the site."},
-    {"date": "2026-12-17", "label": "December 2026", "title": "The Constitution is complete", "text": "An article-by-article language review of the federal text, and of all twelve State Constitutions, finishes without changing any meaning."}
+    {"date": "2026-07-05", "label": "July 2026", "title": "Quick Sheets", "text": "One-page guides explain how each part of the Constitution works."},
+    {"date": "2026-10-12", "label": "October 2026", "title": "A permanent archive of every edition", "text": "Each time the text changes, the previous edition is kept automatically, so every version stays on the record."},
+    {"date": "2026-10-23", "label": "October 2026", "title": "Compatibility review", "text": "Every scenario and explainer is checked against the current text and corrected wherever it had drifted."},
+    {"date": "2026-12-17", "label": "December 2026", "title": "The Constitution is complete", "text": "An article-by-article language review of the full text finishes without changing any meaning."}
   ]
 }
