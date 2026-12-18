@@ -188,7 +188,7 @@ Registry pronouns: he. Portrait: `Oren-Halvek.png` (queue P-034, added 2026-12-1
 **Prompt block:** a white man who appears in his mid sixties, thinning white hair combed back, round wire-rimmed glasses, light blue eyes, ruddy complexion, steady serious gaze, wearing a gray suit, white shirt and a burgundy tie, plain warm gray backdrop.
 
 ### Aric Vane — Governor of Harren in Year 11 (historical)
-Registry pronouns: he. Portrait: `Aric-Vane.png` (queue P-035, added 2026-12-18).
+Registry pronouns: he. Portrait: `Aric-Vane.png` (queue P-035, added 2026-12-18). **Being replaced (queue P-040, John 2026-12-18):** the P-035 face looked too much like a real politician. Do not reuse this block; once the redo is in, this block is rewritten from the new picture.
 **Prompt block:** a South Asian man who appears in his late forties, short salt-and-pepper hair, clean-shaven, dark brown eyes, composed direct gaze with a faint smile, wearing a navy suit and an open-collar white shirt with no tie, plain dark slate backdrop.
 
 ---
