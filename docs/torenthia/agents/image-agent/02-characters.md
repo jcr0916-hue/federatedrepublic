@@ -179,6 +179,18 @@ Registry pronouns: she (locked 2026-12-16 from the portrait). Portrait: `Brea-Ca
 Registry pronouns: she (locked 2026-12-16 from the portrait). Portrait: `Selda-Wren.png` (queue P-029, added 2026-12-16). A generation younger than Rove and Callen.
 **Prompt block:** a South Asian woman who appears in her mid forties, long black hair with a few gray strands in a single side braid over her shoulder, dark brown eyes, composed direct gaze with a faint closed-mouth smile, wearing a black blazer over a deep teal top, plain neutral gray backdrop.
 
+### Selda Marr — Governor of Caldenmere in Year 9 (historical)
+Registry pronouns: she. Portrait: `Selda-Marr.png` (queue P-033, added 2026-12-18). Unrelated to Selda Wren and Brea Callen; keep the faces distinct.
+**Prompt block:** a Black woman who appears in her late fifties, shoulder-length gray locs with darker roots, dark brown eyes, composed direct gaze with a faint closed-mouth smile, small gold stud earrings, wearing a deep plum jacket over a black top, plain neutral gray backdrop.
+
+### Oren Halvek — Governor of Corindal in Year 10 (historical)
+Registry pronouns: he. Portrait: `Oren-Halvek.png` (queue P-034, added 2026-12-18). Clearly a different man from Dannick Rove.
+**Prompt block:** a white man who appears in his mid sixties, thinning white hair combed back, round wire-rimmed glasses, light blue eyes, ruddy complexion, steady serious gaze, wearing a gray suit, white shirt and a burgundy tie, plain warm gray backdrop.
+
+### Aric Vane — Governor of Harren in Year 11 (historical)
+Registry pronouns: he. Portrait: `Aric-Vane.png` (queue P-035, added 2026-12-18).
+**Prompt block:** a South Asian man who appears in his late forties, short salt-and-pepper hair, clean-shaven, dark brown eyes, composed direct gaze with a faint smile, wearing a navy suit and an open-collar white shirt with no tie, plain dark slate backdrop.
+
 ---
 
 ## Press and broadcast
@@ -211,6 +223,22 @@ Registry pronouns: he (locked 2026-12-15 from the portrait). Portrait: `Aleth-Fe
 Registry pronouns: he (locked 2026-12-16 from the portrait). Portrait: `Renn-Asdal.png` (queue P-025, added 2026-12-16).
 **Prompt block:** a Middle Eastern man who appears about forty, short dark hair graying slightly at the temples, neatly trimmed dark beard and mustache, dark brown eyes, confident direct gaze with a faint closed-mouth smile, wearing a navy suit, white shirt and a blue tie with a small lavalier microphone clipped to the tie, plain dark slate backdrop.
 
+### Nella Rusk — opinion writer, The Torenthian
+Registry pronouns: she (locked 2026-12-18 from the portrait). Portrait: `Nella-Rusk.png` (queue P-036, added 2026-12-18). Unrelated to Governor Elian Rusk.
+**Prompt block:** a Latina woman who appears in her early thirties, shoulder-length curly dark brown hair, brown eyes, calm direct gaze with a slight closed-mouth smile, wearing a mustard cardigan over a black top, plain neutral gray backdrop.
+
+### Halen Druse — opinion writer, The Verentum Review
+Registry pronouns: he (locked 2026-12-18 from the portrait). Portrait: `Halen-Druse.png` (queue P-037, added 2026-12-18). Keep distinct from Elian Rusk and Halden Rews.
+**Prompt block:** an East Asian man who appears in his early sixties, thick white hair swept back, no glasses, dark brown eyes, measured direct gaze, wearing a brown tweed blazer over an open-collar blue shirt, plain warm gray backdrop.
+
+### Ilsa Varn — opinion writer, The Common Interest
+Registry pronouns: she (locked 2026-12-18 from the portrait). Portrait: `Ilsa-Varn.png` (queue P-038, added 2026-12-18).
+**Prompt block:** a white woman who appears in her late twenties, short dark brown tousled pixie cut, hazel-green eyes, small silver hoop earrings, cool direct gaze, wearing an olive bomber jacket over a black t-shirt, plain cool gray backdrop.
+
+### Selden Marek — opinion writer, The Meridian Standard
+Registry pronouns: he (locked 2026-12-18 from the portrait). Portrait: `Selden-Marek.png` (queue P-039, added 2026-12-18). Clearly a different look from Lucan Brandt.
+**Prompt block:** a Black man who appears in his mid forties, shaved head, black rectangular-rimmed glasses, dark brown eyes, serious steady gaze, wearing a black turtleneck under a charcoal blazer, plain dark slate backdrop.
+
 ---
 
 ## Dispatch voices
@@ -234,13 +262,17 @@ Registry pronouns: he (locked 2026-12-16 from the portrait). Portrait: `Neris-Va
 Registry pronouns: she (locked 2026-12-16 from the portrait). Portrait: `Ottoline-Pree.png` (queue P-031, added 2026-12-16).
 **Prompt block:** a white woman who appears in her late twenties, chin-length light brown hair, round thin-rimmed glasses, light freckles, friendly direct gaze with a slight smile, wearing a gray knit cardigan over a white t-shirt and a fine pendant necklace, plain neutral gray backdrop.
 
+### Elian Brask — Korda inland market farmer
+Registry pronouns: she (locked 2026-12-18 from the portrait; news 139 and 145 changed from "he" to match). Portrait: `Elian-Brask.png` (queue P-032, added 2026-12-18). Unrelated to Governor Elian Rusk.
+**Prompt block:** an Indigenous woman who appears in her early fifties, long dark hair streaked with gray in a low braid over one shoulder, dark brown eyes, weathered sun-browned face, steady direct gaze, wearing a tan canvas work jacket over a red and navy plaid flannel shirt, plain warm gray backdrop.
+
 ## Removed portraits
 
 Six portrait files were deleted from the library on the editor's direction (Nov 29, PR #437): the five that belonged to no registry entry (Halden Rews, Ivenne Casta, Nadia Sorrel, Renata Kell, Thomas Verel) and the file for the removed character Rosalind Kade. Halden Rews and Nadia Sorrel were registered on Dec 5 and their portraits were restored on Dec 17 (look-sheets above). Do not look for, describe or recreate the other four. **Rosalind Kade stays on the avoid list:** the name must never appear. The civics teacher is Maren Sollis.
 
 ## People with no portrait yet
 
-Every other registry person (for example Nella Rusk, Bern Calloway, and the local Dispatch voices) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file. A line in the editor's picture queue (IDs like P-001) counts as that description and as approval to design the person.
+Every other registry person (for example Bern Calloway and most local Dispatch voices) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file. A line in the editor's picture queue (IDs like P-001) counts as that description and as approval to design the person.
 
 ## When the editor asks for "a person" with no name
 
