@@ -26,3 +26,9 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Worked:** sound on the text: State §1.3 (no general executive), §2.4 (standing), §9.2(b) (the Finance Committee proposes the budget but holds no spending authority) and §9.3(a)–(d) (interim continuation "according to the formula established by law"). Sellen County is from news 140; no officeholders named.
 - **Two fixes before staging (proposed to John):** (1) the Court "ordered that the Assembly must enact" a formula; a court declaring that §9.3(b) presupposes a formula only the Assembly can supply is enough, and the Assembly then legislates on its own. (2) "remained on the Record System as a corrected, informational entry": no correction is described; say it stayed as an informational entry. Also "acting under State §9.2(b)" should be "§9.2", since (b) is the limit, not the power.
 - **Still owed:** test 03 (Year 9 winter roads coordinator). Then move the assignment to Done.
+
+## 2026-12-18 — "The Interim Ledger" (Varek test 02, inbox `0569d06d`): APPROVED by John and published
+
+- **John approved** the draft on 2026-12-18 with the two fixes proposed above: the Court holds that only the Assembly can supply the §9.3(b) formula and declines to void the schedule, but orders nothing; the Assembly legislates on its own afterward. "Corrected" is gone from the schedule's afterlife, and the Finance Committee acts under §9.2, not §9.2(b).
+- Published as `state-tests/varek/varek-test-02-the-interim-ledger.html` (Year 3, Month 10; §§1.3, 2.4, 9.2, 9.3). No new names.
+- **Next:** test 03 (Year 9 winter roads coordinator), still open in ASSIGNMENTS.

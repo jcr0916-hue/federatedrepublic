@@ -32,6 +32,7 @@ Document fields: `week` (the Monday, `YYYY-MM-DD`), `order` (number within the w
 
 Decisions and assignments, newest first, one line each: date, desk, idea, decision, what was assigned.
 
+- 2026-12-18 · Varek test 02 (`w20261207-varek-1`, inbox `0569d06d`) · full draft **approved by John** with two small fixes and published as a State test, *The Interim Ledger* (Year 3). Test 03 still owed.
 - 2026-12-15 · Korda desk · The correction window closes; Korda keeps its tables local (`w20261214-korda-1`, inbox `24a11744`) · **GO** (John, 2026-12-14) · assigned to the Korda desk as a canon article with the ending updated for NRS 272 and NRS 319; the Fiscal Equalization Tracker notes it on publication. Separately, Korda's new pitch answering news 157 (inbox `42c217c3`) is A12 work John already planned, so it was cleared to draft instead of carded.
 
 - 2026-12-14 · Monday board: 1 new card, `w20261214-korda-1` (Korda, "The correction window closes; Korda keeps its tables local", inbox `24a11744`), noted as needing an updated ending now that NRS 319 is out. No GO cards awaiting assignment. The week's other desk filings were milestone work (M16, M18) routed to the editor, not the board.
