@@ -13,7 +13,7 @@ For any place, the editor can attach the existing image to the chat. When attach
 ### Verentum
 - **Canon:** a deliberately modern, purpose-built federal capital that grew around its capital district. A functioning city, not an old core. Named districts in the record include the South Loop.
 - **Keep:** planned avenues, restrained modern civic architecture, trees, river, hills, warm evening light.
-- **Avoid:** old-world towers, steamships, medieval streets, domes that read as a famous real capital. No Assembly or Senate interior (on hold).
+- **Avoid:** old-world towers, steamships, medieval streets, domes that read as a famous real capital. No Assembly or Senate interior except queue items P-090 and P-091.
 - **Main image (editor, 2026-12-16):** `verentum-four-founders-card.webp` (repo root, 1400x788, live on the Torenthia home page) — the Four Founders flag on a pole in the foreground, a long boulevard lined with Four Founders banners running to a domed Assembly building, modern stone and glass civic buildings, a river with arched bridges on the left, the wider modern city and green hills behind, clear daylight. This is THE wide Verentum view and the reference for any Verentum picture. Do not make a second wide view that could disagree with it. The older Verentum files (`verentum.png`, `verentum-card.webp`, `verentum-civic-campus-card.webp`) were removed 2026-12-16 so they can't be mistaken for canon.
 
 ## States and cities
@@ -133,7 +133,7 @@ For any place, the editor can attach the existing image to the chat. When attach
 ## Institutions
 
 ### Government interiors (on hold)
-Existing images: `senate-chamber.png` (a round paneled chamber with dark wood desks), `torenthia-assembly-chamber.png` (a large tiered hall with wood benches and flags), `council-of-ministers-meetingroom.png` (a modern boardroom with a long table and wall display). They are on hold for replacement by a coordinated Verentum design. Do not make new ones or reuse these as reference.
+Existing images: `senate-chamber.png` (a round paneled chamber with dark wood desks), `torenthia-assembly-chamber.png` (a large tiered hall with wood benches and flags), `council-of-ministers-meetingroom.png` (a modern boardroom with a long table and wall display). They are on hold and are not reused as reference. Replacements queued 2026-12-19 (editor's direction): `assembly-chamber.png` (P-090, a large modern hemicycle for several hundred members), `senate-chamber-modern.png` (P-091, a much smaller horseshoe of desks, same materials; canon fixes no seat counts) and `supreme-court-courtroom.png` (P-092, raised curved bench with nine chairs). All three are modern rooms built within the last 12 years, with screens at the front and tablets or computers at the desks, never the look of a real legislature or court, and no national symbol but the Four Founders flag. The Council of Ministers room stays on hold. A polling room (P-089) is queued for the election pages.
 
 ### The seal
 `seal.png` (and its card, `seal-card.webp`; the favicons and `apple-touch-icon.png` are cut from it). Adopted 2026-12-01: a tan dachshund on a green hill under a plain sky, inside a teal ring reading "THE FEDERATED REPUBLIC" with cream laurels. No motto. Transparent outside the circle. `seal.svg` is not this seal: it is a generic placeholder emblem. `seal-watermark.png` shows the retired node-network seal (motto "IN APERTO, IN PERPETUUM"), archived as `images/archive/seal-network-2026-11.png`. Never regenerate or approximate.

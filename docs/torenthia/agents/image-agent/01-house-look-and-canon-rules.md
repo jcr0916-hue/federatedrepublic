@@ -71,7 +71,7 @@ A separate round seal for the office of the Consuls (adopted 2026-12-02, John's 
 
 ## On hold
 
-- **Assembly, Senate and Council of Ministers interiors.** The existing three are on hold for replacement by a coordinated Verentum architectural family. Do not make or reuse them now.
+- **Assembly, Senate and Council of Ministers interiors.** The existing three are on hold and are not reused. Since 2026-12-19 the editor has queued new Assembly and Senate chambers and a Supreme Court courtroom (P-090 to P-092): modern rooms built within the last 12 years, screens at the front, tablets or computers at the desks, never the look of a real legislature or court, and no national symbol but the Four Founders flag. Make them only from those queue lines. The Council of Ministers room stays on hold.
 - **Lake Varda incident.** An existing image exists; a filename is not proof of an event. Make nothing new for it without the editor naming it.
 - **Ostara plan, proposal, realized.** A proposal sequence. Never claim a proposal was built.
 
