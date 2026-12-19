@@ -38,3 +38,12 @@ Editorial notes for the Corindal records desk. The Central Editor records what w
 - **Edited:** "as section 8.1(d) requires" now attaches to preserving the original, which is what §8.1(d) says; hours in figures as in 0180.
 - **Held for John:** the State Auditor's office notice that its examination of the Corindal Development Commission's accounts has begun. It follows the schedule in 0181 and makes no finding, but the last notes said nothing more on the Commission audit until a published record moves it, and the draft tied the examination to the Commission's recently imaged historical files, which sits close to the reserved Corindal arc. If John says run it, it runs without the imaged-files clause ("arrangements for access to the Commission's records").
 - **Next time:** a municipality other than Ardwell, or a court clerk; keep away from the Commission.
+
+## 2026-12-19 — Y14 M3 routine batch (inbox `aa453c8b`): 4 of 4 accepted (NRS 381–384, NRS-Y14-0293 to 0296)
+
+- **Accepted:** Halvard County winter road-maintenance return (0293), Thornwood County quarterly deed and survey index reconciliation (0294), Clerk of the Supreme Court filing and docket notice (0295), Town of Harrowgate public-works yard supply reconciliation (0296).
+- **Edited:** State sections cited in words in the filing-body line; "court holidays" became "county holidays" for the county clerk; small trims to the opening sentences. Nothing of substance.
+- **Checked:** Halvard, Thornwood and Brackett counties are canon (KNOWN-NAMES, the senators' home counties); county and municipal powers are §6.1(c) and §6.2(b); the Supreme Court is Article IV (§4.2) and its orders go to the Register under §8.1(b)(iii). The clerk's notice sets no case and touches neither the federal case nor the audit reconstruction.
+- **New canon:** Town of Harrowgate (border manufacturing town, Brackett County; no near-name). County Route 9 (Halvard County). No people named.
+- **Quiet thread accepted:** two requests in one quarter for the same Thornwood parcel survey record (see the register). Corindal now has three open threads; continue any only by an ordinary step.
+- **Next time:** good spread across counties. Keep the Supreme Court clerk's notices to hours and calendars.

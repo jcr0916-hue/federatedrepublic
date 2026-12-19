@@ -36,3 +36,11 @@ Editorial notes for the Caldenmere records desk. The Central Editor records what
 - **New canon:** Calden Municipal Works, a municipal office of the City of Calden (§5.1 home rule). No officer named; KNOWN-NAMES has no other Calden municipal body.
 - **Quiet thread accepted:** the hairline crack at an outer-face anchor point on the harbor-side sea wall (see the register). Caldenmere now has two open threads (the reels and the crack); continue either only by an ordinary step.
 - **Next time:** a county, or a State body outside Calden.
+
+## 2026-12-19 — Y14 M3 routine batch (inbox `a7e05eb2`): 3 of 3 accepted (NRS 378–380, NRS-Y14-0290 to 0292)
+
+- **Accepted:** State Election Office public-counter notice (0290), Ministry of Maritime Affairs seasonal marker-and-light inspection (0291), Gull Cove landing refit (0292).
+- **Edited:** (1) The Election Office notice said State election dates are set "under Section 7.1 ... only as the Legislature provides"; §7.1 is about electoral methods, not dates, so the line is cut. The notice now says only what the counter offers and what it does not set (date, ballot form, casting method, polling hours, result). (2) The Ministry's basis said it sits "under the administrative authority of the President of the State Senate"; §2.8 says the Governor appoints Ministers on the President's recommendation and they serve at the President's pleasure. The basis now just cites §2.8. (3) State sections cited in words; titles put in the register's title style.
+- **New canon:** the State Election Office as a filing body (§7.3; no chief administrator named); Gull Cove (small coastal fishing town; no near-name in KNOWN-NAMES or the registry).
+- **Quiet threads:** none new; the reels and the sea-wall crack were rightly left alone.
+- **Next time:** good batch. The Election Office should file again only with something as ordinary as this until the spring results publish; nothing about State or municipal election dates, which the Legislature sets by statute.
