@@ -585,6 +585,30 @@
         "_data/stats.js",
         "docs/torenthia/COVERAGE.md"
       ]
+    },
+    {
+      "id": "judicial-pool",
+      "name": "Judicial Pool desk",
+      "jurisdiction": "Supreme Court seats and the Judicial Pool (temporary)",
+      "inboxDesk": "judicial-pool",
+      "enabled": true,
+      "days": [
+        "thu"
+      ],
+      "until": "2027-06-30",
+      "briefPath": "docs/torenthia/agents/judicial-pool/BRIEF.md",
+      "assignmentsPath": "docs/torenthia/agents/judicial-pool/ASSIGNMENTS.md",
+      "notesPath": "docs/torenthia/agents/judicial-pool/NOTES.md",
+      "planner": null,
+      "sources": [
+        "docs/torenthia/agents/judicial-pool/JUDICIAL-POOL-TRACKER.md",
+        "_data/worldRegistry.json",
+        "docs/torenthia/POLITICAL-CHARACTER-PLANNING.md",
+        "torenthia/nrs/torenthia-nrs-033.html",
+        "torenthia/nrs/torenthia-nrs-125.html",
+        "torenthia/news/torenthia-news-047.html",
+        "torenthia/nrs/torenthia-nrs-037.html"
+      ]
     }
   ],
   "recordsBriefPath": "docs/torenthia/agents/RECORDS-BRIEF.md",
@@ -604,7 +628,8 @@
       "korda",
       "solara",
       "morantine",
-      "verdmont"
+      "verdmont",
+      "judicial-pool"
     ],
     "passThroughDesks": [
       "election-tracker",

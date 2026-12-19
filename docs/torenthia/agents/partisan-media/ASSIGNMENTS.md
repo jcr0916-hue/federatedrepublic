@@ -6,6 +6,8 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 _None open._
 
+- **After the national Supreme Court field piece publishes (Federal desk; not before the election results): opinion columns on the Judicial Pool field (kind `article`, track `canon`), one per run.** Each of your three opinion voices backs a different name from the published profiles, for reasons true to the columnist (Halen Druse, Ilsa Varn, Selden Marek). Argue from the published record only; no party names; no claim about whom Thoss will choose, and no Thoss quote. Plan: `agents/judicial-pool/JUDICIAL-POOL-TRACKER.md`.
+
 ## Done
 
 - **The Korda rumor (John, 2026-12-10; arc A12)** — done 2026-12-12: *The Rumor Running Through Verentum* (inbox `01d0dceb`, news 157; The Verentum Review, Halen Druse).
