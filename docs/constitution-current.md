@@ -361,7 +361,7 @@ The Republic's judiciary consists of district courts, appellate courts, and the 
 
 ### §4.2 — Judicial Appointments and Independence
 
-(1) The Civic Consul must nominate inferior court judges from the Judicial Pool under §11.1.a without undue delay following a vacancy, and may nominate within the period defined by statute before a judge's scheduled term expiry, not to exceed 180 days. The Senate confirms by a majority of its full seated membership. A judge confirmed before the expiry takes office when the predecessor's term concludes.
+(1) The Civic Consul must nominate inferior court judges from the Judicial Pool under §11.1.a without undue delay following a vacancy. The Senate confirms by a majority of its full seated membership.
 
 (2) Inferior court judges serve a single non-renewable 12-year term and may be removed only under subsection (3). Disagreement with a decision is not grounds for removal.
 
@@ -389,7 +389,7 @@ A Supreme Court justice may be removed by 2/3 of both chambers for serious misco
 
 (1) The Civic Consul nominates SC justices from the Judicial Pool under §11.1.a. Any pool member meeting the statutory qualifications for the Supreme Court is eligible.
 
-(2) The Civic Consul nominates within the period defined by statute following a vacancy, not to exceed 90 days. Before a seat's scheduled term expiry, the Civic Consul may nominate within the period defined by statute, not to exceed 180 days. A justice confirmed before the expiry takes office when the new term begins.
+(2) The Civic Consul nominates within the period defined by statute following a vacancy, not to exceed 90 days.
 
 (3) The Senate must vote within the period defined by statute following nomination, not to exceed 120 days; confirmation requires a majority of the full seated Senate. No deemed confirmation applies.
 
@@ -567,7 +567,7 @@ A federal officeholder whose tenure or removal is governed by this Constitution 
 
 ### §7.6 — Continuity and Acting Service
 
-Selection and confirmation procedures for fixed-term constitutional offices must provide for uninterrupted succession.
+Selection and confirmation procedures for fixed-term constitutional offices must provide for uninterrupted succession. Unless this Constitution or statute provides otherwise, a successor may be nominated up to 180 days before a scheduled term expiry and, once confirmed, takes office when the term concludes.
 
 ### §7.7 — Official Capacity Protection
 
