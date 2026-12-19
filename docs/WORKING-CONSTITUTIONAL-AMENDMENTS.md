@@ -1,6 +1,6 @@
 # Working Constitutional Amendments — Unadopted
 
-**Updated:** 6 December 2026  
+**Updated:** 19 December 2026  
 **Status:** Amendments 1–9 are adopted into the Constitution. This file keeps their rationale for the Constitutional History page and collects future proposals between review and formal amendment.  
 **Authority:** The adopted Constitution remains the sole authoritative text. This file collects proposals between review and formal amendment. Add future settled proposals here at reasonable intervals, preserving concise rationale notes for the Constitutional History page.
 
@@ -519,6 +519,21 @@ Article XX:
   2. *Authorization (§14.2):* enacted by 251 and 21. Senate reviews and requires reports. A termination vote of 20–15 fails (a majority voting, not 21 of the full Senate); 22–14 ends it, with no veto because it is not a bill, and §14.2's withdrawal rules apply. The interim appropriation no longer covers it, since it is no longer active. Pass. Treaty operations (§14.4) are reviewed by the Senate but not terminable this way, because a treaty is not a statute; withdrawal stays under §3.6, unchanged.
   3. *Declared war (§14.2.a):* enacted by 251 and 21, subject to both Consuls' vetoes. Senate review continues through §14.2. A Senate vote of 30–10 alone cannot end it ("Except as §14.2.a provides"; a declaration is not a statute authorizing military operations). A resolution passing 21 and 251 ends it, with no veto. The lapse, the Legat Consul's determination and §13.1 repeal also end it. Pass.
   Ladder holds: Legat Consul action is easiest to stop, an authorization takes 21 of 40 senators, a war takes both chambers.
+
+## Proposed amendment 31 — Nominating ahead of a scheduled expiry
+
+**Status (19 December 2026):** Drafted at John's direction ("That is a flaw. It doesn't make sense that you cannot plan around term limits"); awaiting his approval of the PR. Constitutional History entry `advance-judicial-nomination-261219`.
+
+**Scope (old → new):**
+1. §4.2(1): "…without undue delay following a vacancy. The Senate confirms by a majority of its full seated membership." → "…without undue delay following a vacancy, and may nominate within the period defined by statute before a judge's scheduled term expiry, not to exceed one year. The Senate confirms by a majority of its full seated membership. A judge confirmed before the expiry takes office when the predecessor's term concludes."
+2. §4.4(2): "The Civic Consul nominates within the period defined by statute following a vacancy, not to exceed 90 days." → "The Civic Consul nominates within the period defined by statute following a vacancy, not to exceed 90 days. Before a seat's scheduled term expiry, the Civic Consul may nominate within the period defined by statute, not to exceed one year. A justice confirmed before the expiry takes office when the new term begins."
+
+### Rationale
+- **Direction (19 December 2026):** planned transitions should be seamless. A term end everyone can see coming should not have to empty the seat before anyone may be nominated.
+- **Check:** §4.4(2) set only a deadline after a vacancy. §4.4(5) and §7.9(2) already contemplated a successor confirmed before a term ends, but no text said when a nomination could be made, so the advance route rested on inference. Monitor Generals already had scheduled succession ("timing is defined by statute to ensure seamless succession", §9.3). The scan of other scheduled-expiry offices: elected offices are filled by scheduled elections; agency leadership's appointments and terms are set by statute (§3.9); the Elections and NRS Panels follow §3.9 (§11.1(4)). Only the two judicial clocks had the gap.
+- **Design:** permissive ("may"), so the existing vacancy route and its failure states are untouched: if no one is confirmed by the expiry, the seat falls vacant, the 90-day clock runs, a Temporary Associate Justice sits (§4.4(4)), and §4.4.a still applies to missed deadlines. The window form copies the existing clocks ("within the period defined by statute…, not to exceed"). One year lets the Senate use its full 120 days with room for a Consul's timing; the cap keeps a Consul from filling seats years ahead.
+- **Rejected:** a mandatory pre-expiry nomination (a missed advance window would have needed its own failure state, duplicating §4.4.a); a window equal to the Senate's 120 days (too tight for a Consul to nominate and still leave the Senate its full period); one general rule in §7.9(2) (inferior judges' terms are personal, not staggered seat terms).
+- **Test (canon, Torenthia):** the three seats ending Y14 M7. Civic Consul Nadia Sorrel, removed in Y13 M9, nominated for one of them in advance (about ten months ahead, inside one year); the Senate confirmed within 120 days, and the justice-designate takes the seat when the new term begins. Thoss nominates the other two at the end of Y14 M3, about four months ahead; a Senate using its full 120 days still votes before the expiries, so no vacancy opens. Pass.
 
 ## Future entries
 

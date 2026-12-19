@@ -401,7 +401,7 @@ The Republic's judiciary consists of district courts, appellate courts, and the 
 
 ### §4.2 — Judicial Appointments and Independence
 
-(1) The Civic Consul must nominate inferior court judges from the Judicial Pool under §11.1.a without undue delay following a vacancy. The Senate confirms by a majority of its full seated membership.
+(1) The Civic Consul must nominate inferior court judges from the Judicial Pool under §11.1.a without undue delay following a vacancy, and may nominate within the period defined by statute before a judge's scheduled term expiry, not to exceed one year. The Senate confirms by a majority of its full seated membership.
 
 - **Thresholds:**
   - (3) The Legislature may remove an inferior court judge by 2/3 of both chambers for serious misconduct, abuse of office, or permanent incapacity

@@ -361,7 +361,7 @@ The Republic's judiciary consists of district courts, appellate courts, and the 
 
 ### §4.2 — Judicial Appointments and Independence
 
-(1) The Civic Consul must nominate inferior court judges from the Judicial Pool under §11.1.a without undue delay following a vacancy. The Senate confirms by a majority of its full seated membership.
+(1) The Civic Consul must nominate inferior court judges from the Judicial Pool under §11.1.a without undue delay following a vacancy, and may nominate within the period defined by statute before a judge's scheduled term expiry, not to exceed one year. The Senate confirms by a majority of its full seated membership. A judge confirmed before the expiry takes office when the predecessor's term concludes.
 
 (2) Inferior court judges serve a single non-renewable 12-year term and may be removed only under subsection (3). Disagreement with a decision is not grounds for removal.
 
@@ -389,7 +389,7 @@ A Supreme Court justice may be removed by 2/3 of both chambers for serious misco
 
 (1) The Civic Consul nominates SC justices from the Judicial Pool under §11.1.a. Any pool member meeting the statutory qualifications for the Supreme Court is eligible.
 
-(2) The Civic Consul nominates within the period defined by statute following a vacancy, not to exceed 90 days.
+(2) The Civic Consul nominates within the period defined by statute following a vacancy, not to exceed 90 days. Before a seat's scheduled term expiry, the Civic Consul may nominate within the period defined by statute, not to exceed one year. A justice confirmed before the expiry takes office when the new term begins.
 
 (3) The Senate must vote within the period defined by statute following nomination, not to exceed 120 days; confirmation requires a majority of the full seated Senate. No deemed confirmation applies.
 
@@ -793,7 +793,7 @@ Government records may be classified only where required to protect national sec
 
 (5) Each panel may adopt temporary technical measures in response to imminent security threats or system failures within its domain, under any procedure statute establishes or, absent statute, by majority vote of its seated members. Such measures may not change electoral rules, timelines, or NRS record permanence, and expire after 72 hours. A panel may adopt a further measure only on a fresh published determination of an imminent threat.
 
-(6) Where either panel falls below the five-member floor, the remaining members may by majority vote designate qualified civil servants employed by that panel as Acting members for the period defined by statute, not to exceed 180 days. Where the remaining members are unable to designate, the Civic Consul designates from the same group. Acting members designated by the Civic Consul may not at any time constitute a majority of the panel's seated membership. An Acting member exercises all authorities of a full member during the designation.
+(6) Where either panel falls below the five-member floor, the remaining members may by majority vote designate qualified civil servants employed by that panel as Acting members for the period defined by statute, not to exceed one year. Where the remaining members are unable to designate, the Civic Consul designates from the same group. Acting members designated by the Civic Consul may not at any time constitute a majority of the panel's seated membership. An Acting member exercises all authorities of a full member during the designation.
 
 ### §11.1.a — Constitutional Pool Framework
 
