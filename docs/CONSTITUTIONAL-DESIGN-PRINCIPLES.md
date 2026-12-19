@@ -230,7 +230,7 @@ exactly what the test asks for.
 *Attested catch, 19.12 (John's direction) — a planned change shouldn't need the vacancy fallback.* §4.4(2) and §4.2(1) set
 judicial nomination clocks only "following a vacancy", so a scheduled term end, known years ahead, had to empty
 the seat before anyone could be nominated, and the Temporary Associate Justice fallback became the normal path.
-Fixed by working amendment 31: a permissive advance window (by statute, not over one year) with the confirmed
+Fixed by working amendment 31: a permissive advance window (by statute, not over 180 days) with the confirmed
 successor taking office when the term concludes; the vacancy route stays as the failure state. Monitor Generals
 already had it (§9.3). Review use: where a term's end is fixed, check that the ordinary path doesn't run through
 the fallback.

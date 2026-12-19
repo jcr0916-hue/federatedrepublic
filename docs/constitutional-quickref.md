@@ -401,10 +401,12 @@ The Republic's judiciary consists of district courts, appellate courts, and the 
 
 ### §4.2 — Judicial Appointments and Independence
 
-(1) The Civic Consul must nominate inferior court judges from the Judicial Pool under §11.1.a without undue delay following a vacancy, and may nominate within the period defined by statute before a judge's scheduled term expiry, not to exceed one year. The Senate confirms by a majority of its full seated membership.
+(1) The Civic Consul must nominate inferior court judges from the Judicial Pool under §11.1.a without undue delay following a vacancy, and may nominate within the period defined by statute before a judge's scheduled term expiry, not to exceed 180 days. The Senate confirms by a majority of its full seated membership.
 
 - **Thresholds:**
   - (3) The Legislature may remove an inferior court judge by 2/3 of both chambers for serious misconduct, abuse of office, or permanent incapacity
+- **Time limits:**
+  - a without undue delay following a vacancy, and may nominate within the period defined by statute before a judge's scheduled term expiry, not to exceed 180 days
 - **Cross-refs:** §11.1.a
 
 ### §4.2.a — Judicial Pool — Eligibility Criteria
@@ -433,6 +435,7 @@ A Supreme Court justice may be removed by 2/3 of both chambers for serious misco
 
 - **Time limits:**
   - (2) The Civic Consul nominates within the period defined by statute following a vacancy, not to exceed 90 days
+  - Before a seat's scheduled term expiry, the Civic Consul may nominate within the period defined by statute, not to exceed 180 days
   - (3) The Senate must vote within the period defined by statute following nomination, not to exceed 120 days
 - **Cross-refs:** §11.1.a, §7.9
 
