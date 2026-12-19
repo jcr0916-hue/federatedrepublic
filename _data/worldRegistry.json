@@ -172,6 +172,7 @@
     },
     { "id": "korda", "title": "Korda settlement", "arcs": ["korda"], "people": ["dessa-orin", "jalen-mire", "tomas-rell", "bern-calloway", "herbert-sole"] },
     { "id": "fiscal-equalization", "title": "Fiscal equalization", "arcs": ["fiscal-equalization"], "tracker": "docs/torenthia/agents/fiscal-tracker/FISCAL-TRACKER.md" },
+    { "id": "supreme-court-seats", "title": "Supreme Court seats (Year 14, Month 7)", "people": ["herbert-sole", "idris-mevra", "desmond-careth", "matthis-aldren"], "keywords": ["Judicial Pool", "Temporary Associate Justice"], "tracker": "docs/torenthia/agents/judicial-pool/JUDICIAL-POOL-TRACKER.md" },
     { "id": "argent-ridge", "title": "Argent Ridge repeal", "arcs": ["argent-ridge"] },
     { "id": "lake-varda", "title": "Lake Varda conference", "arcs": ["lake-varda"], "people": ["ines-carrow"] }
   ]
