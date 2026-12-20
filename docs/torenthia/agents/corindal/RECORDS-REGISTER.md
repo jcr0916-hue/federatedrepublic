@@ -30,8 +30,21 @@ Published frontier at last update: nrsSeq **324**, latest reference **NRS-Y14-02
 - Winter bus-servicing schedule; no route or service change (NRS-Y14-0182). *Seasonal.*
 - Early-grade enrollment summary; early grades above last year, upper grades close to it, no action taken (NRS-Y14-0183). *Annual.*
 
+## Halvard County Public Works Office (State constitution §6.1)
+- Winter road-maintenance return, Month 3: grading and sanding on the northern freight routes, County Route 9 culvert cleared of ice, stocks counted, two graders serviced; no route, service or budget change (NRS-Y14-0293). *Seasonal.*
+
+## Thornwood County Clerk's Office (State constitution §6.1)
+- Quarterly deed and survey index reconciliation against the originals; search hours posted; no correction, no title, boundary or valuation finding (NRS-Y14-0294). *Quarterly.*
+
+## Clerk of the Supreme Court of Corindal (State constitution Article IV)
+- Filing and docket-access hours and the reconciled Month 3 hearing calendar; no case set, continued or decided (NRS-Y14-0295). *Recurring monthly.* State Supreme Court only.
+
+## Town of Harrowgate Municipal Office (State constitution §6.2; Brackett County)
+- Spring public-works yard supply reconciliation: sand, road and culvert stock tallied; one plow truck serviced, one grader listed for next month; no purchase, service change or ordinance (NRS-Y14-0296). *Seasonal.* Harrowgate, a border manufacturing town in Brackett County, is new canon with this entry.
+
 ## Quiet threads
 Details planted in routine records that might grow into storylines. The editor lists each accepted one here with the entry that carries it. Continue an open thread only by small, ordinary steps.
 
 - **Route 17, mile 6.2 culvert complaint** (NRS-Y14-0076). A drainage complaint stays on file after a re-inspection found no change. Could grow into a small local dispute over drainage or upkeep. Nothing about the culvert's condition or the complaint's merit is established.
 - **Early-grade enrollment** (NRS-Y14-0183). Early grades stand above the prior year. Could grow into a small school-capacity or local-funding story. No cause, shortfall or decision is established; keep it ordinary and apart from the audit reconstruction, the Commission audit and the spring election.
+- **Repeat survey-record requests, Thornwood County** (NRS-Y14-0294). Two requests in one quarter for the same parcel survey record, each answered from the existing index. Could grow into a small land or boundary story in the county. Nothing about the parcel, the requesters or any dispute is established; keep it apart from the audit reconstruction and the spring election.

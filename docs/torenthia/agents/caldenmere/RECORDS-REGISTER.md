@@ -18,6 +18,7 @@ Published frontier at last update: nrsSeq **322**, latest reference **NRS-Y14-02
 ## Ministry of Maritime Affairs (State constitution §2.8)
 - Preventive maintenance on three cold-storage units at municipal fishing harbors; one temperature recorder replaced after a failed calibration (NRS-Y14-0073). *Seasonal.*
 - Follow-up calibration check on the replacement recorder; within tolerance, no further corrective work (NRS-Y14-0124). *Closed.*
+- Seasonal marker-float and navigation-light inspection at the municipal fishing harbors it serves; three floats re-ballasted, two lights relamped; no works, permit, fee or tariff (NRS-Y14-0291). *Seasonal.*
 
 ## State Treasury (State constitution §§2.8, 6.2)
 - Monthly receipts reconciliation, no unresolved difference (NRS-Y14-0074). *Recurring monthly; keep it informational.*
@@ -32,6 +33,12 @@ Published frontier at last update: nrsSeq **322**, latest reference **NRS-Y14-02
 
 ## Calden Municipal Works (State constitution §5.1; municipal office of the City of Calden, proposed)
 - Month 3 sea-wall inspection and maintenance return, harbor side of the city: open upper-course joints re-pointed; a hairline crack at one outer-face anchor point logged and left for the next full inspection; no works, contract, fee or levy (NRS-Y14-0234). *Inspection cycle.* The body is new canon with this entry; no officer is named.
+
+## State Election Office (State constitution §7.3)
+- Public-counter hours and instructional materials (ranked-choice and proportional voting) for the spring electoral period; sets no date, ballot form, casting method, polling hours or result (NRS-Y14-0290). *Per electoral period.* First filing by this body; no chief administrator named.
+
+## Gull Cove town council (State constitution §5.1; municipal home rule)
+- Spring refit of the public landing by town staff: one floating dock re-planked, two mooring chains re-shackled, ramp winch brake repaired; no mooring, fee or permit (NRS-Y14-0292). *Seasonal.* Gull Cove is a small coastal fishing town, new canon with this entry.
 
 ## Quiet threads
 Details planted in routine records that might grow into storylines. The editor lists each accepted one here with the entry that carries it. Continue an open thread only by small, ordinary steps.

@@ -39,3 +39,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 
 - Staged immediately after the Elections Panel's M02 notice (NRS 302) in the same PR, as planned on 2026-12-06. Edits as recorded then: the "so that subsequent filings can distinguish..." clause cut; title kept as filed. One addition: "the Elections Panel's notice" now names and links NRS-Y14-0214, since that notice now exists. Headings and links to NRS 087, 122 and 123 set; dated Year 14, Month 3.
 - Moved to Done in ASSIGNMENTS.md; STORY-CLOCK M03 set to done on merge.
+
+## 2026-12-20 — M11 staged (NRS 385, NRS-Y14-0297; inbox `c9ac0cea`)
+
+- **ACCEPT with edits.** The finding matches John's December 9 decision exactly: no disqualifying interest under §7.10; one small item filed late and corrected by Marsh herself, lawful.
+- **Worked:** dry and short; the modest term deposit account is the kind of ordinary item the assignment asked for; the limits section declares no vacancy, lottery or outcome; the reference IDs were all correct (the triage flag on NRS-Y14-0034 was wrong: that is NRS 122's registry number).
+- **Corrected:** assigned the record number; retitled to "Disclosure Audit Findings", since §9.3 calls them the Judicial Monitor's audit findings; filing body "Office of the Judicial Monitor" as in earlier JM records; linked the references; added Kessa Vray's signature; trimmed the limits paragraph.
+- **New canon:** the term deposit detail. No new names.
+- **Next for this desk:** the Corindal audit reconstruction draft (A13) is now your first open item.
