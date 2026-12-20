@@ -4,8 +4,6 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-- **MILESTONE M18: your jurisdiction's election read (title `MILESTONE M18: DOMAIN: <jurisdiction> election read`, kind `report`, track `idea`).** For the results count, give: expected turnout (a percentage and why); how your voters lean in the Legat Consul race (first preferences across Vael, Sandris, Mak and Carrow, and the likely second choices), on the Executive Monitor confirmation, in your Senate seat if one is contested; and your jurisdiction's overall party lean across the six parties, which sets how your Assembly seats divide. Ground each lean in what the newsroom has already built: your brief and its Known list, your State page and feed, your published stories and records, `ELECTION-TRACKER.md`, `COVERAGE.md`, the registry and `_data/stats.js` (your Assembly and Senate seat counts). Cite the pieces you lean on. Your read decides your jurisdiction's result: a counting script turns every desk's read into numbers that add up nationally, and the result goes out as the desks decided it, checked only against the planned storylines. John learns the results with everyone else, so make your read the one you mean. Nothing here is published by itself. (Milestone; assigned by the Central Editor 2026-12-10.)
-
 - **Idea from John (optional; take it only if it fits Norvane and the record):** a citizen initiative at State level on the Argent Ridge Trust consent question, since designation needs the host State's consent (§18.4) and Norvane refused for stated housing-capacity reasons (NRS-Y13-0664). The mechanism has to come from Norvane's own constitutional process, which the record has not established; check the State constitution before proposing it. A slow, ordinary beat (a filing, a signature count) is enough. Keep repeal and Trust protection separate. Offered 2026-11-21; the desk judges.
 
 ## Paused until the election results publish
@@ -20,4 +18,5 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
+- MILESTONE M18, the election read: filed 2026-12-12 as `1a8a21b8`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md). Moved to Done by the weekly operations review, 2026-12-20.
 - **The equalization ledger at the shore.** Done: news 152, *The Ledger and the Ridge, Kept Apart at Ostel Bay* (staged 2026-12-05).
