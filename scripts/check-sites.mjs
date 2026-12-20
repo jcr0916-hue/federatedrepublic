@@ -75,7 +75,7 @@ for (const id of Object.keys(SITES)) {
       if (target === '') target = p;
       try { target = decodeURIComponent(target); } catch { /* keep */ }
       if (target.endsWith('/')) target += 'index.html';
-      if (target.startsWith('api/')) continue; // functions are served by the framework project
+      if (target.startsWith('api/') || target.startsWith('_vercel/')) continue; // functions are served by the framework project
       // Relative links to pages must stay inside the site; absolute links must reach the owner.
       const owner = siteOfPath(target);
       checked++;
