@@ -127,7 +127,7 @@ export function collect({ root = process.cwd(), output = '_site', metadata = [],
   function requireAsset(value, base) {
     let url;
     try { url = localURL(value, base); } catch (e) { errors.push(`${base}: ${e.message}`); return; }
-    if (url === null || url.startsWith('api/')) return;
+    if (url === null || url.startsWith('api/') || url.startsWith('_vercel/')) return; // served by Vercel, not files
     if (!url || url.endsWith('/')) url += 'index.html';
     else if (!path.posix.extname(url) && !fs.existsSync(path.join(out, url))) url += '.html';
     if (url.includes('*')) {

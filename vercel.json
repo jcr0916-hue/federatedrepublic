@@ -168,6 +168,19 @@
       }
     },
     {
+      "src": "/(?!(?:torenthia(?:-[^/.]+)?|atlas|republic-at-a-glance|crossroads|dossier-[^/.]+|state-tests|state-constitution-[^/.]+|territory-[^/.]+|404)(?:\\.html)?$)([^/.]+?)(?:\\.html)?",
+      "has": [
+        {
+          "type": "host",
+          "value": "torenthia\\.org"
+        }
+      ],
+      "status": 308,
+      "headers": {
+        "Location": "https://thefederatedrepublic.org/$1.html"
+      }
+    },
+    {
       "src": "/",
       "has": [
         {

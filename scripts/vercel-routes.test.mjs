@@ -119,3 +119,13 @@ test('every Torenthia page resolves on torenthia.org (when the sites have been b
     assert.ok(fs.existsSync(path.join(base, decodeURIComponent(got.dest.slice('/_torenthia/'.length)))), `${rel} -> ${got.dest} is missing`);
   }
 });
+
+test('torenthia.org sends framework pages to the main site instead of serving copies', () => {
+  const to = (p, t) => assert.deepEqual(resolve('torenthia.org', p), { redirect: t, status: 308 }, p);
+  to('/scenarios.html', 'https://thefederatedrepublic.org/scenarios.html');
+  to('/annotated', 'https://thefederatedrepublic.org/annotated.html');
+  to('/about.html', 'https://thefederatedrepublic.org/about.html');
+  for (const p of ['/torenthia-record.html', '/atlas', '/republic-at-a-glance.html', '/dossier-korda.html', '/territory-korda.html',
+    '/state-constitution-harren.html', '/state-tests.html', '/404.html', '/feed.xml', '/robots.txt', '/sitemap.xml', '/site.css', '/state-tests/harren/x.html'])
+    assert.ok(resolve('torenthia.org', p)?.dest?.startsWith('/_torenthia/'), `${p} stays on torenthia.org`);
+});

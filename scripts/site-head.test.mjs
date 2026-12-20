@@ -30,6 +30,14 @@ test('Torenthia records get their blurb as description and a feed link; own tags
   assert.equal((out.match(/og:image"/g) || []).length, 1);
 });
 
+test('every page, 404 included, loads Vercel Web Analytics once', () => {
+  for (const rel of ['scenarios.html', 'torenthia-nrs-001.html', '404.html']) {
+    const out = siteHead(page(''), rel);
+    assert.equal((out.match(/_vercel\/insights\/script.js/g) || []).length, 1, rel);
+    assert.equal(siteHead(out, rel).match(/_vercel\/insights\/script.js/g).length, 1);
+  }
+});
+
 test('robots.txt keeps the Torenthia tree off the framework host', () => {
   assert.match(robotsTxt(SITES.framework), /Disallow: \/_torenthia\//);
   assert.doesNotMatch(robotsTxt(SITES.torenthia), /_torenthia/);

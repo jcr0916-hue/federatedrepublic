@@ -6,7 +6,7 @@ eyebrow: "Torenthia · Territory profile"
 ---
 {% for s in stats.territories %}{% if s.name == 'Morantine' %}<p>Morantine lies on the southern border, in Valedon’s cultural context. Its published constitutional position is a Territory pursuing the Statehood Audit pathway.</p>
 <figure style="max-width:760px;margin:1.5rem auto">
-  <img src="morantine-tessom-road.png" alt="A roadside feed store and road works on a two-lane road through dry hill country" style="display:block;width:100%;height:auto" loading="lazy" decoding="async">
+  <img src="morantine-tessom-road.webp" alt="A roadside feed store and road works on a two-lane road through dry hill country" style="display:block;width:100%;height:auto" loading="lazy" decoding="async">
   <figcaption style="font-size:.85rem;line-height:1.5;margin-top:.6rem">The Valedon road outside Tessom, in Morantine&#8217;s southern border country. A place view, not a view of any business or person in the record.</figcaption>
 </figure>
 <dl class="territory-facts"><dt>Population</dt><dd>{{ s.pop }} million</dd><dt>Federal Assembly</dt><dd>{{ s.assembly }} voting seats</dd><dt>Federal Senate</dt><dd>No representation while a Territory</dd><dt>Current process</dt><dd>{{ s.audit }}</dd></dl><section class="status-panel"><h2>Territory Now</h2><p>{{ s.summary }}</p></section>{% endif %}{% endfor %}{% set relatedRailId = 'morantine-related' %}{% set relatedRailEyebrow = 'From this Territory' %}{% set relatedRailTitle = 'Explore Morantine' %}{% set relatedRailIntro = 'The key geographic, constitutional, and public-record routes are available here without waiting for the end of the profile.' %}{% set relatedItems = [
