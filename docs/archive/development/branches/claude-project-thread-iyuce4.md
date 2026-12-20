@@ -1,6 +1,6 @@
 # Branch handoff: picture queue round 3, first batch (P-041 to P-050), December 20, 2026
 
-- **PR:** not established at writing (see the PR for this branch)
+- **PR:** #596
 - **Branch:** `claude/project-thread-iyuce4`
 - **Purpose:** add the picture agent's portraits for queue P-041 to P-050 to the site.
 
