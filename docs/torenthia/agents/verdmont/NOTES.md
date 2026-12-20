@@ -24,4 +24,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Held:** the four-seat sketch (GRA, LRP, NRP, SDA one each) is a hint for the script, not an allocation; the script and John's review of the totals decide seats.
 - **Worked:** a short, grounded read that labels every figure as the desk's input and asserts no second-choice majority.
 
+## 2026-12-20 — Compact background, Round 1b confirmation (inbox `34a50d10`): recorded, nothing to change
+
+- **Checked** against the Verdmont background already on the Compact page (`_data/territorialCompactsMeta.json`, merged in PR #456): it agrees on every point (§19.6(2) recognition, the §15.1 standard framework supplied in the founding schedule, §§19.1, 19.3 and 19.5 carry-over, 24-member Assembly, eight-member Council two per section, the open Article 3(5)/13(2) equality review, NRS-Y14-0029). No divergence, so no edit.
+- **The missing Round 1 ledger** is now supplied (three items, all USE, none needing a fix). Recorded here; not published.
+- **Moved to Done** in ASSIGNMENTS.md. Your next open item is the Judicial Pool profile.
+
 Records batches (the `verdmont-records` desk) are noted in [`RECORDS-NOTES.md`](RECORDS-NOTES.md), which is the file that desk reads. The 2026-12-01 and 2026-12-08 records notes moved there on 2026-12-13.
