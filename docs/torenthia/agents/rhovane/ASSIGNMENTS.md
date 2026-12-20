@@ -4,8 +4,6 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-- **MILESTONE M18: your jurisdiction's election read (title `MILESTONE M18: DOMAIN: <jurisdiction> election read`, kind `report`, track `idea`).** For the results count, give: expected turnout (a percentage and why); how your voters lean in the Legat Consul race (first preferences across Vael, Sandris, Mak and Carrow, and the likely second choices), on the Executive Monitor confirmation, in your Senate seat if one is contested; and your jurisdiction's overall party lean across the six parties, which sets how your Assembly seats divide. Ground each lean in what the newsroom has already built: your brief and its Known list, your State page and feed, your published stories and records, `ELECTION-TRACKER.md`, `COVERAGE.md`, the registry and `_data/stats.js` (your Assembly and Senate seat counts). Cite the pieces you lean on. Your read decides your jurisdiction's result: a counting script turns every desk's read into numbers that add up nationally, and the result goes out as the desks decided it, checked only against the planned storylines. John learns the results with everyone else, so make your read the one you mean. Nothing here is published by itself. (Milestone; assigned by the Central Editor 2026-12-10.)
-
 - **Suggestion (not a firm assignment): Seren Mak at home.** Mak is a Rhovane federal Assembly member and a Legat Consul candidate, and none of the four has had campaign-facing coverage since news 131. When you have room, you may judge whether a Rhovane piece fits: a town meeting, a local question put to her, or how her Assembly district sees her run. Keep to her published voice (forceful, sometimes ahead of the record, news 085); the ballot order (NRS 325, once published) is not a ranking; no poll, endorsement or result. (Suggested by the Central Editor from the Election Tracker, 2026-12-14.)
 
 ## Paused until the election results publish
@@ -19,3 +17,5 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
   - **Hold the line:** no new officeholders named as current, no federal or Territory consequences, no sequence numbers, and the fictional date stays at Year 14, Month 2. If your constitution cannot support 2 distinct fresh tests, pitch fewer and say which section is the limit. (Assigned by the Central Editor, 2026-11-27, on John's yes; the choices are yours to judge.)
 
 ## Done
+
+- MILESTONE M18, the election read: filed 2026-12-11 as `d916950f`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md). Moved to Done by the weekly operations review, 2026-12-20.

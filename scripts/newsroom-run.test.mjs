@@ -471,3 +471,23 @@ test('findings the fix pass leaves are passed to the editor, and the desk still 
   assert.equal(calls.gateway.length, 3);
   assert.match(calls.inbox[0].body.body, /Names check \(runner, before filing\):\n- No byline[\s\S]*Tannis Rehl/);
 });
+
+// Names check on profile, ballot and domain filings (ops review 2026-12-20).
+test('profile, ballot and domain filings are names-checked; other reports are not', () => {
+  assert.ok(names.namesCheckedFiling({ kind: 'character', title: 'Arvane officers' }));
+  assert.ok(names.namesCheckedFiling({ kind: 'report', title: 'MILESTONE M16: PROFILE: Selvane ballot' }));
+  assert.ok(names.namesCheckedFiling({ kind: 'other', title: 'DOMAIN: Norvane officers' }));
+  assert.ok(!names.namesCheckedFiling({ kind: 'report', title: 'Election tracker update' }));
+  assert.ok(!names.namesCheckedFiling({ kind: 'nrs-proposal', title: 'Routine batch' }));
+});
+
+test('a profile filing with a near-name gets the fix pass, without the byline rule', async () => {
+  const bad = { ...draft, kind: 'character', title: 'PROFILE: Federal officers', body: 'Tannis Rehl, proposed deputy.' };
+  const { impl, calls } = fakeFetch({ planReply: plan, writeReply: bad });
+  const out = await core.runNewsroom({ env, fetchImpl: impl, now: MONDAY, only: 'federal' });
+  assert.equal(out.results[0].status, 'submitted');
+  assert.equal(calls.gateway.length, 3, 'planner, writer, one names fix');
+  const filed = calls.inbox[0].body.body;
+  assert.match(filed, /Names check \(runner, before filing\):\n- "Tannis Rehl"/);
+  assert.doesNotMatch(filed, /No byline/);
+});
