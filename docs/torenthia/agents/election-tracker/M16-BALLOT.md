@@ -2,26 +2,40 @@
 
 Internal planning only. Nothing here is canon or publishable until John approves the M16 batch (about December 20; STORY-CLOCK M16). Each featured desk (Orath, Solara, Caldenmere, Selvane) files one `MILESTONE M16: PROFILE: <jurisdiction> ballot`; the Central Editor checks it against the record and the registry and lists it here with any conflicts. The Election Tracker adds the Year 15 Senate class list. Party labels are planning labels from POLITICAL-CHARACTER-PLANNING §2 and stay out of public copy until John approves publishing the party names.
 
+
+## John's decision (2026-12-20)
+
+John approved the batch ("Otherwise this looks fine"), with no pronouns on the ballot or in the guide and a thumbnail portrait for each candidate instead. Where he left a flagged choice open, the editor's recommendation below stands (John delegates world detail to the desks and editor):
+
+- **Approved as listed:** Selvane-3 and the Selvane Senate seat; the Dorven seat on the corrected lines; the Ostara district as filed; the Calden Harbor district. Party labels from the six-party framework may now appear in the voter guide and its pop-ups.
+- **Year 15 Senate class:** the Election Tracker's December 17 list, which matches the M18 reads already filed: Selvane, Corindal (in the class, not contested), Harren, Caldenmere, Varek, Orath, Kelvant, Rhovane. A Panel record still has to publish it before any story relies on it.
+- **Harren:** Tobias Vael's seat is in the class and up while he runs for Legat Consul. Running for both is allowed (§7.8 bars holding two offices, not running), so the double race stands as a story.
+- **Caldenmere Senate:** the class seat is Aldous Fenn's; he is term-limited (§3.5(2)), so the race is open. Vera Lorn is no longer an incumbent; she runs as a newcomer, renamed **Linnea Stanmore** (Lorn sat close to Janna Lorne and Vera Lunt). Kester Dray stays.
+- **Orath Senate (now on the ballot):** Sera Larken renamed **Wynne Larken** (third Sera) and Torren Vess renamed **Brennick Shaw** (close to the Toren River and Vessa Tann). Aldis Merrin stays. New names checked against the record, the registry and KNOWN-NAMES.
+- **State contests:** the "none" lines below were the desks' first reading. John (2026-12-20) asked each State desk to decide whether its own elections coincide with the federal Election Day and, if so, which State races are on the ballot (State desk ASSIGNMENTS). Their answers are added here as they file.
+
+**Ballot and guide design (John, 2026-12-20):** no pronouns on the ballot or in the voter guide, and none are set by this batch; the desks' proposed pronouns are dropped (a candidate's pronouns become canon only the usual way, through published text). Instead each candidate gets a **thumbnail portrait** beside their name on the ballot and in the guide, since the reader sees the ballot on screen. The Legat Consul four and Edda Marsh already have portraits; every district and Senate candidate below needs one (picture queue round 4, P-093 to P-118 in `docs/torenthia/agents/image-agent/PICTURE-QUEUE.md`).
+
 ## Selvane (inbox `4ca163ab`, filed 2026-12-13)
 
 **Featured federal Assembly district: Selvane-3**, single seat (majority ranked choice, §3.2): Weller County, Elm Ford and the Kelvant Road corridor (all in the record: NRS 185, 289, 290; news 027, 029). It is Elin Thoss's former district (news 027, Year 13 Month 5: "Selvane's third district"). Selvane has 35 federal Assembly seats (`_data/stats.js`).
 
-| Candidate | Pronouns | Proposed party | Voter-guide line |
-|---|---|---|---|
-| Veris Mellen | she | LRP | Former county bridge engineer, Weller County; road and bridge maintenance, steady infrastructure funding, open merit hiring for repair crews |
-| Aldo Prent | he | SDA | Public services worker, Elm Ford; local fiscal equalization, fair pay for career-service workers, small-town share of capacity |
-| Jena Corbe | they | GRA | Watershed planner on the Kelvant Road corridor; water quality, farmland and riverways, a federal ear for rural districts |
-| Seth Arland | he | NRP | Small road-contracting business owner; cost discipline, predictable infrastructure priorities, cutting spending that never reaches the pavement |
-| Fara Ondrell | she | independent | Grain cooperative board member; direct access to the representative's office, connected towns, farm concerns over party line |
+| Candidate | Proposed party | Voter-guide line |
+|---|---|---|
+| Veris Mellen | LRP | Former county bridge engineer, Weller County; road and bridge maintenance, steady infrastructure funding, open merit hiring for repair crews |
+| Aldo Prent | SDA | Public services worker, Elm Ford; local fiscal equalization, fair pay for career-service workers, small-town share of capacity |
+| Jena Corbe | GRA | Watershed planner on the Kelvant Road corridor; water quality, farmland and riverways, a federal ear for rural districts |
+| Seth Arland | NRP | Small road-contracting business owner; cost discipline, predictable infrastructure priorities, cutting spending that never reaches the pavement |
+| Fara Ondrell | independent | Grain cooperative board member; direct access to the representative's office, connected towns, farm concerns over party line |
 
 **Senate seat (class ending Year 15; on the ballot per NRS 302; open, the incumbent at the two-term limit per the Pree Dispatch):**
 
-| Candidate | Pronouns | Proposed party | Voter-guide line |
-|---|---|---|---|
-| Tamsin Hadley (published: Pree Dispatch entry 1) | she | LRP | Continuity, constituent service, Selvane's place in the federal budget. Published background: a former county auditor in the next county over. |
-| Sera Lant | she | SDA | Teacher from a Weller County town; public schools, the social state, a Senate that answers to working families |
-| Dunn Erest | he | NRP | Former municipal finance officer; fiscal discipline, accountable spending, trimming the federal formula |
-| Halis Ashby | they | GRA (regional lean) | Farm conservation advocate; environment, rural renewal, water and soil |
+| Candidate | Proposed party | Voter-guide line |
+|---|---|---|
+| Tamsin Hadley (published: Pree Dispatch entry 1) | LRP | Continuity, constituent service, Selvane's place in the federal budget. Published background: a former county auditor in the next county over. |
+| Sera Lant | SDA | Teacher from a Weller County town; public schools, the social state, a Senate that answers to working families |
+| Dunn Erest | NRP | Former municipal finance officer; fiscal discipline, accountable spending, trimming the federal formula |
+| Halis Ashby | GRA (regional lean) | Farm conservation advocate; environment, rural renewal, water and soil |
 
 **State contests:** none proposed. No State term-start dates or State electoral calendar are in the record, so the desk put nothing on the same day. Correct.
 
@@ -38,19 +52,19 @@ Internal planning only. Nothing here is canon or publishable until John approves
 
 **Editor's correction (canon conflict).** The desk gave two of the three published candidates new backgrounds that contradict the record. News 116 and 127 (Corwin Hale, *The Dorven Ledger*) set them: Ostrow is seeking a **third** term and kept a grain cooperative's books before the Assembly; Marrick is a **county road engineer** of eleven years; Lund is a **retired rail dispatcher** of thirty years on his first run, who has **withheld a position on equalization** until the Committee reports. The desk's versions (Marrick a grower on a water advisory board; Lund a co-op member and arbitration lay member who wants a five-year equalization review; Ostrow "one full term") are dropped. The guide lines below use only the record; the party labels and pronouns are the desk's proposals.
 
-| Candidate | Pronouns | Proposed party | Voter-guide line (from news 116, 127, 154) |
-|---|---|---|---|
-| Renna Ostrow (incumbent) | she | LRP | Seeking a third term; kept a grain cooperative's books before the Assembly; reads federal programs as local carriers would; says freight and rural access reach the Assembly through district members (news 154) |
-| Dev Marrick | he | GRA | County road engineer for eleven years, explaining which office owns which ditch; wants responsibility to arrive with a budget |
-| Fenwick Lund | he | independent | Retired rail dispatcher, thirty years on Orath's rail corridor; first run; treats a schedule as a public promise; no position on equalization until the Committee reports |
+| Candidate | Proposed party | Voter-guide line (from news 116, 127, 154) |
+|---|---|---|
+| Renna Ostrow (incumbent) | LRP | Seeking a third term; kept a grain cooperative's books before the Assembly; reads federal programs as local carriers would; says freight and rural access reach the Assembly through district members (news 154) |
+| Dev Marrick | GRA | County road engineer for eleven years, explaining which office owns which ditch; wants responsibility to arrive with a budget |
+| Fenwick Lund | independent | Retired rail dispatcher, thirty years on Orath's rail corridor; first run; treats a schedule as a public promise; no position on equalization until the Committee reports |
 
 **Senate seat, only if Orath is in the Year 15 class** (the Election Tracker's class proposal leaves Orath out):
 
-| Candidate | Pronouns | Proposed party | Voter-guide line |
-|---|---|---|---|
-| Aldis Merrin | he | CRM | Former Linden County road commissioner; rural transport, State–county cost sharing |
-| Sera Larken | she | WSP | Dorven grain co-op board member and rural health outreach worker; health and schools across distance, drought relief |
-| Torren Vess | he | NRP | Cresswick small-business owner and farmer; fiscal discipline, no unfunded mandates on counties |
+| Candidate | Proposed party | Voter-guide line |
+|---|---|---|
+| Aldis Merrin | CRM | Former Linden County road commissioner; rural transport, State–county cost sharing |
+| Wynne Larken | WSP | Dorven grain co-op board member and rural health outreach worker; health and schools across distance, drought relief |
+| Brennick Shaw | NRP | Cresswick small-business owner and farmer; fiscal discipline, no unfunded mandates on counties |
 
 **State contests:** none. The desk found no Orath State election on the federal date. Correct.
 
@@ -75,35 +89,35 @@ Eight seats (about a third of 24; two per State, staggered, §3.5). **Locked by 
 
 **Featured federal Assembly district: the Ostara district**, three seats (proportional ranked choice, §3.2): Ostara, its harbor wards and the nearer island settlements on the Ostara–Westport route. Five candidates qualified, in filing order (NRS 109); that is not the ballot order. Solara has 9 federal Assembly seats (`_data/stats.js`). No Senate seat while a Territory (Compact Article 2(6)), and no territorial contest on Election Day.
 
-| Candidate | Pronouns | Proposed party | Voter-guide line |
-|---|---|---|---|
-| Ilka Saremi (incumbent; news 119, 154) | she | SDA | Dependable ferry and island services, island public services, a steady hand on the Statehood path without promising an audit result |
-| Anse Dorvallo | he | LRP | Ostara waterfront commerce; port and transport infrastructure that doesn't overpromise; local fiscal capacity |
-| Mira Tollan | she | GRA | Coastal stewardship: marine ecology, the working harbor and fishing water; decisions made by island councils |
-| Joss Brenner | he | NRP | Maritime safety and harbor rules; established island institutions; close watch on the Territory's budget |
-| Teo Varrin | they | WSP | Ferry and port labor conditions; housing for island workers near the terminals; participatory local services |
+| Candidate | Proposed party | Voter-guide line |
+|---|---|---|
+| Ilka Saremi (incumbent; news 119, 154) | SDA | Dependable ferry and island services, island public services, a steady hand on the Statehood path without promising an audit result |
+| Anse Dorvallo | LRP | Ostara waterfront commerce; port and transport infrastructure that doesn't overpromise; local fiscal capacity |
+| Mira Tollan | GRA | Coastal stewardship: marine ecology, the working harbor and fishing water; decisions made by island councils |
+| Joss Brenner | NRP | Maritime safety and harbor rules; established island institutions; close watch on the Territory's budget |
+| Teo Varrin | WSP | Ferry and port labor conditions; housing for island workers near the terminals; participatory local services |
 
 **Editor's check (for John):**
-- All five names are published (NRS 109); no collisions. Pronouns and parties are the desk's proposals. News 155 removed pronouns for Saremi because none was established, so "she" becomes canon only with the batch.
+- All five names are published (NRS 109); no collisions. Pronouns and parties are the desk's proposals. News 155 removed pronouns for Saremi because none was established, so "she" would have become canon only with the batch.
 - Recommend approving as filed. The Ostara race is the only multi-member featured contest, which gives the guide a proportional ranked-choice example beside the single-seat Dorven and Selvane-3 races.
 
 ## Caldenmere (inbox `12cdfb09`, filed 2026-12-17)
 
 **Featured federal Assembly district: the proposed "Calden Harbor District"**, single seat (majority ranked choice, §3.2): the Calden waterfront, docks, fish-processing plants and boatyards, and the harbor towns east and north of the city. Proposed new places: **Kallow** (east of Calden) and **Bredon** (north). Onna Brell's unnamed harbor town and The Green Ebb café (news 143) fall inside it. News 120 already says Maddox "is one of four candidates in his district", so four is the right number. Caldenmere has 44 federal Assembly seats (`_data/stats.js`).
 
-| Candidate | Pronouns | Proposed party | Voter-guide line |
-|---|---|---|---|
-| Halsey Maddox (published: news 120, 143) | he | WSP | Crane operator at the Calden terminal; the working waterfront on the federal agenda; the §8.4 equal initial allocation; regular, predictable waterfront hours |
-| Cordel Wainwright | he | LRP | Port-finance and logistics executive, twenty years in cargo; port competitiveness, predictable tariffs, lower turnaround costs; the port's voice in Verentum |
-| Hester Tarrant | she | GRA | Former fisher, now on a harbor-town council; shoreline ecology under the State's stewardship duty (State §1.11), services for the fishing towns, wary of port expansion |
-| Jonas Welby | he | independent | Small-boatyard owner and former merchant officer; harbor working conditions, pilotage costs, Calden's decisions made in Calden |
+| Candidate | Proposed party | Voter-guide line |
+|---|---|---|
+| Halsey Maddox (published: news 120, 143) | WSP | Crane operator at the Calden terminal; the working waterfront on the federal agenda; the §8.4 equal initial allocation; regular, predictable waterfront hours |
+| Cordel Wainwright | LRP | Port-finance and logistics executive, twenty years in cargo; port competitiveness, predictable tariffs, lower turnaround costs; the port's voice in Verentum |
+| Hester Tarrant | GRA | Former fisher, now on a harbor-town council; shoreline ecology under the State's stewardship duty (State §1.11), services for the fishing towns, wary of port expansion |
+| Jonas Welby | independent | Small-boatyard owner and former merchant officer; harbor working conditions, pilotage costs, Calden's decisions made in Calden |
 
 **Senate, only if Caldenmere is in the Year 15 class:**
 
-| Candidate | Pronouns | Proposed party | Voter-guide line |
-|---|---|---|---|
-| Vera Lorn | she | LRP | Proposed as the sitting senator seeking another term; federal maritime and commerce policy |
-| Kester Dray | he | SDA | Fishing-boat captain and waterfront union representative; federal attention to working waterfronts |
+| Candidate | Proposed party | Voter-guide line |
+|---|---|---|
+| Linnea Stanmore | LRP | First run for the Senate (the seat is open: Aldous Fenn is term-limited); federal maritime and commerce policy |
+| Kester Dray | SDA | Fishing-boat captain and waterfront union representative; federal attention to working waterfronts |
 
 **State contests:** none. The State constitution puts no State election on the federal date of its own force (Governor four-year term, State Senate appointed for life); whether the House of Districts' two-year cycle overlaps it is not established. Correct.
 

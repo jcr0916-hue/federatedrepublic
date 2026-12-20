@@ -34,6 +34,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - A unicameral General Assembly of 75 to 105 members, called the Grange in speech (§2.1, §2.2); a Steward elected by the Assembly from its members (Article III); counties and municipalities with protected status (§5.1); a Toren Tributary Water Board (§10.2); a Comptroller (§9.2); an independent Orath Elections Office; immigration sponsorship and labor (Article VI).
 - Dorven is in Orath. Published bodies include the Dorven Municipal Council, the Linden County Assembly and the Office of Sponsorship and Labor Integration. Eastmoor and Linden Counties are published. Corwin Hale edits The Dorven Ledger.
 - No sitting Steward, Comptroller or Assembly leader is named.
+- Spring Year 14 ballot (approved by John 2026-12-20, unpublished): the Dorven seat and the Orath Senate slate (Orath's seat is in the Year 15 class) in `election-tracker/M16-BALLOT.md` and the Story Bible.
 
 **Missing: fill these, labeled as proposed**
 - The sitting Steward, the coalition that elected them in the Grange, and who runs the executive offices under them (the constitution names no cabinet, so say what law would set up).
