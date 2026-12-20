@@ -105,6 +105,14 @@ function storyPart(body) {
   return at < 0 ? String(body) : String(body).slice(0, at);
 }
 
+// Filings other than articles that also get the check: profiles (kind character) and any filing
+// whose title starts with PROFILE: or DOMAIN:, with or without a MILESTONE Mxx: prefix.
+function namesCheckedFiling(proposal) {
+  if (!proposal) return false;
+  if (proposal.kind === 'character') return true;
+  return /^\s*(?:MILESTONE\s+M\d+:\s*)?(?:PROFILE|DOMAIN):/i.test(String(proposal.title || ''));
+}
+
 function fixRequest(findings) {
   return ['A names check against KNOWN-NAMES.md found:', ...findings.map((f) => `- ${f}`), '',
     'Send the same filing again as one valid JSON object with the same fields, fixing these and changing nothing else. '
@@ -112,4 +120,4 @@ function fixRequest(findings) {
     + 'if the flagged person is meant to be someone already listed, use that person\'s listed name exactly. List every rename in notesForEditor. JSON only.'].join('\n');
 }
 
-module.exports = { nameFindings, personCandidates, knownCast, hasByline, storyPart, fixRequest, editDistance };
+module.exports = { nameFindings, namesCheckedFiling, personCandidates, knownCast, hasByline, storyPart, fixRequest, editDistance };
