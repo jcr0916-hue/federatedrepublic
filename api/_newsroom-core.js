@@ -15,7 +15,7 @@ const KINDS = ['pitch', 'article', 'nrs-proposal', 'report', 'character', 'desig
 const TRACKS = ['canon', 'idea', 'record'];
 const DAYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
 const KNOWN_NAMES_PATH = 'docs/torenthia/KNOWN-NAMES.md';
-const { nameFindings, storyPart, fixRequest } = require('./_newsroom-names.js');
+const { nameFindings, storyPart, fixRequest, namesCheckedFiling } = require('./_newsroom-names.js');
 
 // A desk with "until": "YYYY-MM-DD" (temporary desks, such as the election tracker) stops
 // running after that UTC day. Without it a desk runs for as long as it is enabled.
@@ -387,15 +387,18 @@ async function runDesk(desk, { roster, env, fetchImpl, now, dryRun, ref = 'main'
     try { proposal = parseProposal(w2.text); writerText = w2.text; } catch (e2) { throw new Error(`writer: ${why}; retry: ${e2.message}: ${w2.text.slice(0, 200)}`); }
   }
   if (proposal.skip) return { desk: desk.id, status: 'no-submission', reason: proposal.reason, usage };
-  if (proposal.kind === 'article') {
+  const isArticle = proposal.kind === 'article';
+  if (isArticle || namesCheckedFiling(proposal)) {
     // Names check (ops review 2026-12-13): near-names, shared names and a missing byline were the
     // editor's most common fix. One fix pass when the run has time; leftovers go to the editor.
+    // Ops review 2026-12-20: profile, ballot and domain filings introduce the most new people now,
+    // so they get the same check (without the byline rule, which is for articles).
     if (!cache.has(KNOWN_NAMES_PATH)) cache.set(KNOWN_NAMES_PATH, await loadOptional(fetchImpl, KNOWN_NAMES_PATH, undefined, ref));
     const knownNames = cache.get(KNOWN_NAMES_PATH) || '';
     // Names already used in the desk's brief and sources (story bible, setup files) are established, not new.
     // Notes are left out: they also record the names the editor rejected.
     const knownText = [brief, ...deskSources.map((x) => x.text), ...writerSources.filter((x) => x.path !== KNOWN_NAMES_PATH).map((x) => x.text)].filter(Boolean).join('\n');
-    const check = (p) => nameFindings(storyPart(p.body), knownNames, { knownText });
+    const check = (p) => nameFindings(storyPart(p.body), knownNames, { knownText, requireByline: isArticle });
     let findings = check(proposal);
     const left = RUN_BUDGET_MS - (Date.now() - startedMs);
     if (findings.length && left >= WRITER_TIMEOUT_MIN_MS) {
