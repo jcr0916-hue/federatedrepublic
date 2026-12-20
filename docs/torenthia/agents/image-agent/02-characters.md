@@ -241,6 +241,10 @@ Registry pronouns: he (locked 2026-12-18 from the portrait). Portrait: `Selden-M
 
 ---
 
+### Sela Breck — reporter, The Korda Press
+Registry pronouns: she (locked 2026-12-20 from the portrait; her bylines use none). Portrait: `Sela-Breck.png` (queue P-049, added 2026-12-20).
+**Prompt block:** an Indigenous woman who appears in her early forties, straight black hair just past the shoulders, dark brown eyes, calm level gaze, wearing a black zip rain shell over a black top, plain neutral gray backdrop. Distinct from Mara Iset, also of The Korda Press.
+
 ## Dispatch voices
 
 ### Maren Sollis — Corindal civics teacher
@@ -266,6 +270,42 @@ Registry pronouns: she (locked 2026-12-16 from the portrait). Portrait: `Ottolin
 Registry pronouns: she (locked 2026-12-18 from the portrait; news 139 and 145 changed from "he" to match). Portrait: `Elian-Brask.png` (queue P-032, added 2026-12-18). Unrelated to Governor Elian Rusk.
 **Prompt block:** an Indigenous woman who appears in her early fifties, long dark hair streaked with gray in a low braid over one shoulder, dark brown eyes, weathered sun-browned face, steady direct gaze, wearing a tan canvas work jacket over a red and navy plaid flannel shirt, plain warm gray backdrop.
 
+### Bern Calloway — Korda inland grain operator, petition signer
+Registry pronouns: he. Portrait: `Bern-Calloway.png` (queue P-041, added 2026-12-20).
+**Prompt block:** a white man who appears in his late sixties, sunburned and deeply lined face, thin tousled gray hair, pale blue eyes, short white stubble, wearing a worn brown canvas chore coat over a faded denim shirt, plain mottled warm gray backdrop.
+
+### Kalle Orris — Varenne Station dockhand, Korda
+Registry pronouns: he (from published text). Portrait: `Kalle-Orris.png` (queue P-042, added 2026-12-20).
+**Prompt block:** a Black man who appears in his early thirties, short twists under a black knit watch cap, short beard and mustache, dark brown eyes, steady direct gaze, wearing a black waterproof work jacket over a gray hoodie, plain cool gray backdrop.
+
+### Vessa Tann — Upper Lake Road grader operator, Korda
+Registry pronouns: she. Portrait: `Vessa-Tann.png` (queue P-043, added 2026-12-20).
+**Prompt block:** a white woman who appears in her mid forties, straight blond hair tucked behind her ears, wind-reddened cheeks, blue eyes, wearing a dark insulated work jacket under a plain yellow-green high-visibility vest with no text, plain cool gray backdrop.
+
+### Cael Nessen — stallholder at the Varenne Station ferry landing, Korda
+Registry pronouns: he (locked 2026-12-20 from the portrait; news 158 uses none). Portrait: `Cael-Nessen.png` (queue P-044, added 2026-12-20).
+**Prompt block:** a Southeast Asian man who appears in his late fifties, round face, short graying black hair, dark eyes, faint easy smile, wearing a black quilted vest over a red and gray plaid flannel shirt, plain warm gray backdrop.
+
+### Brannoc Teel — warehouse clerk at North Freight Landing, Korda
+Registry pronouns: he (locked 2026-12-20 from the portrait; news 160 uses none). Portrait: `Brannoc-Teel.png` (queue P-045, added 2026-12-20).
+**Prompt block:** a South Asian man who appears in his late twenties, short dark wavy hair, full neatly trimmed black beard, dark brown eyes, wearing a gray fleece pullover, plain neutral gray backdrop.
+
+### Imre Sallow — Upper Lake Road schoolteacher, Korda
+Registry pronouns: he (locked 2026-12-20 from the portrait; news 160 uses none). Portrait: `Imre-Sallow.png` (queue P-046, added 2026-12-20).
+**Prompt block:** a Middle Eastern man who appears in his late thirties, dark curly hair, thin dark-rimmed rectangular glasses, short dark beard and mustache, warm brown eyes, wearing a navy shawl-collar cardigan over a light blue collared shirt, plain warm gray backdrop.
+
+### Wenna Rhule — net-mender on Korda's southern lakefront
+Registry pronouns: she (locked 2026-12-20 from the portrait; news 161 uses none). Portrait: `Wenna-Rhule.png` (queue P-047, added 2026-12-20).
+**Prompt block:** a Latina woman who appears in her early sixties, weathered lined face, dark hair heavily streaked with gray and tied back, dark brown eyes, wearing a thick cream cable-knit wool sweater, plain cool gray backdrop.
+
+### Dov Kettering — grain-elevator operator in interior Korda
+Registry pronouns: he (locked 2026-12-20 from the portrait; news 161 uses none). Portrait: `Dov-Kettering.png` (queue P-048, added 2026-12-20).
+**Prompt block:** a Black man who appears in his mid fifties, shaved head, short gray beard and mustache, dark brown eyes, steady gaze, wearing a tan canvas barn coat over an olive work shirt, plain warm gray backdrop. Distinct from Jalen Mire.
+
+### Brita Holt — director, Tessom Community Health Clinic, Morantine
+Registry pronouns: she. Portrait: `Brita-Holt.png` (queue P-050, added 2026-12-20).
+**Prompt block:** a white woman who appears in her late fifties, short ash-blond hair, tortoiseshell reading glasses pushed up on her head, blue eyes, small pearl earrings, wearing a navy cardigan over a white collared blouse with a blank white lanyard badge, plain warm gray backdrop.
+
 ## Removed portraits
 
 Six portrait files were deleted from the library on the editor's direction (Nov 29, PR #437): the five that belonged to no registry entry (Halden Rews, Ivenne Casta, Nadia Sorrel, Renata Kell, Thomas Verel) and the file for the removed character Rosalind Kade. Halden Rews and Nadia Sorrel were registered on Dec 5 and their portraits were restored on Dec 17 (look-sheets above). Do not look for, describe or recreate the other four. **Rosalind Kade stays on the avoid list:** the name must never appear. The civics teacher is Maren Sollis.
@@ -276,18 +316,10 @@ Every other registry person (for example most local Dispatch voices off the Who'
 
 ### Queued for a first portrait (round 3, P-041 to P-088, added 2026-12-19)
 
+P-041 to P-050 were made 2026-12-20; their look-sheets are above (Sela Breck under Press, the rest under Dispatch voices).
+
 These Who's Who people have no portrait yet. Each has a queue line, which is the editor's description and approval to design them. The planned look below is a suggestion, not canon; once the portrait is made, replace the entry with a full look-sheet (prompt block read from the portrait) and move it to its group above. Published text describes none of these faces, so nothing here can contradict the record. Pronouns marked "picture decides" are recorded from the finished portrait.
 
-- **Bern Calloway** (P-041, `Bern-Calloway.png`). Inland grain operator who signed the whole-Territory petition; Korda. Registry pronouns: he. Planned look: white man, late 60s, sunburned and deeply lined face, thin gray hair, heavy brown canvas chore coat over a faded denim shirt, warm gray backdrop.
-- **Kalle Orris** (P-042, `Kalle-Orris.png`). Dockhand at Varenne Station; Korda. Registry pronouns: he. Planned look: Black man, early 30s, short twists, dark knit watch cap, waterproof work jacket over a gray hoodie, cool gray backdrop.
-- **Vessa Tann** (P-043, `Vessa-Tann.png`). Grader operator on the Upper Lake Road; Korda. Registry pronouns: she. Planned look: white woman, mid 40s, straight blond hair tucked behind her ears, wind-reddened cheeks, insulated work jacket with a plain high-visibility vest (no text), cool gray backdrop.
-- **Cael Nessen** (P-044, `Cael-Nessen.png`). Keeps a stall at the Varenne Station ferry landing; Korda. Registry pronouns: none yet (picture decides). Planned look: Southeast Asian man, late 50s, round face, short graying hair, quilted vest over a flannel shirt, warm gray backdrop.
-- **Brannoc Teel** (P-045, `Brannoc-Teel.png`). Warehouse clerk at North Freight Landing; Korda. Registry pronouns: none yet (picture decides). Planned look: South Asian man, late 20s, short dark hair, trimmed beard, gray fleece pullover, neutral gray backdrop.
-- **Imre Sallow** (P-046, `Imre-Sallow.png`). Schoolteacher on the Upper Lake Road; Korda. Registry pronouns: none yet (picture decides). Planned look: Middle Eastern man, late 30s, dark curly hair, thin dark-rimmed glasses, navy cardigan over a collared shirt, warm gray backdrop.
-- **Wenna Rhule** (P-047, `Wenna-Rhule.png`). Net-mender on the southern lakefront; Korda. Registry pronouns: none yet (picture decides). Planned look: Latina woman, early 60s, weathered face, gray-streaked dark hair tied back, thick cream wool sweater, cool gray backdrop.
-- **Dov Kettering** (P-048, `Dov-Kettering.png`). Runs a grain elevator in interior Korda; Korda. Registry pronouns: none yet (picture decides). Planned look: Black man, mid 50s, shaved head, gray stubble, tan canvas barn coat over a work shirt, warm gray backdrop.
-- **Sela Breck** (P-049, `Sela-Breck.png`). Reporter for The Korda Press; Korda. Registry pronouns: none yet (picture decides). Planned look: Indigenous woman, early 40s, straight black hair to the shoulders, dark rain shell, holding a reporter's notebook, neutral gray backdrop.
-- **Brita Holt** (P-050, `Brita-Holt.png`). Director of the Tessom Community Health Clinic; Morantine. Registry pronouns: she. Planned look: white woman, late 50s, short ash-blond hair, reading glasses pushed up on her head, navy cardigan over a plain blouse, blank lanyard, warm gray backdrop.
 - **Davin Albery** (P-051, `Davin-Albery.png`). Budget liaison in the territorial administration; Morantine. Registry pronouns: he. Planned look: Latino man, early 40s, short dark hair, neat mustache, light blue shirt and dark tie, no jacket, neutral gray backdrop.
 - **Wynn Haddow** (P-052, `Wynn-Haddow.png`). Retired teacher in Tessom; Morantine. Registry pronouns: he. Planned look: Black man, early 70s, close-cropped white hair, short white beard, brown cardigan over a checked shirt, warm gray backdrop.
 - **Tova Ferrin** (P-053, `Tova-Ferrin.png`). Survey coordinator in the territorial works office; Morantine. Registry pronouns: she. Planned look: East Asian woman, early 30s, hair in a ponytail, khaki field vest over a long-sleeve shirt, cool gray backdrop.
