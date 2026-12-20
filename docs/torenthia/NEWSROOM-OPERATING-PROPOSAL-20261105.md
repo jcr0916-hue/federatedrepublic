@@ -77,6 +77,8 @@ Start with **manual intake or a test scheduler**, demonstrate one round-trip rep
 
 Social Media Agent covers **Federated Republic project in full**: Constitution, educational website features and Torenthia; **Constitution-Lab is separate**. Prioritize current changes, useful catch-up entry points, occasional evergreen topics. Confirm deploy and best reader destination. Prepare separately validated Facebook / X / Bluesky posts inclusive of actual URLs, all subject to Presidential approval.
 
+**Update 2026-12-20:** built as two agents instead of one, FR Social and Torenthia Social, for Facebook and Bluesky only (no X account), at one or two posts a week. See [docs/social-agents](../social-agents/README.md).
+
 ## Conservation and dependencies
 
 Never add automatically generated government activity to published canon. Honor approved local constitutions, Korda territorial editorial Compact, and the public Story Bible/Status chronology. Retain independent agent voices. Check all open PRs and current main before implementation. No source-code integration for TypingMind has been selected.

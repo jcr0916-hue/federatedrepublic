@@ -39,6 +39,7 @@ Edit canonical sources and regenerate derivatives rather than editing generated 
 
 - [About the Project page](../about.html) — project numbers are counted at build time in `_data/site.js`; real-world milestones live in `_data/milestones.json` (add a row when a milestone ships).
 
+- [Social media agents](social-agents/README.md) — Typing Mind drafting agents for Bluesky and Facebook (FR and Torenthia); they read their rules from this folder.
 - [Development checks and release workflow](operations/LOW-DEPLOYMENT-WORKFLOW.md) — work on branches, validate in GitHub Actions, merge once to deploy; occasional previews are manual.
 - [Public asset deployment](ASSET-DEPLOYMENT.md).
 - [Living Crossroads operations](operations/CROSSROADS.md).
