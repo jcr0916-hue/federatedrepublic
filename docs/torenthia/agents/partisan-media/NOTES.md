@@ -83,3 +83,14 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Checked:** NRS 325 (order Vael, Sandris, Mak, Carrow; the notice assesses nothing about the order); ranked-choice voting for all federal elections (Constitution §7.2(2)); "the first count rarely settles anything" is news 123's own line; Election Day Y14 M3 D24 (NRS 302).
 - **New canon:** none.
 - **Next time:** the next lot column has nothing new to say. The campaign stretch wants pieces that move: a candidate's published position, a contest with a person in it.
+
+## 2026-12-19 — "A Name, and Now a Public Question" (ACCEPTED with edits; inbox `b0b0570d`; staged as news 165)
+
+- **Worked:** the right follow-up at the right time. Druse answers his own news 135 the day after NRS 369, says exactly what the record does and does not show, invents no Speaker preference, and moves the argument to the one open step (the Judicial Monitor's disclosure findings, M11) without predicting them. Byline and outlet are the registered ones.
+- **Edited:**
+  - Cut Marsh's biography ("career public auditor ... chief examiner in a State audit office, never elected, never in a party role"). It is in the planning files, not in any published record, so no outlet can know it yet. The paragraph now says the record tells us little beyond her place in the pool, and "auditor" became "nominee" in two later lines.
+  - "found qualified" became "found eligible" (NRS-Y14-0034's word); "consulted the pool" became "consulted the members of the pool" (NRS 369); "the ordinary majority standard" became "simple majority" (§9.3); "created to watch the others" became "created to watch the government" (§9.1).
+  - Linked news 135 and NRS 369 by registry reference; replaced dashes with plain punctuation.
+- **Checked:** NRS 369 (joint nomination, Election Day Y14 M3 D24, findings before the vote, no vacancy, no lottery); §9.1 (three independent Monitors, information-only mandate, 10-year term); ELECTION-TRACKER (500 Assembly seats, LC race, Senate class on one ballot).
+- **New canon:** none.
+- **Next time:** don't lift biography from STORY-BIBLE or planning notes; use only what a published record says about a person. The Marsh thread is quiet until the JM findings (M11) publish; don't file another Monitor column before then.
