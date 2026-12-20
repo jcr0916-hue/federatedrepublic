@@ -3,7 +3,18 @@
 Internal planning only. Nothing here is canon or publishable until John approves the M16 batch (about December 20; STORY-CLOCK M16). Each featured desk (Orath, Solara, Caldenmere, Selvane) files one `MILESTONE M16: PROFILE: <jurisdiction> ballot`; the Central Editor checks it against the record and the registry and lists it here with any conflicts. The Election Tracker adds the Year 15 Senate class list. Party labels are planning labels from POLITICAL-CHARACTER-PLANNING §2 and stay out of public copy until John approves publishing the party names.
 
 
-**Ballot and guide design (John, 2026-12-20):** no pronouns on the ballot or in the voter guide, and none are set by this batch; the desks' proposed pronouns are dropped (a candidate's pronouns become canon only the usual way, through published text). Instead each candidate gets a **thumbnail portrait** beside their name on the ballot and in the guide, since the reader sees the ballot on screen. The Legat Consul four and Edda Marsh already have portraits; every district and Senate candidate below needs one (picture queue round 4, `docs/torenthia/agents/image-agent/PICTURE-QUEUE.md`, queued once the batch is approved).
+## John's decision (2026-12-20)
+
+John approved the batch ("Otherwise this looks fine"), with no pronouns on the ballot or in the guide and a thumbnail portrait for each candidate instead. Where he left a flagged choice open, the editor's recommendation below stands (John delegates world detail to the desks and editor):
+
+- **Approved as listed:** Selvane-3 and the Selvane Senate seat; the Dorven seat on the corrected lines; the Ostara district as filed; the Calden Harbor district. Party labels from the six-party framework may now appear in the voter guide and its pop-ups.
+- **Year 15 Senate class:** the Election Tracker's December 17 list, which matches the M18 reads already filed: Selvane, Corindal (in the class, not contested), Harren, Caldenmere, Varek, Orath, Kelvant, Rhovane. A Panel record still has to publish it before any story relies on it.
+- **Harren:** Tobias Vael's seat is in the class and up while he runs for Legat Consul. Running for both is allowed (§7.8 bars holding two offices, not running), so the double race stands as a story.
+- **Caldenmere Senate:** the class seat is Aldous Fenn's; he is term-limited (§3.5(2)), so the race is open. Vera Lorn is no longer an incumbent; she runs as a newcomer, renamed **Linnea Stanmore** (Lorn sat close to Janna Lorne and Vera Lunt). Kester Dray stays.
+- **Orath Senate (now on the ballot):** Sera Larken renamed **Wynne Larken** (third Sera) and Torren Vess renamed **Brennick Shaw** (close to the Toren River and Vessa Tann). Aldis Merrin stays. New names checked against the record, the registry and KNOWN-NAMES.
+- **State contests:** the "none" lines below were the desks' first reading. John (2026-12-20) asked each State desk to decide whether its own elections coincide with the federal Election Day and, if so, which State races are on the ballot (State desk ASSIGNMENTS). Their answers are added here as they file.
+
+**Ballot and guide design (John, 2026-12-20):** no pronouns on the ballot or in the voter guide, and none are set by this batch; the desks' proposed pronouns are dropped (a candidate's pronouns become canon only the usual way, through published text). Instead each candidate gets a **thumbnail portrait** beside their name on the ballot and in the guide, since the reader sees the ballot on screen. The Legat Consul four and Edda Marsh already have portraits; every district and Senate candidate below needs one (picture queue round 4, P-093 to P-118 in `docs/torenthia/agents/image-agent/PICTURE-QUEUE.md`).
 
 ## Selvane (inbox `4ca163ab`, filed 2026-12-13)
 
@@ -52,8 +63,8 @@ Internal planning only. Nothing here is canon or publishable until John approves
 | Candidate | Proposed party | Voter-guide line |
 |---|---|---|
 | Aldis Merrin | CRM | Former Linden County road commissioner; rural transport, State–county cost sharing |
-| Sera Larken | WSP | Dorven grain co-op board member and rural health outreach worker; health and schools across distance, drought relief |
-| Torren Vess | NRP | Cresswick small-business owner and farmer; fiscal discipline, no unfunded mandates on counties |
+| Wynne Larken | WSP | Dorven grain co-op board member and rural health outreach worker; health and schools across distance, drought relief |
+| Brennick Shaw | NRP | Cresswick small-business owner and farmer; fiscal discipline, no unfunded mandates on counties |
 
 **State contests:** none. The desk found no Orath State election on the federal date. Correct.
 
@@ -105,7 +116,7 @@ Eight seats (about a third of 24; two per State, staggered, §3.5). **Locked by 
 
 | Candidate | Proposed party | Voter-guide line |
 |---|---|---|
-| Vera Lorn | LRP | Proposed as the sitting senator seeking another term; federal maritime and commerce policy |
+| Linnea Stanmore | LRP | First run for the Senate (the seat is open: Aldous Fenn is term-limited); federal maritime and commerce policy |
 | Kester Dray | SDA | Fishing-boat captain and waterfront union representative; federal attention to working waterfronts |
 
 **State contests:** none. The State constitution puts no State election on the federal date of its own force (Governor four-year term, State Senate appointed for life); whether the House of Districts' two-year cycle overlaps it is not established. Correct.

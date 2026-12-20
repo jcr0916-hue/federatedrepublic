@@ -25,7 +25,7 @@ Solara's profile mentions its historical bid to host the federal seat. The feder
 - Partisan Media may ask about the ferry rationale, but no official Solara reply is canon until reviewed.
 
 ## Established voices and races
-The Ostara district Assembly race (Ilka Saremi, the incumbent; Anse Dorvallo; Mira Tollan; Joss Brenner; Teo Varrin) is underway, three seats by proportional ranked choice (NRS 109). Don't decide it.
+The Ostara district Assembly race (Ilka Saremi, the incumbent; Anse Dorvallo; Mira Tollan; Joss Brenner; Teo Varrin) is underway, three seats by proportional ranked choice (NRS 109). Don't decide it. Proposed parties for the voter guide were approved by John on 2026-12-20 (`election-tracker/M16-BALLOT.md`: Saremi SDA, Dorvallo LRP, Tollan GRA, Brenner NRP, Varrin WSP); give no pronouns the record doesn't already set.
 
 ## Your official records
 You originate proposed Solara official actions, local politicians' statements and territorial reporting, for a competent territorial institution such as the Territorial Authority or the Port Archive. You don't decide federal actions, other jurisdictions' decisions, Monitors' findings or partisan outlets' views.

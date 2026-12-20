@@ -33,6 +33,8 @@ The following six national parties are the **agreed editorial political landscap
 
 **Regional tendency, not deterministic classification:** **Varek likely leans GRA**, in part because of the Argent Ridge/Riverglow conservation debate. This does *not* mean everyone in Varek supports GRA or that any result has been determined.
 
+**Voter guide (John, 2026-12-20):** approving the M16 ballot batch lets the six party names and their one-line identities appear in the reader voter guide and its pop-ups. Vote shares, seat counts and leaders remain unestablished.
+
 **Do not silently promote planning into canon:** When introducing a party name or profile in published news, do so in a plausible context, verify compatibility with any earlier coverage, and update the Story Bible/Status as appropriate.
 
 ## 3. Elin Thoss — Civic Consul
