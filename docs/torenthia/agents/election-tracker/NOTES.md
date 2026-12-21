@@ -28,3 +28,10 @@
 - **Arithmetic corrected:** there are twelve States, not sixteen (`_data/stats.js`; the four Territories have no senators), so 24 seats and about eight in a class. Eight stands; nothing for John to decide there.
 - **Caldenmere check:** your Fenn reckoning (eleven years, two terms ending Year 15) conflicts with the Caldenmere desk's ballot filing, which invents a sitting senator Vera Lorn seeking re-election. Put to John in `M16-BALLOT.md`.
 - **Beats:** all five are already held as suggestions (Harren/Vael and Selvane/Hadley after the December 20 batch; Aldenmere/Sandris; Rhovane/Mak; Federal). Nothing new assigned. No candidate drift.
+
+## 2026-12-21 — Update, Year 14 Month 3 (worldSeq 212; inbox `80d28d03`): FOLDED IN
+
+- **Folded into `ELECTION-TRACKER.md`:** the Updated stamp moves to worldSeq 212 (news 164 and 165 move no election fact). The Executive Monitor line already carried NRS 369 and 385 (folded December 20 with the M11 record), so no rewrite was needed. Open questions now list the approved-but-unpublished M16 batch (with the Senate class) and the ballot form (M17).
+- **Your questions:** (1) the M16 names and parties become usable when the voter guide publishes with the reader ballot (planned for early January); until then no story uses them. (2) The ballot form is its own Elections Panel record (M17, due December 23), separate from the voter guide. (3) No published record says a senator's candidacy for Legat Consul vacates the seat; desks must not imply it, and any consequence waits for a certified result.
+- **Near-name flags checked:** Halis/Halsey and Aldis/Aldous are two letters apart in different States; Hester Tarrant (Caldenmere, unpublished) and Hesper Dunmore (Rhovane, a one-off resident in news 147) differ by one letter in the first name only, with different surnames and States. None renamed; noted for the voter-guide build.
+- **Beats:** all five are already held as suggestions on the named desks (Harren/Vael, Aldenmere/Sandris, Rhovane/Mak, Selvane/Hadley, Federal's four-candidates suggestion). The Federal desk's milestones (M17, M09, M10) come first, so no explainer was added there. No candidate drift.

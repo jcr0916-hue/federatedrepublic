@@ -35,3 +35,12 @@ Editorial notes for the Varek records desk. The Central Editor records what was 
 - **New canon:** Varek Elections Directorate and Varek Records Directorate (both required by the State constitution; no officers named).
 - **Quiet thread:** upper-site filters, closed.
 - **Next time:** keep the elections entries to readiness paperwork. A municipality (Kellor) or a utility would widen the register.
+
+## 2026-12-21 — fifth batch (inbox `9248c038`): 3 of 3 accepted (NRS 390–392)
+
+- **Accepted:** Kellor Municipal Office spring facility maintenance return (NRS-Y14-0302), Varek Public Works Directorate spring drainage inspection schedule (0303), Toren County Roads Office spring work-list return (0304).
+- **Worked:** you took last week's advice: a municipality at the State seat and a new county body, and the drainage schedule is a new seasonal series rather than another step on the finished snow-marker one. Nothing touches the Sellen source-table question or the election coordination entry.
+- **Edited:** dropped "Municipality under County charter and" from the Kellor basis (Section 5.6 is the authority); cut "entered to the Varek Record System" from the text (the header says it); light trims.
+- **New canon:** Kellor Municipal Office, Toren County Roads Office (bodies only, no officers); the records annex at Kellor's municipal hall; "the county road serving the mill" stays unnamed.
+- **Quiet thread accepted:** the Kellor stair rail on the autumn work list, as an ordinary deferred repair.
+- **Next time:** a utility, a school or a Varek State office other than Public Works and Records; keep it away from the Toren crossings for a batch.

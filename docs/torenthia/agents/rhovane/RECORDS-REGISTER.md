@@ -2,15 +2,16 @@
 
 Rhovane bodies that have filed routine entries to the Rhovane State Record (the State Record in the State constitution), and their series. The Rhovane State Record and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **332**, latest reference **NRS-Y14-0244** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **392**, latest reference **NRS-Y14-0304** (Year 14, Month 3).
 
 ## Lake Varda Stewardship Office (State constitution §§6.2, 6.4)
-- Quarterly water-sampling rounds at twelve stations along the upper-western shore; the second round is collected and delivered to the State laboratory, results pending, no finding issued (NRS-Y14-0079). Second-round results received from the State laboratory and logged by station; no finding issued; third round on the standing quarterly calendar (NRS-Y14-0238). *Quarterly; the next entry is the third round's collection, not more on the second.*
+- Quarterly water-sampling rounds at twelve stations along the upper-western shore; the second round is collected and delivered to the State laboratory, results pending, no finding issued (NRS-Y14-0079). Second-round results received from the State laboratory and logged by station; no finding issued; third round on the standing quarterly calendar (NRS-Y14-0238). Third round collected and delivered to the State laboratory, results pending, no finding (NRS-Y14-0299). *Quarterly; the next entry is the third round's results, logged by station.*
 
 ## Wincott County governing body (State constitution §5.1)
 - County Road 9 culvert washout repair accepted as complete; a section of shoulder settlement between the two bridges stays on the maintenance list, undated (NRS-Y14-0080). *Culvert series complete; shoulder item open.*
 - Routine field inspection of the two bridge structures scheduled, no planned lane closures, no repair authorized (NRS-Y14-0130). *An inspection completion return could follow.*
 - Inspection completed: no urgent condition at either bridge; the shoulder settlement stays on the maintenance list, undated, and the earlier culvert acceptance is not reopened (NRS-Y14-0185). *Series complete; shoulder item open.*
+- Winter road-supply reconciliation: sand and salt within the season's expected range, enough for continued winter service; no procurement, closure or schedule change (NRS-Y14-0301). *Seasonal; a spring close-out could follow.*
 
 ## Rhovane Harbor Office (State constitution §6.3)
 - Five seasonal dock and mooring permits renewed on unchanged footprints; one new seasonal-dock application at Lemmick Cove remains under review, with a revised drawing requested (NRS-Y14-0081). *Seasonal.*
@@ -20,6 +21,9 @@ Published frontier at last update: nrsSeq **332**, latest reference **NRS-Y14-02
 ## Lendower Municipal Council (State constitution §§1.16, 5.2)
 - Winter hours for the town records room: weekdays 9:00 to 3:00, evenings to 7:00 on the first and third Thursdays; no access rules changed; hours to be reviewed when the season changes (NRS-Y14-0131). *Seasonal.*
 - The town's water service flushes the water mains street by street on a posted schedule; no rate or service change (NRS-Y14-0241). *One-off service notice. The water service is part of the town, not a separate body.*
+
+## Marlow Municipal Office (State constitution §5.2)
+- The town's water service inspected the hydrants and distribution valves on the interior mains: all operated normally, a few valves added to the maintenance list for lubrication, no fixture out of service, no rate or service change (NRS-Y14-0300). *First interior-town series; one-off unless a later maintenance step follows.*
 
 ## Lendower School District
 - Pre-winter heating inspections of its two school buildings completed; one minor part on order; no closure, schedule change or service reduction (NRS-Y14-0186). Part installed, both systems operating normally (NRS-Y14-0239). *Series complete.*

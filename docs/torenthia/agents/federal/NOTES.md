@@ -94,3 +94,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Title:** the triage flagged that the title lacked "MILESTONE M08:"; next time start a milestone title with it so the triage ranks it first.
 - **New canon:** Edda Marsh as the joint nominee (Who's Who chart entry added). No new names.
 - **Next:** M07 still needs John's call on the deal's shape; M09 (Lake Varda text agreed ad referendum) and M17 (ballot form) are your next open milestones.
+
+## 2026-12-21 — MILESTONE M07: Joint Committee Recommendation and Markup (inbox `c30c6802`): ACCEPTED with edits, staged as NRS 386 (NRS-Y14-0298)
+
+- **Worked:** exactly John's December 18 deal and nothing beyond it: Approach B at 1.25, the three-year age floor, the two-year transition, about 8 percent above the staff reference aggregate, with gainers and losers by request category only. The scope paragraph keeps out every vote tally, bill, date and Monitor finding, and the milestone title made the triage rank it first. Filed a day ahead of the December 22 target.
+- **Corrected:** removed the "Notes for the editor" block from the record body (triage flag); recast the Whereas recitals into NRS 319's shape (filing body line, one paragraph of references, numbered sections) and cited NRS-Y14-0039, -0184 and -0231 by registry reference only, with links; the Monitor line now reuses NRS 319's wording ("no constitutional failure") instead of paraphrasing the certification; "without preventing the recommendation" cut (it implies a vote); member views now name Approach C, as the assignment allowed.
+- **New canon:** the Committee's recommendation (the four elements above). No new names.
+- **Next:** M17 (the Panel's ballot form, due December 23) is now your first open milestone, then M09 (Lake Varda text) and M10 (the equalization bill, introduced as statutory text built on NRS 386, no vote yet).

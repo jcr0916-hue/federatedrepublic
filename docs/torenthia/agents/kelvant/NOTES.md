@@ -26,3 +26,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Adjusted:** the Assembly line was filed as a seat split, not vote shares; it is recorded as a hint for the count script, which sets seats. Next time give shares that sum to 100.
 - **Triage flags:** the length is fine for a read (the "finished article" flag is for pitches); the figures stay internal and never reach print.
 - **Next:** nothing from this read is canon. Your next open item is your choice of work.
+
+## 2026-12-21 — DOMAIN: Kelvant State contests on Election Day (inbox `56f3d738`): to the idea board
+
+- **Routed** to John's Monday board as `w20261221-kelvant-1`; nothing is canon until he marks it.
+- **Worked:** answers the assignment directly (yes, they coincide), cites State §§3.2(a), 3.3(a)–(b), 6.2 and 6.3, keeps the ballots separate, gives no pronouns, and your name changes before filing (Orne, Venn, Ostrander, Lorn, Arden) were the right calls.
+- **For next time:** this was 900 words; a DOMAIN filing should stay within 700. The Governor's Year 8/12/16 cycle is planning John set, not yet a published record, so say "on the planned cycle" rather than "the established cycle."
+- **Name checks for the card:** Cess Harlow is one letter from Marlow (a Rhovane town published today) and Eldra Coss from Leren Voss; both may need a change if John marks it GO.

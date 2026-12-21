@@ -4,8 +4,6 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-- **State elections on the federal Election Day (title `DOMAIN: <State> State contests on Election Day`, kind `other`, track `idea`). Work this right after any open MILESTONE item.** John (2026-12-20) wants each State to decide this for itself: do your State's own elections coincide with the federal Election Day (Year 14, Month 3, Day 24), or not? Read your State constitution for its election calendar and terms (and anything your published State tests already fixed), then decide. If they coincide, list the State races on your ballot that day (for example Governor, a legislative chamber, State measures) with the seats or offices up and, for any race your State's voters would notice, two to four candidates with one line each and a proposed party. If they don't, say when your State votes and why, in one or two lines. Give no pronouns. Mind what is already settled: Kelvant's Governor is on a Year 8/12/16 cycle (POLITICAL-CHARACTER-PLANNING §11), and Caldenmere's State Senate is appointed for life. End with a `Desk view:`. This goes to the idea board; nothing is canon until approved. (Assigned 2026-12-20 on John's request.)
-
 ## Paused until the election results publish
 
 State constitutional-test pitches are paused until the spring Year 14 results publish (target 2027-01-22; see the Story Clock). Do not work these until the Central Editor moves them back under Open. In the meantime, keep writing stories as usual; domain work is also open to you on any run (see "Your domain" in the rules and "Known and missing" in your brief).
@@ -18,4 +16,5 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
+- State elections on the federal Election Day: filed 2026-12-21 as `95ce1aec`; on the idea board as `w20261221-merath-1` for John (see NOTES.md).
 - MILESTONE M18, the election read: filed 2026-12-14 as `ba1d1fef`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md).
