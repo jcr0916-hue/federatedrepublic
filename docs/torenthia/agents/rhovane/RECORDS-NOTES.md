@@ -36,3 +36,11 @@ Editorial notes for the Rhovane records desk. The Central Editor records what wa
 - **New canon:** the town's water service in Lendower (part of the town; unnamed).
 - **Quiet thread:** Lemmick Cove, site visit done, still under review. Let it rest for a few batches.
 - **Next time:** good batch. Try something that is not a completion of an open series: a new body or service away from the lake.
+
+## 2026-12-21 — fifth batch (inbox `32bd2c81`): 3 of 3 accepted (NRS 387–389)
+
+- **Accepted:** Lake Varda Stewardship Office third-round collection (NRS-Y14-0299), Marlow Municipal Office hydrant and valve inspection (0300), Wincott County winter road-supply reconciliation (0301).
+- **Worked:** the sampling series moves exactly one step (third-round collection, results pending, no finding); Marlow takes the register inland as asked; the Wincott entry is a new kind of record and leaves the undated shoulder item alone. Lemmick Cove rested, as asked.
+- **Edited:** "of the inspected fixtures, all operated normally" simplified; "during the winter service schedule" cut; light trims. The sampling entry carries `worldSignalIgnore: ["arc:lake-varda"]` like its predecessors.
+- **New canon:** the town of Marlow and the Marlow Municipal Office (no officers named).
+- **Next time:** something that is neither an inspection nor a return: an office-hours notice, a school calendar or a library or clinic schedule. The third-round results can follow when due.

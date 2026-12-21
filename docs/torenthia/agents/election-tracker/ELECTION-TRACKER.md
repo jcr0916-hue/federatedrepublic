@@ -2,7 +2,7 @@
 
 The living file for the Republic's election package. It records **only what has been published**, with the record that established each fact. The Election Tracker desk reads it, recommends corrections and beats each Monday and Thursday, and the Central Editor edits it in the notes PR. Story numbers are file numbers (`torenthia-news-123.html` is "news 123"); `COVERAGE.md` counts in worldSeq, the running order of all World records.
 
-**Seeded:** November 19, 2026, from the published record through worldSeq 189 (news 142, NRS 141). **Updated:** December 17, 2026, through worldSeq 210: NRS 325 is published (the ballot-order lot); news 157–163 and NRS 319 and 362 move no election fact (news 158 and 160–163 are polls that ask no candidate preference). Previously December 10, 2026, through worldSeq 203: NRS 302 and 303 are published (merged 2026-12-09); news 155 and 156 move no election fact. Previously December 9, 2026, for the staged M02 and M03 records; previously December 7, 2026, through worldSeq 198 (news 151, NRS 271; Pree's second Dispatch is entry 2 on its page and takes no new worldSeq). Since the last update: news 148 and 151 (Kelvant's open approval question, read from Korda) and news 149 (Executive Monitor succession, opinion) move no election fact; news 150 (the Panel's counter worksheet) is the one election story.
+**Seeded:** November 19, 2026, from the published record through worldSeq 189 (news 142, NRS 141). **Updated:** December 21, 2026, through worldSeq 212: news 164 (Korda keeps its corrected tables local) and news 165 (the *Verentum Review* on the Marsh nomination, opinion; the first piece on the nominee, stating no findings or outcome) move no election fact; NRS 369 and 385 (Marsh nominated, JM findings) were folded in on December 20. Previously December 17, 2026, through worldSeq 210: NRS 325 is published (the ballot-order lot); news 157–163 and NRS 319 and 362 move no election fact (news 158 and 160–163 are polls that ask no candidate preference). Previously December 10, 2026, through worldSeq 203: NRS 302 and 303 are published (merged 2026-12-09); news 155 and 156 move no election fact. Previously December 9, 2026, for the staged M02 and M03 records; previously December 7, 2026, through worldSeq 198 (news 151, NRS 271; Pree's second Dispatch is entry 2 on its page and takes no new worldSeq). Since the last update: news 148 and 151 (Kelvant's open approval question, read from Korda) and news 149 (Executive Monitor succession, opinion) move no election fact; news 150 (the Panel's counter worksheet) is the one election story.
 
 ## Status
 
@@ -40,6 +40,9 @@ The intended package (STORY-STATUS, bundled-ballot guardrail) is Assembly electi
 
 1. ~~The Legat Consul ballot-order lot~~: recorded in NRS 325 (published; milestone M05 done).
 2. ~~The Executive Monitor nominee and the Judicial Monitor's disclosure findings~~: Edda Marsh nominated in NRS 369 (M08) and audited in NRS 385 (M11).
+3. **Approved, not yet published:** the M16 ballot batch (John, 2026-12-20; internal in `M16-BALLOT.md`), including the Year 15 Senate class list (Selvane, Corindal uncontested, Harren, Caldenmere, Varek, Orath, Kelvant, Rhovane). Its candidate and party names become usable only when the voter guide publishes; until then no story uses them.
+4. **Ballot form (M17):** not yet prescribed by any record.
+
 Settled by John (2026-12-10): Pell Sandris is an Aldenmere State Assembly member, not a federal Senator. News 123, 150 and 028 were corrected to match.
 
 Settled by NRS 302 and 303: Election Day (Year 14, Month 3, Day 24), one Election Day for every contest in the package, the Senate class due, and Solt's term end.
