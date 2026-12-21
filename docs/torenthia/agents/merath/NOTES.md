@@ -21,3 +21,4 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Worked:** reads the constitution carefully (§§2.3(a), 3.3, 6.1(c), 6.2(c), 6.4: even-year elections, no fixed day), labels the Month 5 date and its statute as proposed, and offers a fallback in the Desk view.
 - **For next time:** 765 words; the assignment asked for one or two lines on when and why if the State does not coincide. Keep that kind of answer short.
 - **Approved (John, 2026-12-21):** the Month 5 State election day is canon, with John's condition that the day is a State holiday by State law. Now under Established in your brief. Don't name the statute or the exact day until a record does.
+- **John, later the same day:** the Month 5 election-day law is one of Merath's early laws, passed to meet federal §1.8 (voting broadly accessible), and he suggested it as a historical test. It is now your first open item (State test 03, GO): see ASSIGNMENTS.md.
