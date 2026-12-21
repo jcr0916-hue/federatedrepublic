@@ -491,3 +491,38 @@ test('a profile filing with a near-name gets the fix pass, without the byline ru
   assert.match(filed, /Names check \(runner, before filing\):\n- "Tannis Rehl"/);
   assert.doesNotMatch(filed, /No byline/);
 });
+
+function emptyFirstPlanner(secondOk = true) {
+  const f = fakeFetch({ planReply: plan, writeReply: draft });
+  let plans = 0;
+  const impl = async (url, init) => {
+    if (String(url).startsWith('https://ai-gateway.vercel.sh/') && JSON.parse(init.body).messages[1].content.includes('## Your task: plan, do not write')) {
+      plans += 1;
+      if (plans === 1 || !secondOk) {
+        f.calls.gateway.push(JSON.parse(init.body));
+        return Response.json({ choices: [{ message: { content: '' }, finish_reason: 'length' }], usage: { completion_tokens: 10000 } });
+      }
+    }
+    return f.impl(url, init);
+  };
+  return { impl, calls: f.calls };
+}
+
+test('a planner that returns nothing because it ran out of tokens is asked once more with double the budget', async () => {
+  const { impl, calls } = emptyFirstPlanner();
+  const out = await core.runNewsroom({ env, fetchImpl: impl, now: MONDAY, only: 'federal' });
+  assert.equal(out.results[0].status, 'submitted');
+  assert.equal(calls.gateway.length, 3, 'planner, one bigger planner retry, writer');
+  assert.equal(calls.gateway[1].max_tokens, calls.gateway[0].max_tokens * 2);
+  assert.match(calls.gateway[1].messages.at(-1).content, /ran out of room/);
+  assert.ok(out.results[0].usage.planner.retriedAfterEmpty);
+});
+
+test('a planner that returns nothing twice fails the desk without a writer call', async () => {
+  const { impl, calls } = emptyFirstPlanner(false);
+  const out = await core.runNewsroom({ env, fetchImpl: impl, now: MONDAY, only: 'federal' });
+  assert.equal(out.results[0].status, 'failed');
+  assert.match(out.results[0].error, /finish_reason=length/);
+  assert.equal(calls.gateway.length, 2);
+  assert.equal(calls.inbox.length, 0);
+});

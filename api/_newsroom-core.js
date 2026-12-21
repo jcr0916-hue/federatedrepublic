@@ -338,11 +338,28 @@ async function runDesk(desk, { roster, env, fetchImpl, now, dryRun, ref = 'main'
   const usage = {};
   let plan = null;
   if (planner) {
-    const r = await callModel(fetchImpl, {
-      token, model: planner.model, messages: buildPlanMessages({ ...base, sharedSources: plannerSources }),
-      maxTokens: planner.maxOutputTokens || 3000, deskId: desk.id, timeoutMs: PLANNER_TIMEOUT_MS,
-    });
-    usage.planner = { model: planner.model, ...(r.usage || {}), ms: r.ms };
+    const plannerMax = planner.maxOutputTokens || 3000;
+    let r;
+    try {
+      r = await callModel(fetchImpl, {
+        token, model: planner.model, messages: buildPlanMessages({ ...base, sharedSources: plannerSources }),
+        maxTokens: plannerMax, deskId: desk.id, timeoutMs: PLANNER_TIMEOUT_MS,
+      });
+    } catch (e) {
+      // A reasoning planner can spend its whole budget thinking and return nothing
+      // (Orath, 2026-12-21: finish_reason=length, completion_tokens=10000). Ask once more
+      // with double the budget and a request to keep its reasoning short, if time allows.
+      const left = RUN_BUDGET_MS - (Date.now() - startedMs);
+      if (!/empty reply .*finish_reason=length/.test(String(e?.message)) || left < 2 * WRITER_TIMEOUT_MIN_MS + 30000) throw e;
+      const retryMessages = [...buildPlanMessages({ ...base, sharedSources: plannerSources }), { role: 'user', content:
+        'Your last attempt ran out of room before writing the plan. Keep your reasoning brief and write the JSON plan promptly.' }];
+      r = await callModel(fetchImpl, {
+        token, model: planner.model, messages: retryMessages, maxTokens: plannerMax * 2, deskId: desk.id,
+        timeoutMs: Math.min(PLANNER_TIMEOUT_MS, left - WRITER_TIMEOUT_MIN_MS),
+      });
+      usage.plannerEmptyRetry = { firstError: String(e.message).slice(0, 200) };
+    }
+    usage.planner = { model: planner.model, ...(r.usage || {}), ms: r.ms, ...(usage.plannerEmptyRetry ? { retriedAfterEmpty: true } : {}) };
     try { plan = extractJson(r.text); } catch {
       // A planner reply that isn't valid JSON used to fail the desk outright (Rhovane, 2026-12-04).
       // Ask once for the same plan as valid JSON, keeping enough of the run for the writer.
