@@ -74,6 +74,11 @@ For any place, the editor can attach the existing image to the chat. When attach
 - **Keep:** ordinary farm towns and fields, warm late light.
 - **Avoid:** maps, district lines, audit or election imagery.
 
+### Aldersmeet (capital of Selvane)
+- **Existing images:** none yet (queue P-127).
+- **What it is:** a working market town where the old west–east and north–south roads meet at the river; Selvane's seat of government by use and ordinary State law (John, 2026-12-21). The grain market, county offices and State buildings share the same streets.
+- **Avoid:** a monumental capitol, a dome, or any resemblance to Verentum or Terenne. The name is close to Aldenmere, a different State.
+
 ### Reedford (Merath)
 - **Existing image:** `reedford-cityscape.png` (queue P-022, added 2026-12-16; first try rejected for a 1940s look) — elevated overcast view of a present-day manufacturing town: large modern factory sheds with semi-trailers, a rail yard with a diesel locomotive, tank cars and steel coils, a modest pale-stone civic building with a glass front, a concrete river bridge, brick houses with solar panels in front.
 - **Keep:** working manufacturing interior, freight and rail, modest civic hall, present-day vehicles.

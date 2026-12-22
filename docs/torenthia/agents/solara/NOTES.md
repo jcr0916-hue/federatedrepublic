@@ -2,6 +2,12 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-22 — MILESTONE M18: Solara election read (inbox `ecda91c1`): ACCEPTED as a count input
+
+- **Worked:** the most usable read so far. First and second preferences as shares that sum, the Ostara district by candidate, nine seats and no Senate line, and no figures made up for the six districts nobody has built. Recorded in `M18-READS.md`; it stays internal.
+- **Corrected:** 58% turnout is below most reads filed, not "slightly above the mainland average". The figure stands; the comparison is dropped.
+- **Party labels** stay out of any Solara story until the voter guide publishes them.
+
 ## 2026-11-24 — "The Island Side of the Two-Sailing Week" (ACCEPTED with edits, published as news 146; inbox `dece281b`)
 
 - **Worked:** the right development (NRS 130, the first published Solara step on the ferry since the Westport Ledger's news 134) and the right angle: the same timetable seen from the island, with a freight clerk and a passenger carrying the story. It reports only what NRS 110 and NRS 130 say, infers no cause for the reduction, and gives no one a grievance the record doesn't have.

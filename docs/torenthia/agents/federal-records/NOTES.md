@@ -117,3 +117,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Edited:** house format (filing body and record type only); "Month 3" in the queue-system title; the JM filing body is the Office of the Judicial Monitor.
 - **New canon:** none.
 - **Next time:** Archive Storage 7 and the conductivity meter follow-up stay where you left them.
+
+## 2026-12-22 — Routine administration batch, Year 14 Month 3 (inbox `aca1ab65`): 4 of 4 accepted (NRS 393–396)
+
+- **Accepted:** Federal Environmental Laboratory Service calibration schedule notice for the next rotation group (0305); Public Record Access Service document-delivery return (0306); Department of Health supply delivery accepted (0307); Elections Panel contribution-record processing return (0308). None decides anything.
+- **Worked:** the conductivity meter gets its follow-up by a schedule entry and nothing more, and the supply order closes in its natural next step.
+- **Edited:** the laboratory notice no longer promises the visit "during the current month" (this group's month isn't set); the Elections Panel return dropped "on the Panel's published schedule", since no such schedule is published, and points to the arrangements in NRS-Y14-0047; house format.
+- **New canon:** none.
+- **Next time:** the laboratory's completion return, with the meter's reading. The Elections Panel's ballot-form record is coming from the Federal desk; stay off voting equipment until it publishes.

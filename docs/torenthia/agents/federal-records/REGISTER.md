@@ -2,7 +2,7 @@
 
 Federal bodies that have filed routine NRS records, and their series. The Central Editor updates this when records are published. Desks: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **361**, latest reference **NRS-Y14-0273** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **396**, latest reference **NRS-Y14-0308** (Year 14, Month 3).
 
 ## NRS Panel
 - **Administration / Records Administration.** Records-storage cabinet order **RP-13-118** (24 cabinets): contract modification (NRS-Y13-0707), first consignment of 12 accepted (0715), final 12 accepted (0722), final payment authorized with warranty in force (0728), placement and inventory tagging (0735). *Series complete; warranty open.*
@@ -46,7 +46,7 @@ Published frontier at last update: nrsSeq **361**, latest reference **NRS-Y14-02
 ## Elections Panel (administrative work only)
 - **Equipment Certification.** Arvane access-terminal configuration certified (0709). Caldenmere backup power units: acceptance testing (0714), installation of 36 units in three groups of 12 (0724, 0727, 0732). *Series complete.*
 - Judicial Pool quarterly return: no admissions or removals, pool at **214** (NRS-Y14-0037). *Next quarterly return due.*
-- Contribution-record processing and publication-readiness review (NRS-Y14-0047).
+- Contribution-record processing and publication-readiness review (NRS-Y14-0047); Month 3 processing return, nothing overdue, no determination (NRS-Y14-0308).
 - Never set an election date, ballot, candidate list or result.
 - Backup-power maintenance return, Caldenmere public-access terminals: all 36 units passed starting and transfer tests, no fault, no part replaced (NRS-Y14-0153). *New maintenance series; the installation series (0724, 0727, 0732) stays complete. No cadence is established: do not call it quarterly.*
 
@@ -70,12 +70,13 @@ Published frontier at last update: nrsSeq **361**, latest reference **NRS-Y14-02
 - Calden harbor entrance markers, inspection and service return: all serviceable, one lens cleaned and re-seated, nothing removed or carried over (NRS-Y14-0203); Month 3 round, outer lamp cleaned and lens re-seated, inner lantern fasteners tightened, nothing carried over (NRS-Y14-0262). *A group distinct from Westport (0002, 0053, 0088) and the outer western approaches (0191).*
 
 ## Department of Health (supply inventory)
-- Regional health office stationery and small-consumables inventory: no discrepancies, no reorders (NRS-Y14-0204); a later resupply order, three consumables below their reorder points ordered at established levels (NRS-Y14-0264). *One office, unnamed; no cadence established.*
+- Regional health office stationery and small-consumables inventory: no discrepancies, no reorders (NRS-Y14-0204); a later resupply order, three consumables below their reorder points ordered at established levels (NRS-Y14-0264), delivered and accepted (NRS-Y14-0307). *One office, unnamed; no cadence established.*
 
 ## Federal Environmental Laboratory Service (Month 3)
-- Calibration schedule notice for a further rotation group (NRS-Y14-0246), after the group of NRS-Y14-0151/0168; completion return, one meter adjusted on its conductivity channel and kept in service, follow-up check at the next group's visit (NRS-Y14-0261). *No cadence is established; name no stations.*
+- Calibration schedule notice for a further rotation group (NRS-Y14-0246), after the group of NRS-Y14-0151/0168; completion return, one meter adjusted on its conductivity channel and kept in service, follow-up check at the next group's visit (NRS-Y14-0261); schedule notice for the next group, including that check (NRS-Y14-0305). *No cadence is established; name no stations.*
 
 ## Public Record Access Service (reading-room catalogue)
+- Document-delivery return, Month 3: all requests fulfilled (NRS-Y14-0306). *New series; no cadence established.*
 - Month 3 catalogue reconciliation: all entries reconcile, one finding-index cross-reference corrected (NRS-Y14-0247), after 0001 and 0064. *Monthly sweep.*
 
 ## Department of Health (records schedule)
@@ -86,5 +87,5 @@ Details planted in routine records that might grow into storylines. The editor l
 
 - **Archive Room 3 humidity logger** (NRS-Y14-0061). **Closed 2026-12-15:** the logger read out of tolerance and was replaced (NRS-Y14-0245). A brief reading above the normal band during filter work; the logger is to be checked for calibration before the next cycle. Next ordinary step: the calibration result, which may well be a faulty logger. Nothing about any record's condition is established.
 - **Unit S-4 spreader conveyor bearing (NRS-Y14-0150).** **Closed 2026-12-11:** replaced as scheduled at the next service cycle (NRS-Y14-0227). Within service limits, scheduled for replacement at the next service cycle. Next ordinary step: the replacement, reported in the next return. Anything beyond that (a deferral, a failure) needs a reason in the record and the editor.
-- **Conductivity meter adjusted (NRS-Y14-0261).** One sampling meter read outside tolerance on its conductivity channel, was adjusted and stays in service; it is listed for a follow-up check at the next rotation group's visit. Next ordinary step: that check, which may simply read within band. No station, finding or drift is established.
+- **Conductivity meter adjusted (NRS-Y14-0261).** One sampling meter read outside tolerance on its conductivity channel, was adjusted and stays in service; it is listed for a follow-up check at the next rotation group's visit, now on the schedule (NRS-Y14-0305). Next ordinary step: that check, which may simply read within band. No station, finding or drift is established.
 - **Archive Storage 7 retrievals (NRS-Y14-0193).** Two access events by the same departmental office in the quarter, both returned on schedule, nothing missing. Could grow into an ordinary records-retrieval question. Next ordinary step: the next quarterly reconciliation, which may simply show the same pattern or none. Nothing is decided and no wrongdoing is implied; do not name the office or add a finding.

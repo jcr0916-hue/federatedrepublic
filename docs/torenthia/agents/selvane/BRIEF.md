@@ -31,11 +31,11 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - A unicameral Selvane Assembly of 99 members by open-list proportional representation in one statewide district (§15, §16); a Governor and Deputy Governor on one ticket for four years (§25); a professional Chief Administrator (§28); a Civil Service Commission; local self-government (§46).
 - Elin Thoss's home State. Published: the State Elections Authority, the Office of the State Record, the Office of the Chief Administrator, Weller County and Elm Ford. Ottoline Pree, Weller County deputy registrar; Herbert Sole, retired federal appellate judge.
 - Sitting executive (World-building card, approved by John 2026-12-07): **Governor Adela Renn** (in office since at least Year 10; unrelated to Adel Weyland), **Deputy Governor Farren Kells**, and **Chief Administrator Leren Voss** (chosen by public lot in Year 10; unrelated to Dara Voss). No term starts, election history or party is established for any of them.
+- **Aldersmeet** is the capital (World-building card, approved by John 2026-12-21): a market town where the old west–east and north–south roads meet at the river, the seat by use and ordinary State law. The constitution names no seat, so never cite one. The statute's title and date and the town's own government stay open.
 - Spring Year 14 ballot (approved by John 2026-12-20, unpublished): the Selvane-3 slate and the Selvane Senate slate in `election-tracker/M16-BALLOT.md` and the Story Bible.
 
 **Missing: fill these, labeled as proposed**
 - The Assembly's party balance and its leaders.
 - What Thoss's own party looks like at home: who in Selvane supports and doubts her.
-- Selvane's capital: not yet named in the published record.
-- The main Selvane newspaper and its political reporter.
+- The main Selvane newspaper and its political reporter, based in Aldersmeet.
 - Anything else you find missing in your realm: name it in your notes as a gap, then fill it.

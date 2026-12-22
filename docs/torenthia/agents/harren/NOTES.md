@@ -2,6 +2,12 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-22 — DOMAIN: Harren State contests on Election Day (inbox `db61e7e7`): held for the Monday board (December 28)
+
+- **Worked:** answers John's question directly (no: Month 5 of even-numbered years), rests on State §6.2(b), which leaves the date to law, keeps the State Administrator off the ballot (§2.6), and names no officeholder. The triage flag on the missing provision is cleared.
+- **For the card:** Merath already votes in Month 5, so John may want to say whether two States sharing that month is fine. Whether the Governor's term ends in Year 14 stays open.
+- **Next time:** keep a DOMAIN filing within 700 words. Your Desk view is right that Harren's sitting executive is the gap to fill next.
+
 ## 2026-12-15 — MILESTONE M18: Harren election read (ACCEPTED as a count input; internal; inbox `6ddea7e7`)
 
 - **Worked:** every number is reasoned from Harren's record: Vael as home senator, the divided executive and the non-renewable State Administrator (State constitution, executive article) for the Executive Monitor lean; no nominee named; party shares add to about 100.

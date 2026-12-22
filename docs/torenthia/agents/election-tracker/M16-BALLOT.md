@@ -136,3 +136,27 @@ The tracker's December 17 report proposes a **different** eight from its Decembe
 - The tracker also asks whether the class should be eight or ten to eleven, counting "sixteen named States". That premise is wrong: there are twelve States (`_data/stats.js`; the other four places are Territories with no senators), so 24 seats and about eight in a class. Eight stands.
 - The two lists differ only in four States. The new one fits the M18 reads (Varek and Kelvant assumed a seat; Orath already filed a conditional slate). The December 14 one leaves Orath's weaker slate (two near-collisions) off the ballot. Either works; John picks one list at the batch.
 - Unchanged in both: Selvane and Corindal (locked by NRS 302), Harren (Vael's double race) and Caldenmere (Fenn's term count, above).
+
+## State contests on Election Day: the States' own answers
+
+John (2026-12-20) asked each State desk to decide whether its State elections coincide with the federal Election Day. Internal; no pronouns are set and none of these names is published. Only the four featured places appear on the reader ballot.
+
+| State | Coincides? | Status |
+|---|---|---|
+| Merath | No. Month 5 of even-numbered years, a State holiday | Canon (John 2026-12-21, PR #602); no Merath State office on the Month 3 ballot |
+| Kelvant | Yes (State §6.2 leaves the date to law) | Approved by John 2026-12-21 (card `w20261221-kelvant-1`, inbox `56f3d738`); races below |
+| Harren | No, as proposed: Month 5 of even-numbered years (State §6.2(b)) | Filed 2026-12-22 (inbox `db61e7e7`); to John's board Monday, December 28 |
+
+**Kelvant State races.** The whole State Assembly (80 seats) and about half the State Senate (40 seats) are up. Governor Elian Rusk and Lieutenant Governor Hollis Grant are mid-term.
+
+| Race | Candidate | Party | Line |
+|---|---|---|---|
+| Lorvale North, State Assembly | Revan Holler | SDA | Fish market clerk; keep harbor jobs on the docks |
+| Lorvale North, State Assembly | Cess Birchall (filed as Harlow) | CRM | Lorvale County permitting staffer; predictable inspection schedules |
+| Lorvale North, State Assembly | Owen Coyle (filed as Evan) | independent | Small-boat mechanic; winter haul-out and mooring fees |
+| Lorvale North, State Assembly | Tessa Gower | LRP | Lakeshore real estate agent; county tax base and shoreline values |
+| Lorvale Shore, State Senate | Eldra Quill (filed as Coss) | WSP | Community health advocate; the water and the clinics that draw from it |
+| Lorvale Shore, State Senate | Darrin Colter | NRP | Retired lake freight dispatcher; steady ferry and freight scheduling |
+| Lorvale Shore, State Senate | Linus Meade (filed as Corin) | GRA | Shoreline conservation coordinator; the lake's ecology |
+
+Renamed by the editor under John's standing permission (2026-12-17): Harlow is one letter from Marlow (Rhovane), Coss from Voss, Corin from Corwin Hale, and Evan from Revan in the same race.

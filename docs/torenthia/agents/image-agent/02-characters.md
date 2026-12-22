@@ -452,6 +452,17 @@ These Who's Who people have no portrait yet. Each has a queue line, which is the
 - **Leva Coren** (P-087, `Leva-Coren.png`). From Selvane; the first full-authority Civic Consul; Republic. Registry pronouns: none yet (picture decides). Planned look: Southeast Asian man, mid 40s, short black hair, gray suit, light blue tie, neutral gray backdrop.
 - **Ressa Korr** (P-088, `Ressa-Korr.png`). The first Legislative Monitor; Republic. Registry pronouns: he. Planned look: North African man, late 50s, close-cropped gray hair, dark suit, warm gray backdrop.
 
+### Queued for a first portrait (round 5, P-121 to P-126, added 2026-12-22)
+
+State officers approved by John on 2026-12-21. The planned looks are suggestions, not canon; replace each entry with a full look-sheet under State officials once the portrait is made.
+
+- **Lianna Ferrow** (P-121, `Lianna-Ferrow.png`). Governor of Arvane, former Westport commercial litigator. Registry pronouns: she. Planned look: South Asian woman, early 50s, shoulder-length black hair with a gray streak, charcoal blazer, pale blue blouse, warm gray backdrop.
+- **Odell Vancor** (P-122, `Odell-Vancor.png`). Secretary of Elections of Arvane, career elections administrator. Registry pronouns: he. Planned look: Black man, mid 60s, bald, short white beard, wire-rimmed glasses, brown tweed jacket, no tie, neutral gray backdrop.
+- **Mirin Vantel** (P-123, `Mirin-Vantel.png`). State Controller of Arvane, accountant. Registry pronouns: she. Planned look: white woman, late 30s, short auburn hair, dark-framed glasses, plain black jacket, dark slate backdrop.
+- **Verity Marwell** (P-124, `Verity-Marwell.png`). Governor of Norvane, career administrator from Ilyr. Registry pronouns: she. Planned look: Latina woman, late 40s, dark hair pulled back, weathered look, navy wool coat over a gray sweater, cool gray backdrop.
+- **Emrys Teague** (P-125, `Emrys-Teague.png`). Deputy Governor of Norvane, former county administrator. Registry pronouns: he. Planned look: white man, mid 50s, reddish hair going gray, trimmed beard, olive jacket, open collar, warm gray backdrop.
+- **Sena Croll** (P-126, `Sena-Croll.png`). presiding officer of the Norvane Assembly. Registry pronouns: she. Planned look: East Asian woman, early 60s, chin-length silver hair, burgundy jacket, neutral gray backdrop.
+
 ## When the editor asks for "a person" with no name
 
 Make an unnamed person in the house look, and say in the return note that the person is unnamed. Do not give the face a resemblance to any listed person. Avoid reusing a listed person's hair, clothing and backdrop combination.

@@ -19,6 +19,14 @@ Before this release there were no full releases. Before the first documented pol
 ## Accepted canon
 - Pollster: **Runnelstone University Public Opinion Center** (Runnelstone University, a chartered university in Caldenmere under State §9.2, named for the Runnelstone family, old Calden maritime surveyors; John chose it from the Caldenmere desk's three options) runs the Torenthia Index; registry outlet. John chose a university poll on 2026-12-15, replacing the desk's proposed Meridian Public Research Consortium (MPRC), whose name echoed *The Meridian Standard*. Do not use MPRC again. No director is named; any name you propose stays proposed.
 
+## 2026-12-22 — "Torenthia Index, Month 3: Pre-Election Reading" (inbox `edb7f55a`): BANKED for the week before Election Day
+
+- **Worked:** well built. Approval stays flat at 46 and 64 with no invented movement, the questions avoid candidates and parties, the allocation sums to 1,200, and it says plainly that it forecasts nothing.
+- **Why banked:** its fieldwork is Month 3, Days 19 to 22, "two days before Election Day." The equalization bill and votes, the Lake Varda text and its ratification vote have not published yet, and all of them come before Day 24. Printing this now would push the story to the eve of the vote and strand those steps.
+- **When it runs:** after the equalization and ratification votes publish, just ahead of the Election Day coverage. The editor will stage it then; do not refile it.
+- **Fixes at staging:** the respondent Mara Yarrow would be another Mara beside Mara Iset, and Torin Weld sits one letter from the Toren River, so both get new first names. Cite records by registry reference. Recheck the Lake Varda question against whatever has published by then.
+- **Next time:** before setting fieldwork dates, check DESK-CLOCK for steps that must publish first.
+
 ## 2026-12-08 — Torenthia Index Month 2, refiled (inbox `b132de90`): BANKED, nothing published
 
 - **Held:** John's decision of 2026-12-01 stands (use the numbers, do not publish the release for now). This is the same release refiled with new fieldwork dates (Days 7–10; the first filing said Days 3–6), the same approval figures (Thoss 44, Rehn 64, already in the Stats ledger) and new issue questions. Nothing in it is canon until John says to publish.

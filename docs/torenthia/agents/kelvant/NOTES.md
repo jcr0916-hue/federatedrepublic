@@ -2,6 +2,13 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-22 — DOMAIN: Kelvant State contests on Election Day (inbox `56f3d738`): MADE CANON
+
+- John marked the card GO on 2026-12-21. Kelvant's State general election falls on the federal Election Day, with an 80-seat State Assembly and a 40-seat State Senate. It is in the Story Bible, your brief and `election-tracker/M16-BALLOT.md`.
+- **Renamed:** Cess Harlow is Cess Birchall (Marlow, Rhovane), Eldra Coss is Eldra Quill (Voss), Corin Meade is Linus Meade (Corwin Hale), and Evan Coyle is Owen Coyle (one letter from Revan Holler in the same race).
+- **Unpublished:** the names and parties stay internal until a story or record uses them, and party names wait for the voter guide. Kelvant is not one of the four reader-ballot places. No pronouns are set.
+- **Still open:** party balance and leaders in both houses.
+
 ## 2026-12-09 — Correction to the Governor card (PR #523)
 
 - Kelvant test 02 (Year 11, Month 5) already named **Governor Elian Rusk** (he); the domain build missed it. John confirmed Rusk is still the sitting Governor. **Hollis Grant** stays Lieutenant Governor, now on Rusk's ticket. **Rilla Wexler** keeps her name and background and becomes a **State Senator for a Rhondel district**. Before proposing any officeholder, search `state-tests/` as well as KNOWN-NAMES: historical tests name people that are not on the list.
