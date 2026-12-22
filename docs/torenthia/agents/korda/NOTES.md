@@ -89,3 +89,12 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Corrected:** Compact Article 10(2) says ordinary internal records *may* be kept locally; the draft said Korda "keeps" them, as if required (also in the last line, "where the Compact keeps them"). NRS 319 does not say "no State or Territory named"; it says no State or Territory gets a preferred allocation (§10), so the line now says that. Records cited by registry reference (NRS-Y14-0184, -0039, -0231) with links.
 - **New canon names:** Rina Ovelle (reconciliation clerk, Korda Territorial Administration; pronouns she/her from the text). Clear of the known names.
 - **Next:** the cleared A12 reply ("The Delegates' Work, Whatever Happened in the Corridors") is now your first open item.
+
+## 2026-12-22 — "The Delegates' Work, Whatever Happened in the Corridors" (inbox `4208cc21`): ACCEPTED with edits, staged as news 166
+
+- **Worked:** the cleared A12 reply, done from Korda's side. Orris and Vell stay in their own registers, the three delegates are paraphrased from what is already published, every mention of a vote is conditional, and the open ratification steps are listed as open.
+- **Corrected (balance):** the draft leaned toward denying the rumor. "Reasons that have nothing to do with any private conversation," "no whisper needed," and "a reader does not need a corridor conversation" are cut. The paper's own report that Thoss met members privately for several days (news 107) was missing, so one short paragraph now states it. Without it the piece would hide something *The Korda Press* already printed.
+- **Corrected (facts):** "No one on the lake was in those rooms" is wrong, since Korda's delegates were; "Korda cannot confirm" is now "*The Korda Press* can neither confirm nor deny." NRS 086 leaves title, contract and shared-cost questions open for lawful resolution rather than settling their accounting. Orin's filed conditions follow NRS 084 and news 105. The Convention's thirty-three delegates are the federal Assembly members for the Territory's districts (§15.5.a; NRS 086), so the triage flag is cleared.
+- **Trimmed:** the last line ("The rumor has not changed either"). Records cited by registry reference with links.
+- **New canon:** none.
+- **Next time:** when a story answers a rumor, check what your own outlet has already reported about it. Leave the rumor alone now unless something new is published.

@@ -38,3 +38,4 @@ The draft is the inbox submission (its JSON, or the story text saved to a file).
 | news 159 · Partisan Media · The Draw Is Done. The Campaign Is Not. | 523 | 509 | 36 | 22 | 19 | 6% |
 | news 164 · korda · The Correction Window Closes; Korda Keeps Its Tables Local | 431 | 425 | 32 | 26 | 18 | 7% |
 | news 165 · Partisan Media · A Name, and Now a Public Question | 697 | 627 | 103 | 33 | 18 | 10% |
+| news 166 · korda · The Delegates' Work, Whatever Happened in the Corridors | 628 | 645 | 106 | 123 | 41 | 18% |
