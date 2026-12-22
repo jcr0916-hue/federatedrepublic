@@ -1,6 +1,6 @@
 # Branch handoff: picture queue round 3, second batch (P-051 to P-081), December 22, 2026
 
-- **PR:** PRNUM
+- **PR:** #605
 - **Branch:** `claude/project-thread-iiepss`
 - **Purpose:** add the picture agent's portraits for queue P-051 to P-081 to the site.
 
