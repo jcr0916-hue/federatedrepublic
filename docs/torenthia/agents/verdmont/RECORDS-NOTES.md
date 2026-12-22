@@ -26,3 +26,11 @@ Editorial notes for the Verdmont records desk (`verdmont-records`). The records 
 - **Edited:** in the health return, cut the claim that clinic supplies "follow the freight alternate-route filing window" (the window is for operators' route plans, not deliveries) and the "no carrier has reported a missed delivery" line with it; "valley routes remain open" became "valley access remains weather-dependent", as Article 9(2) puts it; dropped the Basis, Location and Date lines (house format).
 - **New canon:** none (the two portfolios are descriptive).
 - **Next time:** keep each new series to one entry a month.
+
+## 2026-12-22 — Month 3 batch (inbox `d6b29991`): 3 of 3 accepted (NRS 405–407)
+
+- **Accepted:** transport office spring clearing preparation (NRS-Y14-0317); People's Assembly calendar (0318); Helford quarry seasonal inspection (0319). The triage flag is cleared: no pass opens and no clearing date is set.
+- **Edited:** clearing at the upper gate "is scheduled subject to confirmation" became "waits on confirmation", since nothing is scheduled; the calendar's "public submission window" became written submissions through the Assembly's office, with no window or date.
+- **Quiet thread:** the gate access thread advances one step (preparation done, requests unanswered).
+- **New canon:** Helford quarry (upper valley, name only).
+- **Next time:** the gate now waits for a reply. Do not file another unanswered request.

@@ -4,9 +4,11 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-- **First Republic-wide poll (kind `report`, track `canon`; John, 2026-11-29).** Propose the polling firm and file its first Republic-wide survey: approval of both Consuls in the standing wording, plus two or three questions on what the Republic is reading about this month. This poll becomes the first documented approval figure, so state clearly how it compares with the Stats ledger's undocumented 43% and 63%.
+Nothing open. The next regular poll is the Month 4 Index, measured against 46 and 64, once the fictional month changes. Your pre-election reading of 2026-12-22 is banked for the week before Election Day coverage; do not refile it.
 
 ## Done
+
+- **First Republic-wide poll (John, 2026-11-29).** Superseded: the first Republic-wide release published as news 158 (2026-12-15).
 
 - **Done 2026-12-16 (written in John's project thread, staged as news 160 to 162):** **Korda and Lake Varda likely-voter polls (John, 2026-12-16).** Three Korda polls (the northern corridor LC-N1 to LC-N3 on the merger; the southern lake and interior districts on continuing Statehood; Republic-wide on both, with a directional Kelvant subgroup) and a national Lake Varda poll from the same national interviews, posted going into the election. No approval questions; no candidate preference.
 

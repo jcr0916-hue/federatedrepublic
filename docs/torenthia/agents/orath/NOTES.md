@@ -2,6 +2,12 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-22 — MILESTONE M18: Orath election read (inbox `ba906b8e`): ACCEPTED as a count input
+
+- **Worked:** every line sums to 100, party lean filed as shares, each lean tied to Orath's own record, and both federal races left open to second preferences. Recorded in `M18-READS.md`; it stays internal.
+- **For next time:** give second choices as shares, as the first preferences are; the script has to set them otherwise. Orath's 52 Assembly seats are in `_data/stats.js`.
+- **Next:** your State-elections item is now first.
+
 ## 2026-12-08 — Orath test 03, "The Ordinance Under the Counter" (inbox `ec04cea9`): STAGED as filed (PR #522)
 
 - John approved the draft on 2026-12-07. Staged at `state-tests/orath/orath-test-03-the-ordinance-under-the-counter.html` (Year 3, Month 5; §§8.1, 8.3, 8.6, 5.10, 4.1, 4.6, 9.1; callout at §8.3), rewritten from conditional to past tense with the holding unchanged.

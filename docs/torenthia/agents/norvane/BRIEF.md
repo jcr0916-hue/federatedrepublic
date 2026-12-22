@@ -33,11 +33,11 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - A Governor with a Deputy Governor on a joint ticket (Articles II and III); the Norvane Assembly (Article IV); a State Auditor (§5.5); emergency provisions (Article VI); the Norvane State Record (Article IX).
 - Ilyr is the capital. Norvane is the northern refugee-arrival State and the newest-named. Published bodies include the Office of the Secretary of Housing and Reception and the Sponsorship Administration Office. Brannen County is published. Norvane refused consent to the Argent Ridge Trust (NRS 038).
 - Aleth Fenn (northern correspondent) and Lena Vale of The Norvane Ledger.
-- No sitting Governor, Deputy Governor or Secretary is named.
+- Sitting executive (World-building card, approved by John 2026-12-21): **Governor Verity Marwell** (she; filed as Odessa, changed because it is one letter from Dessa Orin) and **Deputy Governor Emrys Teague** (he; no independent authority, State §§3.1, 3.4). **Bram Odegaard** is Secretary of Housing and Reception.
+- The Assembly: 75 seats, no majority, presiding officer **Sena Croll** (she). Planning balance only in `POLITICAL-CHARACTER-PLANNING.md` §13; no party names in stories yet. No term starts or position on Argent Ridge consent are established.
 
 **Missing: fill these, labeled as proposed**
-- The sitting Governor and Deputy Governor.
-- The Secretary of Housing and Reception and the people running reception.
-- The Assembly's size, party balance and leaders.
+- The people running reception under Secretary Bram Odegaard.
+- The Assembly's party leaders.
 - Arrivals who have settled and now vote, and the towns that host them.
 - Anything else you find missing in your realm: name it in your notes as a gap, then fill it.

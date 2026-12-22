@@ -34,3 +34,11 @@ Editorial notes for the Arvane records desk. The Central Editor records what was
 - **Edited:** "Month 3" added to the titles so the monthly returns don't read as repeats; dropped the Basis, Location and Date lines (house format); cut "the schedule lists the current number of stalls and the application form" (a list the entry doesn't give); typography.
 - **New canon:** the Westport public market and its market ground west of the municipal office (descriptive).
 - **Next time:** Dune County's winter return can end when the season does; say so in a closing return rather than filing a further readiness return into spring.
+
+## 2026-12-22 — Month 3 batch (inbox `2f9963b5`): 3 of 3 accepted (NRS 397–399)
+
+- **Accepted:** Dune County winter bridge and culvert inspection (NRS-Y14-0309); Westport market-ground maintenance (0310); State Treasurer's Month 3 interest and investment reconciliation (0311). None decides anything.
+- **Worked:** the Treasurer's series moves on with the month, and its figures sum. The Dune County entry is a new series, not the readiness return again.
+- **Edited:** the county is cited to §5.1(a), as its earlier entries are, not §5.1(b); the Treasurer entry follows the wording of NRS-Y14-0138; house format.
+- **Quiet thread accepted:** one Dune County culvert noted for a spring re-inspection.
+- **Next time:** that re-inspection waits for spring runoff, so not this month.

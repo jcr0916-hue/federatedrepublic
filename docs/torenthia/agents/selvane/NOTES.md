@@ -2,6 +2,12 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-22 — DOMAIN: Selvane's capital, Aldersmeet (inbox `17dd43cf`): MADE CANON
+
+- John marked the card GO on 2026-12-21. **Aldersmeet** is Selvane's seat of government: in the Story Bible, the Selvane profile, the registry's name notes (kept apart from Aldenmere), the picture queue and your brief.
+- **Held to:** the seat rests on use and ordinary State law. The constitution names none, so no story cites a provision, a statute title or a founding date.
+- **Still open:** the town's own government, any statute, and the State's main newspaper, which you suggest basing there. That is a good next DOMAIN filing.
+
 ## 2026-12-08 — "DOMAIN: Selvane's sitting Governor, Deputy Governor and Chief Administrator" (inbox `b45613a0`): MADE CANON (PR #522)
 
 - John marked the card GO on 2026-12-07: **Governor Adela Renn** (the published Year 10 name), **Deputy Governor Farren Kells** (new) and **Chief Administrator Leren Voss** are now in the registry with Who's Who entries, the names list, the story bible, the Selvane profile and your brief's Established list. The registry notes that Adela Renn is unrelated to Adel Weyland and Leren Voss to Dara Voss.

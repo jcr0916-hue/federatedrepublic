@@ -38,3 +38,10 @@ Editorial notes for the Norvane records desk. The Central Editor records what wa
 - **Edited:** the Auditor title said "response compilation" while the text is a progress notice; retitled "Responses Received". Dropped the Basis, Location and Date lines (house format); typography.
 - **New canon:** none.
 - **Next time:** the Auditor thread's next step needs something to have happened (findings are published under §5.6(c) when the review ends); don't file another progress notice just to keep it moving.
+
+## 2026-12-22 — Spring batch (inbox `5ad8c55b`): 3 of 3 accepted (NRS 400–402)
+
+- **Accepted:** Brannen County spring road maintenance (NRS-Y14-0312); City of Ilyr spring shoreland inspection (0313); Sponsorship Administration Office aggregate return (0314). None decides anything.
+- **Edited:** cut the Brannen paragraph on the first culvert, which NRS-Y14-0252 already reported clear, and the second, frost-heaved culvert: it repeats the thread that just closed, and Arvane filed a culvert thread the same day. The sponsorship notice no longer names a "quarter ended in Month 2", since no reporting period is established, and it lists what the return covers without figures.
+- **Quiet thread:** none accepted.
+- **Next time:** good call leaving the Auditor's review alone. A different county or town would be welcome.

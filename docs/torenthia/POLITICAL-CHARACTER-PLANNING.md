@@ -168,3 +168,7 @@ John (2026-12-10): "She's a deal maker. We need Thoss stories." Thoss keeps the 
 5. **After the results (M15, A06):** keeping a workable Assembly. The Assembly's party makeup and the shape of her working majority are decided with the election-results planning, not here.
 
 **Guardrails.** The Korda corridor merger began as a **citizen petition** and stays on the economic track; Thoss did not originate it. Kelvant's Governor's office is neutral and has asked for nothing (news 148); keep Kelvant out of the rumor. No new statement, quote or "declined to comment" from Thoss or her office; no promise on behalf of the Senate, Kelvant or the Monitors; no new quotes from named delegates or Assembly members (unnamed nonofficial people only, marked proposed); no party names (the six-party framework is internal). Whether the rumor is true is never settled in print unless John decides it.
+
+## 13. Norvane's Assembly: planning balance
+
+Approved with the Norvane World-building card (John, 2026-12-21). The Norvane Assembly has 75 seats, elected proportionally (State §4.2), and no party holds a majority. Planning figures only, never a published roster: LRP 19, SDA 18, CRM 14, NRP 11, GRA 7, WSP 6. The presiding officer is Sena Croll. Party names stay out of Norvane stories until the voter guide publishes them.

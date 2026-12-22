@@ -34,3 +34,10 @@ Editorial notes for the Selvane records desk. The Central Editor records what wa
 - **Edited:** dropped the Basis, Location and Date lines (house format); trimmed.
 - **New canon:** Ashgrove (Selvane town, name only).
 - **Next time:** the millrace span records and the two remaining assessment sessions are the open steps; one each, as before.
+
+## 2026-12-22 — Month 3 batch (inbox `2ffa77e6`): 2 of 2 accepted (NRS 403–404)
+
+- **Accepted:** Weller County millrace span records (NRS-Y14-0315), which complete the Kelvant Road series; Civil Service Commission results for the Town of Bexley (0316). The triage flag is cleared: the Commission certifies a pool under State §48(c) and appoints no one.
+- **Edited:** cut the line sending the surface wear to "the routine schedule", which contradicted the closing line that no schedule changes; cut a pool validity period "stated in the session notice", which that notice doesn't state.
+- **New canon:** Bexley (Selvane town, name only).
+- **Next time:** one Month 3 assessment session remains. Aldersmeet is now the State capital (2026-12-21), so an ordinary Aldersmeet municipal entry would be welcome.

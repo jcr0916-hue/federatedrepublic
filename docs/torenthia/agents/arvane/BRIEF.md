@@ -33,10 +33,11 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - A Governor (four-year term) and independently elected Attorney General, Secretary of Elections, Treasurer and Controller, none subordinate to the Governor (Article III); a unicameral Assembly of two-year members, at least two per county (§2.2); a Commercial Court (Article IV); an Elections Commission (Article VI).
 - The seat of government is set by law (§10.8): no State capital is established. Westport is the commercial center. Dune County is a published county.
 - The Westport Ledger (Maren Vey) and Westport residents Rin Corliss, Sela Hart and the Drennan family.
-- No sitting Governor, elected officer, Assembly leader or judge is named.
+- Sitting officers (Profile card, approved by John 2026-12-21): **Governor Lianna Ferrow** (she; former Westport commercial litigator, small-office Governor), **Secretary of Elections Odell Vancor** (he; from Dune County) and **State Controller Mirin Vantel** (she; filed as Halder, changed because it is one letter from Halden Rews). No party, term start or election history is established for any of them.
+- No Attorney General, State Treasurer, Assembly leader or judge is named.
 
 **Missing: fill these, labeled as proposed**
-- The sitting Governor and the four independently elected officers, and where they agree or feud.
+- The Attorney General and the State Treasurer, and where the five elected officers agree or feud.
 - The Assembly's size, party balance and leaders.
 - Which city the law names as the seat of government (a proposal John must approve, since §10.8 leaves it to law).
 - Inland Arvane: its counties, towns and politics away from the port.
