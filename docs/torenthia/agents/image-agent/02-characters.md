@@ -298,7 +298,7 @@ Registry pronouns: he (locked 2026-12-22 from the portrait; his bylines use none
 **Prompt block:** a Latino man who appears in his late twenties, short thick curly black hair, light stubble and mustache, dark brown eyes, wearing a blue denim jacket over a gray hoodie, plain neutral gray backdrop.
 
 ### Maren Dael — reporter, The Kellor Courant (Varek)
-Registry pronouns: he (locked 2026-12-22 from the portrait; his bylines use none). Portrait: `Maren-Dael.png` (queue P-074, added 2026-12-22).
+Registry pronouns: he (locked 2026-12-22 from the portrait; his bylines use none). Portrait: `Maren-Dael.png` (queue P-074, added 2026-12-22). **Redo queued as P-119 (2026-12-22): looks too much like Rin Corliss. For the redo follow the queue line, not the block below; the block describes the picture being replaced.**
 **Prompt block:** a white man who appears in his early forties, short tousled light-brown hair, short brown beard, blue eyes, direct gaze, wearing a black crew-neck sweater, plain neutral gray backdrop. Distinct from Maren Vey, and from Rin Corliss: keep the beard brown and the sweater black.
 
 ### Mira Kael — reporter in Rhondel, The Torenthian (eastern lake, Korda, foreign affairs)
@@ -306,7 +306,7 @@ Registry pronouns: she (locked 2026-12-22 from the portrait; her bylines use non
 **Prompt block:** a South Asian woman who appears in her early thirties, very long dark wavy hair over one shoulder, dark brown eyes, level gaze, wearing an olive rain jacket over a black top, plain cool gray backdrop. Distinct from Aleth Fenn.
 
 ### Yena Corran — diplomatic correspondent in Verentum, The Torenthian
-Registry pronouns: he (locked 2026-12-22 from the portrait; his bylines use none). Portrait: `Yena-Corran.png` (queue P-077, added 2026-12-22).
+Registry pronouns: he (locked 2026-12-22 from the portrait; his bylines use none). Portrait: `Yena-Corran.png` (queue P-077, added 2026-12-22). **Redo queued as P-120 (2026-12-22): looks too much like Hesper Dunmore. For the redo follow the queue line, not the block below; the block describes the picture being replaced.**
 **Prompt block:** an East Asian man who appears in his early fifties, neat side-swept graying black hair, dark brown eyes, clean-shaven, faint smile, wearing a dark navy suit jacket over an open-collar white shirt with no tie, plain dark slate backdrop. Distinct from Hesper Dunmore: keep the suit and the dark backdrop.
 
 ### Lena Vale — reporter, The Norvane Ledger

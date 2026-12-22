@@ -14,7 +14,7 @@
 
 ## Remaining
 - Round 3 still has P-082 to P-088 (founding generation) and the places P-089 to P-092. The ballot portraits P-093 to P-118 come first (ballot page live January 4).
-- Two pairs look alike at thumbnail size: Rin Corliss and Maren Dael, Hesper Dunmore and Yena Corran. Added as made; their look-sheets say how to keep them apart.
+- Two pairs look alike at thumbnail size: Rin Corliss and Maren Dael, Hesper Dunmore and Yena Corran. John (2026-12-22) asked for one of each pair to be redone after the ballot portraits: Maren Dael (P-119) and Yena Corran (P-120). The current pictures stay up until the redos arrive.
 - The queue lines for Maren Vey, Mira Kael and Sanne Korbas mentioned a notebook; the pictures have none. Accepted as is.
 
 ## Branch disposition
