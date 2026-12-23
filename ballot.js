@@ -137,7 +137,7 @@
     y -= 18; center('Spring Year 14 Federal Election  \u00b7  Election Day: ' + d.day, 10, 'F1', '0.4 0.4 0.4');
     y -= 22; rule(0.6);
     y -= 18;
-    text('Jurisdiction', M, 8, 'F2', '0.55 0.45 0.2'); text('Assembly district', M + 200, 8, 'F2', '0.55 0.45 0.2'); text('Return number', M + 380, 8, 'F2', '0.55 0.45 0.2');
+    text('Jurisdiction', M, 8, 'F2', '0.54 0.14 0.2'); text('Assembly district', M + 200, 8, 'F2', '0.54 0.14 0.2'); text('Return number', M + 380, 8, 'F2', '0.54 0.14 0.2');
     y -= 14;
     text(d.place + ' (' + d.kind + ')', M, 12, 'F3'); text(d.district, M + 200, 12, 'F3'); text(d.number, M + 380, 12, 'F2');
     y -= 14; rule(0.4, '0.7 0.7 0.7');
@@ -162,7 +162,7 @@
     y = Math.min(y - 24, 120);
     wrap('Reader keepsake from torenthia.org, made ' + d.made + '. This is not an official record and casts no vote. Nothing was sent or stored: this file was made on your own device.', 8.5, W - 2 * M)
       .forEach(function (l) { text(l, M, 8.5, 'F1', '0.4 0.4 0.4'); y -= 12; });
-    ops.push('0.79 0.66 0.3 rg ' + M + ' ' + (M - 8) + ' ' + (W - 2 * M) + ' 3 re f');
+    ops.push('0.54 0.14 0.2 rg ' + M + ' ' + (M - 8) + ' ' + (W - 2 * M) + ' 3 re f');
     var stream = ops.join('\n');
     var objs = [
       '<< /Type /Catalog /Pages 2 0 R >>',
