@@ -16,6 +16,8 @@ John approved the batch ("Otherwise this looks fine"), with no pronouns on the b
 
 **Ballot and guide design (John, 2026-12-20):** no pronouns on the ballot or in the voter guide, and none are set by this batch; the desks' proposed pronouns are dropped (a candidate's pronouns become canon only the usual way, through published text). Instead each candidate gets a **thumbnail portrait** beside their name on the ballot and in the guide, since the reader sees the ballot on screen. The Legat Consul four and Edda Marsh already have portraits; every district and Senate candidate below needs one (picture queue round 4, P-093 to P-118 in `docs/torenthia/agents/image-agent/PICTURE-QUEUE.md`).
 
+**Portraits in (2026-12-23):** all 26 are in `images/`, as `First-Last.png` with a 400 px `First-Last-face.webp` for the thumbnail; look-sheets are in `docs/torenthia/agents/image-agent/02-characters.md`. Halsey Maddox is "she": John kept the portrait and the published stories (news 120, 125, 143) were changed from "he" to match (2026-12-23).
+
 ## Selvane (inbox `4ca163ab`, filed 2026-12-13)
 
 **Featured federal Assembly district: Selvane-3**, single seat (majority ranked choice, §3.2): Weller County, Elm Ford and the Kelvant Road corridor (all in the record: NRS 185, 289, 290; news 027, 029). It is Elin Thoss's former district (news 027, Year 13 Month 5: "Selvane's third district"). Selvane has 35 federal Assembly seats (`_data/stats.js`).
@@ -103,7 +105,7 @@ Eight seats (about a third of 24; two per State, staggered, §3.5). **Locked by 
 
 ## Caldenmere (inbox `12cdfb09`, filed 2026-12-17)
 
-**Featured federal Assembly district: the proposed "Calden Harbor District"**, single seat (majority ranked choice, §3.2): the Calden waterfront, docks, fish-processing plants and boatyards, and the harbor towns east and north of the city. Proposed new places: **Kallow** (east of Calden) and **Bredon** (north). Onna Brell's unnamed harbor town and The Green Ebb café (news 143) fall inside it. News 120 already says Maddox "is one of four candidates in his district", so four is the right number. Caldenmere has 44 federal Assembly seats (`_data/stats.js`).
+**Featured federal Assembly district: the proposed "Calden Harbor District"**, single seat (majority ranked choice, §3.2): the Calden waterfront, docks, fish-processing plants and boatyards, and the harbor towns east and north of the city. Proposed new places: **Kallow** (east of Calden) and **Bredon** (north). Onna Brell's unnamed harbor town and The Green Ebb café (news 143) fall inside it. News 120 already says Maddox "is one of four candidates in her district", so four is the right number. Caldenmere has 44 federal Assembly seats (`_data/stats.js`).
 
 | Candidate | Proposed party | Voter-guide line |
 |---|---|---|

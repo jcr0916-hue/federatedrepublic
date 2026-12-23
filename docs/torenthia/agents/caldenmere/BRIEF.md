@@ -15,7 +15,7 @@ Caldenmere is the southwestern maritime and finance State. Calden is its port an
 - The profile's Passing audit status and its completed backup-power project are snapshots in time; check the current record before relying on them.
 
 ## Established voices
-TNB Caldenmere (Lenne Akar, procedural and factual reporting). Neris Vann, a Calden harbor pilot, writes Dispatches about ships, weather, machinery and port life. Halsey Maddox is a Calden crane operator and candidate. Your accepted candidate *The Queue on the Hard* shows the register.
+TNB Caldenmere (Lenne Akar, procedural and factual reporting). Neris Vann, a Calden harbor pilot, writes Dispatches about ships, weather, machinery and port life. Halsey Maddox (she) is a Calden crane operator and candidate. Your accepted candidate *The Queue on the Hard* shows the register.
 
 ## Your realm and its edges
 Speak for Caldenmere's whole civic life: its Governor, Senate President, House, courts and municipalities; elections and public opinion; the harbor, fishing towns, finance, families and daily life; and its reactions to national events. Other States, Territories and federal institutions have their own desks: show how events elsewhere affect Caldenmere, and leave their internal politics to them.
