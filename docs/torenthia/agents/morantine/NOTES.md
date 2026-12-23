@@ -43,3 +43,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Edited:** added links to NRS 048 and 272; "freezer" in the body is now "refrigerator" to match the opening (the headline keeps "freezer"); Haddow and Holt's quotes split into two paragraphs.
 - **New canon:** Tessom Community Health Clinic; Brita Holt (she, its director); Davin Albery (he, budget liaison in the territorial administration); Wynn Haddow (he, retired teacher in Tessom). All in the cast registry.
 - **Next time:** don't tie the clinic to any allocation or the committee's markup unless a published record does. A natural later beat is the clinic in the committee's illustrations only if NRS 127's illustrations name request age as a factor.
+
+## 2026-12-23 — "The Floor the Committee Put Under the Queue" (inbox `44a825be`): ACCEPTED with edits, staged as news 167
+
+- **Worked:** a real development (NRS 386) meets one specific request, and all three people stay in the voices news 156 gave them. Every effect is conditional, no Morantine figure is derived, and Albery's distinction between a recommendation, a decision and a payment is the clearest line written on this thread.
+- **Corrected:** the deck said the oldest requests go first; the rule is narrower (requests pending over three years, first within their category). The draft left out the other half of what Morantine asked for, so one clause now says the recommendation also adds a recurring service-cost factor. "The illustrations allocate nothing" is wrong, since they show allocation by category; the line now follows NRS 319 §10.
+- **Cut:** "Committees have named the queue before" (nothing on record supports it) and the closing pair "no money has moved, and no timetable has changed". It now ends on the clinic's log. Records are cited by registry reference with links.
+- **New canon:** none.
+- **Next time:** give the refrigerator a rest until a bill or a vote changes something for it. Morantine's own election, or the Territorial Assembly, is the open ground.

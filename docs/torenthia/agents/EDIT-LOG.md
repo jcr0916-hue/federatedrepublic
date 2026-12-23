@@ -39,3 +39,4 @@ The draft is the inbox submission (its JSON, or the story text saved to a file).
 | news 164 · korda · The Correction Window Closes; Korda Keeps Its Tables Local | 431 | 425 | 32 | 26 | 18 | 7% |
 | news 165 · Partisan Media · A Name, and Now a Public Question | 697 | 627 | 103 | 33 | 18 | 10% |
 | news 166 · korda · The Delegates' Work, Whatever Happened in the Corridors | 628 | 645 | 106 | 123 | 41 | 18% |
+| news 167 · morantine · The Floor the Committee Put Under the Queue | 417 | 388 | 83 | 54 | 26 | 17% |
