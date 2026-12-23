@@ -21,6 +21,10 @@
 .bl-places button[aria-pressed="true"]{background:var(--navy);color:#f0ead8;border-color:var(--navy)}
 .bl-kind{font-size:.55rem;opacity:.75;margin-left:.35rem}
 
+.bl-fig{max-width:760px;margin:1.5rem 0 0}
+.bl-fig img{display:block;width:100%;height:auto;border:1px solid var(--border)}
+.bl-fig figcaption{font-size:.8rem;color:var(--muted);line-height:1.5;margin-top:.5rem}
+
 /* candidate cards (guide) */
 .bl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:.8rem;list-style:none;margin:.6rem 0 0;padding:0}
 .bl-card{display:flex;gap:.85rem;align-items:flex-start;background:var(--white);border:1px solid var(--border);padding:.8rem;border-radius:2px}

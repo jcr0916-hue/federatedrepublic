@@ -145,6 +145,40 @@ Registry pronouns: he. Portrait: `Idris-Mevra.png`.
 
 ---
 
+## Founding generation (historical)
+
+Shown as they looked at the founding, in present-day clothes.
+
+### Mira Venn — Commonwealth administrator who chaired much of the merger work
+Registry pronouns: she. Portrait: `Mira-Venn.png` (queue P-082, added 2026-12-23).
+**Prompt block:** a Black woman who appears in her mid fifties, short natural gray-streaked hair, thin round metal-rimmed glasses, dark brown eyes, warm closed-mouth smile, wearing a dark green wool jacket over a cream collared shirt, plain warm gray backdrop. Distinct from Adela Renn: keep the round glasses and the cream shirt.
+
+### Edran Vale — Harren union advocate and founding senator
+Registry pronouns: he. Portrait: `Edran-Vale.png` (queue P-083, added 2026-12-23).
+**Prompt block:** a white man who appears in his early seventies, thick swept-back wavy white hair, heavy brows, lined narrow face, pale blue eyes, stern gaze, wearing a dark suit, white shirt and navy tie, plain dark slate backdrop.
+
+### Tomas Arven — Vardan negotiator and lasting critic of federal concentration
+Registry pronouns: he (locked 2026-12-23). Portrait: `Tomas-Arven.png` (queue P-084, added 2026-12-23).
+**Prompt block:** a Latino man who appears in his late fifties, dark side-swept hair graying at the temples, lean lined face, clean-shaven, brown eyes, skeptical furrowed expression, wearing a charcoal suit jacket over an open-collar light gray shirt with no tie, plain neutral gray backdrop.
+
+### Sela Oran — Calden records specialist who put the National Record System into service
+Registry pronouns: she. Portrait: `Sela-Oran.png` (queue P-085, added 2026-12-23).
+**Prompt block:** an East Asian woman who appears in her early thirties, short black layered hair swept to one side, dark brown eyes, slight closed-mouth smile, wearing a blue knit cardigan over a cream top, plain cool gray backdrop. Distinct from Sela Breck and Sela Hart.
+
+### Anja Serin — former Vardan foreign minister; the first Legat Consul
+Registry pronouns: she (locked 2026-12-23 from the portrait; published text uses none). Portrait: `Anja-Serin.png` (queue P-086, added 2026-12-23).
+**Prompt block:** a South Asian woman who appears in her early sixties, silver hair drawn back into a low chignon, small pearl stud earrings, dark brown eyes, dark brows, composed direct gaze, wearing a navy blazer over a pale gray top, plain dark slate backdrop. Distinct from Ilka Saremi and Mara Drennan: keep the silver chignon and the navy blazer.
+
+### Leva Coren — from Selvane; the first full-authority Civic Consul
+Registry pronouns: he (locked 2026-12-23 from the portrait; The First Twelve Years changed from "her" to match). Portrait: `Leva-Coren.png` (queue P-087, added 2026-12-23).
+**Prompt block:** a Southeast Asian man who appears in his mid forties, short side-swept black hair, clean-shaven, dark brown eyes, calm faint smile, wearing a gray suit, white shirt and light blue tie, plain neutral gray backdrop.
+
+### Ressa Korr — the first Legislative Monitor
+Registry pronouns: he. Portrait: `Ressa-Korr.png` (queue P-088, added 2026-12-23).
+**Prompt block:** a North African man who appears in his late fifties, close-cropped gray hair, dark brows, clean-shaven, brown eyes, steady faint smile, wearing a dark charcoal suit, white shirt and dark teal tie, plain warm brown-gray backdrop.
+
+---
+
 ## State officials
 
 ### Elian Rusk — Governor of Kelvant
@@ -194,6 +228,30 @@ Registry pronouns: he. Portrait: `Oren-Halvek.png` (queue P-034, added 2026-12-1
 ### Aric Vane — Governor of Harren in Year 11 (historical)
 Registry pronouns: he. Portrait: `Aric-Vane.png` (queue P-040, replaced 2026-12-18; the earlier P-035 face looked too much like a real politician and is gone). Keep him distinct from Elian Rusk and from any real public figure.
 **Prompt block:** a Southeast Asian man who appears in his early fifties, short black hair swept back and graying at the temples, a short neat salt-and-pepper beard and mustache, dark brown eyes, steady direct gaze with a faint closed-mouth smile, wearing a charcoal suit, a light blue shirt and a dark green tie, plain warm gray backdrop.
+
+### Lianna Ferrow — Governor of Arvane
+Registry pronouns: she. Portrait: `Lianna-Ferrow.png` (queue P-121, added 2026-12-23).
+**Prompt block:** a South Asian woman who appears in her early fifties, thick shoulder-length black hair with a wide gray streak at the front, small gold hoop earrings, dark brown eyes, composed faint smile, wearing a charcoal blazer over a pale blue open-collar blouse, plain warm gray backdrop.
+
+### Odell Vancor — Secretary of Elections of Arvane
+Registry pronouns: he. Portrait: `Odell-Vancor.png` (queue P-122, added 2026-12-23).
+**Prompt block:** a Black man who appears in his mid sixties, bald, short white beard, thin round wire-rimmed glasses, brown eyes, calm faint smile, wearing a brown herringbone tweed jacket over an open-collar cream shirt with no tie, plain neutral gray backdrop. Distinct from Dunn Erest and Kester Dray: keep the wire glasses, white beard and tweed.
+
+### Mirin Vantel — State Controller of Arvane
+Registry pronouns: she. Portrait: `Mirin-Vantel.png` (queue P-123, added 2026-12-23).
+**Prompt block:** a white woman who appears in her late thirties, short tousled dark auburn hair, black rectangular glasses, gray-green eyes, light freckles, level gaze, wearing a plain black blazer over a heather-gray top, plain dark slate backdrop.
+
+### Verity Marwell — Governor of Norvane
+Registry pronouns: she. Portrait: `Verity-Marwell.png` (queue P-124, added 2026-12-23).
+**Prompt block:** a Latina woman who appears in her late forties, dark brown hair pulled back in a low knot, weathered lightly freckled skin, dark brown eyes, serious unsmiling gaze, wearing a navy wool coat with a wide collar over a gray ribbed sweater, plain cool gray backdrop. Distinct from Rilla Wexler and Dessa Orin: keep the wool coat and gray sweater.
+
+### Emrys Teague — Deputy Governor of Norvane
+Registry pronouns: he. Portrait: `Emrys-Teague.png` (queue P-125, added 2026-12-23).
+**Prompt block:** a white man who appears in his mid fifties, short reddish-brown hair receding at the temples, trimmed red beard going gray at the chin, blue-gray eyes, ruddy freckled skin, wearing an olive cotton jacket over an open-collar light blue shirt, plain warm gray backdrop. Distinct from Rin Corliss: keep the graying chin, the olive jacket and the collared shirt.
+
+### Sena Croll — presiding officer of the Norvane Assembly
+Registry pronouns: she. Portrait: `Sena-Croll.png` (queue P-126, added 2026-12-23).
+**Prompt block:** an East Asian woman who appears in her early sixties, straight silver hair to just below the chin with a center part, dark brown eyes, composed gaze, wearing a burgundy blazer over a charcoal top, plain neutral gray backdrop. Distinct from Sora Iver: keep the all-silver hair and the burgundy blazer.
 
 ### Mael Tarrow — Kelvant State senator, lakeshore border district
 Registry pronouns: he (locked 2026-12-22 from the portrait; news 148 uses none). Portrait: `Mael-Tarrow.png` (queue P-065, added 2026-12-22).
@@ -298,16 +356,16 @@ Registry pronouns: he (locked 2026-12-22 from the portrait; his bylines use none
 **Prompt block:** a Latino man who appears in his late twenties, short thick curly black hair, light stubble and mustache, dark brown eyes, wearing a blue denim jacket over a gray hoodie, plain neutral gray backdrop.
 
 ### Maren Dael — reporter, The Kellor Courant (Varek)
-Registry pronouns: he (locked 2026-12-22 from the portrait; his bylines use none). Portrait: `Maren-Dael.png` (queue P-074, added 2026-12-22). **Redo queued as P-119 (2026-12-22): looks too much like Rin Corliss. For the redo follow the queue line, not the block below; the block describes the picture being replaced.**
-**Prompt block:** a white man who appears in his early forties, short tousled light-brown hair, short brown beard, blue eyes, direct gaze, wearing a black crew-neck sweater, plain neutral gray backdrop. Distinct from Maren Vey, and from Rin Corliss: keep the beard brown and the sweater black.
+Registry pronouns: he (locked 2026-12-22 from the portrait; his bylines use none). Portrait: `Maren-Dael.png` (redo, queue P-119, 2026-12-23; replaced the P-074 picture, which looked too much like Rin Corliss).
+**Prompt block:** a Black man who appears in his early forties, long black locs tied back behind the shoulders, clean-shaven, thin round metal-rimmed glasses, dark brown eyes, faint closed-mouth smile, wearing a rust-orange crew-neck sweater over a white collared shirt, plain warm gray backdrop. Distinct from Kalle Orris and Selden Marek: keep the tied-back locs, the round glasses and the rust sweater.
 
 ### Mira Kael — reporter in Rhondel, The Torenthian (eastern lake, Korda, foreign affairs)
 Registry pronouns: she (locked 2026-12-22 from the portrait; her bylines use none). Portrait: `Mira-Kael.png` (queue P-076, added 2026-12-22).
 **Prompt block:** a South Asian woman who appears in her early thirties, very long dark wavy hair over one shoulder, dark brown eyes, level gaze, wearing an olive rain jacket over a black top, plain cool gray backdrop. Distinct from Aleth Fenn.
 
 ### Yena Corran — diplomatic correspondent in Verentum, The Torenthian
-Registry pronouns: he (locked 2026-12-22 from the portrait; his bylines use none). Portrait: `Yena-Corran.png` (queue P-077, added 2026-12-22). **Redo queued as P-120 (2026-12-22): looks too much like Hesper Dunmore. For the redo follow the queue line, not the block below; the block describes the picture being replaced.**
-**Prompt block:** an East Asian man who appears in his early fifties, neat side-swept graying black hair, dark brown eyes, clean-shaven, faint smile, wearing a dark navy suit jacket over an open-collar white shirt with no tie, plain dark slate backdrop. Distinct from Hesper Dunmore: keep the suit and the dark backdrop.
+Registry pronouns: he (locked 2026-12-22 from the portrait; his bylines use none). Portrait: `Yena-Corran.png` (redo, queue P-120, 2026-12-23; replaced the P-077 picture, which looked too much like Hesper Dunmore).
+**Prompt block:** a Pacific Islander man who appears in his early fifties, broad face, shaved head, short gray goatee with a darker mustache, black rectangular glasses, dark brown eyes, faint smile, wearing a light gray suit, white shirt and burgundy tie, plain dark slate backdrop. Distinct from Neris Vann and Elian Rusk.
 
 ### Lena Vale — reporter, The Norvane Ledger
 Registry pronouns: she (locked 2026-12-22 from the portrait; her bylines use none). Portrait: `Lena-Vale.png` (queue P-079, added 2026-12-22).
@@ -396,7 +454,7 @@ Registry pronouns: she. Portrait: `Tova-Ferrin.png` (queue P-053, added 2026-12-
 
 ### Rin Corliss — Westport chandlery owner, Arvane
 Registry pronouns: he (from published text, news 134). Portrait: `Rin-Corliss.png` (queue P-055, added 2026-12-22).
-**Prompt block:** a white man who appears in his mid forties, short tousled sandy-brown hair, full short red-brown beard, blue-gray eyes, ruddy freckled skin, wearing a navy ribbed fisherman's sweater, plain cool gray backdrop. Distinct from Maren Dael: keep the red beard, the ruddy skin and the navy ribbed sweater.
+**Prompt block:** a white man who appears in his mid forties, short tousled sandy-brown hair, full short red-brown beard, blue-gray eyes, ruddy freckled skin, wearing a navy ribbed fisherman's sweater, plain cool gray backdrop.
 
 ### Sela Hart — clinic courier on the Ostara–Westport ferry run, Arvane
 Registry pronouns: she (from published text, news 134). Portrait: `Sela-Hart.png` (queue P-056, added 2026-12-22).
@@ -416,7 +474,7 @@ Registry pronouns: she. Portrait: `Tove-Merral.png` (queue P-061, added 2026-12-
 
 ### Hesper Dunmore — Lendower resident, Rhovane
 Registry pronouns: he. Portrait: `Hesper-Dunmore.png` (queue P-062, added 2026-12-22).
-**Prompt block:** an East Asian man who appears in his late forties, short black hair graying at the sides, dark brown eyes, clean-shaven, neutral expression, wearing a charcoal wool overshirt over a white t-shirt, plain cool gray backdrop. Distinct from Yena Corran: keep the overshirt and t-shirt and the light backdrop.
+**Prompt block:** an East Asian man who appears in his late forties, short black hair graying at the sides, dark brown eyes, clean-shaven, neutral expression, wearing a charcoal wool overshirt over a white t-shirt, plain cool gray backdrop.
 
 ### Halle Rourke — lakeshore resident of Lendower, Rhovane
 Registry pronouns: she (locked 2026-12-22 from the portrait; news 158 uses none). Portrait: `Halle-Rourke.png` (queue P-063, added 2026-12-22).
@@ -546,30 +604,7 @@ Six portrait files were deleted from the library on the editor's direction (Nov 
 
 Every other registry person (for example most local Dispatch voices off the Who's Who chart) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file. A line in the editor's picture queue (IDs like P-001) counts as that description and as approval to design the person.
 
-### Queued for a first portrait (round 3, P-041 to P-088, added 2026-12-19)
-
-P-041 to P-050 were made 2026-12-20; their look-sheets are above (Sela Breck under Press, the rest under Dispatch voices). P-051 to P-081 were made 2026-12-22; their look-sheets are above too, with the reporters under Press, the Kelvant and Varek officials under State officials, Adel Weyland under Federal officials, and the rest under Dispatch voices.
-
-These Who's Who people have no portrait yet. Each has a queue line, which is the editor's description and approval to design them. The planned look below is a suggestion, not canon; once the portrait is made, replace the entry with a full look-sheet (prompt block read from the portrait) and move it to its group above. Published text describes none of these faces, so nothing here can contradict the record. Pronouns marked "picture decides" are recorded from the finished portrait.
-
-- **Mira Venn** (P-082, `Mira-Venn.png`). Commonwealth administrator who chaired much of the merger work; Republic. Registry pronouns: she. Planned look: Black woman, mid 50s, short natural gray-streaked hair, round glasses, dark green jacket, warm gray backdrop.
-- **Edran Vale** (P-083, `Edran-Vale.png`). Harren figure in the union decision; a founding senator; Republic. Registry pronouns: he. Planned look: white man, early 70s, white hair, heavy brows, dark suit and tie, dark slate backdrop.
-- **Tomas Arven** (P-084, `Tomas-Arven.png`). Vardan negotiator and lasting critic of federal concentration; Republic. Registry pronouns: he. Planned look: Latino man, late 50s, dark hair graying, skeptical expression, charcoal suit, no tie, neutral gray backdrop.
-- **Sela Oran** (P-085, `Sela-Oran.png`). Calden records specialist who put the National Record System into service; Republic. Registry pronouns: she. Planned look: East Asian woman, early 30s, short black hair, cardigan over a plain top, cool gray backdrop.
-- **Anja Serin** (P-086, `Anja-Serin.png`). Former Vardan foreign minister; the first Legat Consul; Republic. Registry pronouns: none yet (picture decides). Planned look: South Asian woman, early 60s, silver hair in a chignon, formal navy jacket, dark slate backdrop.
-- **Leva Coren** (P-087, `Leva-Coren.png`). From Selvane; the first full-authority Civic Consul; Republic. Registry pronouns: none yet (picture decides). Planned look: Southeast Asian man, mid 40s, short black hair, gray suit, light blue tie, neutral gray backdrop.
-- **Ressa Korr** (P-088, `Ressa-Korr.png`). The first Legislative Monitor; Republic. Registry pronouns: he. Planned look: North African man, late 50s, close-cropped gray hair, dark suit, warm gray backdrop.
-
-### Queued for a first portrait (round 5, P-121 to P-126, added 2026-12-22)
-
-State officers approved by John on 2026-12-21. The planned looks are suggestions, not canon; replace each entry with a full look-sheet under State officials once the portrait is made.
-
-- **Lianna Ferrow** (P-121, `Lianna-Ferrow.png`). Governor of Arvane, former Westport commercial litigator. Registry pronouns: she. Planned look: South Asian woman, early 50s, shoulder-length black hair with a gray streak, charcoal blazer, pale blue blouse, warm gray backdrop.
-- **Odell Vancor** (P-122, `Odell-Vancor.png`). Secretary of Elections of Arvane, career elections administrator. Registry pronouns: he. Planned look: Black man, mid 60s, bald, short white beard, wire-rimmed glasses, brown tweed jacket, no tie, neutral gray backdrop.
-- **Mirin Vantel** (P-123, `Mirin-Vantel.png`). State Controller of Arvane, accountant. Registry pronouns: she. Planned look: white woman, late 30s, short auburn hair, dark-framed glasses, plain black jacket, dark slate backdrop.
-- **Verity Marwell** (P-124, `Verity-Marwell.png`). Governor of Norvane, career administrator from Ilyr. Registry pronouns: she. Planned look: Latina woman, late 40s, dark hair pulled back, weathered look, navy wool coat over a gray sweater, cool gray backdrop.
-- **Emrys Teague** (P-125, `Emrys-Teague.png`). Deputy Governor of Norvane, former county administrator. Registry pronouns: he. Planned look: white man, mid 50s, reddish hair going gray, trimmed beard, olive jacket, open collar, warm gray backdrop.
-- **Sena Croll** (P-126, `Sena-Croll.png`). presiding officer of the Norvane Assembly. Registry pronouns: she. Planned look: East Asian woman, early 60s, chin-length silver hair, burgundy jacket, neutral gray backdrop.
+Every person on the Who's Who chart has a portrait as of 2026-12-23. The round 3 and round 5 queue entries that stood here are finished; their look-sheets are in the groups above.
 
 ## When the editor asks for "a person" with no name
 
