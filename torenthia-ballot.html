@@ -29,25 +29,29 @@
     <ul class="bl-places" aria-label="Choose a State or Territory">
       {% for p in ballot.places %}<li id="{{ p.id }}"><button type="button" data-pick="{{ p.id }}" aria-pressed="false" aria-controls="bl-paper-{{ p.id }}">{{ p.name }}<span class="bl-kind">{{ p.kind }}</span></button></li>{% endfor %}
     </ul>
-    <p class="bl-meta">The sample covers four places the newsroom follows closely. Every voter sees the Legat Consul race and the Executive Monitor vote; the Assembly and Senate contests depend on where you live.</p>
+    <p class="bl-meta">The sample covers five places the newsroom follows closely. Every voter sees the Legat Consul race and the Executive Monitor vote; the Assembly and Senate contests depend on where you live.</p>
 
     <form id="bl-ballot" onsubmit="return false">
-    {% for p in ballot.places %}
-    <section class="bl-paper" id="bl-paper-{{ p.id }}" data-place-ballot="{{ p.id }}" data-place-name="{{ p.name }}" data-place-kind="{{ p.kind }}" data-district="{{ p.assembly.district }}" hidden aria-label="Ballot for {{ p.name }}">
+    {% for p in ballot.places %}{% set asmName = p.assembly.district or p.corridor %}
+    <section class="bl-paper" id="bl-paper-{{ p.id }}" data-place-ballot="{{ p.id }}" data-place-name="{{ p.name }}" data-place-kind="{{ p.kind }}" data-district="{{ asmName }}" hidden aria-label="Ballot for {{ p.name }}">
       <div class="bl-paper-head">
         <div class="bl-eye">Elections Panel of the Federated Republic</div>
-        <p><strong>Official sample ballot · {{ p.name }} · {{ p.assembly.district }}</strong></p>
+        <p><strong>Official sample ballot · {{ p.name }} · {{ asmName }}</strong></p>
         <p>Spring Year 14 federal election · Election Day {{ ballot.electionDay }}</p>
       </div>
 
       <div data-shared-slot></div>
 
+      {% if p.assembly.candidates | length %}
       <div class="bl-contest" data-contest data-kind="rank" data-title="Federal Assembly: {{ p.assembly.district }}" data-sub="{{ p.assembly.seats }} seat{% if p.assembly.seats > 1 %}s, proportional ranked choice{% else %}, majority ranked choice{% endif %}">
         <fieldset><legend>Federal Assembly: {{ p.assembly.district }}</legend>
         <p class="bl-how">{% if p.assembly.seats > 1 %}{{ p.assembly.seats }} seats.{% else %}One seat.{% endif %} Rank as many or as few candidates as you wish, one rank per candidate.</p>
         {% for c in p.assembly.candidates %}{{ rankRow(c, p.assembly.candidates | length, p.id + '-asm') }}{% endfor %}
         </fieldset>
       </div>
+      {% else %}
+      <p class="bl-how" style="margin-top:1rem">{{ p.assembly.pending }}</p>
+      {% endif %}
 
       {% if p.senate %}
       <div class="bl-contest" data-contest data-kind="rank" data-title="Federal Senate: {{ p.name }}" data-sub="One seat, majority ranked choice">
@@ -58,6 +62,18 @@
       </div>
       {% else %}
       <p class="bl-how" style="margin-top:1rem">{{ p.noSenate }}</p>
+      {% endif %}
+
+      {% if p.referendum and p.referendum.question %}{% set rf = p.referendum %}
+      <div class="bl-contest" data-contest data-kind="choice" data-title="{{ rf.title }}" data-sub="Ratification question ({{ rf.record }})" data-question="{{ rf.question }}" data-options="{{ rf.choices | join('|') }}">
+        <fieldset><legend>{{ rf.title }}</legend>
+        <p class="bl-how">{{ rf.question }}</p>
+        <div class="bl-choice" role="radiogroup" aria-label="{{ rf.title }}">
+          {% for o in rf.choices %}<label><input type="radio" name="{{ p.id }}-question" value="{{ o }}"> {{ o }}</label>
+          {% endfor %}
+        </div>
+        </fieldset>
+      </div>
       {% endif %}
     </section>
     {% endfor %}

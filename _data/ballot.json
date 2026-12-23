@@ -1,5 +1,5 @@
 {
-  "about": "Reader ballot and voter guide for the spring Year 14 federal election (STORY-CLOCK M16 to M19). Contests and candidates come from the M16 batch John approved on 2026-12-20 (docs/torenthia/agents/election-tracker/M16-BALLOT.md). No pronouns on the ballot or in the guide (John, 2026-12-20); a portrait thumbnail stands beside each name. Contest order and ranking instructions follow the Elections Panel's ballot form (NRS 408, NRS-Y14-0320). The pages open to readers on opensOn and the ballot closes after closesAfter (both checked in the reader's browser; add ?preview to see them early).",
+  "about": "Reader ballot and voter guide for the spring Year 14 federal election (STORY-CLOCK M16 to M19). Contests and candidates come from the M16 batch John approved on 2026-12-20 (docs/torenthia/agents/election-tracker/M16-BALLOT.md). No pronouns on the ballot or in the guide (John, 2026-12-20); a portrait thumbnail stands beside each name. Contest order and ranking instructions follow the Elections Panel's ballot form (NRS 408, NRS-Y14-0320). The pages open to readers on opensOn and the ballot closes after closesAfter (both checked in the reader's browser; add ?preview to see them early). Korda (added 2026-12-23, John): the merger question shows only once places.korda.referendum.question and .record are filled from the Elections Panel record (STORY-CLOCK M20); until then the guide says it is not yet set. If M20 misses January 13 the vote moves after the election: delete the referendum block. The northern-corridor Assembly contest shows once its candidates are approved.",
   "opensOn": "2027-01-04",
   "closesAfter": "2027-01-20",
   "electionDay": "Year 14, Month 3, Day 24",
@@ -123,6 +123,37 @@
         ]
       },
       "stateContests": []
+    },
+    {
+      "id": "korda",
+      "name": "Korda",
+      "kind": "Territory",
+      "url": "territory-korda.html",
+      "intro": "The southeastern lake-shore Territory. This sample is for a voter in the northern corridor, where the Convention has proposed a merger with Kelvant.",
+      "corridor": "Northern corridor",
+      "assembly": {
+        "district": null,
+        "seats": 1,
+        "area": "",
+        "status": "",
+        "candidates": [],
+        "pending": "Candidates for the Assembly in Korda's northern corridor are not listed in this sample yet."
+      },
+      "senate": null,
+      "noSenate": "Korda is a Territory and has no federal senators under its present status, so no Senate contest appears.",
+      "stateContests": [],
+      "referendum": {
+        "title": "Northern corridor: merger with Kelvant",
+        "question": null,
+        "record": null,
+        "choices": [
+          "Approve",
+          "Reject"
+        ],
+        "background": "Korda's Territory Convention adopted the Northern Lake Settlement 28–5 (NRS-Y13-0750). It proposes that three northern-corridor districts, LC-N1 (Varenne Station), LC-N2 (Upper Lake Road) and LC-N3 (North Freight Landing), merge with the State of Kelvant. The voters of those districts must ratify it: at least 60% of votes cast in favor, with at least half of eligible voters taking part (§15.4). The rest of Korda would continue as a Territory.",
+        "pending": "The Elections Panel has not yet set who votes on the merger, the question or the date. If the question is placed on this ballot, it will appear here.",
+        "after": "A yes vote moves no border by itself. A 30-day challenge period, Kelvant's own approval, a joint Legislative and Judicial Monitor assessment and Senate ratification would follow."
+      }
     }
   ]
 }
