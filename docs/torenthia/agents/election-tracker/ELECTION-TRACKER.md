@@ -10,7 +10,7 @@ The living file for the Republic's election package. It records **only what has 
 - **Electoral period and Election Day (NRS 302):** the spring Year 14 federal electoral period is opened by the Panel's notice; Election Day is **Year 14, Month 3, Day 24**. The notice prescribes no ballot form, casting method, polling hours or counting procedure.
 - **Ballot order (NRS 325, NRS-Y14-0237; published):** the Panel records that the public lot under its published standards was held and fixes the Legat Consul order: **1. Tobias Vael, 2. Pell Sandris, 3. Seren Mak, 4. Ines Carrow.** Legat Consul contest only; no ballot form, casting method, polling hours, count or other contest's order. Before it, a working worksheet at the Panel's counter listed the four above a blank "Order" column (news 150). Order is not a preference or a forecast: never write it as one.
 - **Ballot form (NRS 408, NRS-Y14-0320; staged December 23):** one ballot per voter: Legat Consul (ranked, in the lot's order); Executive Monitor General confirmation (Edda Marsh, Confirm or Reject); the voter's Assembly district (ranked, with its number of seats); the Senate seat where one is contested (ranked). Rank as many or as few as wished, one rank per candidate. A numbered return slip shows no votes. No polling hours, casting method, count date, counting procedure, or order of Assembly or Senate names.
-- **Outcome:** none. No desk proposes or implies a winner; the Central Editor and John decide.
+- **Outcome:** none. No desk proposes or implies a winner in a story; the assigned election reads (M18) and the count (M19) settle the results (John, 2026-12-16 and 2026-12-23).
 
 ## Legat Consul race
 
@@ -74,4 +74,4 @@ Added November 19, 2026 from a conversation between John and the Central Editor.
 - The ballot-order lot, with the Panel as the actor.
 - Electoral-finance mechanics under §8.1 using the contribution records.
 - How the Lake Varda conference and the Korda settlement shape the campaigns.
-- Certification procedure, after the vote, held until the Central Editor and John decide the outcome.
+- Certification procedure, after the vote, held until the count (M19) settles the results.
