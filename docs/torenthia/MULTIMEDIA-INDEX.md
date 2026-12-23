@@ -118,13 +118,23 @@ All seven are 560×420 (4:3) with explicit dimensions — a consistent, well-for
 | `images/senate-chamber.png` | PNG | 2.06 | No indexed match | Federal Senate chamber; **HOLD** |
 | `images/council-of-ministers-meetingroom.png` | PNG | 1.81 | No indexed match | Executive meeting room; **HOLD** + verify the "Council of Ministers" term against constitutional text |
 
-### Cityscapes, landscapes and places (22)
+### Federal institutions and election (4), added 2026-12-23
+
+| Path | Format | Size | Status | Use / note |
+| --- | --- | ---: | --- | --- |
+| `images/assembly-chamber.png` | PNG | 2.71 | Known | Assembly chamber, Verentum; master. `torenthia.html` visual tour uses `assembly-chamber.webp`. Replaces the held `torenthia-assembly-chamber.png` |
+| `images/senate-chamber-modern.png` | PNG | 2.60 | Known | Senate chamber, Verentum; master. `torenthia.html` visual tour uses `senate-chamber-modern.webp`. Replaces the held `senate-chamber.png` |
+| `images/supreme-court-courtroom.png` | PNG | 2.48 | Known | Supreme Court courtroom, Verentum; master. `torenthia.html` visual tour uses `supreme-court-courtroom.webp` |
+| `images/polling-room.png` | PNG | 2.00 | Known | Polling room; master. `torenthia-voter-guide.html` uses `polling-room.webp`; also meant for the results page |
+
+### Cityscapes, landscapes and places (23)
 
 | Path | Format | Size | Status | Use / note |
 | --- | --- | ---: | --- | --- |
 | `images/rhondel-cityscape.png` | PNG | 2.74 | Known | Master. Pages use `rhondel-cityscape.webp` (0.21 MiB, same pixels) since 2026-12-17: `torenthia.html` visual tour and lead file, Kelvant page |
 | `images/varek-mountain-landscape.png` | PNG | 2.99 | Known | Master. Pages use `varek-mountain-landscape.webp` (0.25 MiB) since 2026-12-17: `torenthia.html` visual tour, Varek page |
 | `images/lake-varda-crossing.png` | PNG | 1.76 | Known | Master. Pages use `lake-varda-crossing.webp` (0.04 MiB) since 2026-12-17: `torenthia.html` visual tour, Lake Varda dossier; draft PR #369 |
+| `images/aldersmeet-street-level.png` | PNG | 2.90 | Known | Aldersmeet, capital of Selvane; master. The Selvane page uses `aldersmeet-street-level.webp` (added 2026-12-23) |
 | State and Territory place photos (10) | PNG masters | ~3 each | Known | Since 2026-12-20 pages use same-size WebP copies (0.2-0.3 MiB each): `corindal-border-farmland`, `ilyr-lakeshore`, `selvane-bridge-town`, `hadrin-civic-quarter`, `verdmont-mountain-coast`, `reedford-cityscape`, `morantine-tessom-road`, `westport-freight-terminal`, `korda-varenne-station`, `rhovane-lendower-shore`; PNG masters kept |
 | `images/ostara-card.webp` | WEBP | 0.08 | Known | `torenthia.html` visual tour (Solara/Ostara); draft PR #368; 560×420 |
 | `verentum-four-founders-card.webp` (repo root) | WEBP | 0.31 | Known | `torenthia.html` visual tour + `torenthia/news/torenthia-news-071.html`; THE Verentum image. Older `verentum.png`, `verentum-card.webp`, `verentum-civic-campus-card.webp` removed 2026-12-16 (John); **1400×788 (16:9 outlier)** |

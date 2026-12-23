@@ -13,7 +13,7 @@ For any place, the editor can attach the existing image to the chat. When attach
 ### Verentum
 - **Canon:** a deliberately modern, purpose-built federal capital that grew around its capital district. A functioning city, not an old core. Named districts in the record include the South Loop.
 - **Keep:** planned avenues, restrained modern civic architecture, trees, river, hills, warm evening light.
-- **Avoid:** old-world towers, steamships, medieval streets, domes that read as a famous real capital. No Assembly or Senate interior except queue items P-090 and P-091.
+- **Avoid:** old-world towers, steamships, medieval streets, domes that read as a famous real capital. For the Assembly and Senate rooms see Government interiors below.
 - **Main image (editor, 2026-12-16):** `verentum-four-founders-card.webp` (repo root, 1400x788, live on the Torenthia home page) — the Four Founders flag on a pole in the foreground, a long boulevard lined with Four Founders banners running to a domed Assembly building, modern stone and glass civic buildings, a river with arched bridges on the left, the wider modern city and green hills behind, clear daylight. This is THE wide Verentum view and the reference for any Verentum picture. Do not make a second wide view that could disagree with it. The older Verentum files (`verentum.png`, `verentum-card.webp`, `verentum-civic-campus-card.webp`) were removed 2026-12-16 so they can't be mistaken for canon.
 
 ## States and cities
@@ -75,7 +75,8 @@ For any place, the editor can attach the existing image to the chat. When attach
 - **Avoid:** maps, district lines, audit or election imagery.
 
 ### Aldersmeet (capital of Selvane)
-- **Existing images:** none yet (queue P-127).
+- **Existing image:** `aldersmeet-street-level.png` (queue P-127, added 2026-12-23; on the Selvane page) — a sunny morning street corner: an open-sided timber and steel grain market with sacks, crates and white delivery trucks, a plain three-story tan-brick and concrete civic block beside it, red-brick storefronts, a low concrete bridge over a river, farm hills behind, a few people walking.
+- **Keep:** the market and the civic block side by side, the river bridge, ordinary scale.
 - **What it is:** a working market town where the old west–east and north–south roads meet at the river; Selvane's seat of government by use and ordinary State law (John, 2026-12-21). The grain market, county offices and State buildings share the same streets.
 - **Avoid:** a monumental capitol, a dome, or any resemblance to Verentum or Terenne. The name is close to Aldenmere, a different State.
 
@@ -137,8 +138,18 @@ For any place, the editor can attach the existing image to the chat. When attach
 
 ## Institutions
 
-### Government interiors (on hold)
-Existing images: `senate-chamber.png` (a round paneled chamber with dark wood desks), `torenthia-assembly-chamber.png` (a large tiered hall with wood benches and flags), `council-of-ministers-meetingroom.png` (a modern boardroom with a long table and wall display). They are on hold and are not reused as reference. Replacements queued 2026-12-19 (editor's direction): `assembly-chamber.png` (P-090, a large modern hemicycle for several hundred members), `senate-chamber-modern.png` (P-091, a much smaller horseshoe of desks, same materials; canon fixes no seat counts) and `supreme-court-courtroom.png` (P-092, raised curved bench with nine chairs). All three are modern rooms built within the last 12 years, with screens at the front and tablets or computers at the desks, never the look of a real legislature or court, and no national symbol but the Four Founders flag. The Council of Ministers room stays on hold. A polling room (P-089) is queued for the election pages.
+### Government interiors
+Three modern rooms made as one building family, added 2026-12-23 (on the Torenthia home page rail). Shared look: pale stone front wall, vertical warm-oak slats at the sides, a white layered ceiling with curved light strips, tall windows onto trees and low modern buildings, gray carpet, dark blue-gray chairs, two large blank blue screens. No seal, no flag, no people.
+- **Assembly chamber:** `assembly-chamber.png` (queue P-090) — a large hemicycle of curved oak desks in many rows with a tablet and microphone at each seat, a raised presiding dais and a small lectern, public galleries at both sides.
+- **Senate chamber:** `senate-chamber-modern.png` (queue P-091) — a much smaller room: a two-row horseshoe of desks facing one presiding desk.
+- **Supreme Court courtroom:** `supreme-court-courtroom.png` (queue P-092) — a raised curved bench with nine chairs, two counsel tables with laptops, a glass rail and public seating.
+- **Captions:** state no seat count for either chamber; canon fixes none.
+- **Keep:** the shared materials, light and blank screens. **Avoid:** the look of a real legislature or court, any national symbol but the Four Founders flag.
+- **Still on hold, never reference:** the old `senate-chamber.png`, `torenthia-assembly-chamber.png` and `council-of-ministers-meetingroom.png`. The Council of Ministers room has no replacement; do not make one.
+
+### Polling room
+- **Existing image:** `polling-room.png` (queue P-089, added 2026-12-23; on the voter guide) — a school gym in daylight: a poll worker with a tablet at a folding table, white three-sided booths with voters seen from behind, a locked gray ballot box in front, a basketball hoop and blue wall pads.
+- **Keep:** ordinary community space, paper ballots, unposed voters. **Avoid:** readable signs, tallies, results.
 
 ### The seal
 `seal.png` (and its card, `seal-card.webp`; the favicons and `apple-touch-icon.png` are cut from it). Adopted 2026-12-01: a tan dachshund on a green hill under a plain sky, inside a teal ring reading "THE FEDERATED REPUBLIC" with cream laurels. No motto. Transparent outside the circle. `seal.svg` is not this seal: it is a generic placeholder emblem. `seal-watermark.png` shows the retired node-network seal (motto "IN APERTO, IN PERPETUUM"), archived as `images/archive/seal-network-2026-11.png`. Never regenerate or approximate.
