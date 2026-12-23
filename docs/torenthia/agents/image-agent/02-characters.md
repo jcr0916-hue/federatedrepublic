@@ -430,6 +430,114 @@ Registry pronouns: she (locked 2026-12-22 from the portrait; news 162 uses none)
 Registry pronouns: she (locked 2026-12-22 from the portrait; news 158 uses none). Portrait: `Joleen-Darv.png` (queue P-075, added 2026-12-22).
 **Prompt block:** a white woman who appears in her mid seventies, short white curls, pale blue eyes, deeply lined freckled face, warm slight smile, chin resting lightly on one hand with a plain ring, wearing a blue-gray cardigan over a cream, navy and red plaid shirt, plain warm gray backdrop.
 
+## Ballot candidates (spring Year 14)
+
+The 26 district and Senate candidates on the reader ballot (queue P-093 to P-118, added 2026-12-23; race, party and guide line are in `election-tracker/M16-BALLOT.md`). **No pronouns are recorded from these portraits, and the ballot and voter guide show none (John, 2026-12-20).** "Man" and "woman" in a prompt block describe only how the picture looks, so the face can be repeated; they are not canon, so do not state a gender in a caption. Where a published story already uses a pronoun, the entry says so.
+
+### Veris Mellen — Selvane-3 candidate
+Pronouns: none recorded. Portrait: `Veris-Mellen.png` (queue P-093, added 2026-12-23).
+**Prompt block:** a South Asian man who appears in his mid fifties, short wavy graying black hair, thick dark brows, dark brown eyes, clean-shaven, faint smile, wearing a brown corduroy jacket over an open-collar slate-blue shirt, plain cool gray backdrop.
+
+### Aldo Prent — Selvane-3 candidate
+Pronouns: none recorded. Portrait: `Aldo-Prent.png` (queue P-094, added 2026-12-23).
+**Prompt block:** a Black woman who appears in her late thirties, short curly black hair parted at the side, brown eyes, slight smile, small gold hoop earrings, wearing a burgundy knit cardigan over an open-collar cream shirt, plain neutral gray backdrop.
+
+### Jena Corbe — Selvane-3 candidate
+Pronouns: none recorded. Portrait: `Jena-Corbe.png` (queue P-095, added 2026-12-23).
+**Prompt block:** a white woman who appears in her mid thirties, straight copper-red bob, green eyes, light freckles, thin round metal-rimmed glasses, wearing a charcoal blazer over a teal-green collared shirt, plain neutral gray backdrop.
+
+### Seth Arland — Selvane-3 candidate
+Pronouns: none recorded. Portrait: `Seth-Arland.png` (queue P-096, added 2026-12-23).
+**Prompt block:** a white man who appears in his late forties, wavy dark-brown hair graying at the temples, full beard going gray at the chin, brown eyes, wearing an olive-brown work jacket with a brown corduroy collar over a blue and tan plaid shirt, plain neutral gray backdrop.
+
+### Fara Ondrell — Selvane-3 candidate
+Pronouns: none recorded. Portrait: `Fara-Ondrell.png` (queue P-097, added 2026-12-23).
+**Prompt block:** a white woman who appears in her mid forties, dark-brown wavy hair with gray strands pinned up loosely with strands falling at the sides, hazel-brown eyes, wearing an olive tweed jacket with a rust and brown plaid scarf, plain neutral gray backdrop.
+
+### Tamsin Hadley — Selvane Senate candidate
+Pronouns: published text uses "she" (Pree Dispatch). Portrait: `Tamsin-Hadley.png` (queue P-098, added 2026-12-23).
+**Prompt block:** an East Asian woman who appears in her early sixties, short swept silver-gray hair, dark brown eyes, small silver hoop earrings, slight smile, wearing a navy blazer over an open-collar cream blouse, plain neutral gray backdrop. Distinct from Sora Iver: keep the short crop and the navy blazer.
+
+### Sera Lant — Selvane Senate candidate
+Pronouns: none recorded. Portrait: `Sera-Lant.png` (queue P-099, added 2026-12-23).
+**Prompt block:** a Latino man who appears in his early thirties, short thick straight black hair, dark brown eyes, clean-shaven, warm slight smile, wearing a mustard crew-neck sweater over a white collared shirt, plain neutral gray backdrop.
+
+### Dunn Erest — Selvane Senate candidate
+Pronouns: none recorded. Portrait: `Dunn-Erest.png` (queue P-100, added 2026-12-23).
+**Prompt block:** a Black man who appears in his late fifties, shaved head, clean-shaven, thin dark rectangular half-rim glasses, brown eyes, wearing a charcoal suit, pale blue shirt and burgundy tie, plain neutral gray backdrop. Distinct from Selden Marek: keep the tie and the gray backdrop.
+
+### Halis Ashby — Selvane Senate candidate
+Pronouns: none recorded. Portrait: `Halis-Ashby.png` (queue P-101, added 2026-12-23).
+**Prompt block:** a white woman who appears in her late twenties, short tousled platinum-blonde pixie cut, blue eyes, rosy round face, slight smile, wearing a rust-orange ribbed crew-neck sweater, plain neutral gray backdrop.
+
+### Renna Ostrow — Orath, Dorven seat candidate
+Pronouns: published text uses "she" (news 116). Portrait: `Renna-Ostrow.png` (queue P-102, added 2026-12-23).
+**Prompt block:** a Pacific Islander woman who appears in her late forties, long wavy black hair with gray at the front swept over one shoulder, dark brown eyes, slight smile, wearing a plum blazer over a light gray top, plain neutral gray backdrop.
+
+### Dev Marrick — Orath, Dorven seat candidate
+Pronouns: published text uses "he" (news 116). Portrait: `Dev-Marrick.png` (queue P-103, added 2026-12-23).
+**Prompt block:** a South Asian man who appears in his early forties, short curly black hair, receding hairline, thick black mustache, dark brown eyes, wearing a dark olive-gray wool jacket over an open-collar pale blue checked shirt, plain neutral gray backdrop.
+
+### Fenwick Lund — Orath, Dorven seat candidate
+Pronouns: published text uses "he" (news 116). Portrait: `Fenwick-Lund.png` (queue P-104, added 2026-12-23).
+**Prompt block:** a white man who appears in his early seventies, side-swept white hair, white brows, ruddy broad face, slight smile, wearing a dark green cardigan over an open-collar cream button-down shirt, plain warm gray backdrop.
+
+### Aldis Merrin — Orath Senate candidate
+Pronouns: none recorded. Portrait: `Aldis-Merrin.png` (queue P-105, added 2026-12-23).
+**Prompt block:** a Black woman who appears in her mid fifties, short natural black hair graying at the sides, oval tortoiseshell glasses, gold hoop earrings, brown eyes, wearing a slate-blue blazer over an open-collar cream blouse, plain neutral gray backdrop.
+
+### Wynne Larken — Orath Senate candidate
+Pronouns: none recorded. Portrait: `Wynne-Larken.png` (queue P-106, added 2026-12-23).
+**Prompt block:** a white woman who appears in her early forties, thick shoulder-length curly auburn-brown hair with a center part, brown eyes, slight smile, wearing a dark teal crew-neck sweater over a cream collared shirt, plain warm gray backdrop. Distinct from Maren Vey: keep the hair auburn-brown and the teal sweater.
+
+### Brennick Shaw — Orath Senate candidate
+Pronouns: none recorded. Portrait: `Brennick-Shaw.png` (queue P-107, added 2026-12-23).
+**Prompt block:** an East Asian man who appears in his late thirties, tousled black hair falling over the forehead, dark brown eyes, clean-shaven, wearing a dark brown jacket over a slate-blue crew-neck T-shirt, plain neutral gray backdrop.
+
+### Ilka Saremi — Solara, Ostara district candidate
+Pronouns: none recorded. Portrait: `Ilka-Saremi.png` (queue P-108, added 2026-12-23).
+**Prompt block:** a Middle Eastern woman who appears in her early fifties, short wavy black hair streaked with gray, dark brown eyes, small gold stud earrings, wearing a charcoal blazer over a mustard band-collar blouse, plain dark slate backdrop.
+
+### Anse Dorvallo — Solara, Ostara district candidate
+Pronouns: published text uses "he" (news 119). Portrait: `Anse-Dorvallo.png` (queue P-109, added 2026-12-23).
+**Prompt block:** a Latino man who appears in his early fifties, slicked-back graying dark hair, gray goatee and mustache, brown eyes, wearing a navy blazer over an open-collar lavender shirt, plain warm gray backdrop.
+
+### Mira Tollan — Solara, Ostara district candidate
+Pronouns: none recorded. Portrait: `Mira-Tollan.png` (queue P-110, added 2026-12-23).
+**Prompt block:** a woman of mixed background who appears in her early thirties, dark-brown curly hair in a low side ponytail with loose curls at the face, light brown freckled skin, hazel eyes, wearing a burgundy wool blazer over a gray top, plain pale warm gray backdrop. Distinct from Ysolde Hollin.
+
+### Joss Brenner — Solara, Ostara district candidate
+Pronouns: none recorded. Portrait: `Joss-Brenner.png` (queue P-111, added 2026-12-23).
+**Prompt block:** a white man who appears in his mid fifties, thinning reddish-brown hair graying at the sides, sandy mustache, blue-gray eyes, freckled weathered skin, wearing a navy quarter-zip sweater over a pale gray collared shirt, plain cool gray backdrop.
+
+### Teo Varrin — Solara, Ostara district candidate
+Pronouns: none recorded. Portrait: `Teo-Varrin.png` (queue P-112, added 2026-12-23).
+**Prompt block:** a Black man who appears in his late twenties, short black hair with faded sides, short chin beard, dark brown eyes, slight smile, wearing a dark olive overshirt over a cream T-shirt, plain warm gray backdrop.
+
+### Halsey Maddox — Caldenmere, Calden Harbor district candidate
+Pronouns: published text uses "she" (news 120, 125, 143; changed from "he" 2026-12-23 when John kept this portrait). Portrait: `Halsey-Maddox.png` (queue P-113, added 2026-12-23).
+**Prompt block:** a white woman who appears in her mid forties, straight light-brown chin-length bob, gray-green eyes, lightly weathered freckled skin, wearing a blue denim work jacket over a taupe T-shirt, plain neutral gray backdrop.
+
+### Cordel Wainwright — Caldenmere, Calden Harbor district candidate
+Pronouns: none recorded. Portrait: `Cordel-Wainwright.png` (queue P-114, added 2026-12-23).
+**Prompt block:** a South Asian man who appears in his early sixties, wavy gray hair, thin round dark-rimmed glasses, clean-shaven round face, wearing a navy suit, pale gray shirt and burgundy tie, plain warm gray backdrop. Distinct from Bren Aldane: keep him clean-shaven, in suit and tie.
+
+### Hester Tarrant — Caldenmere, Calden Harbor district candidate
+Pronouns: none recorded. Portrait: `Hester-Tarrant.png` (queue P-115, added 2026-12-23).
+**Prompt block:** a Southeast Asian woman who appears in her mid sixties, chin-length wavy gray hair, dark brown eyes, sun-weathered skin, wearing a navy knit cardigan over a rust collared shirt, plain warm gray-brown backdrop.
+
+### Jonas Welby — Caldenmere, Calden Harbor district candidate
+Pronouns: none recorded. Portrait: `Jonas-Welby.png` (queue P-116, added 2026-12-23).
+**Prompt block:** a Middle Eastern man who appears in his early forties, short curly black hair, full black beard graying at the chin, heavy dark brows, brown eyes, wearing a charcoal shawl-collar cardigan over an open-collar chambray shirt, plain neutral gray backdrop.
+
+### Linnea Stanmore — Caldenmere Senate candidate
+Pronouns: none recorded. Portrait: `Linnea-Stanmore.png` (queue P-117, added 2026-12-23).
+**Prompt block:** a South Asian woman who appears in her mid thirties, long straight black hair with a center part, thin dark rectangular glasses, dark brown eyes, wearing an olive-gray blazer over a cream top, plain neutral gray backdrop.
+
+### Kester Dray — Caldenmere Senate candidate
+Pronouns: none recorded. Portrait: `Kester-Dray.png` (queue P-118, added 2026-12-23).
+**Prompt block:** a Black man who appears in his late fifties, close-cropped gray hair, full short gray-white beard, brown eyes, freckled weathered skin, wearing a navy canvas work jacket over a brick-red collared shirt, plain neutral gray backdrop.
+
 ## Removed portraits
 
 Six portrait files were deleted from the library on the editor's direction (Nov 29, PR #437): the five that belonged to no registry entry (Halden Rews, Ivenne Casta, Nadia Sorrel, Renata Kell, Thomas Verel) and the file for the removed character Rosalind Kade. Halden Rews and Nadia Sorrel were registered on Dec 5 and their portraits were restored on Dec 17 (look-sheets above). Do not look for, describe or recreate the other four. **Rosalind Kade stays on the avoid list:** the name must never appear. The civics teacher is Maren Sollis.

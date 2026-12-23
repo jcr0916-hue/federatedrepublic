@@ -189,12 +189,12 @@ Sollis’s recurring students: **Deva**, **Orren**, and **Tor**.
 
 ### Spring Year 14 ballot: featured contests (approved by John 2026-12-20; unpublished)
 
-Approved for the reader ballot and voter guide; the full lines, parties and editor's checks are in `docs/torenthia/agents/election-tracker/M16-BALLOT.md`. No pronouns are set by this approval, and the ballot and guide show none (a thumbnail portrait instead). A name becomes published only when a record or story uses it.
+Approved for the reader ballot and voter guide; the full lines, parties and editor's checks are in `docs/torenthia/agents/election-tracker/M16-BALLOT.md`. No pronouns are set by this approval, and the ballot and guide show none (a thumbnail portrait instead). All 26 candidate portraits are in `images/` (2026-12-23). A name becomes published only when a record or story uses it.
 
 - **Selvane-3** (open seat; Greer Oakhurst not standing): Veris Mellen (LRP), Aldo Prent (SDA), Jena Corbe (GRA), Seth Arland (NRP), Fara Ondrell (independent). **Selvane Senate** (open, incumbent at the two-term limit): Tamsin Hadley (LRP), Sera Lant (SDA), Dunn Erest (NRP), Halis Ashby (GRA).
 - **Orath, Dorven seat:** Renna Ostrow (incumbent, LRP), Dev Marrick (GRA), Fenwick Lund (independent). **Orath Senate:** Aldis Merrin (CRM), Wynne Larken (WSP), Brennick Shaw (NRP).
 - **Solara, Ostara district** (three seats, proportional RCV): Ilka Saremi (incumbent, SDA), Anse Dorvallo (LRP), Mira Tollan (GRA), Joss Brenner (NRP), Teo Varrin (WSP).
-- **Caldenmere, Calden Harbor district:** Halsey Maddox (WSP), Cordel Wainwright (LRP), Hester Tarrant (GRA), Jonas Welby (independent). **Caldenmere Senate** (open: Aldous Fenn term-limited): Linnea Stanmore (LRP), Kester Dray (SDA).
+- **Caldenmere, Calden Harbor district:** Halsey Maddox (WSP; published as "she" since 2026-12-23), Cordel Wainwright (LRP), Hester Tarrant (GRA), Jonas Welby (independent). **Caldenmere Senate** (open: Aldous Fenn term-limited): Linnea Stanmore (LRP), Kester Dray (SDA).
 - **Kelvant State races** (approved by John 2026-12-21; State ballot, unpublished; Kelvant is not a reader-ballot place). **Lorvale North, State Assembly:** Revan Holler (SDA), Cess Birchall (CRM), Owen Coyle (independent), Tessa Gower (LRP). **Lorvale Shore, State Senate:** Eldra Quill (WSP), Darrin Colter (NRP), Linus Meade (GRA). Both districts are in Lorvale County.
 - **Year 15 Senate class** (eight seats): Selvane, Corindal (not contested), Harren (Tobias Vael's seat, up while he runs for Legat Consul), Caldenmere, Varek, Orath, Kelvant, Rhovane. Unpublished until a Panel record states it.
 - **Parties:** the six-party framework (LRP, CRM, SDA, NRP, WSP, GRA; POLITICAL-CHARACTER-PLANNING §2) may now appear in the voter guide.

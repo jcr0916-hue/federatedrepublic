@@ -10,7 +10,7 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Cut:** the sentence on the State Election Office (it runs State and municipal elections, §7.3, and had no work to do in a federal campaign story).
 - **New canon:** Jace Talver (secretary of a dockworkers' local), Onna Brell (fish-processing plant worker, harbor town outside Calden), The Green Ebb (café near the Calden terminal).
 - **For John:** published NRS 105 names a "Calden Harbor Authority" (winter pilotage tariff), while the State constitution (§6.4) and this story use the Calden Port Authority. Resolved 2026-11-30 (editor): NRS 105 now names the Calden Port Authority.
-- **Next time:** Maddox has had two stories. Leave him until something changes in his race; try another Caldenmere subject (the House of Districts, the High Chancery, the Port Authority's own business).
+- **Next time:** Maddox has had two stories. Leave her until something changes in her race; try another Caldenmere subject (the House of Districts, the High Chancery, the Port Authority's own business).
 
 ## 2026-12-03 — State test pitch round (inbox `53088cc0`; idea, held for the 2026-12-07 board)
 
