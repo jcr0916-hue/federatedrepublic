@@ -67,6 +67,13 @@
   // ---- read the marks -------------------------------------------------------
   function readContest(el) {
     var out = { title: el.getAttribute('data-title'), sub: el.getAttribute('data-sub') || '', kind: el.getAttribute('data-kind'), marks: [] };
+    if (out.kind === 'choice') {
+      var q = el.querySelector('input:checked');
+      out.marks.push(q ? q.value : 'No mark');
+      out.question = el.getAttribute('data-question');
+      out.options = el.getAttribute('data-options').split('|');
+      return out;
+    }
     if (out.kind === 'confirm') {
       var c = el.querySelector('input:checked');
       out.marks.push(c ? c.value : 'No mark');
@@ -87,7 +94,7 @@
     var sheet = document.querySelector('[data-place-ballot="' + current + '"]');
     var contests = [].map.call(document.querySelectorAll('[data-shared] [data-contest]'), readContest)
       .concat([].filter.call(sheet.querySelectorAll('[data-contest]'), function (el) { return !el.closest('[data-shared]'); }).map(readContest));
-    var blank = contests.every(function (c) { return c.kind === 'confirm' ? c.marks[0] === 'No mark' : !c.marks.length; });
+    var blank = contests.every(function (c) { return c.kind === 'confirm' || c.kind === 'choice' ? c.marks[0] === 'No mark' : !c.marks.length; });
     if (blank) { status('Your ballot is empty. Mark at least one contest first.'); return; }
     var no = 'Y14-' + String(Math.floor(Math.random() * 900000) + 100000);
     var pdf = makeReturn({
@@ -148,6 +155,14 @@
         y -= 18; text(c.nominee, M + 12, 11, 'F3');
         ['Confirm', 'Reject'].forEach(function (opt, i) {
           var x = M + 260 + i * 110; box(x, y - 3, 11, 11);
+          if (c.marks[0] === opt) text('X', x + 2.5, 10, 'F2');
+          text(opt, x + 18, 11, 'F1');
+        });
+      } else if (c.kind === 'choice') {
+        wrap(c.question, 10, W - 2 * M - 24).forEach(function (l) { y -= 14; text(l, M + 12, 10, 'F3'); });
+        y -= 20;
+        c.options.forEach(function (opt, i) {
+          var x = M + 12 + i * 110; box(x, y - 3, 11, 11);
           if (c.marks[0] === opt) text('X', x + 2.5, 10, 'F2');
           text(opt, x + 18, 11, 'F1');
         });

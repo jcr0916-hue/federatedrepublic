@@ -163,3 +163,7 @@ John (2026-12-20) asked each State desk to decide whether its State elections co
 | Lorvale Shore, State Senate | Linus Meade (filed as Corin) | GRA | Shoreline conservation coordinator; the lake's ecology |
 
 Renamed by the editor under John's standing permission (2026-12-17): Harlow is one letter from Marlow (Rhovane), Coss from Voss, Corin from Corwin Hale, and Evan from Revan in the same race.
+
+## Korda northern corridor (M16-K, assigned 2026-12-23; not filed)
+
+Korda joined the reader ballot on 2026-12-23 (John). The Korda desk proposes the corridor's federal Assembly district and candidates (M16-K in its ASSIGNMENTS); record the filing here for the Central Editor's name check, then John approves the names before they go into `_data/ballot.json`. No Senate contest (Territory). The merger question comes from M20, not from this batch.
