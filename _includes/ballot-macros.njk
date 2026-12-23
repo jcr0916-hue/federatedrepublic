@@ -1,0 +1,25 @@
+{# Shared pieces for the reader ballot and voter guide (data: _data/ballot.json). #}
+{% macro slug(name) %}{{ name | replace(" ", "-") }}{% endmacro %}
+{% macro party(id) %}{% for p in ballot.parties %}{% if p.id == id %}<span class="bl-party def" tabindex="0" role="button" aria-expanded="false" data-term="{{ p.name }}{% if p.id != 'IND' %} ({{ p.id }}){% endif %}">{{ p.id if p.id != 'IND' else 'Independent' }}<span class="def-pop" role="tooltip">{{ p.popup }}</span></span>{% endif %}{% endfor %}{% endmacro %}
+{% macro partyName(id) %}{% for p in ballot.parties %}{% if p.id == id %}{{ p.id if p.id != 'IND' else 'Independent' }}{% endif %}{% endfor %}{% endmacro %}
+{% macro head(title, description) %}
+  <meta charset="UTF-8">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>{{ title }} — Federated Republic of Torenthia</title>
+  <meta name="description" content="{{ description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Jost:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="glossary-pop.css">
+  <link rel="stylesheet" href="ballot.css">
+  <script>document.documentElement.classList.add('bl-js')</script>
+{% endmacro %}
+{% macro gates() %}
+  <div class="bl-gate" id="bl-gate-soon" hidden><strong>Opens January 4</strong>The sample ballot and voter guide for the spring Year 14 federal election open to readers on January 4.</div>
+  <div class="bl-gate" id="bl-gate-closed" hidden><strong>The polls have closed</strong>Election Day has passed. Results follow from the Elections Panel.<br><a href="torenthia-voter-guide.html">The voter guide is still open</a>.</div>
+{% endmacro %}

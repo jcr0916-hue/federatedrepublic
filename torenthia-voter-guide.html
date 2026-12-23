@@ -1,0 +1,119 @@
+{% import "ballot-macros.njk" as b with context %}<!DOCTYPE html>
+<html lang="en">
+<head>
+{{ b.head("Voter guide: spring Year 14 federal election", "Who is on the ballot in Selvane, Orath, Solara and Caldenmere for the spring Year 14 federal election, with the Legat Consul race, the Executive Monitor confirmation and what each party stands for.") }}
+</head>
+<body>
+  <a href="#main-content" class="skip-nav">Skip to main content</a>
+  {% include "nav.njk" %}
+  <div data-ballot-page data-opens="{{ ballot.opensOn }}" data-closes="">
+  <div class="bl-preview" id="bl-preview" hidden>Preview: readers see this page from {{ ballot.opensOn }}</div>
+  <div class="bl-hero">
+    <div class="bl-hero-inner">
+      <div class="bl-eye">Spring Year 14 federal election · Election Day {{ ballot.electionDay }}</div>
+      <h1 class="bl-title">Voter guide</h1>
+      <p class="bl-sub">Who is on the ballot, and what they stand for, in four places the newsroom follows closely: Selvane, Orath, Solara and Caldenmere. Every voter in the Republic also chooses a Legat Consul and votes on the Executive Monitor nominee. Tap a party for what it stands for. When you're ready, <a href="torenthia-ballot.html" data-keep-preview>fill in a sample ballot</a>.</p>
+    </div>
+  </div>
+  <main class="bl-main" id="main-content">
+    {{ b.gates() }}
+    <div id="bl-body">
+    <ul class="bl-places" aria-label="Jump to a place">
+      <li><a href="#everyone">Every ballot</a></li>
+      {% for p in ballot.places %}<li><a href="#{{ p.id }}">{{ p.name }}<span class="bl-kind">{{ p.kind }}</span></a></li>{% endfor %}
+      <li><a href="#parties">The parties</a></li>
+    </ul>
+
+    <h2 id="everyone">On every ballot</h2>
+    <p class="bl-lede">All voters, in every State and Territory, see these two contests.</p>
+
+    {% set lc = ballot.national.legatConsul %}
+    <h3>{{ lc.title }}</h3>
+    <p class="bl-meta">{{ lc.rule }} {{ lc.order }}</p>
+    <ul class="bl-grid">
+      {% for c in lc.candidates %}
+      <li class="bl-card">
+        <img class="bl-face" src="{{ b.slug(c.name) | trim }}-face.webp" alt="Portrait of {{ c.name }}" width="72" height="72" loading="lazy" decoding="async">
+        <div><p class="bl-name"><a href="torenthia-person-{{ c.id }}.html">{{ c.name }}</a></p>
+        <div class="bl-tags"><span class="bl-badge">Ballot position {{ loop.index }}</span></div>
+        <p class="bl-line">{{ c.line }}</p></div>
+      </li>
+      {% endfor %}
+    </ul>
+
+    {% set em = ballot.national.executiveMonitor %}
+    <h3>{{ em.title }}</h3>
+    <p class="bl-meta">{{ em.rule }}</p>
+    <ul class="bl-grid">
+      <li class="bl-card">
+        <img class="bl-face" src="{{ b.slug(em.nominee.name) | trim }}-face.webp" alt="Portrait of {{ em.nominee.name }}" width="72" height="72" loading="lazy" decoding="async">
+        <div><p class="bl-name"><a href="torenthia-person-{{ em.nominee.id }}.html">{{ em.nominee.name }}</a></p>
+        <div class="bl-tags"><span class="bl-badge">Nominee</span></div>
+        <p class="bl-line">{{ em.nominee.line }}</p></div>
+      </li>
+    </ul>
+
+    {% for p in ballot.places %}
+    <h2 id="{{ p.id }}">{{ p.name }} <span class="bl-kind">{{ p.kind }}</span></h2>
+    <p class="bl-lede">{{ p.intro }} <a href="{{ p.url }}">About {{ p.name }} &rarr;</a></p>
+
+    <h3>Federal Assembly: {{ p.assembly.district }}</h3>
+    <p class="bl-meta">{{ p.assembly.area }} {{ p.assembly.status }} {% if p.assembly.seats > 1 %}Voters rank the candidates, and the {{ p.assembly.seats }} seats are filled by proportional ranked choice.{% else %}Voters rank the candidates; the winner needs a majority after preferences are counted.{% endif %}</p>
+    <ul class="bl-grid">
+      {% for c in p.assembly.candidates %}
+      <li class="bl-card">
+        <img class="bl-face" src="{{ b.slug(c.name) | trim }}-face.webp" alt="Portrait of {{ c.name }}" width="72" height="72" loading="lazy" decoding="async">
+        <div><p class="bl-name">{{ c.name }}</p>
+        <div class="bl-tags">{{ b.party(c.party) }}{% if c.incumbent %}<span class="bl-badge">Incumbent</span>{% endif %}</div>
+        <p class="bl-line">{{ c.line }}</p></div>
+      </li>
+      {% endfor %}
+    </ul>
+
+    {% if p.senate %}
+    <h3>Federal Senate: {{ p.name }}</h3>
+    <p class="bl-meta">{{ p.senate.status }} Voters rank the candidates; the winner needs a majority after preferences are counted.</p>
+    <ul class="bl-grid">
+      {% for c in p.senate.candidates %}
+      <li class="bl-card">
+        <img class="bl-face" src="{{ b.slug(c.name) | trim }}-face.webp" alt="Portrait of {{ c.name }}" width="72" height="72" loading="lazy" decoding="async">
+        <div><p class="bl-name">{{ c.name }}</p>
+        <div class="bl-tags">{{ b.party(c.party) }}</div>
+        <p class="bl-line">{{ c.line }}</p></div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% elif p.noSenate %}<p class="bl-meta">{{ p.noSenate }}</p>{% endif %}
+
+    {% for sc in p.stateContests %}
+    <h3>{{ p.name }}: {{ sc.title }}</h3>
+    {% if sc.note %}<p class="bl-meta">{{ sc.note }}</p>{% endif %}
+    <ul class="bl-grid">
+      {% for c in sc.candidates %}
+      <li class="bl-card">
+        {% if c.portrait %}<img class="bl-face" src="{{ c.portrait }}" alt="Portrait of {{ c.name }}" width="72" height="72" loading="lazy" decoding="async">{% endif %}
+        <div><p class="bl-name">{{ c.name }}</p>
+        <div class="bl-tags">{{ b.party(c.party) }}</div>
+        <p class="bl-line">{{ c.line }}</p></div>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endfor %}
+    {% endfor %}
+
+    <h2 id="parties">The parties</h2>
+    <p class="bl-lede">Six national parties field most candidates. Regional parties and independents run too.</p>
+    <ul class="bl-key">
+      {% for p in ballot.parties %}<li><strong>{{ p.id if p.id != 'IND' else 'IND' }}</strong>{{ p.name }}. {{ p.popup }}</li>{% endfor %}
+    </ul>
+
+    <p class="bl-note">This guide covers four places only. Every Assembly seat in the Republic is on the ballot, along with a third of the Senate. Candidates are listed in filing order; the Elections Panel's ballot form sets the order on the official ballot. Lines summarize each campaign's own pitch, not an endorsement.</p>
+    </div>
+  </main>
+  </div>
+  {% include "footer.njk" %}
+  <script src="nav.js"></script>
+  <script src="glossary-pop.js" defer></script>
+  <script src="ballot.js" defer></script>
+</body>
+</html>

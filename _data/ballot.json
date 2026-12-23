@@ -1,0 +1,128 @@
+{
+  "about": "Reader ballot and voter guide for the spring Year 14 federal election (STORY-CLOCK M16 to M19). Contests and candidates come from the M16 batch John approved on 2026-12-20 (docs/torenthia/agents/election-tracker/M16-BALLOT.md). No pronouns on the ballot or in the guide (John, 2026-12-20); a portrait thumbnail stands beside each name. Contest order follows the Federal desk's M17 ballot-form assignment until the Panel's record publishes. The pages open to readers on opensOn and the ballot closes after closesAfter (both checked in the reader's browser; add ?preview to see them early).",
+  "opensOn": "2027-01-04",
+  "closesAfter": "2027-01-20",
+  "electionDay": "Year 14, Month 3, Day 24",
+  "parties": [
+    { "id": "LRP", "name": "Liberal Reform Party", "popup": "Broad center: market liberal, fiscally cautious and reform-minded about institutions. It has conservative and progressive wings." },
+    { "id": "CRM", "name": "Civic Renewal Movement", "popup": "Broad center: technocratic reform of institutions, transparency and professional administration." },
+    { "id": "SDA", "name": "Social Democratic Alliance", "popup": "Center-left: public services, labor and social protections." },
+    { "id": "NRP", "name": "National Republican Party", "popup": "Center-right: fiscal discipline, traditional civic conservatism and security." },
+    { "id": "WSP", "name": "Workers' Solidarity Party", "popup": "Democratic socialist: worker participation, cooperatives and labor organizing." },
+    { "id": "GRA", "name": "Green and Regional Alliance", "popup": "Ecology, conservation and regional autonomy, with a strong say for States, Territories and local councils." },
+    { "id": "IND", "name": "Independent", "popup": "Runs without a party. An independent answers to no party caucus in the Assembly or Senate." }
+  ],
+  "national": {
+    "legatConsul": {
+      "title": "Legat Consul",
+      "how": "Rank the candidates in order of preference. Rank as many or as few as you wish, one rank per candidate.",
+      "rule": "To win outright, a candidate needs a national ranked-choice majority and the most first preferences in a majority of the twelve States (§7.1). A national majority of 60% or more waives the State requirement. If no one wins outright, a runoff follows. Territory votes count in the national total but not in the State count.",
+      "order": "Names appear in the order drawn by public lot (NRS 325).",
+      "candidates": [
+        { "name": "Tobias Vael", "id": "tobias-vael", "line": "Senator for Harren. A voice for northern sovereignty; terse and deliberately hard to quote." },
+        { "name": "Pell Sandris", "id": "pell-sandris", "line": "Aldenmere State Assembly member on the Revenue and Infrastructure Committee. Known for detailed policy memos, especially on Korda." },
+        { "name": "Seren Mak", "id": "seren-mak", "line": "Assembly member for Rhovane, in her second term. A forceful campaigner who holds town halls in Vardenmere." },
+        { "name": "Ines Carrow", "id": "ines-carrow", "line": "Director of Foreign Affairs since Year 10 and leader of the Lake Varda delegation. Keeps her office and her campaign separate." }
+      ]
+    },
+    "executiveMonitor": {
+      "title": "Executive Monitor General: confirmation",
+      "how": "Vote Confirm or Reject.",
+      "rule": "Reya Solt's ten-year term ends at the close of this electoral period. The Speakers of both chambers jointly nominated her successor (NRS 369), and the voters confirm or reject the nominee (§9.3). If confirmed, the nominee takes office the moment Solt's term ends.",
+      "nominee": { "name": "Edda Marsh", "id": "edda-marsh", "line": "Career public auditor; her last post was chief examiner in a State audit office. Never elected and never in a party role. The Judicial Monitor found no disqualifying interest in her disclosure record; one item she filed late and corrected herself was lawful (NRS 385)." }
+    }
+  },
+  "places": [
+    {
+      "id": "selvane", "name": "Selvane", "kind": "State", "url": "torenthia-state-selvane.html",
+      "intro": "The central heartland, and Civic Consul Elin Thoss's home State.",
+      "assembly": {
+        "district": "Selvane-3", "seats": 1,
+        "area": "Weller County, Elm Ford and the Kelvant Road corridor. Elin Thoss held this seat before she became Civic Consul.",
+        "status": "Open seat: Assembly member Greer Oakhurst is not standing again.",
+        "candidates": [
+          { "name": "Veris Mellen", "party": "LRP", "line": "Former county bridge engineer in Weller County. Runs on road and bridge upkeep, steady infrastructure funding and open, merit-based hiring for repair crews." },
+          { "name": "Aldo Prent", "party": "SDA", "line": "Public services worker from Elm Ford. Runs on fiscal equalization that reaches small towns and fair pay for career public servants." },
+          { "name": "Jena Corbe", "party": "GRA", "line": "Watershed planner on the Kelvant Road corridor. Runs on water quality, farmland and rivers, and a federal ear for rural districts." },
+          { "name": "Seth Arland", "party": "NRP", "line": "Owns a small road-contracting business. Runs on cost discipline, predictable infrastructure priorities and cutting spending that never reaches the pavement." },
+          { "name": "Fara Ondrell", "party": "IND", "line": "Grain cooperative board member. Runs on direct access to the representative's office, connected towns and farm concerns ahead of party lines." }
+        ]
+      },
+      "senate": {
+        "status": "Open seat: the incumbent has reached the two-term limit.",
+        "candidates": [
+          { "name": "Tamsin Hadley", "party": "LRP", "line": "Former county auditor from the next county over. Runs on continuity, constituent service and Selvane's place in the federal budget." },
+          { "name": "Sera Lant", "party": "SDA", "line": "Teacher from a Weller County town. Runs on public schools, social protections and a Senate that answers to working families." },
+          { "name": "Dunn Erest", "party": "NRP", "line": "Former municipal finance officer. Runs on fiscal discipline, accountable spending and trimming the federal formula." },
+          { "name": "Halis Ashby", "party": "GRA", "line": "Farm conservation advocate. Runs on the environment, rural renewal, and water and soil." }
+        ]
+      },
+      "stateContests": []
+    },
+    {
+      "id": "orath", "name": "Orath", "kind": "State", "url": "torenthia-state-orath.html",
+      "intro": "The agricultural heartland of the eastern interior.",
+      "assembly": {
+        "district": "Dorven District", "seats": 1,
+        "area": "Dorven and the farm townships around it, including Cresswick and parts of Eastmoor and Linden Counties.",
+        "status": "The incumbent, Renna Ostrow, is seeking a third term.",
+        "candidates": [
+          { "name": "Renna Ostrow", "party": "LRP", "incumbent": true, "line": "Kept a grain cooperative's books before the Assembly. Reads federal programs the way local carriers would, and says freight and rural access reach the Assembly through district members." },
+          { "name": "Dev Marrick", "party": "GRA", "line": "County road engineer for eleven years, used to explaining which office owns which ditch. Wants responsibility to arrive with a budget." },
+          { "name": "Fenwick Lund", "party": "IND", "line": "Retired rail dispatcher, thirty years on Orath's rail corridor, on his first run. Treats a schedule as a public promise; takes no position on equalization until the Committee reports." }
+        ]
+      },
+      "senate": {
+        "status": "Orath's seat in the class whose terms end in Year 15.",
+        "candidates": [
+          { "name": "Aldis Merrin", "party": "CRM", "line": "Former Linden County road commissioner. Runs on rural transport and fair cost sharing between the State and its counties." },
+          { "name": "Wynne Larken", "party": "WSP", "line": "Dorven grain co-op board member and rural health outreach worker. Runs on health care and schools across long distances, and drought relief." },
+          { "name": "Brennick Shaw", "party": "NRP", "line": "Cresswick small-business owner and farmer. Runs on fiscal discipline and no unfunded mandates on counties." }
+        ]
+      },
+      "stateContests": []
+    },
+    {
+      "id": "solara", "name": "Solara", "kind": "Territory", "url": "territory-solara.html",
+      "intro": "The island Territory in the Western Sea, on the path to Statehood. Ostara is its ancient capital.",
+      "assembly": {
+        "district": "Ostara district", "seats": 3,
+        "area": "Ostara, its harbor wards and the nearer island settlements on the Ostara–Westport route.",
+        "status": "Three seats, filled by proportional ranked choice. The incumbent, Ilka Saremi, is standing again.",
+        "candidates": [
+          { "name": "Ilka Saremi", "party": "SDA", "incumbent": true, "line": "Runs on dependable ferry and island services, and a steady hand on the Statehood path without promising an audit result." },
+          { "name": "Anse Dorvallo", "party": "LRP", "line": "Ostara waterfront commerce. Runs on port and transport infrastructure that doesn't overpromise, and local fiscal capacity." },
+          { "name": "Mira Tollan", "party": "GRA", "line": "Coastal stewardship. Runs on marine ecology, the working harbor and fishing waters, with decisions made by island councils." },
+          { "name": "Joss Brenner", "party": "NRP", "line": "Runs on maritime safety, clear harbor rules, established island institutions and a close watch on the Territory's budget." },
+          { "name": "Teo Varrin", "party": "WSP", "line": "Runs on ferry and port working conditions, housing for island workers near the terminals, and local services shaped by residents." }
+        ]
+      },
+      "senate": null,
+      "noSenate": "Solara has no Senate seat while it is a Territory, and no territorial contest is on this ballot.",
+      "stateContests": []
+    },
+    {
+      "id": "caldenmere", "name": "Caldenmere", "kind": "State", "url": "torenthia-state-caldenmere.html",
+      "intro": "The harbor State, with the Port of Calden at its heart.",
+      "assembly": {
+        "district": "Calden Harbor District", "seats": 1,
+        "area": "The Calden waterfront, docks, fish-processing plants and boatyards, and the harbor towns of Kallow and Bredon.",
+        "status": "Four candidates for one seat.",
+        "candidates": [
+          { "name": "Halsey Maddox", "party": "WSP", "line": "Crane operator at the Calden terminal, on a first run. Runs on putting the working waterfront on the federal agenda and regular, predictable waterfront hours." },
+          { "name": "Cordel Wainwright", "party": "LRP", "line": "Port-finance and logistics executive, twenty years in cargo. Runs on port competitiveness, predictable tariffs and lower turnaround costs." },
+          { "name": "Hester Tarrant", "party": "GRA", "line": "Former fisher, now on a harbor-town council. Runs on shoreline ecology, services for the fishing towns and caution about port expansion." },
+          { "name": "Jonas Welby", "party": "IND", "line": "Small-boatyard owner and former merchant officer. Runs on harbor working conditions, pilotage costs and Calden's decisions made in Calden." }
+        ]
+      },
+      "senate": {
+        "status": "Open seat: Senator Aldous Fenn has reached the two-term limit.",
+        "candidates": [
+          { "name": "Linnea Stanmore", "party": "LRP", "line": "First run for office. Runs on federal maritime and commerce policy." },
+          { "name": "Kester Dray", "party": "SDA", "line": "Fishing-boat captain and waterfront union representative. Runs on federal attention to working waterfronts." }
+        ]
+      },
+      "stateContests": []
+    }
+  ]
+}
