@@ -40,7 +40,7 @@ The intended package (STORY-STATUS, bundled-ballot guardrail) is Assembly electi
 
 1. ~~The Legat Consul ballot-order lot~~: recorded in NRS 325 (published; milestone M05 done).
 2. ~~The Executive Monitor nominee and the Judicial Monitor's disclosure findings~~: Edda Marsh nominated in NRS 369 (M08) and audited in NRS 385 (M11).
-3. **Approved, not yet published:** the M16 ballot batch (John, 2026-12-20; internal in `M16-BALLOT.md`), including the Year 15 Senate class list (Selvane, Corindal uncontested, Harren, Caldenmere, Varek, Orath, Kelvant, Rhovane). Its candidate and party names become usable only when the voter guide publishes; until then no story uses them.
+3. **Approved, not yet published:** the M16 ballot batch (John, 2026-12-20; internal in `M16-BALLOT.md`), including the Year 15 Senate class list (Selvane, Corindal uncontested, Harren, Caldenmere, Varek, Orath, Kelvant, Rhovane). Its candidate and party names become usable only when the voter guide publishes (built 2026-12-23 as `torenthia-voter-guide.html`, open to readers from January 4); until then no story uses them.
 4. **Ballot form (M17):** not yet prescribed by any record.
 
 Settled by John (2026-12-10): Pell Sandris is an Aldenmere State Assembly member, not a federal Senator. News 123, 150 and 028 were corrected to match.

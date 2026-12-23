@@ -1,0 +1,106 @@
+{% import "ballot-macros.njk" as b with context %}{% macro rankRow(c, n, contestKey) %}
+        <div class="bl-row">
+          <img class="bl-thumb" src="{{ b.slug(c.name) | trim }}-face.webp" alt="" width="48" height="48" loading="lazy" decoding="async">
+          <div class="bl-who"><b id="bl-{{ contestKey }}-{{ b.slug(c.name) | trim }}">{{ c.name }}</b>{% if c.party %}<div class="bl-tags">{{ b.party(c.party) }}{% if c.incumbent %}<span class="bl-badge">Incumbent</span>{% endif %}</div>{% endif %}</div>
+          <select class="bl-rank" data-name="{{ c.name }}" data-party="{{ b.partyName(c.party) | trim if c.party else '' }}" aria-label="Rank for {{ c.name }}">
+            <option value="">Rank</option>{% for i in range(1, n + 1) %}<option value="{{ i }}">{{ i }}{% if i == 1 %}st{% elif i == 2 %}nd{% elif i == 3 %}rd{% else %}th{% endif %} choice</option>{% endfor %}
+          </select>
+        </div>{% endmacro %}<!DOCTYPE html>
+<html lang="en">
+<head>
+{{ b.head("Sample ballot: spring Year 14 federal election", "Fill in the spring Year 14 federal ballot for Selvane, Orath, Solara or Caldenmere and download a keepsake ballot return. Nothing is sent or stored.") }}
+</head>
+<body>
+  <a href="#main-content" class="skip-nav">Skip to main content</a>
+  {% include "nav.njk" %}
+  <div data-ballot-page data-opens="{{ ballot.opensOn }}" data-closes="{{ ballot.closesAfter }}" data-election-day="{{ ballot.electionDay }}">
+  <div class="bl-preview" id="bl-preview" hidden>Preview: readers see this page from {{ ballot.opensOn }}</div>
+  <div class="bl-hero">
+    <div class="bl-hero-inner">
+      <div class="bl-eye">Spring Year 14 federal election · Election Day {{ ballot.electionDay }}</div>
+      <h1 class="bl-title">Cast a sample ballot</h1>
+      <p class="bl-sub">Pick a place, fill in its ballot the way a voter there would, and download a keepsake ballot return. Your choices stay on your device: nothing is sent, counted or stored. Not sure who's who? <a href="torenthia-voter-guide.html" data-keep-preview>Read the voter guide</a>.</p>
+    </div>
+  </div>
+  <main class="bl-main" id="main-content">
+    {{ b.gates() }}
+    <div id="bl-body">
+    <h2 id="pick" style="margin-top:0">1. Choose where you vote</h2>
+    <ul class="bl-places" aria-label="Choose a State or Territory">
+      {% for p in ballot.places %}<li><button type="button" data-pick="{{ p.id }}" aria-pressed="false" aria-controls="bl-paper-{{ p.id }}">{{ p.name }}<span class="bl-kind">{{ p.kind }}</span></button></li>{% endfor %}
+    </ul>
+    <p class="bl-meta">The sample covers four places the newsroom follows closely. Every voter sees the Legat Consul race and the Executive Monitor vote; the Assembly and Senate contests depend on where you live.</p>
+
+    <form id="bl-ballot" onsubmit="return false">
+    {% for p in ballot.places %}
+    <section class="bl-paper" id="bl-paper-{{ p.id }}" data-place-ballot="{{ p.id }}" data-place-name="{{ p.name }}" data-place-kind="{{ p.kind }}" data-district="{{ p.assembly.district }}" hidden aria-label="Ballot for {{ p.name }}">
+      <div class="bl-paper-head">
+        <div class="bl-eye">Elections Panel of the Federated Republic</div>
+        <p><strong>Official sample ballot · {{ p.name }} · {{ p.assembly.district }}</strong></p>
+        <p>Spring Year 14 federal election · Election Day {{ ballot.electionDay }}</p>
+      </div>
+
+      <div data-shared-slot></div>
+
+      <div class="bl-contest" data-contest data-kind="rank" data-title="Federal Assembly: {{ p.assembly.district }}" data-sub="{{ p.assembly.seats }} seat{% if p.assembly.seats > 1 %}s, proportional ranked choice{% else %}, majority ranked choice{% endif %}">
+        <fieldset><legend>Federal Assembly: {{ p.assembly.district }}</legend>
+        <p class="bl-how">{% if p.assembly.seats > 1 %}{{ p.assembly.seats }} seats.{% else %}One seat.{% endif %} Rank as many or as few candidates as you wish, one rank per candidate.</p>
+        {% for c in p.assembly.candidates %}{{ rankRow(c, p.assembly.candidates | length, p.id + '-asm') }}{% endfor %}
+        </fieldset>
+      </div>
+
+      {% if p.senate %}
+      <div class="bl-contest" data-contest data-kind="rank" data-title="Federal Senate: {{ p.name }}" data-sub="One seat, majority ranked choice">
+        <fieldset><legend>Federal Senate: {{ p.name }}</legend>
+        <p class="bl-how">One seat. Rank as many or as few candidates as you wish.</p>
+        {% for c in p.senate.candidates %}{{ rankRow(c, p.senate.candidates | length, p.id + '-sen') }}{% endfor %}
+        </fieldset>
+      </div>
+      {% else %}
+      <p class="bl-how" style="margin-top:1rem">{{ p.noSenate }}</p>
+      {% endif %}
+    </section>
+    {% endfor %}
+
+    {# The two national contests: one copy, moved into the chosen place's ballot by the script below. #}
+    <div data-shared id="bl-shared" hidden>
+      {% set lc = ballot.national.legatConsul %}
+      <div class="bl-contest" data-contest data-kind="rank" data-title="{{ lc.title }}" data-sub="National contest">
+        <fieldset><legend>{{ lc.title }}</legend>
+        <p class="bl-how">{{ lc.how }} {{ lc.order }}</p>
+        {% for c in lc.candidates %}{{ rankRow(c, lc.candidates | length, 'lc') }}{% endfor %}
+        </fieldset>
+      </div>
+      {% set em = ballot.national.executiveMonitor %}
+      <div class="bl-contest" data-contest data-kind="confirm" data-title="{{ em.title }}" data-sub="National confirmation vote (§9.3)" data-nominee="{{ em.nominee.name }}">
+        <fieldset><legend>{{ em.title }}</legend>
+        <p class="bl-how">Shall {{ em.nominee.name }} be confirmed as Executive Monitor General? {{ em.how }}</p>
+        <div class="bl-row" style="border:0">
+          <img class="bl-thumb" src="{{ b.slug(em.nominee.name) | trim }}-face.webp" alt="" width="48" height="48" loading="lazy" decoding="async">
+          <div class="bl-who"><b>{{ em.nominee.name }}</b></div>
+        </div>
+        <div class="bl-choice" role="radiogroup" aria-label="Confirm or reject {{ em.nominee.name }}">
+          <label><input type="radio" name="em-confirm" value="Confirm"> Confirm</label>
+          <label><input type="radio" name="em-confirm" value="Reject"> Reject</label>
+        </div>
+        </fieldset>
+      </div>
+    </div>
+    </form>
+
+    <div class="bl-actions" id="bl-actions" hidden>
+      <button type="button" class="bl-btn" id="bl-pdf">Download my ballot return (PDF)</button>
+      <button type="button" class="bl-btn bl-ghost" id="bl-clear">Clear ballot</button>
+      <span class="bl-status" id="bl-status" role="status" aria-live="polite"></span>
+    </div>
+
+    <p class="bl-note">A reader's sample, not an official ballot: it casts no vote, and nothing you mark leaves your device. Assembly and Senate candidates appear in filing order on this sample; the Legat Consul names follow the order drawn by public lot (NRS 325). The Elections Panel's ballot form governs the real one.</p>
+    </div>
+  </main>
+  </div>
+  {% include "footer.njk" %}
+  <script src="nav.js"></script>
+  <script src="glossary-pop.js" defer></script>
+  <script src="ballot.js" defer></script>
+</body>
+</html>
