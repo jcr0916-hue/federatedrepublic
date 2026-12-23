@@ -27,7 +27,7 @@
     <div id="bl-body">
     <h2 id="pick" style="margin-top:0">1. Choose where you vote</h2>
     <ul class="bl-places" aria-label="Choose a State or Territory">
-      {% for p in ballot.places %}<li><button type="button" data-pick="{{ p.id }}" aria-pressed="false" aria-controls="bl-paper-{{ p.id }}">{{ p.name }}<span class="bl-kind">{{ p.kind }}</span></button></li>{% endfor %}
+      {% for p in ballot.places %}<li id="{{ p.id }}"><button type="button" data-pick="{{ p.id }}" aria-pressed="false" aria-controls="bl-paper-{{ p.id }}">{{ p.name }}<span class="bl-kind">{{ p.kind }}</span></button></li>{% endfor %}
     </ul>
     <p class="bl-meta">The sample covers four places the newsroom follows closely. Every voter sees the Legat Consul race and the Executive Monitor vote; the Assembly and Senate contests depend on where you live.</p>
 
