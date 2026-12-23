@@ -148,6 +148,7 @@ John (2026-12-20) asked each State desk to decide whether its State elections co
 | Merath | No. Month 5 of even-numbered years, a State holiday | Canon (John 2026-12-21, PR #602); no Merath State office on the Month 3 ballot |
 | Kelvant | Yes (State §6.2 leaves the date to law) | Approved by John 2026-12-21 (card `w20261221-kelvant-1`, inbox `56f3d738`); races below |
 | Harren | No, as proposed: Month 5 of even-numbered years (State §6.2(b)) | Filed 2026-12-22 (inbox `db61e7e7`); to John's board Monday, December 28 |
+| Aldenmere | No, as proposed: Month 5 of even-numbered years; the Governor cannot stand in a Legat Consul year (State §2.1(a)) | Filed 2026-12-23 (inbox `b04b4481`); to John's board Monday, December 28 |
 
 **Kelvant State races.** The whole State Assembly (80 seats) and about half the State Senate (40 seats) are up. Governor Elian Rusk and Lieutenant Governor Hollis Grant are mid-term.
 

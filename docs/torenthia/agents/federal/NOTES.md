@@ -101,3 +101,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Corrected:** removed the "Notes for the editor" block from the record body (triage flag); recast the Whereas recitals into NRS 319's shape (filing body line, one paragraph of references, numbered sections) and cited NRS-Y14-0039, -0184 and -0231 by registry reference only, with links; the Monitor line now reuses NRS 319's wording ("no constitutional failure") instead of paraphrasing the certification; "without preventing the recommendation" cut (it implies a vote); member views now name Approach C, as the assignment allowed.
 - **New canon:** the Committee's recommendation (the four elements above). No new names.
 - **Next:** M17 (the Panel's ballot form, due December 23) is now your first open milestone, then M09 (Lake Varda text) and M10 (the equalization bill, introduced as statutory text built on NRS 386, no vote yet).
+
+## 2026-12-23 — MILESTONE M17: Prescribed Form of the Spring Year 14 Federal Ballot (inbox `aff6fa12`): ACCEPTED with edits, staged as NRS 408 (NRS-Y14-0320)
+
+- **Worked:** exactly the assignment: the four contests in the assigned order, plain ranking instructions, a return slip that shows no votes, and no date, method, hours or count. Filed on the due date.
+- **Corrected:** the assigned contest order is not NRS 302's listing order (302 lists the Assembly first), so the record sets its own order and does not claim to follow 302's. "Remains governed by the Panel's published standards" is cut, since no published standard sets hours, method or count; the limits paragraph now just says the record does not set them. It also says it sets no order of names for Assembly or Senate contests, which the draft left open. NRS 116 is cited as NRS-Y14-0028, with links to the four records.
+- **Checked:** §7.2(2), §9.3 and §11.1(2) read as cited; NRS-Y14-0214, -0237 and -0281 are published. The reader ballot already matches the contest order.
+- **New canon:** the ballot form and the numbered return slip. No new names.
+- **Next:** M09 (the Lake Varda text), then M10 (the equalization bill; the assignment is now on your list).

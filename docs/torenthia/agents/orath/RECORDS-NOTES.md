@@ -37,3 +37,11 @@ Editorial notes for the Orath records desk. The Central Editor records what was 
 - **Quiet threads:** Gresham County Road 14 culvert closed (0272). The pending water-transfer application stays pending (0271); still never a Board decision.
 - **New canon:** none.
 - **Next time:** the Records Officer, the Sponsorship Office or a county assembly; Dorven has filed in each of the last two months.
+
+## 2026-12-23 — Orath Month 3 batch (inbox `866026d7`): 3 of 3 accepted (NRS 418–420)
+
+- **Accepted:** Eastmoor County spring road and culvert return (NRS-Y14-0330); Sponsorship Office mobile hours for the next period (0331); Linden County Assembly meeting notice (0332). None decides anything.
+- **Flag cleared:** the Linden County Assembly is the county's own elected body (State §5.2(b)) and already files its notices in the State Record (NRS-Y14-0162).
+- **Edited:** the winter return scheduled two culverts for replacement, which your spring return left out; one clause now keeps them on the next cycle. The clerk's "quarterly" report is cut from Linden's agenda, since it was on last month's. "Direct callers to the federal certification office" is cut (no such referral is on record). The Eastmoor–Linden boundary crossing is cut.
+- **New canon:** none.
+- **Next time:** the Records Officer or a municipality other than Dorven.

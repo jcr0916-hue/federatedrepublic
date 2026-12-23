@@ -37,3 +37,11 @@ Editorial notes for the Kelvant records desk. The Central Editor records what wa
 - **Quiet thread closed:** the repeated recount-equipment verification (0205) closes with a single routine verification (0267).
 - **New canon:** none (the farm road and culvert stay unnamed).
 - **Next time:** the Superintendent's quarterly return or Rhondel Shore Services are the next ordinary steps; keep Lorvale, the shore landings and the settlement out.
+
+## 2026-12-23 — Kelvant Month 3 batch (inbox `424b6fdd`): 3 of 3 accepted (NRS 412–414)
+
+- **Accepted:** Lorvale County petition responses (NRS-Y14-0324); Rhondel Shore Services post-winter maintenance (0325); City of Rhondel landing lamps (0326). None decides anything.
+- **Flags cleared:** the Lorvale entry is a ditch and a handrail, with nothing on boundaries, transfers, the settlement or Kelvant's approval route. State §1.13 petitions are answered by county bodies and published to the State Record, so the level is right.
+- **Edited:** "east of the county offices" and "a cluster of homes" cut (needless location near the corridor); the lamp entry uses the established names North Landing and South Landing; Basis, Location and Date lines dropped.
+- **Quiet thread accepted:** the South Landing fixture, noted for a second look (0326).
+- **Next time:** the last two notes asked you to leave Lorvale and the landings alone, and this batch used both. They passed because they are plain, but give them a rest now and try another county or the Superintendent.

@@ -4,9 +4,7 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-- **State elections on the federal Election Day (title `DOMAIN: <State> State contests on Election Day`, kind `other`, track `idea`). Work this right after any open MILESTONE item.** John (2026-12-20) wants each State to decide this for itself: do your State's own elections coincide with the federal Election Day (Year 14, Month 3, Day 24), or not? Read your State constitution for its election calendar and terms (and anything your published State tests already fixed), then decide. If they coincide, list the State races on your ballot that day (for example Governor, a legislative chamber, State measures) with the seats or offices up and, for any race your State's voters would notice, two to four candidates with one line each and a proposed party. If they don't, say when your State votes and why, in one or two lines. Give no pronouns. Mind what is already settled: Kelvant's Governor is on a Year 8/12/16 cycle (POLITICAL-CHARACTER-PLANNING §11), and Caldenmere's State Senate is appointed for life. End with a `Desk view:`. This goes to the idea board; nothing is canon until approved. (Assigned 2026-12-20 on John's request.)
-
-- **Suggestion (not a firm assignment): a dry election step in Aldenmere.** Aldenmere has had no story in a long stretch and hosts the Panel's Verentum counter (news 150). Now that Election Day is set (NRS 302), a polling-place preparation notice or a practice-ballot session would be a concrete step; it must add something new, not recap NRS 132 or news 150. No ballot form, casting method, hours or counting procedure; Pell Sandris is an Aldenmere State Assembly member (confirmed by John 2026-12-10). A Sandris profile in his home State is an equally good choice: his office can be named now, and his published voice is the substantive Korda memo (news 085). (Suggested by the Central Editor from the Election Tracker, 2026-12-10; Sandris option added 2026-12-14.)
+- **Suggestion (not a firm assignment): a dry election step in Aldenmere.** Aldenmere has had no story in a long stretch and hosts the Panel's Verentum counter (news 150). Now that Election Day is set (NRS 302), a polling-place preparation notice or a practice-ballot session would be a concrete step; it must add something new, not recap NRS 132 or news 150. The ballot form is now prescribed (NRS 408); describe the ballot only as it does, with no casting method, hours or counting procedure; Pell Sandris is an Aldenmere State Assembly member (confirmed by John 2026-12-10). A Sandris profile in his home State is an equally good choice: his office can be named now, and his published voice is the substantive Korda memo (news 085). (Suggested by the Central Editor from the Election Tracker, 2026-12-10; Sandris option added 2026-12-14.)
 
 ## Paused until the election results publish
 
@@ -20,5 +18,6 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
+- State elections on the federal Election Day: filed 2026-12-23 as `b04b4481`; held for John's Monday board, December 28 (see NOTES.md).
 - MILESTONE M18, the election read: filed 2026-12-16 as `dd8761f1`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md).
 - Aldenmere tests 02 and 03, full drafts (GO card `w20261207-aldenmere-1`): filed 2026-12-09 as `6802ea3c`; **approved by John 2026-12-09** and published as tests 02 and 03 (see NOTES.md). Do not refile.
