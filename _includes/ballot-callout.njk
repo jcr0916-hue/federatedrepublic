@@ -1,0 +1,9 @@
+{# Election callout on the four featured places' pages (data: _data/ballot.json).
+   Set ballotPlace to the place's name before including. Stays hidden until the
+   ballot opens; nav.js reveals anything marked data-show-from on that date. #}
+{% for p in ballot.places %}{% if p.name == ballotPlace %}
+<aside class="ballot-callout" data-show-from="{{ ballot.opensOn }}" hidden aria-label="Spring Year 14 federal election in {{ p.name }}" style="max-width:760px;margin:2rem auto;padding:1rem 1.2rem;border:1px solid var(--border);border-left:4px solid var(--navy);background:var(--white)">
+  <p style="margin:0 0 .35rem;font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;color:var(--flag-red,var(--crimson))">Federal election · {{ ballot.electionDay }}</p>
+  <p style="margin:0;line-height:1.6">See who is on the ballot in {{ p.name }}, then fill in a sample ballot and keep your ballot return. <a href="torenthia-voter-guide.html#{{ p.id }}">Voter guide</a><span data-show-until="{{ ballot.closesAfter }}"> · <a href="torenthia-ballot.html#{{ p.id }}">Sample ballot</a></span></p>
+</aside>
+{% endif %}{% endfor %}
