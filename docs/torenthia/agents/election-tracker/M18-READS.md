@@ -4,6 +4,8 @@ Internal planning only. Never canon, never published, never shown to a desk as a
 
 Rules for the count: seat counts come from `_data/stats.js`, never from a read. Territory votes count in the national RCV total but not in the State plurality (§7.1(1)). A Senate line counts only if the Year 15 class list (M16, John's December 20 batch) puts that State's seat in it. Party shares use the six parties of the internal framework (POLITICAL-CHARACTER-PLANNING §2); party names stay out of public copy until John approves them (M16). The Executive Monitor line is a yes/no share on the confirmation question and names no nominee until M08 publishes.
 
+**Turnout guidance (John, 2026-12-23):** "Its a general election so turnout should be high. I dont think there will be a lack of voters." The turnout figures below are as the desks filed them, most of them before this guidance, and many sit near 60%. At the M19 count, the Central Editor raises them together so the election reads as high-turnout nationally (a working aim of about 70% or more), keeping the desks' order from highest to lowest. Only turnout moves: every desk's vote shares, transfers and party lean stand as filed.
+
 | Jurisdiction | Filed (inbox) | Assembly seats (stats.js) | Turnout | Legat Consul first preferences | Second choices | EM confirm | Senate | Party lean | Notes |
 |---|---|---|---|---|---|---|---|---|---|
 | Korda (Territory) | 2026-12-11 (`1afd09be`) | 33 | 62% (55–68) | Sandris 38, Mak 27, Carrow 22, Vael 13 | Mostly among Sandris, Mak and Carrow; few to Vael | 70 yes / 30 no | none (Territory) | GRA 30, SDA 26, LRP 16, CRM 12, NRP 9, WSP 7 | Corridor address-matching (news 130) may depress northern turnout. The affected-electorate docket is not part of this ballot. |
