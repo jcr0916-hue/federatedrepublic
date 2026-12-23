@@ -78,6 +78,7 @@
   {% endif %}{% endfor %}
   <section class="state-feature-story" id="state-story" aria-label="{{ stateName }} feature">  {{ content | safe }}
   </section>
+  {% set ballotPlace = stateName %}{% include "ballot-callout.njk" %}
   {% set stateHistoricalTests = stateTests.entries | stateTestsFor(stateName) %}
   {% set feedPlace = stateName %}{% set feedMode = 'state' %}{% set feedRecordSystem = recordSystems[stateName] %}
   {% include "jurisdiction-feed.njk" %}

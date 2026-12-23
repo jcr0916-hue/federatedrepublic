@@ -84,3 +84,10 @@
  });
  if(document.querySelector('[data-fs-home]'))load();
 })();
+/* Links that wait for a date (the election ballot and guide): shown from data-show-from,
+   hidden again after data-show-until, both YYYY-MM-DD in the reader's local time. */
+(function(){
+  var d=new Date(),today=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+  document.querySelectorAll('[data-show-from]').forEach(function(el){if(today>=el.getAttribute('data-show-from'))el.hidden=false;});
+  document.querySelectorAll('[data-show-until]').forEach(function(el){if(today>el.getAttribute('data-show-until'))el.hidden=true;});
+})();

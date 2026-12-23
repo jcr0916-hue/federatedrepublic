@@ -9,6 +9,11 @@ export default [
   { label: 'The Republic Now', url: 'torenthia.html' },
   { label: 'The Record', url: 'torenthia-record.html' },
   { label: "Who's Who", url: 'torenthia-people.html' },
+  // Shown from the day the ballot opens (nav.js reads data-show-from); _data/ballot.json.
+  { label: 'Election', showFrom: '2027-01-04', links: [
+    ['Voter guide', 'torenthia-voter-guide.html'],
+    ['Sample ballot', 'torenthia-ballot.html'],
+  ] },
   { label: 'Places', links: [
     ['States and Territories', 'republic-at-a-glance.html'],
     ['Atlas', 'atlas.html'],
