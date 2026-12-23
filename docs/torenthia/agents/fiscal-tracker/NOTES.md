@@ -34,3 +34,11 @@ The Central Editor records what was folded into `FISCAL-TRACKER.md` and what the
 - **Worked:** accurate on NRS 319 (reference aggregate, not an envelope; illustrative weights; allocation by request category, no jurisdiction named), kept the Committee and the Korda Convention's committee apart, and the Orath coverage observation was right.
 - **Still unverified, unchanged:** Mak's endorsement of the Morantine remedy plan and Sandris's news 025 stance; no desk should use either without checking.
 - **Next time:** the report was cut off mid-sentence in beat 4; keep it short enough to finish.
+
+## 2026-12-23 — Tracker update, Year 14 Month 3, worldSeq 213 (inbox `046bb151`; report, not published)
+
+- **Folded in:** rung 3 now reads "published December 21" (NRS 386); news 164 joins the related stories as local texture, with news 167 (Morantine, staged today).
+- **Beats:** (1) the bill is milestone M10, now assigned to the Federal desk. (2) Orath's open suggestion is updated to the NRS 386 categories. (3) A loss-side voice from Varek is a new optional suggestion; it replaces the one on the closed correction window. (4) Morantine filed the same day and met your test (the request-age floor against one specific request); staged as news 167.
+- **Settled, not a question for John:** the bill (M10) and the votes (M12) both land before Election Day. That order is in DESK-CLOCK and STORY-CLOCK.
+- **Worked:** complete this time, accurate on NRS 386, and the point that nobody yet speaks for the quick-clearing capital requests is the most useful line in it.
+- **Still unverified, unchanged:** Mak's endorsement of the Morantine remedy plan and Sandris's news 025 stance.

@@ -85,14 +85,15 @@
         "year": 14,
         "month": 3
       },
-      "note": "Election Day fixed as Year 14, Month 3, Day 24 (NRS-Y14-0214). Ballot-order lot not yet held; no result."
+      "note": "Election Day fixed as Year 14, Month 3, Day 24 (NRS-Y14-0214). Ballot-order lot recorded (NRS-Y14-0237); ballot form prescribed (NRS-Y14-0320); no result."
     },
-    "summary": "Spring Y14 electoral period open; Election Day Y14 M3 D24 (Assembly, Legat Consul, Executive Monitor confirmation, Year 15 Senate class). Legat Consul ballot order recorded by public lot (NRS 325): Vael, Sandris, Mak, Carrow.",
-    "nextAction": "Track the Panel's ballot form and Election Day; do not infer polling hours, a count date or any result.",
+    "summary": "Spring Y14 electoral period open; Election Day Y14 M3 D24 (Assembly, Legat Consul, Executive Monitor confirmation, Year 15 Senate class). Legat Consul ballot order recorded by public lot (NRS 325): Vael, Sandris, Mak, Carrow. Ballot form prescribed (NRS 408).",
+    "nextAction": "Track Election Day; do not infer polling hours, a count date or any result.",
     "sources": [
       "torenthia-news-044",
       "torenthia-nrs-302",
-      "torenthia-nrs-325"
+      "torenthia-nrs-325",
+      "torenthia-nrs-408"
     ],
     "arcs": [],
     "jurisdictions": []
@@ -161,8 +162,8 @@
     "timing": {
       "kind": "none"
     },
-    "summary": "Committee review active; staff have published comparable illustrations of the three published approaches with illustrative weights only (NRS 319). No selected approach, weights, envelope, recommendation or constitutional action deadline. The source-table correction window is closed (NRS 272).",
-    "nextAction": "Track Committee debate, any recommendation and markup, or draft text; do not infer enactment, adopted weights, a markup date or an EM noncompliance finding.",
+    "summary": "Committee review active; after markup the Committee recommended to the Legislature Approach B at 1.25, a three-year request-age floor, a two-year transition and funding about 8% above the staff reference aggregate (NRS 386), naming no State or Territory. Nothing is enacted: no statute, bill, binding weights or amount, vote or constitutional action deadline.",
+    "nextAction": "a bill and votes; do not infer enactment, a vote count or an EM noncompliance finding.",
     "sources": [
       "torenthia-nrs-018",
       "torenthia-news-068",
@@ -170,7 +171,8 @@
       "torenthia-nrs-074",
       "torenthia-nrs-076",
       "torenthia-news-100",
-      "torenthia-nrs-127"
+      "torenthia-nrs-127",
+      "torenthia-nrs-386"
     ],
     "arcs": [
       "fiscal-equalization"

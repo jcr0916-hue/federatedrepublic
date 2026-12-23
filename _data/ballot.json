@@ -1,5 +1,5 @@
 {
-  "about": "Reader ballot and voter guide for the spring Year 14 federal election (STORY-CLOCK M16 to M19). Contests and candidates come from the M16 batch John approved on 2026-12-20 (docs/torenthia/agents/election-tracker/M16-BALLOT.md). No pronouns on the ballot or in the guide (John, 2026-12-20); a portrait thumbnail stands beside each name. Contest order follows the Federal desk's M17 ballot-form assignment until the Panel's record publishes. The pages open to readers on opensOn and the ballot closes after closesAfter (both checked in the reader's browser; add ?preview to see them early).",
+  "about": "Reader ballot and voter guide for the spring Year 14 federal election (STORY-CLOCK M16 to M19). Contests and candidates come from the M16 batch John approved on 2026-12-20 (docs/torenthia/agents/election-tracker/M16-BALLOT.md). No pronouns on the ballot or in the guide (John, 2026-12-20); a portrait thumbnail stands beside each name. Contest order and ranking instructions follow the Elections Panel's ballot form (NRS 408, NRS-Y14-0320). The pages open to readers on opensOn and the ballot closes after closesAfter (both checked in the reader's browser; add ?preview to see them early).",
   "opensOn": "2027-01-04",
   "closesAfter": "2027-01-20",
   "electionDay": "Year 14, Month 3, Day 24",
