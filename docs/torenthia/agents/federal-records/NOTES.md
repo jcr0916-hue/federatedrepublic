@@ -125,3 +125,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Edited:** the laboratory notice no longer promises the visit "during the current month" (this group's month isn't set); the Elections Panel return dropped "on the Panel's published schedule", since no such schedule is published, and points to the arrangements in NRS-Y14-0047; house format.
 - **New canon:** none.
 - **Next time:** the laboratory's completion return, with the meter's reading. The Elections Panel's ballot-form record is coming from the Federal desk; stay off voting equipment until it publishes.
+
+## 2026-12-23 — Routine administration batch, Year 14 Month 3 (inbox `4c4f56c9`): 3 of 3 accepted (NRS 409–411)
+
+- **Accepted:** Environmental Laboratory Service calibration completion (0321); Department of Health temperature-log review (0322); Transport Maintenance Service marking and lighting check (0323). None decides anything.
+- **Worked:** the conductivity meter closes the ordinary way, within band. Staying off voting equipment until the ballot form published was right.
+- **Edited:** "under the Service's standing authority" and "standing calibration program" cut (neither is on record); the storage units are the six in NRS-Y14-0099; house format.
+- **Quiet thread closed:** the conductivity meter (0261).
+- **Next time:** the ballot form is now NRS 408 (staged). Once it is merged, an Elections Panel entry may mention the ballot only as NRS 408 describes it; terminals, seals, transport and casting method are still not established.

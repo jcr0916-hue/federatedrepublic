@@ -28,3 +28,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 
 - John approved the drafts on 2026-12-09. Staged as `state-tests/aldenmere/aldenmere-test-02-the-chair-that-had-to-be-drawn.html` (Year 3, Month 8) and `aldenmere-test-03-the-license-that-needed-the-review-first.html` (Year 5, Month 9), in the layout of the published Orath and Arvane test pages.
 - **Edits:** "Licence" is now "License" (American English); the "(proposed ...)" labels and closing proposed-history notes removed, since approval makes them canonical history; test 02's default period stated once as the constitution's 30 days; the challenger in test 03 is "a resident" with no pronoun. No new names.
+
+## 2026-12-23 — DOMAIN: Aldenmere State contests on Election Day (inbox `b04b4481`): held for the Monday board (December 28)
+
+- **Worked:** the answer rests on your own constitution: State §2.1(a) keeps the Governor's election out of Legat Consul years, so no Governor's race can fall in Year 14. Chamber sizes sit inside §§3.2(a) and 3.3(a), the proposed balances add up (60 and 32), and Sandris's State seat is left open.
+- **To fix before it could be canon:** the county is **Terenne**, not "Terrene" (the names list warns about that pair). **Ingrid Sarrow** is one letter from Ines Carrow, a Legat Consul candidate on this year's ballot, so that surname will change if John says GO. Dallin is one letter from Hallin and Della from Nella; both are minor.
+- **For the card:** Merath votes in Month 5 and Harren has proposed the same, so this would be the third State in that month.
+- **Next time:** a DOMAIN filing runs 300 to 700 words. Your Desk view is right that the sitting Governor is the gap to fill next.

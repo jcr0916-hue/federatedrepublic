@@ -2,7 +2,7 @@
 
 Federal bodies that have filed routine NRS records, and their series. The Central Editor updates this when records are published. Desks: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **396**, latest reference **NRS-Y14-0308** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **411**, latest reference **NRS-Y14-0323** (Year 14, Month 3).
 
 ## NRS Panel
 - **Administration / Records Administration.** Records-storage cabinet order **RP-13-118** (24 cabinets): contract modification (NRS-Y13-0707), first consignment of 12 accepted (0715), final 12 accepted (0722), final payment authorized with warranty in force (0728), placement and inventory tagging (0735). *Series complete; warranty open.*
@@ -22,6 +22,7 @@ Published frontier at last update: nrsSeq **396**, latest reference **NRS-Y14-03
 - **Procurement Office.** Preventive maintenance award **DH-13-224** for six regional refrigerated-storage units (0713). First visits, two of six units (NRS-Y14-0051); third and fourth units (NRS-Y14-0062); fifth and sixth units (NRS-Y14-0084). Closing return: award accepted and closed, no work items outstanding (NRS-Y14-0099). *Award series complete.*
 - Regional drinking-water laboratory calibration: service award (0718), staggered work schedule (0723), first, second and third group completion returns (0726, 0730, 0734). Award closed, all scheduled groups complete (NRS-Y14-0114). *Series complete; do not file further returns under this award.*
 - Regional water laboratory sample-chain review (NRS-Y14-0006); second round, nothing missing or inconsistent, no cadence set (NRS-Y14-0169). *Do not call it recurring; no cadence is established.*
+- Temperature-log review for the six regional refrigerated-storage units: every reading within band (NRS-Y14-0322). *New series after the closed award; no cadence established.*
 - Departmental records schedule reconciliation: regional health offices, procurement office and records office checked against the retention schedule, nothing overdue, nothing transferred or destroyed (NRS-Y14-0152). *New series; recurring reconciliation, no outstanding item.*
 
 ## Federal Environmental Laboratory Service
@@ -31,6 +32,7 @@ Published frontier at last update: nrsSeq **396**, latest reference **NRS-Y14-03
 ## Ministry of Transport / Federal Transport Maintenance Service
 - Bridge deck and expansion-joint inspection award, western trunk route (0720).
 - Winter service equipment inventory at the depot serving the western trunk route, nothing needing service (NRS-Y14-0135). *New series; the depot is a facility detail, not a named place. Next: the depot's ordinary winter maintenance return, not another inventory.*
+- Western trunk-route marking and lighting check: one reflector post replaced from stock, nothing carried over (NRS-Y14-0323). *New series; no cadence established.*
 - Quarterly bridge-inspection work-order reconciliation; two follow-up inspections rescheduled, no closure (0745). Follow-up measurements completed, no restriction, findings with the Service's engineering review (NRS-Y14-0063). Engineering review complete, no restriction, no repair ordered, work order closed (NRS-Y14-0115). *Series complete; a return follows only if a later inspection round or repair is ordered.*
 - Winter maintenance return at the western trunk-route depot: service checks done, nothing removed from service; the Unit S-4 spreader conveyor bearing is within limits and scheduled for replacement at the next service cycle (NRS-Y14-0150). Next service cycle complete, S-4 bearing replaced as scheduled, nothing carried over (NRS-Y14-0227). *Follows the inventory (0135); the depot stays an unnamed facility detail.*
 
@@ -73,7 +75,7 @@ Published frontier at last update: nrsSeq **396**, latest reference **NRS-Y14-03
 - Regional health office stationery and small-consumables inventory: no discrepancies, no reorders (NRS-Y14-0204); a later resupply order, three consumables below their reorder points ordered at established levels (NRS-Y14-0264), delivered and accepted (NRS-Y14-0307). *One office, unnamed; no cadence established.*
 
 ## Federal Environmental Laboratory Service (Month 3)
-- Calibration schedule notice for a further rotation group (NRS-Y14-0246), after the group of NRS-Y14-0151/0168; completion return, one meter adjusted on its conductivity channel and kept in service, follow-up check at the next group's visit (NRS-Y14-0261); schedule notice for the next group, including that check (NRS-Y14-0305). *No cadence is established; name no stations.*
+- Calibration schedule notice for a further rotation group (NRS-Y14-0246), after the group of NRS-Y14-0151/0168; completion return, one meter adjusted on its conductivity channel and kept in service, follow-up check at the next group's visit (NRS-Y14-0261); schedule notice for the next group, including that check (NRS-Y14-0305); completion return, all within tolerance, the adjusted meter within band (NRS-Y14-0321). *No cadence is established; name no stations.*
 
 ## Public Record Access Service (reading-room catalogue)
 - Document-delivery return, Month 3: all requests fulfilled (NRS-Y14-0306). *New series; no cadence established.*
@@ -87,5 +89,5 @@ Details planted in routine records that might grow into storylines. The editor l
 
 - **Archive Room 3 humidity logger** (NRS-Y14-0061). **Closed 2026-12-15:** the logger read out of tolerance and was replaced (NRS-Y14-0245). A brief reading above the normal band during filter work; the logger is to be checked for calibration before the next cycle. Next ordinary step: the calibration result, which may well be a faulty logger. Nothing about any record's condition is established.
 - **Unit S-4 spreader conveyor bearing (NRS-Y14-0150).** **Closed 2026-12-11:** replaced as scheduled at the next service cycle (NRS-Y14-0227). Within service limits, scheduled for replacement at the next service cycle. Next ordinary step: the replacement, reported in the next return. Anything beyond that (a deferral, a failure) needs a reason in the record and the editor.
-- **Conductivity meter adjusted (NRS-Y14-0261).** One sampling meter read outside tolerance on its conductivity channel, was adjusted and stays in service; it is listed for a follow-up check at the next rotation group's visit, now on the schedule (NRS-Y14-0305). Next ordinary step: that check, which may simply read within band. No station, finding or drift is established.
+- **Conductivity meter adjusted (NRS-Y14-0261).** **Closed 2026-12-23:** the follow-up check read within band (NRS-Y14-0321). One sampling meter read outside tolerance on its conductivity channel, was adjusted and stays in service; it is listed for a follow-up check at the next rotation group's visit, now on the schedule (NRS-Y14-0305). Next ordinary step: that check, which may simply read within band. No station, finding or drift is established.
 - **Archive Storage 7 retrievals (NRS-Y14-0193).** Two access events by the same departmental office in the quarter, both returned on schedule, nothing missing. Could grow into an ordinary records-retrieval question. Next ordinary step: the next quarterly reconciliation, which may simply show the same pattern or none. Nothing is decided and no wrongdoing is implied; do not name the office or add a finding.

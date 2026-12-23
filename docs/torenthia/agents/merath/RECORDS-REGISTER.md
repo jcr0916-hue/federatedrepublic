@@ -2,15 +2,18 @@
 
 Merath bodies that have filed routine entries to the Merath State Record (the State Record in the State constitution), and their series. The Merath State Record and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **361**, latest reference **NRS-Y14-0273** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **417**, latest reference **NRS-Y14-0329** (Year 14, Month 3).
 
 ## Merath industrial inspection office (State §2.11(a), Department of Labor)
 - Inspection completion return for the Month 1 calendar (NRS-Y14-0011): all listed inspections done, one on a second visit, no penalty, no emergency order (NRS-Y14-0104). *Follow-up visits will be reported in their own returns.*
 - Month 2 follow-up visit at that facility: no penalty, no emergency order, no new violation; stays on the standing calendar (NRS-Y14-0208). *Not a compliance finding.*
-- Month 3 inspection calendar: facilities and loading yards scheduled, no violation, closure or order (NRS-Y14-0268). *Next: the Month 3 completion return.*
+- Month 3 inspection calendar: facilities and loading yards scheduled, no violation, closure or order (NRS-Y14-0268); completion return, six facilities and four loading yards, no penalty, closure or order (NRS-Y14-0327). *Month 3 is complete.*
 
 ## Department of Industry (State §2.11(a))
-- Calibration service return: freight-scale and load-testing equipment; one load cell sent to its manufacturer for recalibration and replaced (NRS-Y14-0105).
+- Calibration service return: freight-scale and load-testing equipment; one load cell sent to its manufacturer for recalibration and replaced (NRS-Y14-0105); Month 3 return, three freight scales and two load-testing assemblies, nothing repaired or replaced (NRS-Y14-0328). *The load cell sent out in Month 2 has not been reported back.*
+
+## Department of Labor (State §2.11(a))
+- Workplace safety referral return: fourteen received, twelve resolved, two under review, none forwarded to a Labor Tribunal (NRS-Y14-0329). *New series; no cadence or referral procedure is established. Activity only: never a finding, employer or case.*
 
 ## Eastvale Industrial District (State §5.3, §5.5(b))
 - Periodic disclosure of routine contracts and governance votes (NRS-Y14-0106). *New body, proposed name. No enabling law, governing body, officer or member municipality is established: do not invent one. Powers are only those granted by law (§5.3(b)).*

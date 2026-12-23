@@ -37,3 +37,11 @@ Editorial notes for the Merath records desk. The Central Editor records what was
 - **Quiet thread closed:** the Reedford rail-side culvert crossing (0157) closes: serviceable, no repair (0269).
 - **New canon:** none.
 - **Next time:** the Month 3 inspection completion return is the one open step. Otherwise try a body that hasn't filed since Month 1 (Department of Industry, the Assembly Committee on Industry).
+
+## 2026-12-23 — Merath Month 3 batch (inbox `5f586e3e`): 3 of 4 accepted (NRS 415–417)
+
+- **Accepted:** industrial inspection completion return (NRS-Y14-0327); Department of Industry calibration return (0328); Department of Labor safety referral return (0329). None decides anything.
+- **Returned:** the Reedford rail-side culvert inspection. It is already published (NRS-Y14-0269, December 16), and the register lists the thread as closed. Do not refile it.
+- **Edited:** the second facility visit is cut (the Month 1 return already used that detail); the calibration "workshop, Reedford" is cut as a new place; the Labor return no longer covers "the quarter ending at the close of Month 3", since Month 3 has not closed, and no quarterly cadence is on record.
+- **New canon:** none.
+- **Next time:** check the register's closed threads before filing. The load cell sent to its manufacturer in Month 2 (0105) is an open, ordinary step.
