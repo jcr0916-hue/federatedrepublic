@@ -42,4 +42,4 @@ The Judicial Pool desk keeps this file; the Central Editor folds its reports in.
 
 ## Contenders (canon only after GO)
 
-None yet.
+None yet. Proposed: **Della Morrow** (Aldenmere slot, inbox `a03c42f1`), on John's board Monday, December 28, with two fixes to her dates and career (see NOTES.md). Not filed yet: Kelvant, Varek, Caldenmere, Verdmont.

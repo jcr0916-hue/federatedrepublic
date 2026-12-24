@@ -35,3 +35,11 @@
 - **Your questions:** (1) the M16 names and parties become usable when the voter guide publishes with the reader ballot (planned for early January); until then no story uses them. (2) The ballot form is its own Elections Panel record (M17, due December 23), separate from the voter guide. (3) No published record says a senator's candidacy for Legat Consul vacates the seat; desks must not imply it, and any consequence waits for a certified result.
 - **Near-name flags checked:** Halis/Halsey and Aldis/Aldous are two letters apart in different States; Hester Tarrant (Caldenmere, unpublished) and Hesper Dunmore (Rhovane, a one-off resident in news 147) differ by one letter in the first name only, with different surnames and States. None renamed; noted for the voter-guide build.
 - **Beats:** all five are already held as suggestions on the named desks (Harren/Vael, Aldenmere/Sandris, Rhovane/Mak, Selvane/Hadley, Federal's four-candidates suggestion). The Federal desk's milestones (M17, M09, M10) come first, so no explainer was added there. No candidate drift.
+
+## 2026-12-24 — Update, Year 14 Month 3 (worldSeq 214; inbox `7ed763da`): FOLDED IN
+
+- **Folded into `ELECTION-TRACKER.md`:** NRS 408 is published, not staged; the stamp moves to worldSeq 214; news 166 and 167 move no election fact.
+- **Your two questions were already answered** by John's December 20 approval (`M16-BALLOT.md`): the eight-State class stands, and the Caldenmere contest is Aldous Fenn's seat, open because he is term-limited. Vera Lorn is not an incumbent; the name is retired (now Linnea Stanmore). Your M16 item moves to Done.
+- **Gap your list exposed:** NRS 302 names only Selvane and Corindal in the class, while the reader ballot will show Senate contests in Orath and Caldenmere too. A Panel record listing the contested seats is assigned to the Federal Records desk.
+- **Correction:** Rhovane has records in the window (three) but no story, so it isn't at zero like Harren, Aldenmere, Caldenmere and Solara.
+- **Beats:** Harren/Vael, Aldenmere/Sandris, Rhovane/Mak, Selvane and the four-candidates suggestion are all already held on the named desks. Nothing new assigned; the Federal desk's milestones come first.

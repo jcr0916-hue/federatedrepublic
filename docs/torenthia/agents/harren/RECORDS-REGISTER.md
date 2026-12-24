@@ -2,7 +2,7 @@
 
 Harren bodies that have filed routine entries to the Harren State Record (Article IX of the State constitution), and their series. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **368**, latest reference **NRS-Y14-0280** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **424**, latest reference **NRS-Y14-0336** (Year 14, Month 3).
 
 ## Harren State Archives (Hadrin)
 - Reading-room winter hours (NRS-Y14-0024); spring hours (NRS-Y14-0217). *Seasonal.*
@@ -15,7 +15,7 @@ Published frontier at last update: nrsSeq **368**, latest reference **NRS-Y14-02
 - Quarterly preservation and interoperability reconciliation of the Harren State Record (NRS-Y14-0054). Accession backlog of pre-consolidation county paper registers: 312 volumes, unchanged. *Recurring quarterly.*
 
 ## Northgate County Public Works Department
-- Winter service readiness return: three highway yards, two graders awaiting cutting edges (NRS-Y14-0055). Cutting edges received, fitting scheduled at the three yards before the next forecast wintry weather (NRS-Y14-0110); fitting completed on the two graders (NRS-Y14-0163); end-of-winter return: materials reconciled, graders in summer configuration, frost-damage survey done, a northern road section's advance-maintenance request taken into the spring cycle (NRS-Y14-0275). *Winter series closed; a spring or next-winter series may follow.*
+- Winter service readiness return: three highway yards, two graders awaiting cutting edges (NRS-Y14-0055). Cutting edges received, fitting scheduled at the three yards before the next forecast wintry weather (NRS-Y14-0110); fitting completed on the two graders (NRS-Y14-0163); end-of-winter return: materials reconciled, graders in summer configuration, frost-damage survey done, a northern road section's advance-maintenance request taken into the spring cycle (NRS-Y14-0275). Spring grading and patching completed on that northern section, nothing further scheduled there this cycle (NRS-Y14-0333). *Winter series and the spring step closed; next is a later season's return.*
 
 ## Town of Garth
 - Town clerk's counter hours and water-sampling instrument recalibration at two well sites (NRS-Y14-0056); next routine calibration completed (NRS-Y14-0165); spring well-site inspection, nothing to follow up (NRS-Y14-0277). *Calibration and inspection recur on the town's routine schedule.*
@@ -33,4 +33,4 @@ Published frontier at last update: nrsSeq **368**, latest reference **NRS-Y14-02
 Details planted in routine records that might grow into storylines. The editor lists each accepted one here with the entry that carries it. Continue an open thread only by small, ordinary steps.
 
 - **Brindle source-table recheck (NRS-Y14-0164).** One earlier-fiscal-year entry did not match the county's paper register and is set aside for rechecking; it has not been resubmitted. It decides nothing and implies no wrongdoing. Continue only by small steps (a recheck result returned to the State administration); a county never files with the federal Joint Committee. **Closed 2026-12-10:** the recheck result was returned to the State administration (NRS-Y14-0216); the county step is complete. Any further step belongs to the State administration's own records, never a federal filing by the county.
-- **Northgate northern road section (NRS-Y14-0275).** A request for advance maintenance on a northern section of county road was taken into the regular spring grading and patching cycle. It decides nothing and implies no wrongdoing; no earlier request is on record. Continue only by small steps (the spring work done, a later return).
+- **Northgate northern road section (NRS-Y14-0275).** A request for advance maintenance on a northern section of county road was taken into the regular spring grading and patching cycle. It decides nothing and implies no wrongdoing; no earlier request is on record. Continue only by small steps (the spring work done, a later return). **Closed 2026-12-24:** the spring work is done (NRS-Y14-0333).

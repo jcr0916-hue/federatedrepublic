@@ -2,6 +2,14 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-24 — DOMAIN: Corindal State contests on Election Day (inbox `9b21677f`): held for the Monday board (December 28)
+
+- **Worked:** the core answer is right and rests on your own text: State §3.3(d) holds State Senate elections concurrently with federal Assembly elections unless a law says otherwise, and none is on record. That clears the triage flag. No outcome, no map ruling, nothing on Rehn, and Rove, Callen and Wren are not claimed as incumbents.
+- **What is proposed, not established:** that all 51 seats are up this year. Terms are four years (§3.3(a)) and federal Assembly elections come every two, so the State Senate could vote at every other one; no record says Year 14 is that year. The card says "proposed".
+- **Names to change before anything is canon:** Fen Darrow (one letter from Ines Carrow and Olen Derrow), Brenna Vess (Dara Voss), Rinn Calder (the port of Calden; Rinn/Renn), Ossa Mervin (Aldis Merrin) and Kellen Thorne (Thorne in Thornwood County). Lorna Pett, Ansa Velin, Gale Wyrr and Cade Lorimer can stay. The Central Editor renames them if John says GO.
+- **Fix:** Darrow's line, "the only acceptable map is one that never reaches the federal Senate again", doesn't make sense as written.
+- **Next time:** keep a DOMAIN filing within 700 words. Your next item is the Corindal Register entry (GO).
+
 ## 2026-12-10 — Audit reconstruction: publishable form chosen (inbox `e7e689ee`)
 
 - **GO from John.** Your proposed Corindal Register entry ("Remediation Plans and Legislative Proceedings, Years 5–9") is the State's publishable form; the Monitors draft the reconstructed Year 9 §15.3(2) submission alongside it. See ASSIGNMENTS.md.

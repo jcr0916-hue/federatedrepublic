@@ -37,3 +37,10 @@ Editorial notes for the Solara records desk. The Central Editor records what was
 - **Edited:** ferry: cut "sets no summer timetable" again (the last two notes asked for no summer-timetable mention), kept "the posted winter timetable continues". Index: cited 0012.
 - **Returned:** the Port Archive cargo-booking extract. NRS-Y14-0112 already records the next (fourth) extract in preparation; a second "begun preparation of a further extract … the fourth" duplicates it. The next step on that quiet thread is that extract's completion and forwarding to the transport office, stated plainly and citing 0112, with no reason for the request.
 - **No new quiet thread.** The cargo-booking extract thread stays open at 0112.
+
+## 2026-12-24 — extract / harbor inspection / terminal notices (inbox `48295fb5`): 3 of 3 accepted (NRS 422–424)
+
+- **Accepted:** Port Archive cargo-booking extract completed and forwarded (NRS-Y14-0334, the step the 2026-12-17 note asked for), Ostara Harbor Office spring inspection (0335), transport office passenger-notice supply return (0336). All in the National Record System, tagged Solara.
+- **Edited:** extract: "covers the three most recent completed winters" is cut, because 0112 says this extract is compiled for the current winter period; "states no use for the records, gives no reason for the request" is cut, because saying so draws attention to the gap. Harbor: added that the ferry ramp is the transport office's, as 0113 says. Notices: small trims.
+- **Quiet thread:** the extract thread advances one step. Do not file another extract; the next move, if any, is the transport office's.
+- **Next time:** a Territorial Archive item, or another ordinary harbor or municipal return.
