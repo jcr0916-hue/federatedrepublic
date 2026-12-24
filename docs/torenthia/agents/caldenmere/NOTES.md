@@ -45,3 +45,11 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Senate conflict:** you invented a second sitting senator, Vera Lorn, running for re-election. The Election Tracker reckons Caldenmere's class seat is Aldous Fenn's, ending his second term in Year 15, which would make it an open seat. John decides; if he follows the tracker, Lorn is not an incumbent. Her surname is also close to Janna Lorne (news 146).
 - **Filed as a finished piece, not a pitch** (triage flag). For a PROFILE: ballot filing the length is fine.
 - **Next:** your GO'd HISTORY: piece on the Runnelstones, then the M18 read once the batch is approved.
+
+## 2026-12-24 — MILESTONE M18: Caldenmere election read (inbox `6cf2ecc7`): ACCEPTED as a count input
+
+- **Worked:** every line sums to 100, the reasons come from the State's own record, and Stanmore, Wainwright and Tarrant carry their corrected names. Recorded in `election-tracker/M18-READS.md`; it stays internal and is not an idea-board card.
+- **Flags cleared:** the length is fine for a read, and Linnea Stanmore was name-checked and approved with the M16 batch (2026-12-20). None of these names or leans goes into a story.
+- **Not carried over:** "Carrow is Torenthia's own" (every candidate is).
+- **For next time:** give second choices as shares. Your 44 federal Assembly seats are in `_data/stats.js`.
+- **Next, in this order:** your State-elections item, the Judicial Pool profile, then the Runnelstone history.

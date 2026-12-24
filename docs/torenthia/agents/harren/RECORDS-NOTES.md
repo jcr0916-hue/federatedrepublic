@@ -37,3 +37,10 @@ Editorial notes for the Harren records desk. The Central Editor records what was
 - **Triage flag cleared:** "Harren State Election Commission" is the State §6.3 body, distinct from Kelvant's State Election Commission and Aldenmere's State Elections Commission; the entry administers training only, which the State does for federal elections through the National Voting System (federal §7.2(4)).
 - **Quiet thread accepted:** the Northgate northern road section taken into the spring cycle (0275). Continue only by small steps.
 - **Next time:** the State Records Division's next quarterly return is due; a Hadrin records office item; the Harbor Authority's next seasonal return.
+
+## 2026-12-24 — Y14 M3 routine batch (inbox `05d46135`): 1 of 2 accepted (NRS 421)
+
+- **Accepted:** Northgate County spring maintenance return (NRS-Y14-0333), the small step the quiet thread on the northern road section was waiting for. That thread is now closed.
+- **Edited:** cut "three highway yards remain open and staffed" (no record covers staffing) and tied the section to 0275.
+- **Held:** the State Records Division's quarterly reconciliation. NRS-Y14-0054 was filed in Month 2, so a second quarterly return in Month 3 comes one month later. The December 17 note that called it due was the editor's mistake, not yours. Refile it when the fictional date reaches Month 5. Leave out "the next accession window is scheduled for the next quarter": no record sets one.
+- **Next time:** a Hadrin records office item, the Harbor Authority or the Town of Garth.
