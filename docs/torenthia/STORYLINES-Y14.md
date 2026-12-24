@@ -85,7 +85,7 @@
 - **Valedon leads** the force (neutral, already the conference host). Torenthia contributes lake and logistics units, not command. Caldris contributes, which brings friction over its upstream dam. Other contributors are open.
 - **Mandate:** twelve months, renewable, with the orderly-withdrawal plan §14.2 requires.
 - **Speed:** deployment within sixty days of ratification; the parties' offer is fragile.
-- No foreign desk now. John will decide foreign desk(s) for the peace talks at the post-election desk evaluation.
+- No foreign desk now. John will decide foreign desk(s) for the peace talks at the post-election desk evaluation, scheduled as the January 23, 2027 operations review.
 
 **Record rule (John, 2026-12-16).** Until the negotiations conclude, published records show only:
 - each briefing as a "briefing on Lake Varda regarding Sunderland";
