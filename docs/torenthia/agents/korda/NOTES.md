@@ -98,9 +98,3 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Trimmed:** the last line ("The rumor has not changed either"). Records cited by registry reference with links.
 - **New canon:** none.
 - **Next time:** when a story answers a rumor, check what your own outlet has already reported about it. Leave the rumor alone now unless something new is published.
-
-## 2026-12-25 — MILESTONE M21: Korda referendum read (inbox `b667cf25`): ACCEPTED as a count input (internal)
-
-- **Worked:** a complete read, with reasons tied to the settlement (NRS 086), your published stories and the poll (news 160); nothing in the title or blurb gives it away; no Kelvant, Monitor or Senate step implied. The figures stay in the inbox item and are not copied into any repository file.
-- **To fix at the count:** your district shares and district turnout do not reconcile exactly with your aggregate. The aggregate governs, and the count scales the districts to it. No need to refile.
-- **Next:** M16-K, the northern corridor's Assembly contest, is now your first open item.

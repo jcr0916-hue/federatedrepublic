@@ -111,19 +111,17 @@
     },
     "timing": {
       "kind": "none",
-      "note": "Conference opened during Y14 M1; a text was agreed ad referendum in Y14 M3. No closing date or ratification date has been established."
+      "note": "Conference opened during Y14 M1; no closing date or date for adopting an instrument has been established."
     },
-    "summary": "The Valedon conference opened in Y14 M1 on civilian navigation, rescue coordination and risk reduction. In Y14 M3 the three delegations agreed a civilian text on rescue coordination and hazard reporting ad referendum (NRS 425). It is not in force. No common verdict on earlier incidents or Sunderland participation is recorded.",
-    "nextAction": "Track the Senate ratification vote (§3.6, two-thirds of the full seated Senate) and any accession notice; do not treat the text as in force before a record says so.",
+    "summary": "The Valedon conference opened in Y14 M1 on civilian navigation, rescue coordination and risk reduction. No common verdict on earlier incidents, binding agreement or Sunderland participation is recorded.",
+    "nextAction": "Track working discussions or agreed technical text, keeping any future treaty and its required ratification separate from the opening session.",
     "sources": [
       "torenthia-news-077",
       "torenthia-nrs-052",
       "torenthia-news-094",
       "torenthia-nrs-072",
       "torenthia-news-098",
-      "torenthia-nrs-092",
-      "torenthia-nrs-362",
-      "torenthia-nrs-425"
+      "torenthia-nrs-092"
     ],
     "arcs": [
       "lake-varda"

@@ -2,7 +2,7 @@
 
 Federal bodies that have filed routine NRS records, and their series. The Central Editor updates this when records are published. Desks: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **428**, latest reference **NRS-Y14-0340** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **411**, latest reference **NRS-Y14-0323** (Year 14, Month 3).
 
 ## NRS Panel
 - **Administration / Records Administration.** Records-storage cabinet order **RP-13-118** (24 cabinets): contract modification (NRS-Y13-0707), first consignment of 12 accepted (0715), final 12 accepted (0722), final payment authorized with warranty in force (0728), placement and inventory tagging (0735). *Series complete; warranty open.*
@@ -46,7 +46,6 @@ Published frontier at last update: nrsSeq **428**, latest reference **NRS-Y14-03
 - Spare display-unit order restoring the spare-stock level, nothing installed (NRS-Y14-0136). *Series closed for Month 2; the next return needs a new round or a different system.*
 
 ## Elections Panel (administrative work only)
-- Senate seats in the Year 15 class on the spring ballot (NRS-Y14-0338). *One-off, assigned by the Central Editor; not a routine series.*
 - **Equipment Certification.** Arvane access-terminal configuration certified (0709). Caldenmere backup power units: acceptance testing (0714), installation of 36 units in three groups of 12 (0724, 0727, 0732). *Series complete.*
 - Judicial Pool quarterly return: no admissions or removals, pool at **214** (NRS-Y14-0037). *Next quarterly return due.*
 - Contribution-record processing and publication-readiness review (NRS-Y14-0047); Month 3 processing return, nothing overdue, no determination (NRS-Y14-0308).

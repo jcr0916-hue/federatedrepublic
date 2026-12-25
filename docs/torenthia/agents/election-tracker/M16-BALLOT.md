@@ -8,7 +8,7 @@ Internal planning only. Nothing here is canon or publishable until John approves
 John approved the batch ("Otherwise this looks fine"), with no pronouns on the ballot or in the guide and a thumbnail portrait for each candidate instead. Where he left a flagged choice open, the editor's recommendation below stands (John delegates world detail to the desks and editor):
 
 - **Approved as listed:** Selvane-3 and the Selvane Senate seat; the Dorven seat on the corrected lines; the Ostara district as filed; the Calden Harbor district. Party labels from the six-party framework may now appear in the voter guide and its pop-ups.
-- **Year 15 Senate class:** the Election Tracker's December 17 list, which matches the M18 reads already filed: Selvane, Corindal (in the class, not contested), Harren, Caldenmere, Varek, Orath, Kelvant, Rhovane. The Panel record is NRS 426 (staged 2026-12-25); a story may rely on it once merged.
+- **Year 15 Senate class:** the Election Tracker's December 17 list, which matches the M18 reads already filed: Selvane, Corindal (in the class, not contested), Harren, Caldenmere, Varek, Orath, Kelvant, Rhovane. A Panel record still has to publish it before any story relies on it.
 - **Harren:** Tobias Vael's seat is in the class and up while he runs for Legat Consul. Running for both is allowed (§7.8 bars holding two offices, not running), so the double race stands as a story.
 - **Caldenmere Senate:** the class seat is Aldous Fenn's; he is term-limited (§3.5(2)), so the race is open. Vera Lorn is no longer an incumbent; she runs as a newcomer, renamed **Linnea Stanmore** (Lorn sat close to Janna Lorne and Vera Lunt). Kester Dray stays.
 - **Orath Senate (now on the ballot):** Sera Larken renamed **Wynne Larken** (third Sera) and Torren Vess renamed **Brennick Shaw** (close to the Toren River and Vessa Tann). Aldis Merrin stays. New names checked against the record, the registry and KNOWN-NAMES.
@@ -149,8 +149,6 @@ John (2026-12-20) asked each State desk to decide whether its State elections co
 | Kelvant | Yes (State §6.2 leaves the date to law) | Approved by John 2026-12-21 (card `w20261221-kelvant-1`, inbox `56f3d738`); races below |
 | Harren | No, as proposed: Month 5 of even-numbered years (State §6.2(b)) | Filed 2026-12-22 (inbox `db61e7e7`); to John's board Monday, December 28 |
 | Corindal | Yes for the State Senate (State §3.3(d): concurrent with federal Assembly elections unless a law says otherwise); that all 51 seats are up this year is the desk's proposal | Filed 2026-12-24 (inbox `9b21677f`); to John's board Monday, December 28 |
-| Rhovane | Yes, as proposed (State §§2.2, 3.3, 3.4 fix terms, not dates): Governor and Lieutenant Governor, the whole Chamber of Deputies and five Estate seats | Filed 2026-12-25 (inbox `5b780a98`); to John's board Monday, December 28 |
-| Varek | Yes, as proposed (State §3.3 sets biennial elections, not a day): about half the Assembly, no executive race (State §1.3) | Filed 2026-12-25 (inbox `237d63f0`); to John's board Monday, December 28 |
 | Aldenmere | No, as proposed: Month 5 of even-numbered years; the Governor cannot stand in a Legat Consul year (State §2.1(a)) | Filed 2026-12-23 (inbox `b04b4481`); to John's board Monday, December 28 |
 
 **Kelvant State races.** The whole State Assembly (80 seats) and about half the State Senate (40 seats) are up. Governor Elian Rusk and Lieutenant Governor Hollis Grant are mid-term.
