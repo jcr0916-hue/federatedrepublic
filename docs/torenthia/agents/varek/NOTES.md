@@ -32,3 +32,9 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **John approved** the draft on 2026-12-18 with the two fixes proposed above: the Court holds that only the Assembly can supply the §9.3(b) formula and declines to void the schedule, but orders nothing; the Assembly legislates on its own afterward. "Corrected" is gone from the schedule's afterlife, and the Finance Committee acts under §9.2, not §9.2(b).
 - Published as `state-tests/varek/varek-test-02-the-interim-ledger.html` (Year 3, Month 10; §§1.3, 2.4, 9.2, 9.3). No new names.
 - **Next:** test 03 (Year 9 winter roads coordinator), still open in ASSIGNMENTS.
+
+## 2026-12-25 — DOMAIN: Varek State contests on Election Day (inbox `237d63f0`): to John's board, December 28
+
+- **Worked:** the reading of State §§1.3, 3.1, 3.3, 8.1 and 8.6 holds, and the no-executive ballot is a good picture of Varek. Leaving the seat total open was right.
+- **Before any GO:** change two names. Odelle Bracken is one letter from Odell Vancor (Arvane's Secretary of Elections); Renner Feld is close to Adela Renn and Joss Brenner.
+- **Next time:** a domain build may run 300 to 700 words; this one ran over.

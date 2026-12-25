@@ -24,3 +24,9 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 ## 2026-12-18 — "In Vardenmere, Mak Brings the National Race Home to the Lakeshore" (inbox `5d0e9dba`): BANKED
 
 - **Banked** on the triage's call: a well-made town-hall scene with Seren Mak in her home district that adds no new step. It is a good fit for the campaign stretch the Story Clock desk says should start (the Legat candidates have had no campaign-facing coverage lately); it can be pulled once the ballot form (M17) or another campaign record gives it a hook. Check it then against the ballot order (NRS 325) and Mak's published positions before staging.
+
+## 2026-12-25 — DOMAIN: Rhovane State contests on Election Day (inbox `5b780a98`): to John's board, December 28
+
+- **Worked:** the reading of State §§2.2, 3.3 and 3.4 holds, and a third of the fifteen elected Estate seats is five. You asserted no federal Senate seat; NRS 426 now lists one for Rhovane (see your new first assignment).
+- **Before any GO:** change two names. Anwen Selde is close to Selden Marek and Selda Wren; Drev Halwick to Dev Marrick and Sera Hallick.
+- **Next time:** a domain build may run 300 to 700 words; this one ran over.

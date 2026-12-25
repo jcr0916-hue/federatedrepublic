@@ -32,3 +32,10 @@ The Central Editor records what was folded into `STORY-CLOCK.md` and `DESK-CLOCK
 - **Advice taken:** the December 30 cluster is eased because M08 filed today (staged as NRS 369). M07 waits on John's decision on the deal's shape, so it is not assigned yet. A16 (Caldenmere HISTORY), the A12 Korda reply and A18 stage 1 are already open on those desks' lists, so nothing new was added.
 - **Not taken:** the proposed A19 row (Varda Crossing redaction petition). The Arcs table records storylines John has stated; the petition is an open clock already tracked in `_data/worldClocks.json` with no timed obligation, so it stays there.
 - **Next time:** the "For John" line said none, but M07 needs his call on the deal's shape before December 22. List a milestone whose "John decides" column is still open as a decision for John.
+
+## 2026-12-25 — Story clock update and arcs review (inbox `c0e523e1`): folded in
+
+- **Folded into STORY-CLOCK.md:** published status for M04 to M08, M11 and M17; "What must be finished" rows 2 to 4; the Federal desk's load to January 8; A13 unblocked. `DESK-CLOCK.md` gained M09 and the Senate list, which you could not have seen.
+- **Overtaken the same day:** M09 filed today (staged as NRS 425), so only M10 is left on December 30.
+- **Beats:** none added; M10, M20, A13, A16, A18, A19 and A20 are already open on their desks' lists. A12's date stays January 8 until the bill publishes.
+- **Next time:** check the M18 reads against the Senate class; two were missing a Senate line (Harren and Rhovane, assigned today).

@@ -49,3 +49,10 @@ Editorial notes for the Morantine records desk. The Central Editor records what 
 - **Quiet thread:** the Valedon road reading holds low; the next step is the reading at the next regular cycle. No repair, finding or expenditure until a record has a reason.
 - **New canon:** none.
 - **Next time:** the Kessel survey waits for its report; don't file another sheet entry.
+
+## 2026-12-25 — Month 3 batch (inbox `8e2dd101`): 1 of 2 accepted (NRS 428, NRS-Y14-0340)
+
+- **Accepted:** Tessom municipal counter hours, Month 3. **Corrected:** the draft gave hours by the clock and a Saturday opening, and called them the hours carried over from Month 2. NRS-Y14-0071 posts weekday mornings and two weekday afternoons, with no Saturday; the record now repeats those.
+- **Dropped:** winter checks at a "Valedon road crossing." The Compact's guardrails say not to invent border crossings, and no published record has one. My earlier notes suggested a border-crossing office; that suggestion was wrong and is withdrawn.
+- **New canon:** none.
+- **Next time:** the ordinary series are nearly complete for Month 3. Filing nothing is fine.

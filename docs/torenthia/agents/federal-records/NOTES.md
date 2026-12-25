@@ -133,3 +133,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Edited:** "under the Service's standing authority" and "standing calibration program" cut (neither is on record); the storage units are the six in NRS-Y14-0099; house format.
 - **Quiet thread closed:** the conductivity meter (0261).
 - **Next time:** the ballot form is now NRS 408 (staged). Once it is merged, an Elections Panel entry may mention the ballot only as NRS 408 describes it; terminals, seals, transport and casting method are still not established.
+
+## 2026-12-25 — Senate Seats in the Year 15 Class (inbox `68c8e1b0`): ACCEPTED with edits, staged as NRS 426 (NRS-Y14-0338)
+
+- **Checked (triage flags):** the eight States match John's December 20 list; NRS-Y14-0214 already placed the class before the electorate, so listing its seats certifies nothing new.
+- **Corrected:** the draft said all eight seats, Corindal's included, appear on the Election Day ballot, then said Corindal's is not contested. The list of the class and the list of contested seats are now separate. The first formal notice named only Selvane and Corindal, so the record no longer says the eight are "as described in" it. Added that the order of States has no significance.
+- **New canon:** the other six States with a seat in the class (Harren, Caldenmere, Varek, Orath, Kelvant, Rhovane). No names.
+- **Next time:** back to routine batches.
