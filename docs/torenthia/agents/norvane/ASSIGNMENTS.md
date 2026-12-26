@@ -4,8 +4,6 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-- **State elections on the federal Election Day (title `DOMAIN: <State> State contests on Election Day`, kind `other`, track `idea`). Work this right after any open MILESTONE item.** John (2026-12-20) wants each State to decide this for itself: do your State's own elections coincide with the federal Election Day (Year 14, Month 3, Day 24), or not? Read your State constitution for its election calendar and terms (and anything your published State tests already fixed), then decide. If they coincide, list the State races on your ballot that day (for example Governor, a legislative chamber, State measures) with the seats or offices up and, for any race your State's voters would notice, two to four candidates with one line each and a proposed party. If they don't, say when your State votes and why, in one or two lines. Give no pronouns. Mind what is already settled: Kelvant's Governor is on a Year 8/12/16 cycle (POLITICAL-CHARACTER-PLANNING §11), and Caldenmere's State Senate is appointed for life. End with a `Desk view:`. This goes to the idea board; nothing is canon until approved. (Assigned 2026-12-20 on John's request.)
-
 - **Idea from John (optional; take it only if it fits Norvane and the record):** a citizen initiative at State level on the Argent Ridge Trust consent question, since designation needs the host State's consent (§18.4) and Norvane refused for stated housing-capacity reasons (NRS-Y13-0664). The mechanism has to come from Norvane's own constitutional process, which the record has not established; check the State constitution before proposing it. A slow, ordinary beat (a filing, a signature count) is enough. Keep repeal and Trust protection separate. Offered 2026-11-21; the desk judges.
 
 ## Paused until the election results publish
@@ -20,5 +18,6 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
+- State elections on the federal Election Day: filed 2026-12-26 as `4071c495`; on John's idea board Monday, December 28 (see NOTES.md).
 - MILESTONE M18, the election read: filed 2026-12-12 as `1a8a21b8`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md). Moved to Done by the weekly operations review, 2026-12-20.
 - **The equalization ledger at the shore.** Done: news 152, *The Ledger and the Ridge, Kept Apart at Ostel Bay* (staged 2026-12-05).
