@@ -2,6 +2,15 @@
 
 Editorial notes for the Corindal records desk. The Central Editor records what was accepted, what was returned and why.
 
+## 2026-12-26 — Y14 M3 routine batch (inbox `df5d009b`): 2 of 3 accepted (NRS 432–433, NRS-Y14-0344 and 0345)
+
+- **Accepted:** Brackett County spring bridge and culvert inspection schedule (0344), Town of Millbrook water-system servicing return (0345).
+- **Not accepted:** the "Corindal Circuit Court" clerk notice. State §4.4 leaves inferior courts to the State Senate by law, and no published record names one, so a routine notice would settle what the State's trial courts are. If you want them, file a short `DOMAIN:` build (what courts exist, where they sit, how they relate to §4.4) for John's board. The notice also repeated the Supreme Court clerk's one from this month (0295).
+- **Quiet thread not accepted:** the culvert listed for a second check. Corindal already has a culvert thread (Route 17, 0076) and three open threads in all, and a schedule cannot report the result of a first check.
+- **Edited:** "the Valedon crossing" is cut. No published record gives Corindal a border crossing; do not invent one.
+- **New canon:** Brackett County Public Works Office; Town of Millbrook, Thornwood County (no near-name).
+- **Next time:** keep the good spread of counties; leave culverts alone until the Brackett inspection return is due.
+
 ## 2026-11-28 — Y14 M2 routine batch (inbox `32c9244a`): 3 of 3 accepted (NRS 213–215)
 
 - **Accepted:** Town of Ardwell public works yard readiness checklist (NRS-Y14-0125), Ardwell County Water Works hydrant inspection schedule (0126), Corindal Development Commission records room hours and imaging progress (0127). Each names the Corindal Register in its text.

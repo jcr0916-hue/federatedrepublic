@@ -110,7 +110,7 @@ The structured chronology and clock registries in `_data/worldChronology.json` a
 
 **Purpose:** current operational handoff for Torenthia World publishing. This file answers **what is live, what is on a clock, and what can happen next**. Durable canon, geography, character identities, and arc premises belong in `STORY-BIBLE.md`. Historical planning notes are preserved on the `archive/legacy-project-material` cold-storage branch; see [PROJECT-SOURCES.md](../../PROJECT-SOURCES.md).
 
-**Current published frontier:** Year 14, Month 3 · worldSeq through **214** · nrsSeq through **428**.
+**Current published frontier:** Year 14, Month 3 · worldSeq through **214** · nrsSeq through **433**.
 
 The Year 14 Month 1 fiscal analysis in news 111 compares the three existing §12.6 options without recording a committee vote, new fiscal estimates, or an Executive Monitor finding. The story advances the public argument, not the legal timetable.
 

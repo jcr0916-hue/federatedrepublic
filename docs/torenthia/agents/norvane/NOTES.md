@@ -2,6 +2,12 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-26 — DOMAIN: Norvane State contests on Election Day (inbox `4071c495`): to John's board, December 28
+
+- **Worked:** State §§2.2(a) and 4.2(a) tie the State election to the federal Assembly election, and you kept Argent Ridge off the ballot.
+- **Say it as a proposal:** terms are four years and federal Assembly elections come more often, so the constitution does not say that these offices are up *this* year. No term start is on record for Marwell or Teague, and their running again (and their party) is also proposed.
+- **Before any GO:** change Danel Kreer (one letter from Greer Oakhurst), Elsin Lindell (Elin Thoss; Linden County), Oswin Terrell (Terrene/Terenne) and Kessin Aral (Tessin Ford). Jorelle Pender is close to Arvane's proposed Sylvie Pember; one of the two changes.
+
 ## 2026-12-22 — DOMAIN: Norvane's Governor, Deputy Governor and Assembly (inbox `400c30ea`): MADE CANON
 
 - John marked the card GO on 2026-12-21. **Governor Verity Marwell** (she), **Deputy Governor Emrys Teague** (he) and Assembly presiding officer **Sena Croll** (she) are in the registry with Who's Who entries, the names list, the Story Bible, the Norvane profile, the picture queue and your brief.

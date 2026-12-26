@@ -2,7 +2,7 @@
 
 Corindal bodies that have filed routine entries to the Corindal Register (State constitution §8.1), and their series. The Corindal Register and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **324**, latest reference **NRS-Y14-0236** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **433**, latest reference **NRS-Y14-0345** (Year 14, Month 3).
 
 ## Town of Ardwell (State constitution §6.2)
 - Seasonal readiness checklist at the public works yard; no purchase, service or ordinance change (NRS-Y14-0125). *Seasonal.*
@@ -41,6 +41,12 @@ Published frontier at last update: nrsSeq **324**, latest reference **NRS-Y14-02
 
 ## Town of Harrowgate Municipal Office (State constitution §6.2; Brackett County)
 - Spring public-works yard supply reconciliation: sand, road and culvert stock tallied; one plow truck serviced, one grader listed for next month; no purchase, service change or ordinance (NRS-Y14-0296). *Seasonal.* Harrowgate, a border manufacturing town in Brackett County, is new canon with this entry.
+
+## Brackett County Public Works Office (State constitution §6.1)
+- Spring bridge and culvert inspection schedule, county freight routes: five bridges, nineteen culverts, east to west; a plan only, no repair or spending (NRS-Y14-0344). *Seasonal. Next: the inspection return, in a later month.* The body is new canon with this entry.
+
+## Town of Millbrook municipal office (State constitution §6.2; Thornwood County)
+- Spring water-system servicing: well-house pump and two storage tanks cleaned, line flushed, meter-read routes posted; no rate or service change (NRS-Y14-0345). *Seasonal.* Millbrook, a town in Thornwood County, is new canon with this entry.
 
 ## Quiet threads
 Details planted in routine records that might grow into storylines. The editor lists each accepted one here with the entry that carries it. Continue an open thread only by small, ordinary steps.
