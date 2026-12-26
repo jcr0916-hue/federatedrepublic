@@ -46,7 +46,7 @@ const surnames = new Map();
 for (const p of registry.people || []) surnames.set(surname(p.name), (surnames.get(surname(p.name)) || 0) + 1);
 // Surnames that are also ordinary English words, or another person's first name (Renn Alder,
 // Renn Asdal), are never matched on their own.
-const COMMON_WORDS = new Set(['Sole', 'Mire', 'Hale', 'Vale', 'Cobb', 'Pike', 'Grant', 'Renn']);
+const COMMON_WORDS = new Set(['Sole', 'Mire', 'Hale', 'Vale', 'Cobb', 'Pike', 'Grant', 'Renn', 'Umber']);
 for (const p of people) {
   const s = surname(p.name);
   if (surnames.get(s) === 1 && s.length > 3 && !COMMON_WORDS.has(s)) p.match.push(s);

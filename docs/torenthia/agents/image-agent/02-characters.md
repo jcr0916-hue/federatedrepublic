@@ -609,3 +609,18 @@ Every person on the Who's Who chart has a portrait as of 2026-12-23. The round 3
 ## When the editor asks for "a person" with no name
 
 Make an unnamed person in the house look, and say in the return note that the person is unnamed. Do not give the face a resemblance to any listed person. Avoid reusing a listed person's hair, clothing and backdrop combination.
+
+### Queued for a first portrait (round 6, P-128 to P-137, added 2026-12-26)
+
+The planned looks are suggestions, not canon; replace each entry with a full look-sheet under State officials once the portrait is made.
+
+- **Senna Darel** (P-128, `Senna-Darel.png`). Chair of the Merath Executive Council in Year 9 (historical). Registry pronouns: she. Planned look: Southeast Asian woman, late 50s, short black hair graying at the temples, plain dark green work jacket over a cream shirt, neutral gray backdrop. Must not resemble Sena Croll.
+- **Rosamund Tighe** (P-129, `Rosamund-Tighe.png`). Governor of Aldenmere, former Terenne harbor engineer. Registry pronouns: she. Planned look: Black woman, mid 50s, close-cropped gray hair, small silver earrings, navy blazer over a white collared shirt, warm gray backdrop.
+- **Amadou Birkett** (P-130, `Amadou-Birkett.png`). Lieutenant Governor of Aldenmere, former school superintendent. Registry pronouns: he. Planned look: Black man, early 60s, short gray hair and mustache, tortoiseshell glasses, brown suit, green tie, neutral gray backdrop.
+- **Augustin Fairlie** (P-131, `Augustin-Fairlie.png`). Speaker of the Aldenmere State Assembly, small-town lawyer. Registry pronouns: he. Planned look: white man, late 40s, sandy receding hair, light stubble, rumpled tan jacket, blue shirt, no tie, cool gray backdrop.
+- **Zofia Umber** (P-132, `Zofia-Umber.png`). State Auditor of Aldenmere, career public accountant. Registry pronouns: she. Planned look: white woman, early 40s, straight dark blond bob, plain black sweater, thin gold-rimmed glasses, dark slate backdrop.
+- **Thandiwe Okoro** (P-133, `Thandiwe-Okoro.png`). Chair of the Merath Executive Council, former rail dispatcher. Registry pronouns: she. Planned look: Black woman, late 40s, natural hair pulled back, dark red blazer over a gray top, direct gaze, neutral gray backdrop.
+- **Cyprian Penhallow** (P-134, `Cyprian-Penhallow.png`). Merath Popular Councillor, former machinist and union negotiator. Registry pronouns: he. Planned look: white man, mid 60s, white hair, weathered face, thick gray mustache, dark work jacket over a flannel shirt, warm gray backdrop.
+- **Ignace Bellamy** (P-135, `Ignace-Bellamy.png`). Merath Popular Councillor who ran a family tool works. Registry pronouns: he. Planned look: Latino man, mid 50s, short salt-and-pepper hair, clean-shaven, charcoal suit, open collar, cool gray backdrop.
+- **Nkemi Quillon** (P-136, `Nkemi-Quillon.png`). Merath Assembly Councillor, occupational-health doctor. Registry pronouns: she. Planned look: Black woman, late 30s, long braids tied back, teal blouse, light gray cardigan, slate-blue backdrop.
+- **Osric Langholm** (P-137, `Osric-Langholm.png`). Merath Assembly Councillor, former town finance officer. Registry pronouns: he. Planned look: East Asian man, early 40s, neat black hair, rectangular glasses, gray sweater over a white collared shirt, neutral gray backdrop.
