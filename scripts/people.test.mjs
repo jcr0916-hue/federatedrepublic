@@ -29,5 +29,7 @@ test("Who's Who data: every place and group is known, profiles have stories", ()
   for (const p of whoswho.profiles) assert.ok(p.story && p.url && p.line, p.name);
   const placed = whoswho.republic.count + [...whoswho.states, ...whoswho.territories].reduce((n, s) => n + s.count, 0);
   assert.equal(placed, whoswho.total);
+  const sandris = whoswho.states.find((s) => s.name === "Aldenmere").national.map((p) => p.name);
+  assert.deepEqual(sandris, ["Pell Sandris", "Nadia Sorrel"], "national figures are listed again under their home State");
   assert.ok(!whoswho.profiles.some((p) => p.match.includes("Fenn")), "shared surnames never match alone");
 });

@@ -65,7 +65,10 @@ function section(name, kind, url, order) {
     name: g,
     people: here.filter((p) => p.group === g).sort((a, b) => surname(a.name).localeCompare(surname(b.name))),
   })).filter((g) => g.people.length);
-  return { name, kind, url, id: slug(name), count: here.length, groups };
+  // National figures sit under the Republic; their home place lists them again, without counting them twice.
+  const national = kind === 'republic' ? [] : people.filter((p) => p.place === 'Republic' && p.home === name)
+    .sort((a, b) => surname(a.name).localeCompare(surname(b.name)));
+  return { name, kind, url, id: slug(name), count: here.length, groups, national };
 }
 
 export default {
