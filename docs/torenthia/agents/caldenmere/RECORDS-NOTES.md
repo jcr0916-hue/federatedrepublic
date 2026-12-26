@@ -2,6 +2,14 @@
 
 Editorial notes for the Caldenmere records desk. The Central Editor records what was accepted, what was returned and why.
 
+## 2026-12-26 — Y14 M3 routine batch (inbox `fbd0ae2b`): 3 of 3 accepted (NRS 429–431, NRS-Y14-0341 to 0343)
+
+- **Accepted:** Ministry of Maritime Affairs winch and hawser maintenance (0341), Calden Port Authority seasonal navigation lights (0342), Caldenmere Registry export format test (0343).
+- **Quiet thread not accepted:** two outer-harbor buoys with "fresh contact damage," no cause found. It repeats the two damaged buoys of 0072, it hints at an unreported collision, and Caldenmere already has two open harbor threads. The buoys are now simply a little off station after the winter, and reset.
+- **Edited:** the winch entry lost its brake repair and re-shackled hawsers, which echoed Gull Cove (0292). The export test lost its lines about records withheld, altered or reclassified, and about certifying completeness: denying something nobody raised plants the question.
+- **New canon:** the Registry as a filing body; no officer.
+- **Next time:** Month 3 is well covered at the harbors. Try a county, or a State department other than Maritime Affairs.
+
 ## 2026-11-28 — Y14 M2 routine batch (inbox `a00716a3`): 4 of 4 accepted (NRS 210–212, 216)
 
 - **Accepted:** Calden Port Authority buoy lantern replacement return (NRS-Y14-0122), Tern Landing Harbor Committee mooring and slip inspection schedule (0123), Ministry of Maritime Affairs cold-storage recorder calibration check (0124), Clerk of the House of Districts sitting calendar notice (0128). Each names the Caldenmere Registry in its text.

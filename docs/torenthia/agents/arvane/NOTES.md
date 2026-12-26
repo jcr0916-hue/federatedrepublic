@@ -2,6 +2,12 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-26 — DOMAIN: Arvane State contests on Election Day (inbox `6c3c301e`): to John's board, December 28
+
+- **Worked:** State §6.2(b) does settle the date (general elections in even-numbered years, on the federal date), and §2.3(a) puts the whole Assembly up. The Treasurer is a real office (§3.7(a)); that its term falls this year is your proposal under the §3.7(c) stagger, and you labeled it so.
+- **Before any GO:** fix the names. Ida Vester is two different candidates; Yvaine Corso is one letter from Justice Sabine Corse; Torben Quist and Yara Quint are too close to each other; Sylvie Pember is close to Norvane's proposed Jorelle Pender.
+- **Next time:** your notes argued with themselves about a rename that never reached the body. Make the change in the text, then state it once. The body ran past the 700-word limit.
+
 ## 2026-12-22 — PROFILE: Arvane's elected executive officers (inbox `b453f24c`): MADE CANON
 
 - John marked the card GO on 2026-12-21. **Governor Lianna Ferrow** (she), **Secretary of Elections Odell Vancor** (he) and **State Controller Mirin Vantel** (she) are now in the registry with Who's Who entries, the names list, the Story Bible, the Arvane profile, the picture queue and your brief.

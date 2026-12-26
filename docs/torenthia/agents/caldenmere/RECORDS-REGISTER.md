@@ -2,12 +2,13 @@
 
 Caldenmere bodies that have filed routine entries to the Caldenmere Registry (State constitution Article VIII), and their series. The Caldenmere Registry and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **322**, latest reference **NRS-Y14-0234** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **433**, latest reference **NRS-Y14-0345** (Year 14, Month 3).
 
 ## Calden Port Authority (State constitution Article VI, §6.4)
 - Month 2 navigation-buoy and daymark inspection, approach channel and outer harbor: 46 buoys, 12 daymarks; two buoys with damaged lantern fittings on temporary light floats, replacement at the next scheduled maintenance window (NRS-Y14-0072). Replacement completed and the temporary light floats returned (NRS-Y14-0122). *Closed.*
 - Shore-power delivery acceptance, main terminal: 20 cable reels and 60 connectors; eight reels held as spare stock beyond the berths now fitted (NRS-Y14-0075).
 - Quarterly stores and spare-parts inventory, main terminal; eight of the twenty shore-power reels remain in spare stock, none issued to a berth; nothing issued, procured or installed (NRS-Y14-0177). *Quarterly.*
+- Seasonal navigation lights returned to service for spring, approach channel and outer harbor; two buoys reset to station (NRS-Y14-0342). *Seasonal; closed for spring.*
 
 ## Clerk of the House of Districts (State constitution Article III; clerk's office proposed, no officer named)
 - Sitting calendar notice; lists sitting days only, no bill, vote or procedure (NRS-Y14-0128). *Recurring per session.*
@@ -19,6 +20,7 @@ Published frontier at last update: nrsSeq **322**, latest reference **NRS-Y14-02
 - Preventive maintenance on three cold-storage units at municipal fishing harbors; one temperature recorder replaced after a failed calibration (NRS-Y14-0073). *Seasonal.*
 - Follow-up calibration check on the replacement recorder; within tolerance, no further corrective work (NRS-Y14-0124). *Closed.*
 - Seasonal marker-float and navigation-light inspection at the municipal fishing harbors it serves; three floats re-ballasted, two lights relamped; no works, permit, fee or tariff (NRS-Y14-0291). *Seasonal.*
+- Spring hauling-winch and hawser maintenance at the same harbors; one winch adjusted, nothing replaced (NRS-Y14-0341). *Seasonal.*
 
 ## State Treasury (State constitution §§2.8, 6.2)
 - Monthly receipts reconciliation, no unresolved difference (NRS-Y14-0074). *Recurring monthly; keep it informational.*
@@ -39,6 +41,9 @@ Published frontier at last update: nrsSeq **322**, latest reference **NRS-Y14-02
 
 ## Gull Cove town council (State constitution §5.1; municipal home rule)
 - Spring refit of the public landing by town staff: one floating dock re-planked, two mooring chains re-shackled, ramp winch brake repaired; no mooring, fee or permit (NRS-Y14-0292). *Seasonal.* Gull Cove is a small coastal fishing town, new canon with this entry.
+
+## Caldenmere Registry, records administration (State constitution §8.4)
+- Export format test: sample files only, opened correctly, nothing sent to a federal office (NRS-Y14-0343). *Occasional; at most once a quarter.* First filing by the Registry as a body; no officer named.
 
 ## Quiet threads
 Details planted in routine records that might grow into storylines. The editor lists each accepted one here with the entry that carries it. Continue an open thread only by small, ordinary steps.

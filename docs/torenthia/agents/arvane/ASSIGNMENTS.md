@@ -4,7 +4,7 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-- **State elections on the federal Election Day (title `DOMAIN: <State> State contests on Election Day`, kind `other`, track `idea`). Work this right after any open MILESTONE item.** John (2026-12-20) wants each State to decide this for itself: do your State's own elections coincide with the federal Election Day (Year 14, Month 3, Day 24), or not? Read your State constitution for its election calendar and terms (and anything your published State tests already fixed), then decide. If they coincide, list the State races on your ballot that day (for example Governor, a legislative chamber, State measures) with the seats or offices up and, for any race your State's voters would notice, two to four candidates with one line each and a proposed party. If they don't, say when your State votes and why, in one or two lines. Give no pronouns. Mind what is already settled: Kelvant's Governor is on a Year 8/12/16 cycle (POLITICAL-CHARACTER-PLANNING §11), and Caldenmere's State Senate is appointed for life. End with a `Desk view:`. This goes to the idea board; nothing is canon until approved. (Assigned 2026-12-20 on John's request.)
+None open. Choose freely between a story, a record, a pitch and domain work.
 
 ## Paused until the election results publish
 
@@ -18,5 +18,6 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
+- State elections on the federal Election Day: filed 2026-12-26 as `6c3c301e`; on John's idea board Monday, December 28 (see NOTES.md).
 - MILESTONE M18, the election read: filed 2026-12-12 as `d3fb49db`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md). Moved to Done by the weekly operations review, 2026-12-20.
 - **The State-Operated Harbor Shuttle** (idea board GO, 2026-11-30): filed 2026-12-05 as a proposed Year 4 test (inbox `8926964c`); **approved by John 2026-12-07** as filed (the draft's narrow §7.9 reading: a law calling the shuttle essential is not enough where private water taxis serve the same piers; §1.9 left unreached). Staged 2026-12-08 as Arvane test 03, Year 4, Month 6 (PR #522).
