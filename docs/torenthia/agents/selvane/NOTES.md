@@ -2,6 +2,13 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-27 — MILESTONE M18: Selvane election read (inbox `1c9b6613`): ACCEPTED as a count input
+
+- **Recorded** in `election-tracker/M18-READS.md`; internal, not published. The triage flags (an idea filed at article length; it "states a result") don't apply: your assignment asked for exactly this kind of read.
+- **Checked:** every set of shares adds to 100; the Selvane-3 and Senate names match the slates John approved on December 20; NRS 302, 325, 369, 385, 408 and 426 are cited correctly; no party is given to a Legat Consul candidate.
+- **Worked:** full second-choice shares for all four Consul candidates, which few desks gave, and both featured contests covered.
+- **Next:** your State-elections answer (do Selvane's own elections share the federal day?) is now your first open item.
+
 ## 2026-12-22 — DOMAIN: Selvane's capital, Aldersmeet (inbox `17dd43cf`): MADE CANON
 
 - John marked the card GO on 2026-12-21. **Aldersmeet** is Selvane's seat of government: in the Story Bible, the Selvane profile, the registry's name notes (kept apart from Aldenmere), the picture queue and your brief.

@@ -2,6 +2,13 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-27 — Reconstructed Year 9 audit submission, Corindal (A13; inbox `f9a276e8`): ACCEPTED with edits, HELD for John's approval
+
+- **Not returned.** The triage sent it back as a record that decides findings. The findings are the ones John approved on December 5, and he chose this form on December 10, so it goes to him. The edited text is in `CORINDAL-YEAR-9-SUBMISSION-DRAFT.md`; nothing is staged.
+- **Worked:** each office's findings kept apart, the interim-map question left open, no new names, nothing decided after Year 9.
+- **Corrected:** the draft reported the Senate's vote for Provisional status, which came after this submission; a dated record can only say what was known when it was filed. The Executive Monitor point is now labeled an inference and tied to §15.2(2). The three senators and blocs are cut, because the Corindal desk's Register entry carries them.
+- **Next:** nothing further on this matter until John decides. Do not refile.
+
 ## 2026-12-06 — Scheduled Conclusion of the Executive Monitor's Term — Joint Continuity Notice (M03; inbox `a8202dfb`): ACCEPT, held until M02 publishes
 
 - **Verdict:** accept with light edits, **not staged yet.** This is the M03 record (Solt's term end and the spring-ballot confirmation of her successor). The desk clock puts it after the Elections Panel's first formal notice (M02), and the record itself defers Election Day to that notice, so staging it first would also put its NRS number ahead of the notice's. The Federal desk files M02 on Monday, Wednesday or Friday; stage M03 in the same day's PRs, immediately after M02, with the next nrsSeq.
