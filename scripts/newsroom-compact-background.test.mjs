@@ -26,12 +26,12 @@ test('each Territory desk reads its own Compact and the shared background file',
   }
 });
 
-test('each Territory desk has the compact-background assignment open, and it names the shared file', () => {
+test('each Territory desk has the finished compact-background assignment under Done, not Open', () => {
   for (const id of TERRITORIES) {
     const text = fs.readFileSync(`docs/torenthia/agents/${id}/ASSIGNMENTS.md`, 'utf8');
-    const open = text.split('## Open')[1].split('## Done')[0];
-    assert.match(open, /COMPACT-BACKGROUND\.md/, id);
-    assert.ok(core.hasOpenAssignment(text), `${id} has an open assignment the runner recognizes`);
+    const [open, done] = text.split('## Open')[1].split('## Done');
+    assert.doesNotMatch(open, /COMPACT-BACKGROUND\.md/, id);
+    assert.match(done, /compact background|COMPACT-BACKGROUND\.md/i, id);
   }
 });
 
