@@ -6,6 +6,7 @@
 
 const core = require('./_newsroom-core.js');
 const pacing = require('./_newsroom-pacing.js');
+const { storyPart } = require('./_newsroom-names.js');
 
 const WINDOW_MS = 26 * 3600 * 1000; // first-run fallback only
 const MAX_LOOKBACK_MS = 7 * 24 * 3600 * 1000; // after missed days, never reach further back than a week
@@ -15,8 +16,11 @@ const PITCH_WORDS = 700; // an idea longer than this is an article in disguise
 const TRIAGE_DESK = 'desk-editor';
 const NOT_FILINGS = new Set([TRIAGE_DESK, 'newsroom-run']); // reports about the newsroom itself, never sorted as filings
 
+// A dummy filing sent to check the pipeline: its title starts with TEST, or it is marked [TEST ONLY]
+// or DO NOT PUBLISH. Capitals only: matching the plain word "test" dropped a State test draft and a
+// records batch with an "export-format test" from the triage without a word (December 2026).
 function isTest(item) {
-  return /\bTEST\b|\[TEST ONLY\]|DO NOT PUBLISH/i.test(`${item.title || ''} ${item.summary || ''}`);
+  return /^\s*TEST\b/.test(item.title || '') || /\[TEST ONLY\]|DO NOT PUBLISH/.test(`${item.title || ''} ${item.summary || ''}`);
 }
 
 function trackOf(item) {
@@ -305,9 +309,10 @@ async function runTriage({ env = process.env, fetchImpl = fetch, now = new Date(
     if (track !== 'canon' && track !== 'idea') continue;
     const full = await readItem(fetchImpl, { inboxUrl, editorKey, key: it.key });
     if (!full || !full.body) continue;
-    it.words = wordCount(full.body);
+    it.words = wordCount(storyPart(full.body)); // the notes for the editor don't count toward length
     if (track === 'canon') it.excerpt = String(full.body).slice(0, CANON_BODY_CHARS);
-    if (track === 'idea' && (it.kind === 'article' || it.words > PITCH_WORDS)) {
+    // Milestone work, such as an M18 election read, is assigned at its length; it is not a pitch.
+    if (track === 'idea' && !pacing.milestoneOf({ title: it.title }) && (it.kind === 'article' || it.words > PITCH_WORDS)) {
       it.formFlag = `Filed as a finished article (${it.words} words); an idea is a short pitch. Ask the desk to resend it as a pitch, or the Central Editor may treat the draft as a reading of the premise only`;
     }
   }
