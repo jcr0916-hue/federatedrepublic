@@ -4,9 +4,11 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-- **Joint with the other three Territory desks: how the Solara Territorial Compact came to be.** Read `docs/torenthia/agents/COMPACT-BACKGROUND.md` and work its current round for Solara. Propose how the Solara Compact (v0.3, in your sources) became the governing framework in the founding implementation period, and the background for the Solara page. File as kind `report`, track `idea`, 500 to 800 words, not for publication. This is your first priority on your normal schedule. (Assigned by John, 2026-11-24.)
+_None open._
 
 ## Done
+
+- Joint Compact background: filed 2026-12-01 (inbox `8a8d4289`) and 2026-12-08 (`21401b90`); the approved Background sections are on the Compact pages (PR #456, 2026-12-01). Nothing further to file.
 
 - MILESTONE M18, the election read: filed 2026-12-22 as `ecda91c1`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal).
 
