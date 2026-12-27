@@ -98,7 +98,7 @@ The election-season threads (fiscal votes, the Executive Monitor nomination, Lak
 
 ## Decided by John (December 27, 2026)
 
-**State election timing belongs to the State desks.** In John's words: "The state desks can worry about their election timing." Each desk decides when its State votes and which offices are up; the Central Editor checks the answer against the State constitution and canon and records it (`agents/election-tracker/M16-BALLOT.md`). These questions do not go on the idea board. The decision covers timing only: names are still checked, and Merath's early election-day law (arc A20) still comes to John as he asked on December 21.
+**State election timing belongs to the State desks.** In John's words: "The state desks can worry about their election timing." Each desk decides when its State votes and which offices are up; the Central Editor checks the answer against the State constitution and canon and records it (`agents/election-tracker/M16-BALLOT.md`). These questions do not go on the idea board. His guidance the same day: "I think most would match the federal Election Day. That seems easiest in most cases." So the default is the federal Election Day; a State may differ where its constitution or a good reason of its own supports it, and dates already approved (Merath, Month 5) stay. Harren and Aldenmere filed Month 5 before he said this and are asked to confirm or change. The decision covers timing only: names are still checked, and Merath's early election-day law (arc A20) still comes to John as he asked on December 21.
 
 ## Decided by John (December 23, 2026)
 

@@ -2,9 +2,9 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
-## 2026-12-27 — State election timing (inbox `db61e7e7`): SETTLED, your decision
+## 2026-12-27 — State election timing (inbox `db61e7e7`): your decision, to confirm
 
-- John left election timing to the State desks, so your answer stands and does not go to the idea board: State elections fall in Month 5 of even-numbered years, not on the federal Election Day (State §6.2(b) leaves the date to law). No Harren State office is on the Month 3 ballot. It is under Established in your brief.
+- John left election timing to the State desks, so this does not go to the idea board. He also expects most States to match the federal Election Day because it is easiest. You filed Month 5 before he said so: confirm it with a reason, or move (see ASSIGNMENTS.md).
 - **Not settled by this:** candidates, parties and seat totals you proposed stay unpublished working material, with the name changes noted below. A record or story may state the timing; one that names a candidate needs the usual checks first.
 
 ## 2026-12-22 — DOMAIN: Harren State contests on Election Day (inbox `db61e7e7`): held for the Monday board (December 28)

@@ -4,6 +4,8 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
+- **Confirm your State's election date (title `DOMAIN: <State> election date confirmed`, kind `other`, track `idea`). Short, under 200 words; after any MILESTONE or GO item.** You filed Month 5 of even-numbered years (inbox `b04b4481`). John has since left timing to the State desks (2026-12-27), with this guidance: "I think most would match the federal Election Day. That seems easiest in most cases." Decide again with that as the default: move to the federal Election Day, or keep Month 5 and give the reason. State §2.1(a) only keeps the Governor's race out of Legat Consul years; say whether your legislative elections could still share the federal day. If you move, list the offices up in Year 14. Your answer is final once checked; it does not go to the idea board. (Assigned by the Central Editor, 2026-12-27.)
+
 - **CAMPAIGN: Aldenmere in the election (kind `article`, track `canon`): Pell Sandris at home, or a dry election step.** Aldenmere has had no story in a long stretch and hosts the Panel's Verentum counter (news 150). Now that Election Day is set (NRS 302), a polling-place preparation notice or a practice-ballot session would be a concrete step; it must add something new, not recap NRS 132 or news 150. The ballot form is now prescribed (NRS 408); describe the ballot only as it does, with no casting method, hours or counting procedure; Pell Sandris is an Aldenmere State Assembly member (confirmed by John 2026-12-10). A Sandris profile in his home State is an equally good choice: his office can be named now, and his published voice is the substantive Korda memo (news 085). (File one of the two; the choice is yours. Suggested by the Central Editor from the Election Tracker, 2026-12-10; Sandris option added 2026-12-14; made a firm assignment by the operations review, 2026-12-27.)
 
 ## Paused until the election results publish
@@ -18,6 +20,6 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
-- State elections on the federal Election Day: filed 2026-12-23 as `b04b4481`; your timing answer stands (John, 2026-12-27: the State desks decide their own election timing). Do not refile; see NOTES.md.
+- State elections on the federal Election Day: filed 2026-12-23 as `b04b4481`; see the open item to confirm the date.
 - MILESTONE M18, the election read: filed 2026-12-16 as `dd8761f1`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md).
 - Aldenmere tests 02 and 03, full drafts (GO card `w20261207-aldenmere-1`): filed 2026-12-09 as `6802ea3c`; **approved by John 2026-12-09** and published as tests 02 and 03 (see NOTES.md). Do not refile.
