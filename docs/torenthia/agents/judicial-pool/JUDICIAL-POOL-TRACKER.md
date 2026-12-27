@@ -42,4 +42,4 @@ The Judicial Pool desk keeps this file; the Central Editor folds its reports in.
 
 ## Contenders (canon only after GO)
 
-None yet. Proposed: **Della Morrow** (Aldenmere slot, inbox `a03c42f1`), on John's board Monday, December 28, with two fixes to her dates and career (see NOTES.md). Not filed yet: Kelvant, Varek, Caldenmere, Verdmont.
+None yet. Proposed: **Della Morrow** (Aldenmere slot, inbox `a03c42f1`), on John's board Monday, December 28, with two fixes to her dates and career (see NOTES.md). **Breda Olwick** (Verdmont slot, inbox `dd150aa8`), on the same board, with a first-name change (too close to Brea Callen); proposed as already in the Pool. Not filed yet: Kelvant, Varek, Caldenmere.

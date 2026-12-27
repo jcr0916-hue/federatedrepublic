@@ -2,6 +2,13 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-27 — PROFILE: Breda Olwick (inbox `dd150aa8`): held for the Monday board (December 28)
+
+- **Checked:** the Verdmont Compact allows territorial tribunals under lawful federal or delegated arrangements (Art. 11(1)), so the office is possible; that this tribunal exists, and its name, are your proposal. Fifteen years of practice and ten on the bench each meet §4.2.a. Line and Story never mention the Supreme Court.
+- **On the card:** "Breda" is one letter from Senator **Brea** Callen (Corindal); change the first name before this goes canon. A GO also makes the Verdmont Territorial Tribunal canon.
+- **Worked:** the ordinary docket (winter access, small leases, school transport) says who the person is without a word about the Court.
+- **Next:** nothing on this assignment until John decides; the routine record follows only after a GO.
+
 ## 2026-11-29 — Compact background, Round 1 (inbox `712fe7ba`; working report, not for publication): USE as working account with fixes for Round 3
 
 - **Recorded** in the Round log of `COMPACT-BACKGROUND.md`. Not published; the Territory page waits for the four-desk reconciliation and John's approval.
