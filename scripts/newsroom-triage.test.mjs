@@ -339,7 +339,7 @@ test('the length flag counts the story, not the notes for the editor, and leaves
     'submissions/orath/c.json': words(900),
   });
   await tri.runTriage({ env: { NEWSROOM_EDITOR_KEY: 'ed', NEWSROOM_RUNNER_KEY: 'run', AI_GATEWAY_API_KEY: 'gw' }, fetchImpl: impl, now: NOW });
-  const body = calls.submit[0].body.body;
+  const body = calls.submit[0].body.body.split('```json')[0]; // the list a person reads; the JSON row list is one long line
   assert.match(body, /Too long[^\n]*Filed as a finished article \(800 words\)/);
   assert.ok(!/In range[^\n]*Filed as a finished article/.test(body));
   assert.ok(!/Election read[^\n]*Filed as a finished article/.test(body));
