@@ -78,3 +78,24 @@ The Dec 6 review did not run, so this entry covers two weeks: week 3 is Nov 30 t
 - WATCH: `triage-missed-filing` (a second filing left out of a triage makes it a DO to have the code list any omitted filing as `unsorted`); `invented-machinery` planning leak (a second planning-file detail in a draft makes it a DO for a pre-filing line in the brief).
 - SKIP: a fix for `disposition-lag` (cosmetic; a closing note to the Central Editor is enough); a separate citation check (as before: varied errors, each needs judgment, the editor catches them).
 - Closing note for the Central Editor: set the Dec 13 Selvane M16 (`4ca163ab`) and Verdmont M18 (`b76a9944`) items to ARCHIVED.
+
+## Week 6: Dec 20-26, 2026 (reviewed 2026-12-27; read through the Vercel relay)
+
+This is the last weekly review; watch mode from here (see the schedule note above).
+
+**Numbers.** 47 desk runs due: 45 filed (44 on the day; Orath's M18 read filed in a second run at 19:10 on Dec 21, which the six-hour guard kept from duplicating the six desks already filed), 2 skipped (Partisan Media, Dec 23 and Dec 26, both naming the same blocker), 1 errored (Orath planner on Dec 21: empty reply at 10,000 tokens). Records: about 48 accepted (NRS 386 to 433; none of this week's batches returned whole); at least four entries cut or returned (Reedford culvert repeat of NRS-Y14-0269, the Corindal circuit-court notice, two invented Valedon crossings). Stories published: 2 (news 166 at 18%, news 167 at 17% Changed; median 17.5% against 8.5% in week 5). Triage: filed every day, `[through]` cutoff held; one filing left out on Dec 26 (below). Central Editor: PRs merged daily (22 merges in the week); one batch committed straight to `main` by mistake on Dec 25 (the undo, #618, was closed and John kept the batch). Clock: M07, M17 and M09 published (NRS 386, 408, 425); arc A12 re-dated. Cost: Gateway usage not queried; about 394,000 output tokens across 47 model runs, roughly $1.30, flat.
+
+**Issues.**
+- `triage-missed-filing`: the Dec 26 triage counted 3 filings; 4 desks filed. The Caldenmere records batch (filed 16:16 UTC) was in neither the sorted list nor the "left out" note, so the miss happened before the model call (the code never listed it); cause not visible. The Central Editor found it by comparing the fetch with the triage. Week 5 had one (Varek test 02, probably the TEST-title filter). Seen in 2 weeks, different causes.
+- `name-collision`: about 11 near-names in 4 DOMAIN election cards (Kelvant 4, Corindal 5, Arvane 1, Norvane 1) after the runner's names check had run on three of them; the editor renamed them under John's standing permission, none reached canon. Seen in 6 weeks. The volume driver (candidate-name cards) ends with the Dec 28 board.
+- `gated-assignment` (new): Partisan Media skipped twice on a conditional assignment kept under Open. Fixed in this PR (moved to a Waiting section).
+- `records-repeat`: 1 (Reedford culvert). `citation-authority` and `invented-machinery`: several trims each (quarterly cadence, "standing authority", staffing, a Valedon crossing in two desks). Seen in 6 weeks; varied, editor catches all.
+- `runner-defects`: Orath planner empty reply, covered by the retry in #604 merged the same day. No error since.
+- `central-editor-branch` (new): one direct commit to `main` (Dec 25). One instance; lesson already written in its handoff note.
+- Closed or unchanged: `disposition-lag` (not examined), `m18-read-format` (not seen), `queue-order` (not seen).
+
+**Verdicts.**
+- DO (docs, in this PR): Partisan Media's gated assignment moved to a Waiting section.
+- DO (code, awaiting John's "go"): triage compares its filing count with the day's run report and names any desk that filed but is missing from the triage.
+- SKIP: a second names-check fix pass or a candidate-name rule. The Central Editor catches every near-name, the card volume ends Dec 28, and the post-election desk review can reconsider.
+- WATCH: `central-editor-branch` (a second direct commit to `main` makes it a DO to add a branch guard to the daily-task prompt).

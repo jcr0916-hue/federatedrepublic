@@ -4,7 +4,11 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-_None open._
+_None open. Nothing to file until an assignment appears here._
+
+## Waiting (not open; do not file, and do not work on it)
+
+The Central Editor moves an item up to Open when its condition is met.
 
 - **After the national Supreme Court field piece publishes (Federal desk; not before the election results): opinion columns on the Judicial Pool field (kind `article`, track `canon`), one per run.** Each of your three opinion voices backs a different name from the published profiles, for reasons true to the columnist (Halen Druse, Ilsa Varn, Selden Marek). Argue from the published record only; no party names; no claim about whom Thoss will choose, and no Thoss quote. Plan: `agents/judicial-pool/JUDICIAL-POOL-TRACKER.md`.
 
