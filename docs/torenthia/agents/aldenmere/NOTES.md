@@ -2,6 +2,11 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-27 — State election timing (inbox `b04b4481`): your decision, to confirm
+
+- John left election timing to the State desks, so this does not go to the idea board. He also expects most States to match the federal Election Day because it is easiest. You filed Month 5 before he said so: confirm it with a reason, or move (see ASSIGNMENTS.md).
+- **Not settled by this:** candidates, parties and seat totals you proposed stay unpublished working material, with the name changes noted below. A record or story may state the timing; one that names a candidate needs the usual checks first.
+
 ## 2026-12-26 — Sitting officers named: MADE CANON
 
 - John approved four officers: Governor Rosamund Tighe, Lieutenant Governor Amadou Birkett, Speaker Augustin Fairlie and State Auditor Zofia Umber. They are under Established in your brief. This answers the gap your December 23 filing named.

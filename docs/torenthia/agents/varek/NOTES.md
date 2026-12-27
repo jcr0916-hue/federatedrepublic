@@ -2,6 +2,11 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-27 — State election timing (inbox `237d63f0`): SETTLED, your decision
+
+- John left election timing to the State desks, so your answer stands and does not go to the idea board: State elections fall on the federal Election Day (State §3.3 sets biennial elections, not a day). In Year 14: about half the Assembly; Varek has no statewide executive race (§1.3). It is under Established in your brief.
+- **Not settled by this:** candidates, parties and seat totals you proposed stay unpublished working material, with the name changes noted below. A record or story may state the timing; one that names a candidate needs the usual checks first.
+
 ## 2026-11-27 — "The River Log at Tessin Ford" (idea; routed to the weekly idea board, inbox `29f373aa`)
 
 - **Worked:** a quiet local pitch that keeps the Toren River dispute-resolution gap open and says outright that the log binds no one.

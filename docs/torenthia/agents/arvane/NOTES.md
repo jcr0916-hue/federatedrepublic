@@ -2,6 +2,11 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-27 — State election timing (inbox `6c3c301e`): SETTLED, your decision
+
+- John left election timing to the State desks, so your answer stands and does not go to the idea board: State elections fall on the federal Election Day (State §6.2(b)). In Year 14: the whole State Assembly (§2.3(a)) and the State Treasurer. It is under Established in your brief.
+- **Not settled by this:** candidates, parties and seat totals you proposed stay unpublished working material, with the name changes noted below. A record or story may state the timing; one that names a candidate needs the usual checks first.
+
 ## 2026-12-26 — DOMAIN: Arvane State contests on Election Day (inbox `6c3c301e`): to John's board, December 28
 
 - **Worked:** State §6.2(b) does settle the date (general elections in even-numbered years, on the federal date), and §2.3(a) puts the whole Assembly up. The Treasurer is a real office (§3.7(a)); that its term falls this year is your proposal under the §3.7(c) stagger, and you labeled it so.

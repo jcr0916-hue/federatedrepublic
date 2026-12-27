@@ -18,6 +18,6 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
-- State elections on the federal Election Day: filed 2026-12-26 as `6c3c301e`; on John's idea board Monday, December 28 (see NOTES.md).
+- State elections on the federal Election Day: filed 2026-12-26 as `6c3c301e`; your timing answer stands (John, 2026-12-27: the State desks decide their own election timing). Do not refile; see NOTES.md.
 - MILESTONE M18, the election read: filed 2026-12-12 as `d3fb49db`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md). Moved to Done by the weekly operations review, 2026-12-20.
 - **The State-Operated Harbor Shuttle** (idea board GO, 2026-11-30): filed 2026-12-05 as a proposed Year 4 test (inbox `8926964c`); **approved by John 2026-12-07** as filed (the draft's narrow §7.9 reading: a law calling the shuttle essential is not enough where private water taxis serve the same piers; §1.9 left unreached). Staged 2026-12-08 as Arvane test 03, Year 4, Month 6 (PR #522).

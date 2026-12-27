@@ -34,6 +34,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - A Governor elected by ranked choice for four years (§2.1, §2.2) and a Lieutenant Governor (§2.5); a Legislature of the Chamber of Deputies and the Estate Council, with a deliberative override of the Council (Article III); counties with protected local spheres (§5.1); a Lake Varda public trust and an independent stewardship function (Article VI).
 - Published: the Lake Varda Stewardship Office, the Rhovane Harbor Office, the Lendower Municipal Council and Wincott County. Seren Mak is from Rhovane. Bren Aldane reports for The Rhovane Post.
 - No sitting Governor, Lieutenant Governor or legislative leader is named.
+- **State elections fall on the federal Election Day (State §§2.2, 3.3 and 3.4 fix terms, not dates). In Year 14: the Governor and Lieutenant Governor, the whole Chamber of Deputies and five Estate seats.** The desk's own decision, settled when John left election timing to the State desks (2026-12-27; inbox `5b780a98`). Unpublished until a State record says it.
 
 **Missing: fill these, labeled as proposed**
 - The sitting Governor and Lieutenant Governor.

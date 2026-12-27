@@ -143,17 +143,19 @@ The tracker's December 17 report proposes a **different** eight from its Decembe
 
 John (2026-12-20) asked each State desk to decide whether its State elections coincide with the federal Election Day. Internal; no pronouns are set and none of these names is published. Only the four featured places appear on the reader ballot.
 
+**John, 2026-12-27:** "The state desks can worry about their election timing." Each desk's answer on when its State votes, and which offices are up, stands once the Central Editor has checked it against the State constitution and canon; none goes to John's board. His guidance: "I think most would match the federal Election Day. That seems easiest in most cases." That is the default, not a rule; Merath's approved Month 5 stays. Candidates, parties and seat totals stay unpublished working material. Still to answer: Caldenmere, Orath and Selvane. To confirm: Harren and Aldenmere. Merath's early election-day law (arc A20) still goes to John as a State test draft.
+
 | State | Coincides? | Status |
 |---|---|---|
 | Merath | No. Month 5 of even-numbered years, a State holiday | Canon (John 2026-12-21, PR #602); no Merath State office on the Month 3 ballot |
 | Kelvant | Yes (State §6.2 leaves the date to law) | Approved by John 2026-12-21 (card `w20261221-kelvant-1`, inbox `56f3d738`); races below |
-| Harren | No, as proposed: Month 5 of even-numbered years (State §6.2(b)) | Filed 2026-12-22 (inbox `db61e7e7`); to John's board Monday, December 28 |
-| Corindal | Yes for the State Senate (State §3.3(d): concurrent with federal Assembly elections unless a law says otherwise); that all 51 seats are up this year is the desk's proposal | Filed 2026-12-24 (inbox `9b21677f`); to John's board Monday, December 28 |
-| Rhovane | Yes, as proposed (State §§2.2, 3.3, 3.4 fix terms, not dates): Governor and Lieutenant Governor, the whole Chamber of Deputies and five Estate seats | Filed 2026-12-25 (inbox `5b780a98`); to John's board Monday, December 28 |
-| Varek | Yes, as proposed (State §3.3 sets biennial elections, not a day): about half the Assembly, no executive race (State §1.3) | Filed 2026-12-25 (inbox `237d63f0`); to John's board Monday, December 28 |
-| Arvane | Yes (State §6.2(b): even-numbered years, on the federal date): the whole State Assembly (§2.3(a)); a State Treasurer race is the desk's proposal | Filed 2026-12-26 (inbox `6c3c301e`); to John's board Monday, December 28 |
-| Norvane | Yes (State §§2.2(a), 4.2(a): held with federal Assembly elections); that the Governor, Deputy Governor and all 75 Assembly seats are up this year is the desk's proposal | Filed 2026-12-26 (inbox `4071c495`); to John's board Monday, December 28 |
-| Aldenmere | No, as proposed: Month 5 of even-numbered years; the Governor cannot stand in a Legat Consul year (State §2.1(a)) | Filed 2026-12-23 (inbox `b04b4481`); to John's board Monday, December 28 |
+| Harren | No: Month 5 of even-numbered years (State §6.2(b)) | Filed 2026-12-22 (inbox `db61e7e7`); the desk is asked to confirm or move to the federal day (2026-12-27) |
+| Corindal | Yes for the State Senate (State §3.3(d): concurrent with federal Assembly elections unless a law says otherwise); that all 51 seats are up this year is the desk's proposal | Filed 2026-12-24 (inbox `9b21677f`); settled 2026-12-27, the desk's decision |
+| Rhovane | Yes (State §§2.2, 3.3, 3.4 fix terms, not dates): Governor and Lieutenant Governor, the whole Chamber of Deputies and five Estate seats | Filed 2026-12-25 (inbox `5b780a98`); settled 2026-12-27, the desk's decision |
+| Varek | Yes (State §3.3 sets biennial elections, not a day): about half the Assembly, no executive race (State §1.3) | Filed 2026-12-25 (inbox `237d63f0`); settled 2026-12-27, the desk's decision |
+| Arvane | Yes (State §6.2(b): even-numbered years, on the federal date): the whole State Assembly (§2.3(a)); a State Treasurer race is the desk's proposal | Filed 2026-12-26 (inbox `6c3c301e`); settled 2026-12-27, the desk's decision |
+| Norvane | Yes (State §§2.2(a), 4.2(a): held with federal Assembly elections); that the Governor, Deputy Governor and all 75 Assembly seats are up this year is the desk's proposal | Filed 2026-12-26 (inbox `4071c495`); settled 2026-12-27, the desk's decision |
+| Aldenmere | No: Month 5 of even-numbered years; the Governor cannot stand in a Legat Consul year (State §2.1(a)) | Filed 2026-12-23 (inbox `b04b4481`); the desk is asked to confirm or move to the federal day (2026-12-27) |
 
 **Kelvant State races.** The whole State Assembly (80 seats) and about half the State Senate (40 seats) are up. Governor Elian Rusk and Lieutenant Governor Hollis Grant are mid-term.
 

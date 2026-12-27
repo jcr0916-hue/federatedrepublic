@@ -36,6 +36,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - No department head or President of the Senate is named.
 
 **Missing: fill these, labeled as proposed**
+- When the State votes: you filed Month 5 of even-numbered years; confirm it or move to the federal Election Day (see ASSIGNMENTS.md).
 - Who heads the departments already named.
 - Party balance in both chambers, and the President of the Senate.
 - How living beside the federal seat shapes Aldenmere politics: who in Terenne resents or courts Verentum.

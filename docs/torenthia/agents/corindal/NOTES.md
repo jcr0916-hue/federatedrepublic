@@ -2,6 +2,11 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-27 — State election timing (inbox `9b21677f`): SETTLED, your decision
+
+- John left election timing to the State desks, so your answer stands and does not go to the idea board: State elections fall on the federal Election Day (State §3.3(d)). In Year 14: all 51 State Senate seats. It is under Established in your brief.
+- **Not settled by this:** candidates, parties and seat totals you proposed stay unpublished working material, with the name changes noted below. A record or story may state the timing; one that names a candidate needs the usual checks first.
+
 ## 2026-12-24 — DOMAIN: Corindal State contests on Election Day (inbox `9b21677f`): held for the Monday board (December 28)
 
 - **Worked:** the core answer is right and rests on your own text: State §3.3(d) holds State Senate elections concurrently with federal Assembly elections unless a law says otherwise, and none is on record. That clears the triage flag. No outcome, no map ruling, nothing on Rehn, and Rove, Callen and Wren are not claimed as incumbents.

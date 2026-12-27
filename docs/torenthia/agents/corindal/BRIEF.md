@@ -35,6 +35,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - A self-governing Provisional State since Year 9 after failed audits in Years 5, 7 and 9 (see the audit-cause record). State senators Rove, Callen and Wren and their counties are canon (2026-12-05). The Corindal Ledger (Elias Venn) and civics teacher Maren Sollis.
 - Ardwell County is a published county.
 - No sitting Governor or Lieutenant Governor is named. Historical: **Governor Oren Halvek** (he) in Year 10 (Corindal test 01); whether he still serves is not established.
+- **State elections fall on the federal Election Day (State §3.3(d)). In Year 14: all 51 State Senate seats.** The desk's own decision, settled when John left election timing to the State desks (2026-12-27; inbox `9b21677f`). Unpublished until a State record says it.
 
 **Missing: fill these, labeled as proposed**
 - The sitting Governor and Lieutenant Governor, and how they work under provisional status.

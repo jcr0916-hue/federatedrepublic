@@ -2,6 +2,11 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-27 — State election timing (inbox `5b780a98`): SETTLED, your decision
+
+- John left election timing to the State desks, so your answer stands and does not go to the idea board: State elections fall on the federal Election Day (State §§2.2, 3.3 and 3.4 fix terms, not dates). In Year 14: the Governor and Lieutenant Governor, the whole Chamber of Deputies and five Estate seats. It is under Established in your brief.
+- **Not settled by this:** candidates, parties and seat totals you proposed stay unpublished working material, with the name changes noted below. A record or story may state the timing; one that names a candidate needs the usual checks first.
+
 ## 2026-11-27 — "A Fence Below the High-Water Mark" (ACCEPTED with edits, published as news 147; inbox `d7226f12`)
 
 - **Worked:** a first Rhovane piece that stays inside the State's own machinery (§1.14(d) standing, §1.13(b) and §6.3(b) access and concession language) and leaves the line, the certificate and the gate unresolved. Both sides get a credible case; the Year 8, Month 4 concession case is used only as the profile uses it. The triage flags are cleared: the BRIEF and the Rhovane profile establish the Year 8, Month 4 harbor-concession precedent (separate from Orath test 02) and the Watch listing.

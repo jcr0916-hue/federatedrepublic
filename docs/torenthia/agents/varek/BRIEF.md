@@ -46,6 +46,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - Kellor is the capital. Published Counties: Hollowmere, Sellen, Toren and Hollow; Tessin Ford is a published place. Published people: Sellen County's Renn Alder, Edric Marn and Talia Serr. Tobias Vael is Varek's sovereignty voice. Varek likely leans GRA (planning, not a result).
 - No Assembly presiding officer or Varek Monitor is named.
 - Settled history (test 02, approved 2026-12-18): a Finance Committee interim schedule is informational only; the §9.3(b) continuation formula comes only from the Assembly by statute, which it enacted after the Year 3 lapse ("The Interim Ledger").
+- **State elections fall on the federal Election Day (State §3.3 sets biennial elections, not a day). In Year 14: about half the Assembly; Varek has no statewide executive race (§1.3).** The desk's own decision, settled when John left election timing to the State desks (2026-12-27; inbox `237d63f0`). Unpublished until a State record says it.
 
 **Missing: fill these, labeled as proposed**
 - How the Assembly is led and organized in practice without a governor: its presiding officer and committees.

@@ -35,6 +35,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - The Westport Ledger (Maren Vey) and Westport residents Rin Corliss, Sela Hart and the Drennan family.
 - Sitting officers (Profile card, approved by John 2026-12-21): **Governor Lianna Ferrow** (she; former Westport commercial litigator, small-office Governor), **Secretary of Elections Odell Vancor** (he; from Dune County) and **State Controller Mirin Vantel** (she; filed as Halder, changed because it is one letter from Halden Rews). No party, term start or election history is established for any of them.
 - No Attorney General, State Treasurer, Assembly leader or judge is named.
+- **State elections fall on the federal Election Day (State §6.2(b)). In Year 14: the whole State Assembly (§2.3(a)) and the State Treasurer.** The desk's own decision, settled when John left election timing to the State desks (2026-12-27; inbox `6c3c301e`). Unpublished until a State record says it.
 
 **Missing: fill these, labeled as proposed**
 - The Attorney General and the State Treasurer, and where the five elected officers agree or feud.

@@ -2,6 +2,11 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-27 — State election timing (inbox `4071c495`): SETTLED, your decision
+
+- John left election timing to the State desks, so your answer stands and does not go to the idea board: State elections fall on the federal Election Day (State §§2.2(a), 4.2(a)). In Year 14: the Governor and Deputy Governor ticket and all 75 Assembly seats. It is under Established in your brief.
+- **Not settled by this:** candidates, parties and seat totals you proposed stay unpublished working material, with the name changes noted below. A record or story may state the timing; one that names a candidate needs the usual checks first.
+
 ## 2026-12-26 — DOMAIN: Norvane State contests on Election Day (inbox `4071c495`): to John's board, December 28
 
 - **Worked:** State §§2.2(a) and 4.2(a) tie the State election to the federal Assembly election, and you kept Argent Ridge off the ballot.

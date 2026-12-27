@@ -4,6 +4,8 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
+- **Confirm your State's election date (title `DOMAIN: <State> election date confirmed`, kind `other`, track `idea`). Short, under 200 words; after any MILESTONE or GO item.** You filed Month 5 of even-numbered years (inbox `db61e7e7`). John has since left timing to the State desks (2026-12-27), with this guidance: "I think most would match the federal Election Day. That seems easiest in most cases." Decide again with that as the default: move to the federal Election Day, or keep Month 5 and give the reason. State §6.2(b) leaves the date to law, so either day is open to you. If you move, list the offices up in Year 14. Your answer is final once checked; it does not go to the idea board. (Assigned by the Central Editor, 2026-12-27.)
+
 - **MILESTONE M18, Senate supplement (title `MILESTONE M18: DOMAIN: Harren Senate read`, kind `report`, track `idea`). Work this first.** The Year 15 Senate class includes one Harren seat, contested on Election Day (NRS 426). Harren's seat is Tobias Vael's, and Vael is also running for Legat Consul; say how voters treat the double race. Give two to four proposed candidates with a proposed party and one line each, first-choice shares adding to 100, and where second choices go, in keeping with the party lean you already filed. Your read decides the result, so make it the one you mean. Internal: candidates and figures are not canon, and nothing here belongs in a story. No pronouns; check new names against KNOWN-NAMES. (Milestone; assigned by the Central Editor 2026-12-25; the count needs it.)
 
 - **CAMPAIGN: Harren in the election (kind `article`, track `canon`). Work this right after the Senate read and before the constitutional tests.** Harren has had no story in a long stretch, yet it is home to Tobias Vael, the first declared candidate and a senator for Harren. File a piece on how Harren voters see the race, with Vael as context; the angle is yours. Vael stays terse and hard to quote; no poll or projected result. (Suggested by the Central Editor from the Election Tracker, 2026-12-10; made a firm assignment by the operations review, 2026-12-27.)
@@ -22,6 +24,6 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
-- State elections on the federal Election Day: filed 2026-12-22 (inbox `db61e7e7`); held for John's board on December 28. Do not refile.
+- State elections on the federal Election Day: filed 2026-12-22 (inbox `db61e7e7`); see the open item to confirm the date.
 
 - MILESTONE M18, the election read: filed 2026-12-15 as `6ddea7e7`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md).
