@@ -318,3 +318,29 @@ test('domain work (DOMAIN: and PROFILE:) is always an idea and always goes to th
   assert.match(body, /## idea-board\n- WORLD-BUILDING · \*\*arvane\*\*: DOMAIN: Who runs Arvane — Arvane government\. ⚑ Domain work \(world-building\); the desk editor had routed it to editor, moved to idea-board/);
   assert.match(body, /- PROFILE · \*\*merath\*\*: PROFILE: The five Councillors/);
 });
+
+test('only filings marked as dummies are left out; the word "test" in real work is not a marker', () => {
+  const real = ['The Interim Ledger (proposed Varek test 02)', 'Merath election-day law (proposed Merath test 03)', 'Caldenmere Registry (seasonal recommissioning, export-format test)'];
+  for (const title of real) assert.equal(tri.isTest({ title, summary: '[record · low] A test of the export format.' }), false, title);
+  for (const title of ['[TEST ONLY] routing check', 'TEST: inbox check', 'Routing check, DO NOT PUBLISH']) assert.equal(tri.isTest({ title, summary: '' }), true, title);
+});
+
+test('the length flag counts the story, not the notes for the editor, and leaves milestone work alone', async () => {
+  const words = (n) => Array(n).fill('word').join(' ');
+  const at = { submittedAt: '2026-11-19T16:09:00Z', status: 'PROPOSED', kind: 'other', summary: '[idea · normal] x' };
+  const items = [
+    { ...at, key: 'submissions/varek/a.json', desk: 'varek', title: 'DOMAIN: In range' },
+    { ...at, key: 'submissions/arvane/b.json', desk: 'arvane', title: 'DOMAIN: Too long' },
+    { ...at, key: 'submissions/orath/c.json', desk: 'orath', kind: 'report', title: 'MILESTONE M18: DOMAIN: Election read' },
+  ];
+  const { impl, calls } = inbox(items, {
+    'submissions/varek/a.json': `${words(600)}\n\n---\nNotes for the editor:\n${words(400)}`,
+    'submissions/arvane/b.json': words(800),
+    'submissions/orath/c.json': words(900),
+  });
+  await tri.runTriage({ env: { NEWSROOM_EDITOR_KEY: 'ed', NEWSROOM_RUNNER_KEY: 'run', AI_GATEWAY_API_KEY: 'gw' }, fetchImpl: impl, now: NOW });
+  const body = calls.submit[0].body.body.split('```json')[0]; // the list a person reads; the JSON row list is one long line
+  assert.match(body, /Too long[^\n]*Filed as a finished article \(800 words\)/);
+  assert.ok(!/In range[^\n]*Filed as a finished article/.test(body));
+  assert.ok(!/Election read[^\n]*Filed as a finished article/.test(body));
+});
