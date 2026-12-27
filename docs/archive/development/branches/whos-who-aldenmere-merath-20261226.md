@@ -22,7 +22,7 @@ John (2026-12-26) noted that Aldenmere and Merath have no one in the Who's Who.
 - New canon, approved by John 2026-12-26 on a decision card: nine sitting officers (Aldenmere: Tighe, Birkett, Fairlie, Umber; Merath Executive Council: Okoro, Penhallow, Bellamy, Quillon, Langholm). Only the approved facts are used; parties, terms and election history stay open. Tighe, Umber and Okoro have profile pages. "Umber" is never matched alone in name pop-ups (it is a color word).
 
 ## Open follow-ups
-- Portraits P-128 to P-137 (initials until then).
+- Portraits P-128 to P-137: done 2026-12-27, see `picture-queue-round-6-20261227.md`.
 
 ## Preservation and branch disposition
 - Results live on `main` after merge. Dependency review and disposition: not yet checked; handled by the rolling cleanup.
