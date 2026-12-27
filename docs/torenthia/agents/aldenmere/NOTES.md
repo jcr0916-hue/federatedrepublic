@@ -2,6 +2,11 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-27 — State election timing (inbox `b04b4481`): SETTLED, your decision
+
+- John left election timing to the State desks, so your answer stands and does not go to the idea board: State elections fall in Month 5 of even-numbered years, not on the federal Election Day. The Governor cannot stand in a Legat Consul year (State §2.1(a)), so no Governor's race falls in Year 14. It is under Established in your brief.
+- **Not settled by this:** candidates, parties and seat totals you proposed stay unpublished working material, with the name changes noted below. A record or story may state the timing; one that names a candidate needs the usual checks first.
+
 ## 2026-12-26 — Sitting officers named: MADE CANON
 
 - John approved four officers: Governor Rosamund Tighe, Lieutenant Governor Amadou Birkett, Speaker Augustin Fairlie and State Auditor Zofia Umber. They are under Established in your brief. This answers the gap your December 23 filing named.

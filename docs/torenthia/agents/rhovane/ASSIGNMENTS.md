@@ -20,5 +20,5 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
-- State elections on the federal Election Day: filed 2026-12-25 as `5b780a98`; on John's idea board Monday, December 28 (see NOTES.md).
+- State elections on the federal Election Day: filed 2026-12-25 as `5b780a98`; your timing answer stands (John, 2026-12-27: the State desks decide their own election timing). Do not refile; see NOTES.md.
 - MILESTONE M18, the election read: filed 2026-12-11 as `d916950f`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md). Moved to Done by the weekly operations review, 2026-12-20.

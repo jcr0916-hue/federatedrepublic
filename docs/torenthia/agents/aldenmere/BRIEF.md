@@ -34,6 +34,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - Named in published records: the Departments of Health and Social Services, Transportation and Infrastructure, Environmental Protection, Education and Public Safety; the Office of the State Auditor.
 - Sitting officers (approved by John 2026-12-26): **Governor Rosamund Tighe** (she; former Terenne harbor engineer), **Lieutenant Governor Amadou Birkett** (he; former school superintendent), Assembly **Speaker Augustin Fairlie** (he; small-town lawyer) and **State Auditor Zofia Umber** (she; career public accountant). No party, term start or election history is established for any of them.
 - No department head or President of the Senate is named.
+- **State elections fall in Month 5 of even-numbered years, not on the federal Election Day. The Governor cannot stand in a Legat Consul year (State §2.1(a)), so no Governor's race falls in Year 14.** The desk's own decision, settled when John left election timing to the State desks (2026-12-27; inbox `b04b4481`). Unpublished until a State record says it.
 
 **Missing: fill these, labeled as proposed**
 - Who heads the departments already named.

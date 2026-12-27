@@ -35,6 +35,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - Aleth Fenn (northern correspondent) and Lena Vale of The Norvane Ledger.
 - Sitting executive (World-building card, approved by John 2026-12-21): **Governor Verity Marwell** (she; filed as Odessa, changed because it is one letter from Dessa Orin) and **Deputy Governor Emrys Teague** (he; no independent authority, State §§3.1, 3.4). **Bram Odegaard** is Secretary of Housing and Reception.
 - The Assembly: 75 seats, no majority, presiding officer **Sena Croll** (she). Planning balance only in `POLITICAL-CHARACTER-PLANNING.md` §13; no party names in stories yet. No term starts or position on Argent Ridge consent are established.
+- **State elections fall on the federal Election Day (State §§2.2(a), 4.2(a)). In Year 14: the Governor and Deputy Governor ticket and all 75 Assembly seats.** The desk's own decision, settled when John left election timing to the State desks (2026-12-27; inbox `4071c495`). Unpublished until a State record says it.
 
 **Missing: fill these, labeled as proposed**
 - The people running reception under Secretary Bram Odegaard.

@@ -18,6 +18,6 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
-- State elections on the federal Election Day: filed 2026-12-23 as `b04b4481`; held for John's Monday board, December 28 (see NOTES.md).
+- State elections on the federal Election Day: filed 2026-12-23 as `b04b4481`; your timing answer stands (John, 2026-12-27: the State desks decide their own election timing). Do not refile; see NOTES.md.
 - MILESTONE M18, the election read: filed 2026-12-16 as `dd8761f1`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md).
 - Aldenmere tests 02 and 03, full drafts (GO card `w20261207-aldenmere-1`): filed 2026-12-09 as `6802ea3c`; **approved by John 2026-12-09** and published as tests 02 and 03 (see NOTES.md). Do not refile.

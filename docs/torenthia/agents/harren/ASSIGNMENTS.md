@@ -22,6 +22,6 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
-- State elections on the federal Election Day: filed 2026-12-22 (inbox `db61e7e7`); held for John's board on December 28. Do not refile.
+- State elections on the federal Election Day: filed 2026-12-22 (inbox `db61e7e7`); your timing answer stands (John, 2026-12-27: the State desks decide their own election timing). Do not refile; see NOTES.md.
 
 - MILESTONE M18, the election read: filed 2026-12-15 as `6ddea7e7`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md).
