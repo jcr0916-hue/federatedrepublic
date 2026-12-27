@@ -2,6 +2,11 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-26 — Sitting officers named: MADE CANON
+
+- John approved four officers: Governor Rosamund Tighe, Lieutenant Governor Amadou Birkett, Speaker Augustin Fairlie and State Auditor Zofia Umber. They are under Established in your brief. This answers the gap your December 23 filing named.
+- **Still open:** parties, term starts, election history, department heads and the President of the Senate. Do not refile the four offices.
+
 ## 2026-12-16 — MILESTONE M18: Aldenmere election read (ACCEPTED as a count input; internal; inbox `dd8761f1`)
 
 - **Worked:** every lean is reasoned from the record: Sandris as the home-State candidate (news 150), Carrow's office (NRS 072, 092), no nominee named for the Executive Monitor, ballot order (NRS 325) expressly not read as a preference cue, and no Senate seat asserted without a record. Party shares add to 100.

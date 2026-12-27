@@ -69,7 +69,7 @@
     <div class="ww-hero-inner">
       <div class="ww-eye">The Living World · Through {{ collections.world | worldNewest | worldDateLabel }}</div>
       <h1 class="ww-title">Who&rsquo;s Who</h1>
-      <p class="ww-sub">The people you meet in Torenthia&rsquo;s record. National figures come first, then everyone else by the State or Territory they come from. Senators are listed under the State they represent. Names in gold have a full profile, and the same names open a short card when you tap them in a story.</p>
+      <p class="ww-sub">The people you meet in Torenthia&rsquo;s record. National figures come first, then everyone else by the State or Territory they come from. Senators are listed under the State they represent, and national figures appear again under their home State or Territory. Names in gold have a full profile, and the same names open a short card when you tap them in a story.</p>
     </div>
   </div>
 
@@ -85,12 +85,18 @@
       <ul class="ww-jump">
         <li><a href="#republic">The Republic</a></li>
         <li class="ww-jump-sep" aria-hidden="true"></li>
-        {% for s in whoswho.states %}<li><a href="#{{ s.id }}"{% if not s.count %} class="is-empty"{% endif %}>{{ s.name }}</a></li>{% endfor %}
+        {% for s in whoswho.states %}<li><a href="#{{ s.id }}"{% if not s.count and not s.national.length %} class="is-empty"{% endif %}>{{ s.name }}</a></li>{% endfor %}
         <li class="ww-jump-sep" aria-hidden="true"></li>
-        {% for s in whoswho.territories %}<li><a href="#{{ s.id }}"{% if not s.count %} class="is-empty"{% endif %}>{{ s.name }}</a></li>{% endfor %}
+        {% for s in whoswho.territories %}<li><a href="#{{ s.id }}"{% if not s.count and not s.national.length %} class="is-empty"{% endif %}>{{ s.name }}</a></li>{% endfor %}
       </ul>
     </div>
 
+    {% macro card(p, group, s, again) %}
+    <li class="ww-person"{% if again %} data-again{% else %} id="person-{{ p.id }}" data-person{% endif %} data-search="{{ (p.name + ' ' + p.line + ' ' + group + ' ' + s.name + ' ' + (p.home or '')) | lower }}">
+            {% if p.portrait %}<img class="ww-face" src="{{ p.portrait }}" alt="" width="56" height="56" loading="lazy" decoding="async">{% else %}<span class="ww-face ww-initials" aria-hidden="true">{{ p.initials }}</span>{% endif %}
+            <div><p class="ww-name">{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</p><p class="ww-line">{{ p.line }}</p>{% if p.home and s.kind == 'republic' %}<p class="ww-home">From {{ p.home }}</p>{% endif %}{% if p.url %}<a class="ww-more" href="{{ p.url }}" aria-label="Profile of {{ p.name }}">Profile &rarr;</a>{% endif %}</div>
+          </li>
+    {% endmacro %}
     {% for s in places %}
     <section class="ww-place" id="{{ s.id }}" data-place>
       <div class="ww-place-head">
@@ -102,16 +108,24 @@
         <h3>{{ 'In the federal Senate' if g.name == 'Senate' else g.name }}</h3>
         <ul class="ww-grid">
           {% for p in g.people %}
-          <li class="ww-person" id="person-{{ p.id }}" data-person data-search="{{ (p.name + ' ' + p.line + ' ' + g.name + ' ' + s.name + ' ' + (p.home or '')) | lower }}">
-            {% if p.portrait %}<img class="ww-face" src="{{ p.portrait }}" alt="" width="56" height="56" loading="lazy" decoding="async">{% else %}<span class="ww-face ww-initials" aria-hidden="true">{{ p.initials }}</span>{% endif %}
-            <div><p class="ww-name">{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</p><p class="ww-line">{{ p.line }}</p>{% if p.home and s.kind == 'republic' %}<p class="ww-home">From {{ p.home }}</p>{% endif %}{% if p.url %}<a class="ww-more" href="{{ p.url }}" aria-label="Profile of {{ p.name }}">Profile &rarr;</a>{% endif %}</div>
-          </li>
+          {{ card(p, g.name, s) }}
           {% endfor %}
         </ul>
       </div>
-      {% else %}
-      <p class="ww-empty">No one from {{ s.name }} has appeared in the record yet.</p>
       {% endfor %}
+      {% if s.national.length %}
+      <div class="ww-group" data-group>
+        <h3>On the national stage</h3>
+        <ul class="ww-grid">
+          {% for p in s.national %}
+          {{ card(p, p.group, s, true) }}
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+      {% if not s.groups.length and not s.national.length %}
+      <p class="ww-empty">No one from {{ s.name }} has appeared in the record yet.</p>
+      {% endif %}
     </section>
     {% endfor %}
 
@@ -125,12 +139,14 @@
   (function(){
     var input=document.getElementById('wwFilter'),count=document.getElementById('wwCount'),none=document.getElementById('wwNone');
     var people=[].slice.call(document.querySelectorAll('[data-person]'));
+    var again=[].slice.call(document.querySelectorAll('[data-again]'));
     var total=people.length;
     input.addEventListener('input',function(){
       var q=input.value.trim().toLowerCase(),shown=0;
       people.forEach(function(p){var hit=!q||p.getAttribute('data-search').indexOf(q)>-1;p.hidden=!hit;if(hit)shown++;});
-      [].forEach.call(document.querySelectorAll('[data-group]'),function(g){g.hidden=!!q&&!g.querySelector('[data-person]:not([hidden])');});
-      [].forEach.call(document.querySelectorAll('[data-place]'),function(s){s.hidden=!!q&&!s.querySelector('[data-person]:not([hidden])');});
+      again.forEach(function(p){p.hidden=!!q&&p.getAttribute('data-search').indexOf(q)<0;});
+      [].forEach.call(document.querySelectorAll('[data-group]'),function(g){g.hidden=!!q&&!g.querySelector('.ww-person:not([hidden])');});
+      [].forEach.call(document.querySelectorAll('[data-place]'),function(s){s.hidden=!!q&&!s.querySelector('.ww-person:not([hidden])');});
       count.textContent=q?shown+' of '+total+' people':total+' people';
       none.hidden=shown>0;
     });
