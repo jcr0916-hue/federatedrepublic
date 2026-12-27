@@ -18,7 +18,7 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Waiting (not open yet; the editor moves an item to Open when its trigger happens)
 
-- **After John marks your Judicial Pool profile GO: one routine record (track `record`, `worldMundane: true`).** A dry Varek Records Directorate entry (for example the judicial term schedule, or a routine opinion filing) in Year 14, Month 3 that shows the person's ordinary work, named. It must not mention the Supreme Court, any vacancy or the Pool.
+- **Once your Judicial Pool profile is canon (the Central Editor accepts it; John, 2026-12-27, no GO needed): one routine record (track `record`, `worldMundane: true`).** A dry Varek Records Directorate entry (for example the judicial term schedule, or a routine opinion filing) in Year 14, Month 3 that shows the person's ordinary work, named. It must not mention the Supreme Court, any vacancy or the Pool.
 
 - **After the election results publish and the Federal desk's Supreme Court seat-class record is out: a local profile story (kind `article`, track `canon`) in The Kellor Courant.** Who the person is, how your realm knows them, and that their name is being mentioned for the Supreme Court seats, attributed to people around the courts (unnamed is fine, marked proposed). Nobody in the Civic Consul's office comments; nothing says whom she favors. Published facts only for the rules: §4.4 and the Pool records.
 

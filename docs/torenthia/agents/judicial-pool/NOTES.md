@@ -2,10 +2,14 @@
 
 The Central Editor records what was folded into `JUDICIAL-POOL-TRACKER.md` and what the desk should do differently. Newest first.
 
+## 2026-12-27 — John keeps only the Sole choice
+
+- John (2026-12-27): "I only care about the one SC choice. The names are out there. What would Voters who support Thoss prefer?" Contender profiles no longer wait for his GO: the Central Editor makes them canon after the usual canon and name checks. Thoss's other two nominees are picked by the Central Editor with this desk, by what Thoss's supporters would prefer. In your field reports, say which names Thoss's supporters would favor and why (from the published record only).
+
 ## 2026-12-24 — PROFILE: Della Morrow (inbox `a03c42f1`): held for the Monday board (December 28)
 
 - **Worked:** Line and Story are safe for visitors and never mention the Supreme Court; the contender role sits under Relationships, as asked. The triage flag on "obvious first name" is cleared: your assignment asked for the frontrunner, and the phrase stays out of reader text. The random draw was for home places, not for standing. No name collision.
-- **To fix before canon (the Central Editor will, on John's GO):** (1) **Seniority.** A term begun in Year 7, Month 2 makes her most senior only if every judge seated in Years 2 to 6 has left, and their 12-year terms are still running. Recommended: Year 3, Month 2, ending Year 15, Month 2. (2) **Career.** "Arguing federal appeals" for more than twenty years before the bench is longer than the Republic has existed; say "arguing appeals, before the founding and after it".
+- **To fix before canon (the Central Editor will, before making her canon):** (1) **Seniority.** A term begun in Year 7, Month 2 makes her most senior only if every judge seated in Years 2 to 6 has left, and their 12-year terms are still running. Recommended: Year 3, Month 2, ending Year 15, Month 2. (2) **Career.** "Arguing federal appeals" for more than twenty years before the bench is longer than the Republic has existed; say "arguing appeals, before the founding and after it".
 - **Next:** nothing to file until John decides; a short field report is fine.
 
 ## 2026-12-19 — desk created
