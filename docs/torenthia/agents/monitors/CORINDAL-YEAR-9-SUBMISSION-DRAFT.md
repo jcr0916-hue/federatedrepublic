@@ -1,8 +1,6 @@
 # Draft for John: the reconstructed Year 9 Corindal audit submission
 
-**Status:** edited draft, not canon and not staged. Arc A13. The Monitors desk filed it on 2026-12-27 (inbox `f9a276e8`); the Central Editor's edits are in, and the list of them is at the end. John approves it before it is published.
-
-**At staging:** next free nrsSeq, a Year 9 registry number, `worldDate` in Year 9, jurisdiction Corindal, provisions §3.3, §15.2, §15.2.a and §15.3, and a link from the Corindal profile. The record itself gives no month. The site needs one to place it in the archive; no published source fixes it, so the editor will use Month 10 unless John prefers another.
+**Status:** approved by John on 2026-12-27, with the Year 9, Month 10 date, and staged as NRS 434 (`torenthia/nrs/torenthia-nrs-434.html`). The record there governs; this file keeps the list of edits. Desk filing: inbox `f9a276e8`, arc A13.
 
 ---
 

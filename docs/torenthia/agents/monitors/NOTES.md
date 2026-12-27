@@ -2,12 +2,12 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
-## 2026-12-27 — Reconstructed Year 9 audit submission, Corindal (A13; inbox `f9a276e8`): ACCEPTED with edits, HELD for John's approval
+## 2026-12-27 — Reconstructed Year 9 audit submission, Corindal (A13; inbox `f9a276e8`): ACCEPTED with edits, approved by John, staged as NRS 434
 
-- **Not returned.** The triage sent it back as a record that decides findings. The findings are the ones John approved on December 5, and he chose this form on December 10, so it goes to him. The edited text is in `CORINDAL-YEAR-9-SUBMISSION-DRAFT.md`; nothing is staged.
+- **Not returned.** The triage sent it back as a record that decides findings. The findings are the ones John approved on December 5, and he chose this form on December 10, so it went to him. He approved the edited text the same day, dated Year 9, Month 10 (the month is the editor's; no source fixed one). Staged as NRS 434 (NRS-Y9-3164).
 - **Worked:** each office's findings kept apart, the interim-map question left open, no new names, nothing decided after Year 9.
 - **Corrected:** the draft reported the Senate's vote for Provisional status, which came after this submission; a dated record can only say what was known when it was filed. The Executive Monitor point is now labeled an inference and tied to §15.2(2). The three senators and blocs are cut, because the Corindal desk's Register entry carries them.
-- **Next:** nothing further on this matter until John decides. Do not refile.
+- **Next:** your side of the audit reconstruction is finished. The State's account is the Corindal desk's.
 
 ## 2026-12-06 — Scheduled Conclusion of the Executive Monitor's Term — Joint Continuity Notice (M03; inbox `a8202dfb`): ACCEPT, held until M02 publishes
 
