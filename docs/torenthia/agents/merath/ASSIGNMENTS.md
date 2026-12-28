@@ -10,15 +10,15 @@ _None open._
 
 State constitutional-test pitches are paused until the spring Year 14 results publish (target 2027-01-22; see the Story Clock). Do not work these until the Central Editor moves them back under Open. In the meantime, keep writing stories as usual; domain work is also open to you on any run (see "Your domain" in the rules and "Known and missing" in your brief).
 
-- **State test pitch round (kind `pitch`, track `idea`).** John wants each State to show three to five constitutional tests across the Republic's first twelve years: the State wrote its constitution, and the record shows it meeting pressure over time. Merath has 2 published, and test 03 is drafted and with John (the election-day law, filed 2026-12-28); a later round would be test 04. Pitches only: draft no article.
-  - **Already published (do not repeat these provisions or cases):** test 01 "The Promise at the Foundry Gate" (Year 9, Month 06; §§2.1, 2.5, 2.6, 2.11); test 02 "The Shift Roster Hearing" (Year 10, Month 09; §§1.6, 1.12, 4.4, 4.6).
+- **State test pitch round (kind `pitch`, track `idea`).** John wants each State to show three to five constitutional tests across the Republic's first twelve years: the State wrote its constitution, and the record shows it meeting pressure over time. Merath has 3 published; a later round would be test 04. Pitches only: draft no article.
+  - **Already published (do not repeat these provisions or cases):** test 01 "The Promise at the Foundry Gate" (Year 9, Month 06; §§2.1, 2.5, 2.6, 2.11); test 02 "The Shift Roster Hearing" (Year 10, Month 09; §§1.6, 1.12, 4.4, 4.6); test 03 "The Night Shift and the Paid Holiday" (Year 2, Month 06; §§6.1, 6.2, 6.4).
   - **For each pitch give:** a working title; a date as Year and Month between Year 1 and Year 12 (a backdated historical test, not a Year 14 event); the Merath constitution sections it puts under strain, checked against the full text; and two sentences on what happened and how the provision settled it.
-  - **Choose well:** pick sections the published tests have not touched, a different kind of pressure from the ones above (budget, petition, court, local government, civil rights, elections, emergency powers, whatever your constitution supports), and a year that spreads the State's history (published tests so far fall in Year 9, Year 10). Hold Merath's view of each case; do not make it a federal story or a neighbor's.
+  - **Choose well:** pick sections the published tests have not touched, a different kind of pressure from the ones above (budget, petition, court, local government, civil rights, elections, emergency powers, whatever your constitution supports), and a year that spreads the State's history (published tests so far fall in Year 2, Year 9, Year 10). Hold Merath's view of each case; do not make it a federal story or a neighbor's.
   - **Hold the line:** no new officeholders named as current, no federal or Territory consequences, no sequence numbers, and the fictional date stays at Year 14, Month 2. If your constitution cannot support a distinct fresh test, pitch fewer and say which section is the limit. (Assigned by the Central Editor, 2026-11-27, on John's yes; the choices are yours to judge.)
 
 ## Done
 
-- GO: State test 03, the early election-day law: filed 2026-12-28 as `0df60c0f`; on the idea board for John as `w20261228-merath-1` (see NOTES.md). Do not refile.
+- GO: State test 03, the early election-day law: filed 2026-12-28 as `0df60c0f`; approved by John the same day and published (see NOTES.md).
 
 - State elections on the federal Election Day: filed 2026-12-21 as `95ce1aec`; on the idea board as `w20261221-merath-1` for John (see NOTES.md).
 - MILESTONE M18, the election read: filed 2026-12-14 as `ba1d1fef`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md).

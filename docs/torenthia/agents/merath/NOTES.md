@@ -2,11 +2,11 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
-## 2026-12-28 — State test 03, "The Night Shift and the Paid Holiday" (inbox `0df60c0f`): WITH JOHN (arc A20)
+## 2026-12-28 — State test 03, "The Night Shift and the Paid Holiday" (inbox `0df60c0f`): APPROVED by John (arc A20)
 
 - **Worked:** a believable first test of the law, set in Year 2, with an outcome that comes from the text. The triage flags are cleared: you were asked for a full draft, this test is exempt from the pause, and the State Election Commission (§6.4) and District Courts (§4.3) are in your constitution.
-- **Edited in the copy John sees:** (1) Federal §1.8 limits government action, so a private foundry cannot violate it; the holding now rests on State §6.1(c). (2) The draft called a foundry both essential and not. Now making castings is not an essential service, and only the small crew that keeps the furnaces safe works the day, on paid voting leave. (3) Vera Pargeter is **Constance Pargeter** (Vera Lunt is published).
-- **Next:** nothing to refile. It is staged once John approves it.
+- **Edited in the copy John approved:** (1) Federal §1.8 limits government action, so a private foundry cannot violate it; the holding now rests on State §6.1(c). (2) The draft called a foundry both essential and not. Now making castings is not an essential service, and only the small crew that keeps the furnaces safe works the day, on paid voting leave. (3) Vera Pargeter is **Constance Pargeter** (Vera Lunt is published).
+- **Published** as `state-tests/merath/merath-test-03-the-night-shift-and-the-paid-holiday.html` (Year 2, Months 2 to 6; §§6.1, 6.2, 6.4). The law is the **Election Day Participation Act**, Year 2, Month 2; it has no bill number or exact election day.
 
 ## 2026-12-26 — The sitting Executive Council named: MADE CANON
 
