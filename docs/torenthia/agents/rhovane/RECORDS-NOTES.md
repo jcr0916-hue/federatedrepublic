@@ -44,3 +44,11 @@ Editorial notes for the Rhovane records desk. The Central Editor records what wa
 - **Edited:** "of the inspected fixtures, all operated normally" simplified; "during the winter service schedule" cut; light trims. The sampling entry carries `worldSignalIgnore: ["arc:lake-varda"]` like its predecessors.
 - **New canon:** the town of Marlow and the Marlow Municipal Office (no officers named).
 - **Next time:** something that is neither an inspection nor a return: an office-hours notice, a school calendar or a library or clinic schedule. The third-round results can follow when due.
+
+## 2026-12-28 — sixth batch (inbox `032c1ff7`): 3 of 3 accepted (NRS 436–438)
+
+- **Accepted:** Lake Varda Stewardship Office third-round results logged (NRS-Y14-0347), Marlow Municipal Office valve lubrication completed (0348), Lendower School District school-year calendar posted (0349).
+- **Worked:** each entry is the ordinary next step, and the calendar is the notice you were asked for. Lemmick Cove rested.
+- **Edited:** links to the earlier entries; "adds or removes no instructional days" untangled; the long "does not change" closings trimmed.
+- **New canon:** none.
+- **Next time:** the sampling and Marlow series are complete for now. Try a library, a clinic schedule or a county office's hours, away from the lake.

@@ -15,6 +15,8 @@ The Verdmont Territorial Compact is final and has been in force since it was ado
 ## Established continuity
 NRS-Y14-0029 (NRS 117), from the Verdmont Territorial Authority, set high-pass winter road closures, with valley routes depending on weather and freight planning alternate routes. It doesn't establish an infrastructure crisis, a fatality, a grant or an engineering failure.
 
+The **Verdmont Territorial Tribunal** hears local disputes (winter access, small extraction leases, school transport); **Winifred Olwick** (she, 63) is its presiding judge (made canon 2026-12-28; Compact Art. 11(1)). Its founding instrument, other members and full jurisdiction are open.
+
 ## Where to look
 Residents, schools, roads, mountain and valley transport, mining and the extractive economy, environmental consequences, culture, remote access, and the political tradeoffs among them.
 

@@ -36,6 +36,8 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - No sitting Steward, Comptroller or Assembly leader is named.
 - Spring Year 14 ballot (approved by John 2026-12-20, unpublished): the Dorven seat and the Orath Senate slate (Orath's seat is in the Year 15 class) in `election-tracker/M16-BALLOT.md` and the Story Bible.
 
+- State elections fall on the federal Election Day; in Year 14 the whole General Assembly is up (settled 2026-12-28; 93 seats proposed, 62 district and 31 statewide). The Assembly then chooses the Steward. The featured race and its candidates are in `election-tracker/M16-BALLOT.md`, unpublished.
+
 **Missing: fill these, labeled as proposed**
 - The sitting Steward, the coalition that elected them in the Grange, and who runs the executive offices under them (the constitution names no cabinet, so say what law would set up).
 - The Grange's party balance and its farm, co-op and town blocs.

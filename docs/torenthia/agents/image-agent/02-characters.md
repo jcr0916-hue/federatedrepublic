@@ -644,8 +644,16 @@ Six portrait files were deleted from the library on the editor's direction (Nov 
 
 Every other registry person (for example most local Dispatch voices off the Who's Who chart) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file. A line in the editor's picture queue (IDs like P-001) counts as that description and as approval to design the person.
 
-Every person on the Who's Who chart has a portrait as of 2026-12-23. The round 3 and round 5 queue entries that stood here are finished; their look-sheets are in the groups above.
+Every person on the Who's Who chart has a portrait except the three queued below (added 2026-12-28). The round 3 and round 5 queue entries that stood here are finished; their look-sheets are in the groups above.
 
 ## When the editor asks for "a person" with no name
 
 Make an unnamed person in the house look, and say in the return note that the person is unnamed. Do not give the face a resemblance to any listed person. Avoid reusing a listed person's hair, clothing and backdrop combination.
+
+### Queued for a first portrait (round 7, P-138 to P-140, added 2026-12-28)
+
+The planned looks are suggestions, not canon; replace each entry with a full look-sheet once the portrait is made.
+
+- **Della Morrow** (P-138, `Della-Morrow.png`). Federal Appellate Court judge. Registry pronouns: she. Planned look: South Asian woman, early 60s, silver-streaked dark hair in a low bun, no glasses, plain charcoal suit jacket over a pale gray blouse, neutral gray backdrop.
+- **Elara Norbrook** (P-139, `Elara-Norbrook.png`). Appellate lawyer in Rhondel, former federal prosecutor. Registry pronouns: she. Planned look: white woman, early 50s, shoulder-length light brown hair, navy sweater under an open slate-blue jacket, small plain earrings, cool gray backdrop.
+- **Winifred Olwick** (P-140, `Winifred-Olwick.png`). Presiding judge of the Verdmont Territorial Tribunal. Registry pronouns: she. Planned look: Latina woman, early 60s, short wavy gray hair, weathered outdoor complexion, dark green wool jacket over a white shirt, warm gray backdrop.

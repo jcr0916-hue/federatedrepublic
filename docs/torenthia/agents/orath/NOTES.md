@@ -2,6 +2,14 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-28 — DOMAIN: Orath State contests on Election Day (inbox `7ace6ee8`): SETTLED
+
+- **Settled:** Orath votes for its General Assembly on the federal Election Day. The State constitution sets four-year terms and no date, and nothing in canon conflicts. Recorded in `election-tracker/M16-BALLOT.md`; it does not go to John's board.
+- **One fix:** the State election law is already in force. A law passed this spring to set the date and 93 seats would run into State §7.6(c), which bars late changes to the electoral formula.
+- **Renamed, all four candidates:** Talia Brone is **Agatha Brone** (Talia Serr), Greta Dell is **Greta Winslade** (one letter from Rell and Kell), Hugh Parn is **Hugh Thackery** (Marn, Varn), Brena Koss is **Imogen Stroud** (Brea Callen, Voss). Near-names count one letter in either name, not only exact repeats.
+- **Unpublished:** seats, names and parties stay internal. The reader ballot shows the federal contests only.
+- **Next:** with no firm item open, the sitting Steward and the Grange's party balance are the biggest gaps in your realm.
+
 ## 2026-12-22 — MILESTONE M18: Orath election read (inbox `ba906b8e`): ACCEPTED as a count input
 
 - **Worked:** every line sums to 100, party lean filed as shares, each lean tied to Orath's own record, and both federal races left open to second preferences. Recorded in `M18-READS.md`; it stays internal.

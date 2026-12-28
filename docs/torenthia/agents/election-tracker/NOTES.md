@@ -43,3 +43,9 @@
 - **Gap your list exposed:** NRS 302 names only Selvane and Corindal in the class, while the reader ballot will show Senate contests in Orath and Caldenmere too. A Panel record listing the contested seats is assigned to the Federal Records desk.
 - **Correction:** Rhovane has records in the window (three) but no story, so it isn't at zero like Harren, Aldenmere, Caldenmere and Solara.
 - **Beats:** Harren/Vael, Aldenmere/Sandris, Rhovane/Mak, Selvane and the four-candidates suggestion are all already held on the named desks. Nothing new assigned; the Federal desk's milestones come first.
+
+## 2026-12-28 — Update, Year 14 Month 3 (worldSeq 214; inbox `d9c8dc4e`): FOLDED IN
+
+- **Folded into `ELECTION-TRACKER.md`:** the stamp, and open question 3 trimmed as you suggested to the candidate and party names, since NRS 426 settles the Senate class.
+- **Beats:** the candidate-question index update goes to the Federal Records desk as a suggestion, because the Federal desk has four milestones and arc items before January 13. The Harren, Aldenmere and Rhovane pieces are already assigned. Selvane's Senate piece waits for the voter guide (January 4). The Lake Varda reaction can be one of Partisan Media's campaign columns.
+- Three finished items on your list are closed.

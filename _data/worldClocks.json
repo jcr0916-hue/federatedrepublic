@@ -164,8 +164,8 @@
     "timing": {
       "kind": "none"
     },
-    "summary": "Committee review active; after markup the Committee recommended to the Legislature Approach B at 1.25, a three-year request-age floor, a two-year transition and funding about 8% above the staff reference aggregate (NRS 386), naming no State or Territory. Nothing is enacted: no statute, bill, binding weights or amount, vote or constitutional action deadline.",
-    "nextAction": "a bill and votes; do not infer enactment, a vote count or an EM noncompliance finding.",
+    "summary": "Committee review active; after markup the Committee recommended to the Legislature Approach B at 1.25, a three-year request-age floor, a two-year transition and funding about 8% above the staff reference aggregate (NRS 386), naming no State or Territory. A bill carrying it has been introduced in the Assembly (NRS 435). Nothing is enacted: no statute, binding weights or amount, vote or constitutional action deadline.",
+    "nextAction": "Assembly and Senate votes; do not infer enactment, a vote count or an EM noncompliance finding.",
     "sources": [
       "torenthia-nrs-018",
       "torenthia-news-068",
@@ -174,7 +174,8 @@
       "torenthia-nrs-076",
       "torenthia-news-100",
       "torenthia-nrs-127",
-      "torenthia-nrs-386"
+      "torenthia-nrs-386",
+        "torenthia-nrs-435"
     ],
     "arcs": [
       "fiscal-equalization"

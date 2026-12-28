@@ -42,4 +42,10 @@ The Judicial Pool desk keeps this file; the Central Editor folds its reports in.
 
 ## Contenders (canon once the Central Editor accepts them)
 
-None yet. Proposed: **Della Morrow** (Aldenmere slot, inbox `a03c42f1`), with two fixes to her dates and career for the Central Editor to make before canon (see NOTES.md; no longer waits for John's board). **Breda Olwick** (Verdmont slot, inbox `dd150aa8`), likewise, with a first-name change (too close to Brea Callen); proposed as already in the Pool. Not filed yet: Kelvant, Varek, Caldenmere.
+Canon since 2026-12-28 (PR of that day), each in the registry and the Who's Who. None is named in a published record yet, and the contender angle is internal until step 4.
+
+- **Della Morrow** (she; about 61; Aldenmere slot, inbox `a03c42f1`): Federal Appellate Court judge seated in Aldenmere, term Year 3, Month 2 to Year 15, Month 2, the most senior eligible appellate judge by continuous service. Fixed at staging: the term start (filed as Year 7) and her career before the bench, most of it before the founding.
+- **Elara Norbrook** (she; 53; Kelvant slot, inbox `bc01d411`): appellate lawyer in private practice in Rhondel, former Federal Prosecution Service prosecutor. Pool member; no admission round stated.
+- **Winifred Olwick** (she; 63; Verdmont slot, inbox `dd150aa8`, filed as Breda): presiding judge of the Verdmont Territorial Tribunal. Already in the Pool, so the Year 14, Month 5 return needs no admission for her.
+
+Not filed yet: Varek, Caldenmere (due January 11).
