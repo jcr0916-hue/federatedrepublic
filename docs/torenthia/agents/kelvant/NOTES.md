@@ -2,6 +2,13 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-28 — PROFILE: Elara Norbrook (inbox `bc01d411`): MADE CANON
+
+- **Checked:** about 28 years of practice meets §4.2.a; the Federal Prosecution Service is in the Constitution (Article II) and the record, so the triage flag is cleared; ten years there and then private practice fits a fourteen-year Republic. No near-name.
+- **Worked:** she stays entirely out of the Korda thread, and Line and Story say nothing about the Supreme Court.
+- **Edited:** the sentence on her Judicial Pool membership moved from the visitor story to the internal note, so the background stays quiet for now.
+- **Next:** one routine Kelvant docket entry naming her as counsel. The Gazette profile waits for the results and the seat-class record.
+
 ## 2026-12-22 — DOMAIN: Kelvant State contests on Election Day (inbox `56f3d738`): MADE CANON
 
 - John marked the card GO on 2026-12-21. Kelvant's State general election falls on the federal Election Day, with an 80-seat State Assembly and a 40-seat State Senate. It is in the Story Bible, your brief and `election-tracker/M16-BALLOT.md`.

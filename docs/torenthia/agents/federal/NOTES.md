@@ -116,3 +116,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Corrected:** records cited by registry reference only, with links; "ad referendum" explained in one plain clause; "formats identified in" is now "proposed in", since NRS 362 adopted no format; "none has responded to the accession provision" cut (it implies someone was asked) in favor of "no notice of accession has been received"; the closing paragraph no longer repeats sections 3 to 5. The Senate step now cites §3.6 (two-thirds of the full seated Senate).
 - **New canon:** the agreed text. No new names.
 - **Next:** M10 (the equalization bill, due next), then M20 (the Korda ballot record), then the Sunderland Table entries.
+
+## 2026-12-28 — MILESTONE M10, the equalization bill introduced (inbox `d3bb1230`): ACCEPTED with edits; NRS 435 (NRS-Y14-0346)
+
+- **Worked:** two days early, and exactly the step assigned: the four elements of NRS 386, section by section, with a scope paragraph that keeps the votes, amounts and Monitor findings out.
+- **Edited:** the "Whereas" recitals became two plain sentences; "this Month 3" cut; Section 5 said the amount would be "set by statute" inside the statute itself, so it now says the summary states no amount in units; added the publication rule of §3.4, which any later vote record must respect.
+- **Corrected:** Renata Kell is not a new name. She is established as Assemblymember for Orath and chair of the Joint Committee (news 046, NRS 046). She was missing from the registry and is there now.
+- **Next:** M20, the Sunderland entry, then M12 and M13, both assigned today.

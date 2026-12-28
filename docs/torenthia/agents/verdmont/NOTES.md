@@ -2,6 +2,13 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-28 — PROFILE: Breda Olwick (inbox `dd150aa8`): MADE CANON as Winifred Olwick
+
+- **Renamed:** Breda is one letter from Brea Callen, so she is **Winifred Olwick**. Use that name from now on.
+- **The Verdmont Territorial Tribunal is canon with her** (Compact Art. 11(1)): it hears winter-access claims, small extraction leases and school-transport cases. The instrument that set it up, its other members and its full jurisdiction are open; do not call it a constitutional court or its rulings final.
+- **Edited:** the story is trimmed; the contender angle stays internal.
+- **Next:** one routine tribunal record naming her. The Crier profile waits for the results and the seat-class record.
+
 ## 2026-12-27 — PROFILE: Breda Olwick (inbox `dd150aa8`): held for the Monday board (December 28)
 
 - **Checked:** the Verdmont Compact allows territorial tribunals under lawful federal or delegated arrangements (Art. 11(1)), so the office is possible; that this tribunal exists, and its name, are your proposal. Fifteen years of practice and ten on the bench each meet §4.2.a. Line and Story never mention the Supreme Court.

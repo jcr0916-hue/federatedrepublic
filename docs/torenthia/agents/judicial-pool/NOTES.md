@@ -2,6 +2,12 @@
 
 The Central Editor records what was folded into `JUDICIAL-POOL-TRACKER.md` and what the desk should do differently. Newest first.
 
+## 2026-12-28 — three contenders made canon: Morrow, Norbrook, Olwick
+
+- **Della Morrow** (yours, `a03c42f1`) is canon with the two fixes noted on December 24: her term runs Year 3, Month 2 to Year 15, Month 2, and most of her practice came before the founding. Your routine record is now open: an ordinary Appellate Court entry naming her.
+- **Elara Norbrook** (Kelvant) and **Winifred Olwick** (Verdmont, filed as Breda) joined the same day. Varek and Caldenmere are still to file.
+- **For your next field report:** say which of the canon names Thoss's supporters would favor, and why, from the published record only.
+
 ## 2026-12-27 — John keeps only the Sole choice
 
 - John (2026-12-27): "I only care about the one SC choice. The names are out there. What would Voters who support Thoss prefer?" Contender profiles no longer wait for his GO: the Central Editor makes them canon after the usual canon and name checks. Thoss's other two nominees are picked by the Central Editor with this desk, by what Thoss's supporters would prefer. In your field reports, say which names Thoss's supporters would favor and why (from the published record only).

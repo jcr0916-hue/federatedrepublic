@@ -33,6 +33,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - Terenne is the State capital, on the coast; Verentum, the federal seat, lies within the State. Terenne County and Seamark Hill appear in published records.
 - Named in published records: the Departments of Health and Social Services, Transportation and Infrastructure, Environmental Protection, Education and Public Safety; the Office of the State Auditor.
 - Sitting officers (approved by John 2026-12-26): **Governor Rosamund Tighe** (she; former Terenne harbor engineer), **Lieutenant Governor Amadou Birkett** (he; former school superintendent), Assembly **Speaker Augustin Fairlie** (he; small-town lawyer) and **State Auditor Zofia Umber** (she; career public accountant). No party, term start or election history is established for any of them.
+- **Della Morrow** (she), a Federal Appellate Court judge seated in Aldenmere (made canon 2026-12-28). She is a federal judge, not a State one; the Judicial Pool desk writes her.
 - No department head or President of the Senate is named.
 
 **Missing: fill these, labeled as proposed**

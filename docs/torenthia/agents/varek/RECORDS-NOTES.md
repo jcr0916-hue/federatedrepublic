@@ -44,3 +44,12 @@ Editorial notes for the Varek records desk. The Central Editor records what was 
 - **New canon:** Kellor Municipal Office, Toren County Roads Office (bodies only, no officers); the records annex at Kellor's municipal hall; "the county road serving the mill" stays unnamed.
 - **Quiet thread accepted:** the Kellor stair rail on the autumn work list, as an ordinary deferred repair.
 - **Next time:** a utility, a school or a Varek State office other than Public Works and Records; keep it away from the Toren crossings for a batch.
+
+## 2026-12-28 — sixth batch (inbox `313ab60a`): 3 of 3 accepted (NRS 439–441)
+
+- **Accepted:** Varek Elections Directorate consolidated readiness return (NRS-Y14-0350), Sellen County Treasurer monthly reconciliation (0351), Varek Public Works Directorate first drainage inspection return (0352).
+- **Triage flag cleared:** the readiness return is the one the coordination schedule (NRS-Y14-0242) promised. It certifies nothing and sets no hours, method, ballot or count.
+- **Edited:** the County confirmations cover accessibility and staffing, so they are no longer "checked against" equipment standards; the equipment checks stand as their own step. Cut "an internal record of the county office" from a published entry.
+- **New canon:** none.
+- **Quiet thread accepted:** the culvert that needed a second inspection stays on the schedule for a later check.
+- **Next time:** still owed from last week: a utility, a school or another State office. The election series is complete until the Panel publishes something new.

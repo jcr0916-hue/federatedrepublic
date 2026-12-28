@@ -119,7 +119,7 @@ Torenthia is not a peninsula.
 
 | Territory | Durable position / identity |
 |---|---|
-| **Verdmont** | Northwest along the Alps to the coast; resource-extraction Territory. **Strong positive territorial identity:** coastal and mountain regions broadly favor retaining their territorial relationship with the Republic despite competing local interests. Statehood or division into two States is **not** an active local agenda; its Statehood Audit remains uninitiated. |
+| **Verdmont** | Northwest along the Alps to the coast; resource-extraction Territory. **Strong positive territorial identity:** coastal and mountain regions broadly favor retaining their territorial relationship with the Republic despite competing local interests. Statehood or division into two States is **not** an active local agenda; its Statehood Audit remains uninitiated. The **Verdmont Territorial Tribunal** hears local disputes (winter access, small extraction leases, school transport) under lawful federal or delegated arrangements (Compact Art. 11(1)); its presiding judge is **Winifred Olwick** (she). The instrument that set it up, its other members and its full jurisdiction are not established. |
 | **Korda** | Southeast only, on southern Lake Varda; Indigenous Territory; land border with Sunderland. Lake corridor includes Varenne Station; ancestral/inland zone lies toward Kelvant. |
 | **Morantine** | South along the Valedon border; pursuing statehood. |
 | **Solara** | Island in the Western Sea; pursuing statehood; Ostara is its ancient capital. |
@@ -237,6 +237,12 @@ Approved for the reader ballot and voter guide; the full lines, parties and edit
   applied and was one of the nine admitted in NRS 033 (Y13 M11; the notice names no one). Set by
   John 2026-12-09: Thoss nominates him for one of the three seats opening Y14 M7. The mentor link
   is already public, so her §7.10(4) disclosure is routine. Confirmation is not decided.
+- **Della Morrow** (she) — Federal Appellate Court judge seated in Aldenmere, term Year 3, Month 2 to
+  Year 15, Month 2; the most senior eligible appellate judge by continuous service. **Elara Norbrook**
+  (she, 53) — appellate lawyer in Rhondel, Kelvant, and former Federal Prosecution Service
+  prosecutor; keep her out of the Korda story. **Winifred Olwick** (she, 63) — presiding judge of the
+  Verdmont Territorial Tribunal. All three made canon 2026-12-28 as Judicial Pool members (arc A19);
+  that they are talked about for the Supreme Court is internal until after the election results.
 
 ### Supreme Court
 
