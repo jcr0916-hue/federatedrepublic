@@ -79,3 +79,8 @@
   .bl-paper{padding:1rem .8rem 1.2rem}
   .bl-rank{min-width:80px}
 }
+
+/* Initials stand in for a candidate whose portrait is not made yet (ballot.json: "portrait": false). */
+.bl-initials { display: inline-flex; align-items: center; justify-content: center; background: var(--paper2); font-weight: 700; letter-spacing: .03em; }
+span.bl-face.bl-initials { width: 72px; height: 72px; font-size: 1.25rem; }
+span.bl-thumb.bl-initials { width: 48px; height: 48px; font-size: .95rem; }

@@ -1,5 +1,5 @@
 {
-  "about": "Reader ballot and voter guide for the spring Year 14 federal election (STORY-CLOCK M16 to M19). Contests and candidates come from the M16 batch John approved on 2026-12-20 (docs/torenthia/agents/election-tracker/M16-BALLOT.md). No pronouns on the ballot or in the guide (John, 2026-12-20); a portrait thumbnail stands beside each name. Contest order and ranking instructions follow the Elections Panel's ballot form (NRS 408, NRS-Y14-0320). The pages open to readers on opensOn and the ballot closes after closesAfter (both checked in the reader's browser; add ?preview to see them early). Korda (added 2026-12-23, John): the merger question shows only once places.korda.referendum.question and .record are filled from the Elections Panel record (STORY-CLOCK M20); until then the guide says it is not yet set. If M20 misses January 13 the vote moves after the election: delete the referendum block. The northern-corridor Assembly contest shows once its candidates are approved.",
+  "about": "Reader ballot and voter guide for the spring Year 14 federal election (STORY-CLOCK M16 to M19). Contests and candidates come from the M16 batch John approved on 2026-12-20 (docs/torenthia/agents/election-tracker/M16-BALLOT.md). No pronouns on the ballot or in the guide (John, 2026-12-20); a portrait thumbnail stands beside each name. Contest order and ranking instructions follow the Elections Panel's ballot form (NRS 408, NRS-Y14-0320). The pages open to readers on opensOn and the ballot closes after closesAfter (both checked in the reader's browser; add ?preview to see them early). Korda (added 2026-12-23, John): the merger question shows only once places.korda.referendum.question and .record are filled from the Elections Panel record (STORY-CLOCK M20); until then the guide says it is not yet set. If M20 misses January 13 the vote moves after the election: delete the referendum block. The northern-corridor Assembly contest comes from the Korda desk's M16-K filing (2026-12-29). A candidate with portrait false shows initials until the picture is made; then delete that field.",
   "opensOn": "2027-01-04",
   "closesAfter": "2027-01-20",
   "electionDay": "Year 14, Month 3, Day 24",
@@ -132,12 +132,15 @@
       "intro": "The southeastern lake-shore Territory. This sample is for a voter in the northern corridor, where the Convention has proposed a merger with Kelvant.",
       "corridor": "Northern corridor",
       "assembly": {
-        "district": null,
-        "seats": 1,
-        "area": "",
-        "status": "",
-        "candidates": [],
-        "pending": "Candidates for the Assembly in Korda's northern corridor are not listed in this sample yet."
+        "district": "Korda North Lake District", "seats": 1,
+        "area": "Varenne Station, the Upper Lake Road hamlets, North Freight Landing and the shore road between them.",
+        "status": "Four candidates for one seat. The incumbent, Jalen Mire, is standing again.",
+        "candidates": [
+          { "name": "Jalen Mire", "party": "IND", "incumbent": true, "line": "Lake-corridor delegate who backed the Northern Lake Settlement at the Territory Convention. Runs on carrying it out, with dependable station, road and landing service." },
+          { "name": "Vaylen Thorpe", "party": "SDA", "portrait": false, "line": "Freight-floor supervisor at North Freight Landing. Wants the Settlement's service guarantees funded and enforceable before any border moves." },
+          { "name": "Gideon Hobart", "party": "CRM", "portrait": false, "line": "Former budget auditor in the Territorial Administration. Runs on a full public costing of the Settlement's shared accounts." },
+          { "name": "Sennet Ludlow", "party": "WSP", "portrait": false, "line": "Shop steward for transport workers at Varenne Station. Opposes the merger and wants Korda to stay whole on the path to Statehood." }
+        ]
       },
       "senate": null,
       "noSenate": "Korda is a Territory and has no federal senators under its present status, so no Senate contest appears.",
