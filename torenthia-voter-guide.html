@@ -38,7 +38,7 @@
     <ul class="bl-grid">
       {% for c in lc.candidates %}
       <li class="bl-card">
-        <img class="bl-face" src="{{ b.slug(c.name) | trim }}-face.webp" alt="Portrait of {{ c.name }}" width="72" height="72" loading="lazy" decoding="async">
+        {% if c.portrait == false %}<span class="bl-face bl-initials" aria-hidden="true">{% for w in c.name.split(" ") %}{{ w[0] }}{% endfor %}</span>{% else %}<img class="bl-face" src="{{ b.slug(c.name) | trim }}-face.webp" alt="Portrait of {{ c.name }}" width="72" height="72" loading="lazy" decoding="async">{% endif %}
         <div><p class="bl-name"><a href="torenthia-person-{{ c.id }}.html">{{ c.name }}</a></p>
         <div class="bl-tags"><span class="bl-badge">Ballot position {{ loop.index }}</span></div>
         <p class="bl-line">{{ c.line }}</p></div>
@@ -68,7 +68,7 @@
     <ul class="bl-grid">
       {% for c in p.assembly.candidates %}
       <li class="bl-card">
-        <img class="bl-face" src="{{ b.slug(c.name) | trim }}-face.webp" alt="Portrait of {{ c.name }}" width="72" height="72" loading="lazy" decoding="async">
+        {% if c.portrait == false %}<span class="bl-face bl-initials" aria-hidden="true">{% for w in c.name.split(" ") %}{{ w[0] }}{% endfor %}</span>{% else %}<img class="bl-face" src="{{ b.slug(c.name) | trim }}-face.webp" alt="Portrait of {{ c.name }}" width="72" height="72" loading="lazy" decoding="async">{% endif %}
         <div><p class="bl-name">{{ c.name }}</p>
         <div class="bl-tags">{{ b.party(c.party) }}{% if c.incumbent %}<span class="bl-badge">Incumbent</span>{% endif %}</div>
         <p class="bl-line">{{ c.line }}</p></div>
@@ -86,7 +86,7 @@
     <ul class="bl-grid">
       {% for c in p.senate.candidates %}
       <li class="bl-card">
-        <img class="bl-face" src="{{ b.slug(c.name) | trim }}-face.webp" alt="Portrait of {{ c.name }}" width="72" height="72" loading="lazy" decoding="async">
+        {% if c.portrait == false %}<span class="bl-face bl-initials" aria-hidden="true">{% for w in c.name.split(" ") %}{{ w[0] }}{% endfor %}</span>{% else %}<img class="bl-face" src="{{ b.slug(c.name) | trim }}-face.webp" alt="Portrait of {{ c.name }}" width="72" height="72" loading="lazy" decoding="async">{% endif %}
         <div><p class="bl-name">{{ c.name }}</p>
         <div class="bl-tags">{{ b.party(c.party) }}</div>
         <p class="bl-line">{{ c.line }}</p></div>

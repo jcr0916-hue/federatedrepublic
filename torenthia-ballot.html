@@ -1,6 +1,6 @@
 {% import "ballot-macros.njk" as b with context %}{% macro rankRow(c, n, contestKey) %}
         <div class="bl-row">
-          <img class="bl-thumb" src="{{ b.slug(c.name) | trim }}-face.webp" alt="" width="48" height="48" loading="lazy" decoding="async">
+          {% if c.portrait == false %}<span class="bl-thumb bl-initials" aria-hidden="true">{% for w in c.name.split(" ") %}{{ w[0] }}{% endfor %}</span>{% else %}<img class="bl-thumb" src="{{ b.slug(c.name) | trim }}-face.webp" alt="" width="48" height="48" loading="lazy" decoding="async">{% endif %}
           <div class="bl-who"><b id="bl-{{ contestKey }}-{{ b.slug(c.name) | trim }}">{{ c.name }}</b>{% if c.party %}<div class="bl-tags">{{ b.party(c.party) }}{% if c.incumbent %}<span class="bl-badge">Incumbent</span>{% endif %}</div>{% endif %}</div>
           <select class="bl-rank" data-name="{{ c.name }}" data-party="{{ b.partyName(c.party) | trim if c.party else '' }}" aria-label="Rank for {{ c.name }}">
             <option value="">Rank</option>{% for i in range(1, n + 1) %}<option value="{{ i }}">{{ i }}{% if i == 1 %}st{% elif i == 2 %}nd{% elif i == 3 %}rd{% else %}th{% endif %} choice</option>{% endfor %}
