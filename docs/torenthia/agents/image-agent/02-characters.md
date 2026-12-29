@@ -104,6 +104,18 @@ Registry pronouns: he. Portrait: `Herbert-Sole.png`. A future Supreme Court nomi
 Registry pronouns: she. Portrait: `Edda-Marsh.png` (queue P-008, added 2026-12-15). On Who's Who since her nomination record (M08) published (PR #584, 2026-12-18).
 **Prompt block:** a woman of North African or Middle Eastern appearance who appears in her mid fifties, graying dark curly hair loosely pinned back with a few loose strands, thin rimless reading glasses, light olive skin, quiet direct gaze with a slight closed-mouth smile, wearing a dark green knit cardigan over a cream blouse, plain warm gray backdrop.
 
+### Della Morrow — Federal Appellate Court judge
+Registry pronouns: she. No robe, gavel or courtroom in any picture; that she is talked about for the Supreme Court is internal and must not be hinted at. Portrait: `Della-Morrow.png` (queue P-138, added 2026-12-29).
+**Prompt block:** a South Asian woman who appears in her early sixties, dark hair heavily streaked with silver drawn into a low bun, no glasses, small jeweled stud earrings, dark brown eyes, fuller face, serious level gaze, wearing a charcoal suit jacket over a pale gray pleated blouse, plain neutral gray backdrop. Distinct from Anja Serin: keep the darker hair, the fuller face and the charcoal jacket.
+
+### Elara Norbrook — appellate lawyer in Rhondel; former federal prosecutor
+Registry pronouns: she. No robe, gavel or courtroom in any picture; that she is talked about for the Supreme Court is internal and must not be hinted at. Portrait: `Elara-Norbrook.png` (queue P-139, added 2026-12-29).
+**Prompt block:** a white woman who appears in her early fifties, light brown shoulder-length layered hair with a side part, green-hazel eyes, small plain hoop earrings, faint closed-mouth smile, wearing an open slate-blue jacket over a navy ribbed sweater, plain cool gray backdrop.
+
+### Winifred Olwick — presiding judge of the Verdmont Territorial Tribunal
+Registry pronouns: she. No robe, gavel or courtroom in any picture; that she is talked about for the Supreme Court is internal and must not be hinted at. Portrait: `Winifred-Olwick.png` (queue P-140, added 2026-12-29).
+**Prompt block:** a Latina woman who appears in her early sixties, short wavy gray hair, dark brown eyes, sun-weathered lined skin, small gold hoop earrings, steady gaze, wearing a dark green wool jacket over an open-collar white shirt, plain warm gray backdrop.
+
 ### The Supreme Court bench
 All nine justices have portraits (added 2026-12-01). Group picture: `Supreme-Court-Bench.png` (1536x1024, all nine). Published pages call the associate justices by surname only.
 
@@ -530,7 +542,7 @@ Registry pronouns: she (locked 2026-12-22 from the portrait; news 158 uses none)
 
 ## Ballot candidates (spring Year 14)
 
-The 26 district and Senate candidates on the reader ballot (queue P-093 to P-118, added 2026-12-23; race, party and guide line are in `election-tracker/M16-BALLOT.md`). **No pronouns are recorded from these portraits, and the ballot and voter guide show none (John, 2026-12-20).** "Man" and "woman" in a prompt block describe only how the picture looks, so the face can be repeated; they are not canon, so do not state a gender in a caption. Where a published story already uses a pronoun, the entry says so.
+The 29 district and Senate candidates on the reader ballot with portraits made for it (queue P-093 to P-118, added 2026-12-23, and the three Korda candidates P-141 to P-143, added 2026-12-29; race, party and guide line are in `election-tracker/M16-BALLOT.md`). **No pronouns are recorded from these portraits, and the ballot and voter guide show none (John, 2026-12-20).** "Man" and "woman" in a prompt block describe only how the picture looks, so the face can be repeated; they are not canon, so do not state a gender in a caption. Where a published story already uses a pronoun, the entry says so.
 
 ### Veris Mellen — Selvane-3 candidate
 Pronouns: none recorded. Portrait: `Veris-Mellen.png` (queue P-093, added 2026-12-23).
@@ -636,6 +648,18 @@ Pronouns: none recorded. Portrait: `Linnea-Stanmore.png` (queue P-117, added 202
 Pronouns: none recorded. Portrait: `Kester-Dray.png` (queue P-118, added 2026-12-23).
 **Prompt block:** a Black man who appears in his late fifties, close-cropped gray hair, full short gray-white beard, brown eyes, freckled weathered skin, wearing a navy canvas work jacket over a brick-red collared shirt, plain neutral gray backdrop.
 
+### Vaylen Thorpe — Korda, North Lake District candidate
+Pronouns: none recorded. Portrait: `Vaylen-Thorpe.png` (queue P-141, added 2026-12-29).
+**Prompt block:** a Black man who appears in his early thirties, short black curly hair with faded sides, clean-shaven with a trace of stubble, dark brown eyes, slight smile, wearing a burgundy zip-front canvas work jacket over a heather gray T-shirt, plain neutral gray backdrop. Distinct from Teo Varrin: keep him without a beard, in the burgundy jacket.
+
+### Gideon Hobart — Korda, North Lake District candidate
+Pronouns: none recorded. Portrait: `Gideon-Hobart.png` (queue P-142, added 2026-12-29).
+**Prompt block:** a white man who appears in his early fifties, receding light brown hair combed to one side, round tortoiseshell glasses, blue-gray eyes, full clean-shaven face, faint smile, wearing a navy shawl-collar cardigan over an open-collar light blue button-down shirt, plain warm gray backdrop. Distinct from Renn Alder: keep the tortoiseshell glasses worn high, the fuller face and the navy cardigan.
+
+### Sennet Ludlow — Korda, North Lake District candidate
+Pronouns: none recorded. Portrait: `Sennet-Ludlow.png` (queue P-143, added 2026-12-29).
+**Prompt block:** an Indigenous man who appears in his mid forties, long black hair with a few gray strands tied back in a low ponytail, dark mustache, dark brown eyes, strong brow, serious gaze, wearing a slate-blue work shirt open over a cream T-shirt, plain cool gray backdrop. Distinct from Mael Tarrow: keep the black hair, the mustache and the work shirt.
+
 ## Removed portraits
 
 Six portrait files were deleted from the library on the editor's direction (Nov 29, PR #437): the five that belonged to no registry entry (Halden Rews, Ivenne Casta, Nadia Sorrel, Renata Kell, Thomas Verel) and the file for the removed character Rosalind Kade. Halden Rews and Nadia Sorrel were registered on Dec 5 and their portraits were restored on Dec 17 (look-sheets above). Do not look for, describe or recreate the other four. **Rosalind Kade stays on the avoid list:** the name must never appear. The civics teacher is Maren Sollis.
@@ -644,24 +668,8 @@ Six portrait files were deleted from the library on the editor's direction (Nov 
 
 Every other registry person (for example most local Dispatch voices off the Who's Who chart) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file. A line in the editor's picture queue (IDs like P-001) counts as that description and as approval to design the person.
 
-Every person on the Who's Who chart has a portrait except the three in round 7 below (added 2026-12-28). The round 3 and round 5 queue entries that stood here are finished; their look-sheets are in the groups above.
+Every person on the Who's Who chart has a portrait as of 2026-12-29. The earlier queue entries that stood here are finished; their look-sheets are in the groups above.
 
 ## When the editor asks for "a person" with no name
 
 Make an unnamed person in the house look, and say in the return note that the person is unnamed. Do not give the face a resemblance to any listed person. Avoid reusing a listed person's hair, clothing and backdrop combination.
-
-### Queued for a first portrait (round 7, P-138 to P-140, added 2026-12-28)
-
-The planned looks are suggestions, not canon; replace each entry with a full look-sheet once the portrait is made.
-
-- **Della Morrow** (P-138, `Della-Morrow.png`). Federal Appellate Court judge. Registry pronouns: she. Planned look: South Asian woman, early 60s, silver-streaked dark hair in a low bun, no glasses, plain charcoal suit jacket over a pale gray blouse, neutral gray backdrop.
-- **Elara Norbrook** (P-139, `Elara-Norbrook.png`). Appellate lawyer in Rhondel, former federal prosecutor. Registry pronouns: she. Planned look: white woman, early 50s, shoulder-length light brown hair, navy sweater under an open slate-blue jacket, small plain earrings, cool gray backdrop.
-- **Winifred Olwick** (P-140, `Winifred-Olwick.png`). Presiding judge of the Verdmont Territorial Tribunal. Registry pronouns: she. Planned look: Latina woman, early 60s, short wavy gray hair, weathered outdoor complexion, dark green wool jacket over a white shirt, warm gray backdrop.
-
-### Queued for a first portrait (round 8, P-141 to P-143, added 2026-12-29)
-
-Candidates on the reader ballot for Korda's northern corridor. No pronouns are recorded, and none may be taken from the picture; the look is the agent's choice within the varied-cast and age-mix rules.
-
-- **Vaylen Thorpe** (P-141, `Vaylen-Thorpe.png`). Freight-floor supervisor at North Freight Landing.
-- **Gideon Hobart** (P-142, `Gideon-Hobart.png`). Former budget auditor in the Territorial Administration.
-- **Sennet Ludlow** (P-143, `Sennet-Ludlow.png`). Shop steward for transport workers at Varenne Station.
