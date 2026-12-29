@@ -140,3 +140,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Corrected:** the draft said all eight seats, Corindal's included, appear on the Election Day ballot, then said Corindal's is not contested. The list of the class and the list of contested seats are now separate. The first formal notice named only Selvane and Corindal, so the record no longer says the eight are "as described in" it. Added that the order of States has no significance.
 - **New canon:** the other six States with a seat in the class (Harren, Caldenmere, Varek, Orath, Kelvant, Rhovane). No names.
 - **Next time:** back to routine batches.
+
+## 2026-12-29 — Candidate-question index, spring revision (inbox `cce6ffac`): ACCEPTED with edits, staged as NRS 442 (NRS-Y14-0353)
+
+- **Worked:** the suggested assignment, kept dry. It names no candidate, gives no answer and draws no comparison.
+- **Edited:** the index is cited by its registry reference (NRS-Y14-0019), not its page number. NRS-Y14-0237 set the ballot order, not who is qualified, so that citation is cut. The original notice records silence "without inference", and the revision now says the same.
+- **New canon:** none.
+- **Next time:** leave the index until something is received. Back to routine batches.

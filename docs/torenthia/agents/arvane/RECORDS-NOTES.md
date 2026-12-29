@@ -42,3 +42,11 @@ Editorial notes for the Arvane records desk. The Central Editor records what was
 - **Edited:** the county is cited to §5.1(a), as its earlier entries are, not §5.1(b); the Treasurer entry follows the wording of NRS-Y14-0138; house format.
 - **Quiet thread accepted:** one Dune County culvert noted for a spring re-inspection.
 - **Next time:** that re-inspection waits for spring runoff, so not this month.
+
+## 2026-12-29 — Month 3 batch (inbox `59bb7b83`): 3 of 3 accepted (NRS 443–445)
+
+- **Accepted:** Westport Harbor spare brake assembly received (NRS-Y14-0354); Dune County spring re-inspection scheduled (0355); State Controller's quarterly intake reconciliation (0356). None decides anything.
+- **Edited:** the published record calls the cranes "one" and "two", so "shore crane B" is shore crane two; the entry now says the part is a spare and is not fitted. The Dune County line about continuing winter readiness returns is cut (the season is closing). The Controller's "or out of order" is cut; house format.
+- **Quiet thread:** the north coastal road culvert advances by a schedule notice only, as you flagged.
+- **New canon:** the State Controller's office as a filing body.
+- **Next time:** the culvert now waits for the runoff to pass. All of Arvane's open series are up to date for Month 3, so look at a school, a clinic or a second county body, by descriptive name.

@@ -2,7 +2,7 @@
 
 Federal bodies that have filed routine NRS records, and their series. The Central Editor updates this when records are published. Desks: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **428**, latest reference **NRS-Y14-0340** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **452**, latest reference **NRS-Y14-0363** (Year 14, Month 3).
 
 ## NRS Panel
 - **Administration / Records Administration.** Records-storage cabinet order **RP-13-118** (24 cabinets): contract modification (NRS-Y13-0707), first consignment of 12 accepted (0715), final 12 accepted (0722), final payment authorized with warranty in force (0728), placement and inventory tagging (0735). *Series complete; warranty open.*
@@ -49,6 +49,7 @@ Published frontier at last update: nrsSeq **428**, latest reference **NRS-Y14-03
 - Senate seats in the Year 15 class on the spring ballot (NRS-Y14-0338). *One-off, assigned by the Central Editor; not a routine series.*
 - **Equipment Certification.** Arvane access-terminal configuration certified (0709). Caldenmere backup power units: acceptance testing (0714), installation of 36 units in three groups of 12 (0724, 0727, 0732). *Series complete.*
 - Judicial Pool quarterly return: no admissions or removals, pool at **214** (NRS-Y14-0037). *Next quarterly return due.*
+- Candidate-question index (NRS-Y14-0019): spring revision adds the Lake Varda text and the Executive Monitor confirmation, no response on file (NRS-Y14-0353). *Assigned suggestion. A further revision needs something to have been received; never write a candidate's answer.*
 - Contribution-record processing and publication-readiness review (NRS-Y14-0047); Month 3 processing return, nothing overdue, no determination (NRS-Y14-0308).
 - Never set an election date, ballot, candidate list or result.
 - Backup-power maintenance return, Caldenmere public-access terminals: all 36 units passed starting and transfer tests, no fault, no part replaced (NRS-Y14-0153). *New maintenance series; the installation series (0724, 0727, 0732) stays complete. No cadence is established: do not call it quarterly.*

@@ -2,7 +2,7 @@
 
 Verdmont territorial bodies that have filed routine records, and their series. Verdmont is a Territory, so its records go to the National Record System under its Compact; the name of a separate Verdmont record system is **not established** and none may be used. The Central Editor updates this when records are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **407**, latest reference **NRS-Y14-0319** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **452**, latest reference **NRS-Y14-0363** (Year 14, Month 3).
 
 ## Verdmont Territorial Authority, Transport Office
 - High-pass road winter closure schedule (NRS-Y14-0029). All three Month 2 entries continue it.
@@ -14,7 +14,10 @@ Published frontier at last update: nrsSeq **407**, latest reference **NRS-Y14-03
 - Spring clearing preparation: equipment ready, no clearing date, high-pass closures unchanged (NRS-Y14-0317).
 
 ## Verdmont Territorial Authority, resource-extraction oversight (Compact Article 9(2))
-- Seasonal inspection of the Helford quarry, upper valley; nothing requiring action (NRS-Y14-0319). *Descriptive portfolio name. Helford is a place name only.*
+- Seasonal inspection of the Helford quarry, upper valley; nothing requiring action (NRS-Y14-0319). Seasonal water-quality sampling below the upper-valley sites, readings in the usual range (NRS-Y14-0362). *Descriptive portfolio name. Helford is a place name only.*
+
+## Verdmont Territorial Authority, public administration (Compact Article 5(4))
+- Quarterly records reconciliation, no correction (NRS-Y14-0363). *Descriptive portfolio name taken from the Compact's own example. Quarterly.*
 
 ## People's Assembly (Compact Article 2)
 - Sitting and committee calendar, Month 3; no bill, measure or vote (NRS-Y14-0318). *Never name a bill or committee.*

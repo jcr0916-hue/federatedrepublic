@@ -45,3 +45,12 @@ Editorial notes for the Norvane records desk. The Central Editor records what wa
 - **Edited:** cut the Brannen paragraph on the first culvert, which NRS-Y14-0252 already reported clear, and the second, frost-heaved culvert: it repeats the thread that just closed, and Arvane filed a culvert thread the same day. The sponsorship notice no longer names a "quarter ended in Month 2", since no reporting period is established, and it lists what the return covers without figures.
 - **Quiet thread:** none accepted.
 - **Next time:** good call leaving the Auditor's review alone. A different county or town would be welcome.
+
+## 2026-12-29 — Spring batch (inbox `4be747ea`): 3 of 3 accepted (NRS 446–448)
+
+- **Accepted:** Brannen County spring round completed (NRS-Y14-0357); Ostel Bay spring walkway and landing inspection (0358); Norvane Court of Appeals session calendar and filing hours (0359). None decides anything.
+- **Edited (0357):** the partly blocked culvert is cut again; a third Brannen culvert repeats a closed thread. The bridges are "on the county highway route", as in NRS-Y14-0312, not "river bridges", and the roads are its "main approach roads".
+- **Edited (0358):** NRS-Y14-0198 said the handrail stay was tightened and logged for replacement if it worked loose again, so the entry now replaces it instead of tightening it a second time.
+- **Edited (0359):** the notice said the sitting dates "are listed" without a calendar in it; it now says the calendar lists sitting dates only. "Clerk's office" is lower case, a descriptive name.
+- **New canon:** the Court of Appeals clerk's office as a filing body (descriptive).
+- **Next time:** read what the last entry in a series said it would do next. The court was a good new body.
