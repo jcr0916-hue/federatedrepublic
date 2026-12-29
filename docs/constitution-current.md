@@ -1223,8 +1223,6 @@ Federal Operational Use Rights must be registered to the NRS, identifying their 
 
 Registration establishes the authoritative public record of the right. A federal claim to land or authority beyond the registered boundaries or authorized purpose has no legal effect.
 
-Failure to register a lawfully established use right is subject to judicial enforcement under §18.3.
-
 ### §18.2 — Seat of Government
 
 The Seat of Government is hosted by a State or Territory selected through a process established by statute.
@@ -1233,15 +1231,11 @@ The hosting arrangement establishes the Republic's Operational Use Rights over t
 
 Within that footprint, the Republic exercises exclusive authority over its constitutional operations. The host retains territorial sovereignty and may exercise its ordinary authority consistently with those federal functions.
 
-The legality of the selection and hosting arrangement is subject to judicial review under Article IV.
-
 ### §18.3 — Operational Use Rights
 
 The federal government must publish notice of termination to the NRS in accordance with statute.
 
 Upon termination, the designated land and improvements revert to the host State or Territory, unless the Republic and the host establish a new arrangement by mutual agreement.
-
-Disputes concerning the existence, boundaries, registration, termination, or disposition of Operational Use Rights are subject to expedited judicial review.
 
 ### §18.4 — The National Trust
 

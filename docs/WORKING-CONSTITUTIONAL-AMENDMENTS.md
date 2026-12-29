@@ -520,6 +520,20 @@ Article XX:
   3. *Declared war (§14.2.a):* enacted by 251 and 21, subject to both Consuls' vetoes. Senate review continues through §14.2. A Senate vote of 30–10 alone cannot end it ("Except as §14.2.a provides"; a declaration is not a statute authorizing military operations). A resolution passing 21 and 251 ends it, with no veto. The lapse, the Legat Consul's determination and §13.1 repeal also end it. Pass.
   Ladder holds: Legat Consul action is easiest to stop, an authorization takes 21 of 40 senators, a war takes both chambers.
 
+## Proposed amendment 31 — Court review lines in Article XVIII
+
+**Status (29 December 2026):** Adopted; Constitutional History entry `article-18-court-review-lines-261229`.
+
+**Scope (old → new):**
+1. §18.1, last paragraph: "Failure to register a lawfully established use right is subject to judicial enforcement under §18.3." → removed.
+2. §18.2, last paragraph: "The legality of the selection and hosting arrangement is subject to judicial review under Article IV." → removed.
+3. §18.3, last paragraph: "Disputes concerning the existence, boundaries, registration, termination, or disposition of Operational Use Rights are subject to expedited judicial review." → removed.
+
+### Rationale
+- **Direction (29 December 2026):** enforcing the law is what the judiciary is for, so a provision need not say that a breach can be taken to court, and the court can set its own timing.
+- **Check:** §18.1 still requires registration ("must be registered"). §4.5(1) lets courts void unconstitutional government action, and §4.5(4) bars the Legislature from leaving any category of legal injury without a judicial forum. The one change in effect is that use-right disputes lose their guaranteed expedited track; §4.5(8) interim protective orders cover urgent cases. This supersedes the article-by-article review's decision to keep the §18.2 sentence because the hosting arrangement is between governments: §4.5(5) already gives the SC original jurisdiction over disputes between a State and the Republic concerning their constitutional powers or obligations.
+- **Rejected:** removing only the word "expedited" from §18.3, which would leave a sentence that says no more than Article IV does.
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.
