@@ -1093,7 +1093,6 @@ This Constitution is the supreme law of the Federated Republic. Any legislative 
 
 The federal government holds no territorial sovereignty within any State or Territory. Federal Operational Use Rights confer functional operational control over a designated footprint for an authorized purpose and terminate when that function ends.
 
-- **Cross-refs:** §18.3
 
 ### §18.2 — Seat of Government
 
