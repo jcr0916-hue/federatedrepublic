@@ -534,6 +534,19 @@ Article XX:
 - **Check:** §18.1 still requires registration ("must be registered"). §4.5(1) lets courts void unconstitutional government action, and §4.5(4) bars the Legislature from leaving any category of legal injury without a judicial forum. The one change in effect is that use-right disputes lose their guaranteed expedited track; §4.5(8) interim protective orders cover urgent cases. This supersedes the article-by-article review's decision to keep the §18.2 sentence because the hosting arrangement is between governments: §4.5(5) already gives the SC original jurisdiction over disputes between a State and the Republic concerning their constitutional powers or obligations.
 - **Rejected:** removing only the word "expedited" from §18.3, which would leave a sentence that says no more than Article IV does.
 
+## Proposed amendment 32 — Claims by recognized Indigenous nations
+
+**Status (29 December 2026):** Adopted (decision card, "Indigenous nations may sue"); Constitutional History entry `indigenous-nation-claims-261229`.
+
+**Scope (old → new):**
+1. §4.5(5): new item after the §16.2 item: "— claims against the Republic brought by a recognized Indigenous nation under Article XVI;"
+2. §16.5(1), last paragraph: "Disputes arising under those arrangements are subject to judicial review under Article IV." → "The nation may bring disputes arising under those arrangements to the SC under §4.5(5)."
+
+### Rationale
+- **Direction (29 December 2026):** §16.5(1) should cite §4.5 rather than Article IV as a whole, and §4.5 should name disputes between the Republic and sovereign nations.
+- **Check:** §16.1 has the Republic deal with recognized Indigenous nations as sovereign nations, so only the nation may start a case; the old sentence covered disputes raised by either side. The new item also covers inherited treaties (§16.3), which named no forum. The emergency rights item (§16.2) belongs to residents and is unchanged.
+- **Rejected:** disputes brought by either side, which would put a sovereign nation under the Republic's courts without its consent; adding Associated Communities, whose compact disputes go to independent arbitration (§20.5).
+
 ## Future entries
 
 Append new proposals as they are settled, recording their exact proposed wording, affected sections, reasons for change, significant rejected alternatives, and test outcomes. Do not silently modify adopted constitutional text or portray these proposals as enacted.
