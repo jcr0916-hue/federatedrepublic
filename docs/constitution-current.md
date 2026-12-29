@@ -423,6 +423,8 @@ The Temporary Associate Justice may advocate publicly for confirmation. Statute 
 
 — emergency rights claims brought directly under §16.2;
 
+— claims against the Republic brought by a recognized Indigenous nation under Article XVI;
+
 — and disputes over the consistency of ratified amendments with entrenched provisions under §17.3.
 
 (6) Constitutional challenges to the exercise of immediate defensive military authority under §2.2 during active operations receive expedited independent judicial review.
@@ -1149,7 +1151,7 @@ The recognized nation may negotiate and enter arrangements with the Republic in 
 
 (1) Existing arrangements between recognized Indigenous nations and predecessor governments remain in effect until replaced or modified through mutual agreement under the applicable provisions of this Constitution.
 
-Disputes arising under those arrangements are subject to judicial review under Article IV.
+The nation may bring disputes arising under those arrangements to the SC under §4.5(5).
 
 (2) The Republic must undertake compact negotiations with a recognized Indigenous nation holding Associated Community status and must conduct those negotiations in good faith.
 

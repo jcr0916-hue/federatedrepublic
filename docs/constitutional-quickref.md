@@ -1048,8 +1048,9 @@ Indigenous nations hold sovereignty that precedes the Republic. This sovereignty
 
 ### §16.5 — Transition of Existing Arrangements
 
-(1) Existing arrangements between recognized Indigenous nations and predecessor governments remain in effect until replaced or modified through mutual agreement under the applicable provisions of this Constitution. Disputes arising under those arrangements are subject to judicial review under Article IV.
+(1) Existing arrangements between recognized Indigenous nations and predecessor governments remain in effect until replaced or modified through mutual agreement under the applicable provisions of this Constitution. The nation may bring disputes arising under those arrangements to the SC under §4.5(5).
 
+- **Cross-refs:** §4.5
 
 ---
 
