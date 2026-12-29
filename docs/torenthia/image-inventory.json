@@ -657,8 +657,8 @@
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
-   "framework": false,
-   "torenthia": false
+   "framework": true,
+   "torenthia": true
   },
   "duplicateOf": [],
   "faceDerivative": null,
@@ -674,8 +674,10 @@
     "examples": []
    },
    "torenthia": {
-    "count": 0,
-    "examples": []
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
    }
   },
   "sha": "e66d5501c006",
@@ -918,8 +920,8 @@
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
-   "framework": false,
-   "torenthia": false
+   "framework": true,
+   "torenthia": true
   },
   "duplicateOf": [],
   "faceDerivative": null,
@@ -935,8 +937,10 @@
     "examples": []
    },
    "torenthia": {
-    "count": 0,
-    "examples": []
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
    }
   },
   "sha": "e1f1e4707a07",
@@ -1576,8 +1580,8 @@
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
-   "framework": false,
-   "torenthia": false
+   "framework": true,
+   "torenthia": true
   },
   "duplicateOf": [],
   "faceDerivative": null,
@@ -1593,8 +1597,10 @@
     "examples": []
    },
    "torenthia": {
-    "count": 0,
-    "examples": []
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
    }
   },
   "sha": "e8108c153594",
@@ -1829,6 +1835,73 @@
    }
   },
   "sha": "41d872477d5b",
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
+  "sparkleMark": false,
+  "width": 1254
+ },
+ {
+  "bytes": 11406,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Della-Morrow.png",
+  "path": "images/Della-Morrow-face.webp",
+  "publicUrl": "/Della-Morrow-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 2,
+    "examples": [
+     "torenthia-people.html",
+     "torenthia-person-della-morrow.html"
+    ]
+   }
+  },
+  "sha": "73fd8dc88173",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2563954,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "faceDerivative": "images/Della-Morrow-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Della-Morrow.png",
+  "publicUrl": "/Della-Morrow.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "fc20f69907af",
   "sourceRefs": [
    "_data/worldRegistry.json"
   ],
@@ -2361,6 +2434,73 @@
    }
   },
   "sha": "82748d410d7e",
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
+  "sparkleMark": false,
+  "width": 1254
+ },
+ {
+  "bytes": 10656,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Elara-Norbrook.png",
+  "path": "images/Elara-Norbrook-face.webp",
+  "publicUrl": "/Elara-Norbrook-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 2,
+    "examples": [
+     "torenthia-people.html",
+     "torenthia-person-elara-norbrook.html"
+    ]
+   }
+  },
+  "sha": "3741f359f8ef",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2583699,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "faceDerivative": "images/Elara-Norbrook-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Elara-Norbrook.png",
+  "publicUrl": "/Elara-Norbrook.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "678c0c87511a",
   "sourceRefs": [
    "_data/worldRegistry.json"
   ],
@@ -3049,6 +3189,71 @@
   "width": 1254
  },
  {
+  "bytes": 13836,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Gideon-Hobart.png",
+  "path": "images/Gideon-Hobart-face.webp",
+  "publicUrl": "/Gideon-Hobart-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 2,
+    "examples": [
+     "torenthia-ballot.html",
+     "torenthia-voter-guide.html"
+    ]
+   }
+  },
+  "sha": "e30e556ced38",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2500376,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "faceDerivative": "images/Gideon-Hobart-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Gideon-Hobart.png",
+  "publicUrl": "/Gideon-Hobart.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "ddc91ea25463",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 1254
+ },
+ {
   "bytes": 9014,
   "cardDerivative": null,
   "caseCollision": [],
@@ -3714,8 +3919,8 @@
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
-   "framework": false,
-   "torenthia": false
+   "framework": true,
+   "torenthia": true
   },
   "duplicateOf": [],
   "faceDerivative": null,
@@ -3731,8 +3936,10 @@
     "examples": []
    },
    "torenthia": {
-    "count": 0,
-    "examples": []
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
    }
   },
   "sha": "b2dfbc9e0d1d",
@@ -4102,11 +4309,11 @@
     "examples": []
    },
    "torenthia": {
-    "count": 37,
+    "count": 39,
     "examples": [
      "dossier-korda.html",
-     "torenthia-dispatch-sollis.html",
-     "torenthia-news-081.html"
+     "torenthia-ballot.html",
+     "torenthia-dispatch-sollis.html"
     ]
    }
   },
@@ -6275,8 +6482,8 @@
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
-   "framework": false,
-   "torenthia": false
+   "framework": true,
+   "torenthia": true
   },
   "duplicateOf": [],
   "faceDerivative": null,
@@ -6292,8 +6499,10 @@
     "examples": []
    },
    "torenthia": {
-    "count": 0,
-    "examples": []
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
    }
   },
   "sha": "2797b9099eff",
@@ -6674,8 +6883,8 @@
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
-   "framework": false,
-   "torenthia": false
+   "framework": true,
+   "torenthia": true
   },
   "duplicateOf": [],
   "faceDerivative": null,
@@ -6691,8 +6900,10 @@
     "examples": []
    },
    "torenthia": {
-    "count": 0,
-    "examples": []
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
    }
   },
   "sha": "2a15788b25e5",
@@ -7606,8 +7817,8 @@
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
-   "framework": false,
-   "torenthia": false
+   "framework": true,
+   "torenthia": true
   },
   "duplicateOf": [],
   "faceDerivative": null,
@@ -7623,8 +7834,11 @@
     "examples": []
    },
    "torenthia": {
-    "count": 0,
-    "examples": []
+    "count": 2,
+    "examples": [
+     "torenthia-people.html",
+     "torenthia-person-rosamund-tighe.html"
+    ]
    }
   },
   "sha": "9e4f1327a7c9",
@@ -8266,8 +8480,8 @@
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
-   "framework": false,
-   "torenthia": false
+   "framework": true,
+   "torenthia": true
   },
   "duplicateOf": [],
   "faceDerivative": null,
@@ -8283,8 +8497,10 @@
     "examples": []
    },
    "torenthia": {
-    "count": 0,
-    "examples": []
+    "count": 1,
+    "examples": [
+     "torenthia-people.html"
+    ]
    }
   },
   "sha": "e4a0c88131dd",
@@ -8322,6 +8538,71 @@
   "sourceRefs": [
    "_data/worldRegistry.json"
   ],
+  "sparkleMark": false,
+  "width": 1254
+ },
+ {
+  "bytes": 10980,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Sennet-Ludlow.png",
+  "path": "images/Sennet-Ludlow-face.webp",
+  "publicUrl": "/Sennet-Ludlow-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 2,
+    "examples": [
+     "torenthia-ballot.html",
+     "torenthia-voter-guide.html"
+    ]
+   }
+  },
+  "sha": "65cbf033b769",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2420184,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "faceDerivative": "images/Sennet-Ludlow-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Sennet-Ludlow.png",
+  "publicUrl": "/Sennet-Ludlow.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "dd3f85c6774c",
+  "sourceRefs": [],
   "sparkleMark": false,
   "width": 1254
  },
@@ -8994,8 +9275,8 @@
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
-   "framework": false,
-   "torenthia": false
+   "framework": true,
+   "torenthia": true
   },
   "duplicateOf": [],
   "faceDerivative": null,
@@ -9011,8 +9292,11 @@
     "examples": []
    },
    "torenthia": {
-    "count": 0,
-    "examples": []
+    "count": 2,
+    "examples": [
+     "torenthia-people.html",
+     "torenthia-person-thandiwe-okoro.html"
+    ]
    }
   },
   "sha": "9d4217801684",
@@ -9503,6 +9787,71 @@
   "width": 1254
  },
  {
+  "bytes": 10190,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Vaylen-Thorpe.png",
+  "path": "images/Vaylen-Thorpe-face.webp",
+  "publicUrl": "/Vaylen-Thorpe-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 2,
+    "examples": [
+     "torenthia-ballot.html",
+     "torenthia-voter-guide.html"
+    ]
+   }
+  },
+  "sha": "b6c5467919d9",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2347630,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "faceDerivative": "images/Vaylen-Thorpe-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Vaylen-Thorpe.png",
+  "publicUrl": "/Vaylen-Thorpe.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "368eb1f6697c",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 1254
+ },
+ {
   "bytes": 14644,
   "cardDerivative": null,
   "caseCollision": [],
@@ -9760,6 +10109,73 @@
    }
   },
   "sha": "545ed9990781",
+  "sourceRefs": [
+   "_data/worldRegistry.json"
+  ],
+  "sparkleMark": false,
+  "width": 1254
+ },
+ {
+  "bytes": 15798,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": true,
+   "torenthia": true
+  },
+  "duplicateOf": [],
+  "faceDerivative": null,
+  "format": "webp",
+  "height": 400,
+  "isDerivative": true,
+  "master": "images/Winifred-Olwick.png",
+  "path": "images/Winifred-Olwick-face.webp",
+  "publicUrl": "/Winifred-Olwick-face.webp",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 2,
+    "examples": [
+     "torenthia-people.html",
+     "torenthia-person-winifred-olwick.html"
+    ]
+   }
+  },
+  "sha": "7a7dbfed159e",
+  "sourceRefs": [],
+  "sparkleMark": false,
+  "width": 400
+ },
+ {
+  "bytes": 2551288,
+  "cardDerivative": null,
+  "caseCollision": [],
+  "deployed": {
+   "framework": false,
+   "torenthia": false
+  },
+  "duplicateOf": [],
+  "faceDerivative": "images/Winifred-Olwick-face.webp",
+  "format": "png",
+  "height": 1254,
+  "isDerivative": false,
+  "master": null,
+  "path": "images/Winifred-Olwick.png",
+  "publicUrl": "/Winifred-Olwick.png",
+  "renderedRefs": {
+   "framework": {
+    "count": 0,
+    "examples": []
+   },
+   "torenthia": {
+    "count": 0,
+    "examples": []
+   }
+  },
+  "sha": "1ae2751176ec",
   "sourceRefs": [
    "_data/worldRegistry.json"
   ],
@@ -10102,8 +10518,8 @@
   "cardDerivative": null,
   "caseCollision": [],
   "deployed": {
-   "framework": false,
-   "torenthia": false
+   "framework": true,
+   "torenthia": true
   },
   "duplicateOf": [],
   "faceDerivative": null,
@@ -10119,8 +10535,11 @@
     "examples": []
    },
    "torenthia": {
-    "count": 0,
-    "examples": []
+    "count": 2,
+    "examples": [
+     "torenthia-people.html",
+     "torenthia-person-zofia-umber.html"
+    ]
    }
   },
   "sha": "8756532f85ab",
@@ -11059,7 +11478,7 @@
     ]
    },
    "torenthia": {
-    "count": 718,
+    "count": 741,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",
@@ -13675,7 +14094,7 @@
     "examples": []
    },
    "torenthia": {
-    "count": 719,
+    "count": 742,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",
@@ -13713,7 +14132,7 @@
     "examples": []
    },
    "torenthia": {
-    "count": 719,
+    "count": 742,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",
@@ -13751,7 +14170,7 @@
     "examples": []
    },
    "torenthia": {
-    "count": 719,
+    "count": 742,
     "examples": [
      "atlas.html",
      "dossier-argent-ridge.html",

@@ -137,9 +137,9 @@
         "status": "Four candidates for one seat. The incumbent, Jalen Mire, is standing again.",
         "candidates": [
           { "name": "Jalen Mire", "party": "IND", "incumbent": true, "line": "Lake-corridor delegate who backed the Northern Lake Settlement at the Territory Convention. Runs on carrying it out, with dependable station, road and landing service." },
-          { "name": "Vaylen Thorpe", "party": "SDA", "portrait": false, "line": "Freight-floor supervisor at North Freight Landing. Wants the Settlement's service guarantees funded and enforceable before any border moves." },
-          { "name": "Gideon Hobart", "party": "CRM", "portrait": false, "line": "Former budget auditor in the Territorial Administration. Runs on a full public costing of the Settlement's shared accounts." },
-          { "name": "Sennet Ludlow", "party": "WSP", "portrait": false, "line": "Shop steward for transport workers at Varenne Station. Opposes the merger and wants Korda to stay whole on the path to Statehood." }
+          { "name": "Vaylen Thorpe", "party": "SDA", "line": "Freight-floor supervisor at North Freight Landing. Wants the Settlement's service guarantees funded and enforceable before any border moves." },
+          { "name": "Gideon Hobart", "party": "CRM", "line": "Former budget auditor in the Territorial Administration. Runs on a full public costing of the Settlement's shared accounts." },
+          { "name": "Sennet Ludlow", "party": "WSP", "line": "Shop steward for transport workers at Varenne Station. Opposes the merger and wants Korda to stay whole on the path to Statehood." }
         ]
       },
       "senate": null,
