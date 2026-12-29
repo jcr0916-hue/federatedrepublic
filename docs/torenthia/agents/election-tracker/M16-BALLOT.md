@@ -193,7 +193,7 @@ Korda joined the reader ballot on 2026-12-23 (John). **Status: checked by the Ce
 |---|---|---|
 | Jalen Mire (incumbent) | independent | Lake-corridor delegate who backed the Northern Lake Settlement at the Convention; carrying it out, with dependable station, road and landing service |
 | Vaylen Thorpe (filed as Barlow) | SDA | Freight-floor supervisor at North Freight Landing; service guarantees funded and enforceable before any border moves |
-| Gideon Pruett (filed as Ostin Reval) | CRM | Former budget auditor in the Territorial Administration; full public costing of the Settlement's shared accounts |
+| Gideon Hobart (filed as Ostin Reval) | CRM | Former budget auditor in the Territorial Administration; full public costing of the Settlement's shared accounts |
 | Sennet Ludlow (filed as Harrick) | WSP | Shop steward for transport workers at Varenne Station; keeping Korda whole on the path to Statehood |
 
 **Editor's check:**

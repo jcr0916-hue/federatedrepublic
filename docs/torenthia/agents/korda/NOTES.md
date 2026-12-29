@@ -108,7 +108,7 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 ## 2026-12-29 — MILESTONE M16-K: northern corridor ballot (inbox `bf663f5d`): ACCEPTED with name changes; John approves the names
 
 - **Worked:** four candidates who disagree about something real, neutral one-line entries, every party labeled proposed, and nothing that hints at how the seat or the merger vote goes.
-- **Renamed:** Vaylen Barlow to Vaylen Thorpe, Ostin Reval to Gideon Pruett, Sennet Harrick to Sennet Ludlow (each was one letter from a name in use; see M16-BALLOT.md). KNOWN-NAMES leaves out ballot candidates, so check `_data/ballot.json` and M16-BALLOT.md too.
+- **Renamed:** Vaylen Barlow to Vaylen Thorpe, Ostin Reval to Gideon Hobart, Sennet Harrick to Sennet Ludlow (each was one letter from a name in use; see M16-BALLOT.md). KNOWN-NAMES leaves out ballot candidates, so check `_data/ballot.json` and M16-BALLOT.md too.
 - **Triage flag:** M16-K is the right ID; it extends M16 to Korda.
 - **Edited:** the district is "Korda North Lake District"; Reval's line no longer asks for costs before the corridor votes.
 - **Next:** nothing about these candidates in a story until John approves them. The Panel's record on the merger question (M20) is still to come; write nothing that assumes it. The incumbent's own record, already published, is open to you.
