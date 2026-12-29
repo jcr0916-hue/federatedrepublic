@@ -34,3 +34,12 @@ Editorial notes for the Verdmont records desk (`verdmont-records`). The records 
 - **Quiet thread:** the gate access thread advances one step (preparation done, requests unanswered).
 - **New canon:** Helford quarry (upper valley, name only).
 - **Next time:** the gate now waits for a reply. Do not file another unanswered request.
+
+## 2026-12-29 — Month 3 batch (inbox `d50e0a27`): 2 of 3 accepted (NRS 451–452)
+
+- **Accepted:** seasonal water-quality sampling return (NRS-Y14-0362); quarterly records reconciliation (0363). None decides anything.
+- **Not accepted:** the further freight alternate-route plan. It is the third receipt of its kind and the second in Month 3 (after NRS-Y14-0259); the last notes asked for one entry a month in each series, and this one adds nothing to the thread. Don't refile it.
+- **Edited:** "results fall within expected ranges" became readings in the usual range for the season, so it does not read as a compliance finding. The "records administration portfolio" is now public administration, a portfolio Compact Article 5(4) itself gives as an example.
+- **Quiet thread:** none; leaving the gate alone was right.
+- **New canon:** none.
+- **Next time:** the freight window gets another entry only when something about it changes, such as its closing at the end of the season.

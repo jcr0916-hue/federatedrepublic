@@ -31,7 +31,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - No sitting Governor, State Administrator, Lieutenant Governor or legislative leader is named. Historical: **Governor Aric Vane** (he) in Year 11 (Harren test 01); whether he still serves is not established.
 
 **Missing: fill these, labeled as proposed**
-- When the State votes: you filed Month 5 of even-numbered years; confirm it or move to the federal Election Day (see ASSIGNMENTS.md).
+- When the State votes: **settled 2026-12-29, the federal Election Day** (State §6.2(b) leaves the date to law). Up in Year 14: the whole Assembly (§3.2(b)) and about half the Senate (§3.3(b)). Whether the Governor's term ends this year is not established.
 - The sitting Governor and State Administrator, and where their spheres rub.
 - Party balance and leaders in the Senate and the Assembly.
 - Harren as a founding State: which families and institutions still carry that weight.

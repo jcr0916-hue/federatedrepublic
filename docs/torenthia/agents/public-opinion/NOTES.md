@@ -40,3 +40,9 @@ Before this release there were no full releases. Before the first documented pol
 - **Corrected:** "Civil Consul" to Civic Consul. The release quoted itself saying observers "may note" a first upward reading and then that the firm "makes no such claim"; rewritten so observers may say it and the firm doesn't. Lake Varda: tied to the conference opening (NRS 092) with no agreed text published. Cut Cael Nessen's line that the equalization formula "decides whether the landing keeps its winter crew" (Korda's winter schedule is the Territorial Administration's; news 139, 145). Moved the poll block into the record's `worldPoll` front matter and put the results table in the page.
 - **New canon:** the pollster, replaced by John's choice of a university poll (Runnelstone University Public Opinion Center; see Accepted canon); Cael Nessen (Varenne Station stallholder, Korda), Joleen Darv (retired bridge tender, Elm Ford, Selvane), Halle Rourke (Lendower, Rhovane): no pronouns are given in the text, so none are set.
 - **Next time:** the Month 4 poll measures against 46 and 64, from the Runnelstone University Public Opinion Center.
+
+## 2026-12-29 — PROFILE: Dr. Silas Quade, director of the Runnelstone Public Opinion Center (inbox `559b2beb`): held for the Monday board (January 4)
+
+- **Worked:** fills a real gap, sits in the established Center, claims no new power, and the name has no neighbor in the registry, KNOWN-NAMES or the ballot. The triage listed it under trackers; a profile goes to John's board.
+- **For the card:** the group is given as Press; a university researcher may sit better under Residents. "Dr." goes in the role or story, not the registry name. The Center has a published poll series, so the line "refuses to call any single reading a trend" matches it.
+- **Until John decides:** no release names a director.

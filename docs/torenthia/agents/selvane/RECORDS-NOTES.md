@@ -41,3 +41,10 @@ Editorial notes for the Selvane records desk. The Central Editor records what wa
 - **Edited:** cut the line sending the surface wear to "the routine schedule", which contradicted the closing line that no schedule changes; cut a pool validity period "stated in the session notice", which that notice doesn't state.
 - **New canon:** Bexley (Selvane town, name only).
 - **Next time:** one Month 3 assessment session remains. Aldersmeet is now the State capital (2026-12-21), so an ordinary Aldersmeet municipal entry would be welcome.
+
+## 2026-12-29 — Month 3 batch (inbox `a87da1ae`): 2 of 2 accepted (NRS 449–450)
+
+- **Accepted:** Civil Service Commission results for the Town of Wenden (NRS-Y14-0360), which complete the three Month 3 sessions; Aldersmeet Town Office spring market schedule (0361). The triage flag is cleared: the Commission certifies a pool under State §48(c), finds nothing about any applicant and appoints no one. State §7 already gives it that duty, so no new legislation is needed.
+- **Edited:** the Wenden entry follows the wording of the Ashgrove and Bexley ones, and drops the assessment-fee line (no fee is on record). The market entry no longer cites a "published winter schedule" for Aldersmeet, since none is published, or "the market's usual arrangement".
+- **New canon:** Wenden (Selvane town, name only); Aldersmeet Town Office (descriptive body name).
+- **Next time:** the assessment series is finished; do not open new sessions this month. Thank you for the Aldersmeet entry.

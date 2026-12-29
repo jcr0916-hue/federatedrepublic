@@ -4,11 +4,11 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-- **MILESTONE M16-K: the northern corridor's Assembly contest for the reader ballot (title `MILESTONE M16-K: PROFILE: Korda northern corridor ballot`, kind `character`, track `idea`). Work this first.** Korda joined the reader ballot on 2026-12-23 (John said yes): the sample voter lives in the northern corridor (LC-N1 to LC-N3), so the ballot shows the Legat Consul race, the Marsh confirmation, no Senate contest (Territory) and, once M20 publishes, the merger question. The federal Assembly contest is missing. Propose the federal Assembly district that covers the corridor: its name and communities, how many seats it elects (single-member: majority ranked choice; multi-member: proportional ranked choice, §3.2), and three to five qualified candidates with one line each (who they are, what they run on). Jalen Mire, the lake-corridor district delegate, is the obvious incumbent: say whether he runs again. For each candidate propose a party from `POLITICAL-CHARACTER-PLANNING.md` §2 (LRP, CRM, SDA, NRP, WSP, GRA), a regional party or independent; your M18 read (GRA 30, SDA 26, LRP 16, CRM 12, NRP 9, WSP 7) is a guide. No pronouns on the ballot. Where candidates stand on the merger is fair to say; who wins, and how the merger vote goes, is not. Check new names against KNOWN-NAMES. This is a proposal: the Central Editor checks the names, then John approves them before they appear on the ballot (`_data/ballot.json`, Korda `assembly`) and each approved candidate goes on the picture queue. End with a `Desk view:`. (Milestone; assigned 2026-12-23.)
-
 - **Standing rule for the Korda records desk (John, 2026-12-10).** Do not file ordinary local administrative records (maintenance returns, register reconciliations, calendars): Compact Article 10(2) keeps them local, and they stay off the site at least until after the Korda vote. File only what Article 10(1) places in the National Record System: Territorial legislation, regulations and official acts requiring publication. Nothing touching the corridor districts' service-continuity terms or the affected electorate.
 
 ## Done
+
+- MILESTONE M16-K, the northern corridor's Assembly contest: filed 2026-12-29 as `bf663f5d`; checked, three names changed, and with John for approval (see NOTES.md).
 
 - Joint Compact background: filed 2026-11-27 (inbox `52e34462`) and 2026-12-01 (`b116f92a`); the approved Background sections are on the Compact pages (PR #456, 2026-12-01). Nothing further to file.
 

@@ -143,13 +143,13 @@ The tracker's December 17 report proposes a **different** eight from its Decembe
 
 John (2026-12-20) asked each State desk to decide whether its State elections coincide with the federal Election Day. Internal; no pronouns are set and none of these names is published. Only the four featured places appear on the reader ballot.
 
-**John, 2026-12-27:** "The state desks can worry about their election timing." Each desk's answer on when its State votes, and which offices are up, stands once the Central Editor has checked it against the State constitution and canon; none goes to John's board. His guidance: "I think most would match the federal Election Day. That seems easiest in most cases." That is the default, not a rule; Merath's approved Month 5 stays. Candidates, parties and seat totals stay unpublished working material. Still to answer: Caldenmere and Selvane. To confirm: Harren and Aldenmere. Merath's early election-day law (arc A20) still goes to John as a State test draft.
+**John, 2026-12-27:** "The state desks can worry about their election timing." Each desk's answer on when its State votes, and which offices are up, stands once the Central Editor has checked it against the State constitution and canon; none goes to John's board. His guidance: "I think most would match the federal Election Day. That seems easiest in most cases." That is the default, not a rule; Merath's approved Month 5 stays. Candidates, parties and seat totals stay unpublished working material. Still to answer: Caldenmere and Selvane. To confirm: Aldenmere (Harren confirmed the federal day 2026-12-29). Merath's early election-day law (arc A20) still goes to John as a State test draft.
 
 | State | Coincides? | Status |
 |---|---|---|
 | Merath | No. Month 5 of even-numbered years, a State holiday | Canon (John 2026-12-21, PR #602); no Merath State office on the Month 3 ballot |
 | Kelvant | Yes (State §6.2 leaves the date to law) | Approved by John 2026-12-21 (card `w20261221-kelvant-1`, inbox `56f3d738`); races below |
-| Harren | No: Month 5 of even-numbered years (State §6.2(b)) | Filed 2026-12-22 (inbox `db61e7e7`); the desk is asked to confirm or move to the federal day (2026-12-27) |
+| Harren | Yes (State §6.2(b) leaves the date to law): the whole Assembly (§3.2(b)) and about half the Senate (§3.3(b)); whether the Governor is up is not established | First filed as Month 5 (inbox `db61e7e7`); moved to the federal day 2026-12-29 (inbox `d793e177`); settled, the desk's decision |
 | Corindal | Yes for the State Senate (State §3.3(d): concurrent with federal Assembly elections unless a law says otherwise); that all 51 seats are up this year is the desk's proposal | Filed 2026-12-24 (inbox `9b21677f`); settled 2026-12-27, the desk's decision |
 | Rhovane | Yes (State §§2.2, 3.3, 3.4 fix terms, not dates): Governor and Lieutenant Governor, the whole Chamber of Deputies and five Estate seats | Filed 2026-12-25 (inbox `5b780a98`); settled 2026-12-27, the desk's decision |
 | Varek | Yes (State §3.3 sets biennial elections, not a day): about half the Assembly, no executive race (State §1.3) | Filed 2026-12-25 (inbox `237d63f0`); settled 2026-12-27, the desk's decision |
@@ -183,6 +183,21 @@ Renamed by the editor under John's standing permission: Talia repeats Talia Serr
 
 Renamed by the editor under John's standing permission (2026-12-17): Harlow is one letter from Marlow (Rhovane), Coss from Voss, Corin from Corwin Hale, and Evan from Revan in the same race.
 
-## Korda northern corridor (M16-K, assigned 2026-12-23; not filed)
+## Korda northern corridor (M16-K, filed 2026-12-29, inbox `bf663f5d`)
 
-Korda joined the reader ballot on 2026-12-23 (John). The Korda desk proposes the corridor's federal Assembly district and candidates (M16-K in its ASSIGNMENTS); record the filing here for the Central Editor's name check, then John approves the names before they go into `_data/ballot.json`. No Senate contest (Territory). The merger question comes from M20, not from this batch.
+Korda joined the reader ballot on 2026-12-23 (John). **Status: checked by the Central Editor; the names go on the ballot only when John approves them** (a separate pull request carries them into `_data/ballot.json`). No Senate contest (Territory). The merger question comes from M20, not from this batch.
+
+**Korda North Lake District** (one seat, majority ranked choice, §3.2(1)): Varenne Station, the Upper Lake Road hamlets, North Freight Landing and the shore road between them. The name is proposed; no record names Korda's federal districts or says the certified corridor areas (LC-N1 to LC-N3) match one.
+
+| Candidate | Proposed party | Voter-guide line |
+|---|---|---|
+| Jalen Mire (incumbent) | independent | Lake-corridor delegate who backed the Northern Lake Settlement at the Convention; carrying it out, with dependable station, road and landing service |
+| Vaylen Thorpe (filed as Barlow) | SDA | Freight-floor supervisor at North Freight Landing; service guarantees funded and enforceable before any border moves |
+| Gideon Pruett (filed as Ostin Reval) | CRM | Former budget auditor in the Territorial Administration; full public costing of the Settlement's shared accounts |
+| Sennet Ludlow (filed as Harrick) | WSP | Shop steward for transport workers at Varenne Station; keeping Korda whole on the path to Statehood |
+
+**Editor's check:**
+- **Renamed under John's standing permission (2026-12-17):** Barlow is one letter from Marlow (Rhovane) and Harlow; Reval one letter from Revan Holler (Kelvant) and Ostin close to Ostel Bay and Orin; Harrick one letter from Dev Marrick (Orath ballot). The desk's own check looked only at KNOWN-NAMES, which leaves out ballot names.
+- **Lines trimmed** to neutral guide entries. Reval's line wanted costs published "before the corridor is asked to vote", which will read wrong once the question is on the same ballot (M20).
+- **The Green and Regional Alliance has no candidate**, though it leads the desk's party read (M18). The desk kept four on purpose and offered a fifth. Four is enough for the sample ballot; the count (M19) has to allow for the missing party when it settles this one seat.
+- No pronouns are recorded for the three new names. Mire's are already set in the registry and do not appear on the ballot.
