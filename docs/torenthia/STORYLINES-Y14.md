@@ -120,6 +120,31 @@ Everything else is classified. The ground stated at classification (§10.2) is t
 
 ---
 
+## F. The Research Agency — how the Legislature creates an independent agency (idea; John, 2026-12-30)
+
+**Status:** idea only (arc A21). Not canon, not assigned; no agency name, sponsor or outcome is set. Nothing publishes before the post-election review (about January 23, 2027).
+
+**The idea (John):** the Republic forms a research funding agency something like the US National Science Foundation, so readers can follow how the Legislature creates an independent agency. Starting point: a push by a few legislators who worked in research fields.
+
+**What the Constitution allows** (checked against the current text):
+
+- **An independent agency created by statute: yes.** §3.9 lets the Legislature establish one outside the authority of either executive, and later alter or abolish it. Leaders serve fixed terms and may be removed only for conduct, incapacity or incompetence, not policy disagreement. This is the NSF-like reading and the working one.
+- **An independent agency run from inside the Legislature: no.** §3.9.a makes every independent agency operationally independent of the Legislature too. The text does not bar an in-house research or advisory staff for the chambers, but that would not be an independent agency.
+- **The open question is federal competence.** No provision assigns the Republic power over scientific research. §3.10 limits statutes to assigned powers and what is reasonably necessary to carry them out, and §15.8.a(3) repeats the test. The sponsors would have to tie the agency to assigned subjects such as environmental protection (§1.15), healthcare (§12.1) or defense (Article XIV). This is a natural source of honest disagreement with the States.
+
+**What exists in canon:** no general science or research funding body. The nearest are the Federal Environmental Laboratory Service (routine testing and calibration records) and Runnelstone University in Caldenmere. Avoid "National Endowment" in the agency's name; that is the reserve fund in §12.4.
+
+**Possible beats:**
+
+1. The push: a few legislators with research backgrounds make the case, and a bill is introduced in the Assembly (§3.1), one subject only, full text published (§3.4).
+2. The argument: is this a federal job (§3.10), who picks the leaders and the grants, and what does it cost.
+3. Assembly passage by absolute majority of full membership (§3.7), then the Senate, which has 90 days and may amend (§3.1).
+4. Review by both Consuls, 10 business days (§2.7). The Civic Consul may veto or send a reconsideration notice; the Legat Consul may veto only on a security-domain concern (§2.3.a).
+5. Setup: money by appropriation (§12.3) and leaders chosen as the statute provides (§3.9). An interim budget cannot start a new program (§12.2(4)).
+6. Afterward: first grants, the Executive Monitor's audit (§9.1.b), and possibly a repeal petition within 90 days of enactment (§13.1).
+
+**Sponsors:** no sitting federal legislator in the people registry has a recorded research background (checked 2026-12-30), and none should be given one retroactively. Use members of the new Assembly or Senate, proposed by their State desks as PROFILE filings after the results publish. One already-listed candidate has a related field: Jena Corbe (watershed planner, GRA, Selvane-3), usable only if elected. Renata Kell (Orath) and Dessa Orin (Korda) hold relevant committee posts but have no research background, and whether either returns is not established. Do not plan on any seat before the results publish.
+
 ## Held / not activated
 
 - **Toren River low-flow:** wait for the Y14 dry season; trigger only if a published weather/flow record earns it.
