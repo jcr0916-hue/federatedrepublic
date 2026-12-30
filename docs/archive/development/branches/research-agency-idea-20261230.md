@@ -11,6 +11,8 @@ Record John's December 30, 2026 idea for a research funding agency as arcs A21 a
 ## Changes and artifacts
 - `docs/torenthia/STORY-CLOCK.md`: arcs A21 (editorial, check-by February 26, 2027) and A22 (committee pickup after a deliberate quiet stretch, check-by April 30, 2027), both `parked`.
 - `docs/torenthia/STORYLINES-Y14.md`: section F.
+- Aldenmere and Federal `ASSIGNMENTS.md`: items under Waiting, opened after the election results publish.
+- `docs/torenthia/agents/OPS-LOG.md`: note for the January 23 desk assessment.
 
 ## Results and verification
 - `npm run newsroom:pacing -- --check` and the pacing tests; results are in the PR description.
@@ -20,7 +22,7 @@ Record John's December 30, 2026 idea for a research funding agency as arcs A21 a
 - No canon, names or stories were added, so no people, picture or name tracker changes.
 
 ## Open follow-ups
-- John chooses Aldenmere (recommended) or Arvane for the legislator, and approves the profile after the election. Federal competence (§3.10) is left as an in-story argument.
+- John approves the legislator's profile and university after the election. Federal competence (§3.10) is left as an in-story argument.
 
 ## Preservation and branch disposition
 - Results live on `main` after merge. Dependency review and disposition: not yet checked; handled by the rolling cleanup.
