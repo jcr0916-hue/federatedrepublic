@@ -45,3 +45,12 @@ Editorial notes for the Orath records desk. The Central Editor records what was 
 - **Edited:** the winter return scheduled two culverts for replacement, which your spring return left out; one clause now keeps them on the next cycle. The clerk's "quarterly" report is cut from Linden's agenda, since it was on last month's. "Direct callers to the federal certification office" is cut (no such referral is on record). The Eastmoor–Linden boundary crossing is cut.
 - **New canon:** none.
 - **Next time:** the Records Officer or a municipality other than Dorven.
+
+## 2026-12-30 — Orath Month 3 batch (inbox `ba8aeed1`): 1 of 3 accepted (NRS 460)
+
+- **Accepted:** Records Officer filing presence confirmation (NRS-Y14-0371). Edited: called a Month 3 confirmation, since no quarterly cadence is on record; the filings are cited by reference; it now says it is narrower than the annual certification (0160).
+- **Returned: Eastmoor culvert scheduling.** The same two culverts were scheduled in NRS-Y14-0108 and kept on the next cycle in 0330 a week ago; this says so a third time and adds no step. The "east and west branches of the northern township road" are new places. File again only when the replacement work starts.
+- **Returned: Sponsorship Office mobile hours.** NRS-Y14-0331 posted the next period last week, with the same later visit at one hall.
+- **Triage flag cleared:** Eastmoor County has been in the record since NRS-Y14-0108.
+- **New canon:** none.
+- **Next time:** a municipality other than Dorven, or a county body that has not filed this month.

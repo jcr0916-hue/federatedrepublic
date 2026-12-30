@@ -143,7 +143,7 @@ The tracker's December 17 report proposes a **different** eight from its Decembe
 
 John (2026-12-20) asked each State desk to decide whether its State elections coincide with the federal Election Day. Internal; no pronouns are set and none of these names is published. Only the four featured places appear on the reader ballot.
 
-**John, 2026-12-27:** "The state desks can worry about their election timing." Each desk's answer on when its State votes, and which offices are up, stands once the Central Editor has checked it against the State constitution and canon; none goes to John's board. His guidance: "I think most would match the federal Election Day. That seems easiest in most cases." That is the default, not a rule; Merath's approved Month 5 stays. Candidates, parties and seat totals stay unpublished working material. Still to answer: Caldenmere and Selvane. To confirm: Aldenmere (Harren confirmed the federal day 2026-12-29). Merath's early election-day law (arc A20) still goes to John as a State test draft.
+**John, 2026-12-27:** "The state desks can worry about their election timing." Each desk's answer on when its State votes, and which offices are up, stands once the Central Editor has checked it against the State constitution and canon; none goes to John's board. His guidance: "I think most would match the federal Election Day. That seems easiest in most cases." That is the default, not a rule; Merath's approved Month 5 stays. Candidates, parties and seat totals stay unpublished working material. Still to answer: Caldenmere and Selvane. Harren (2026-12-29) and Aldenmere (2026-12-30) confirmed the federal day. Merath's early election-day law (arc A20) still goes to John as a State test draft.
 
 | State | Coincides? | Status |
 |---|---|---|
@@ -155,7 +155,7 @@ John (2026-12-20) asked each State desk to decide whether its State elections co
 | Varek | Yes (State §3.3 sets biennial elections, not a day): about half the Assembly, no executive race (State §1.3) | Filed 2026-12-25 (inbox `237d63f0`); settled 2026-12-27, the desk's decision |
 | Arvane | Yes (State §6.2(b): even-numbered years, on the federal date): the whole State Assembly (§2.3(a)); a State Treasurer race is the desk's proposal | Filed 2026-12-26 (inbox `6c3c301e`); settled 2026-12-27, the desk's decision |
 | Norvane | Yes (State §§2.2(a), 4.2(a): held with federal Assembly elections); that the Governor, Deputy Governor and all 75 Assembly seats are up this year is the desk's proposal | Filed 2026-12-26 (inbox `4071c495`); settled 2026-12-27, the desk's decision |
-| Aldenmere | No: Month 5 of even-numbered years; the Governor cannot stand in a Legat Consul year (State §2.1(a)) | Filed 2026-12-23 (inbox `b04b4481`); the desk is asked to confirm or move to the federal day (2026-12-27) |
+| Aldenmere | Yes for the Legislature (no State section fixes the day): the whole Assembly (§3.2(c)) and about half the Senate (§3.3(c)); no Governor or Lieutenant Governor race, which cannot fall in a Legat Consul year (§§2.1(a), 2.6(a)) | First filed as Month 5 (inbox `b04b4481`); moved to the federal day 2026-12-30 (inbox `d94a97c0`); settled, the desk's decision |
 | Orath | Yes (the State constitution fixes four-year terms and no date, State §§2.2(d), 7.1): the whole General Assembly, proposed at 93 seats (62 district, 31 statewide); the Steward is chosen by the Assembly afterward (State §3.2) | Filed 2026-12-28 (inbox `7ace6ee8`); settled 2026-12-28, the desk's decision. Treat the State election law as already in force, not as passed this spring (State §7.6(c) bars late changes to the electoral formula) |
 
 **Orath State race (featured; unpublished).** Linden East, District 12, General Assembly. Not on the reader ballot: the State ballot is a separate document from the federal one (NRS 408).
@@ -185,7 +185,7 @@ Renamed by the editor under John's standing permission (2026-12-17): Harlow is o
 
 ## Korda northern corridor (M16-K, filed 2026-12-29, inbox `bf663f5d`)
 
-Korda joined the reader ballot on 2026-12-23 (John). **Status: checked by the Central Editor; the names go on the ballot only when John approves them** (a separate pull request carries them into `_data/ballot.json`). No Senate contest (Territory). The merger question comes from M20, not from this batch.
+Korda joined the reader ballot on 2026-12-23 (John). **Status: checked by the Central Editor; the names go on the ballot only when John approves them** (a separate pull request carries them into `_data/ballot.json`). No Senate contest (Territory). The merger question is NRS 453 (M20), on the reader ballot since 2026-12-30.
 
 **Korda North Lake District** (one seat, majority ranked choice, §3.2(1)): Varenne Station, the Upper Lake Road hamlets, North Freight Landing and the shore road between them. The name is proposed; no record names Korda's federal districts or says the certified corridor areas (LC-N1 to LC-N3) match one.
 

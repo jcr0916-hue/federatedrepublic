@@ -51,3 +51,9 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Cut:** "Committees have named the queue before" (nothing on record supports it) and the closing pair "no money has moved, and no timetable has changed". It now ends on the clinic's log. Records are cited by registry reference with links.
 - **New canon:** none.
 - **Next time:** give the refrigerator a rest until a bill or a vote changes something for it. Morantine's own election, or the Territorial Assembly, is the open ground.
+
+## 2026-12-30 — DOMAIN: Morantine Territorial Government Officers (inbox `a51c7970`): HELD for the January 4 idea board
+
+- **Worked:** the right gap, inside the offices the Compact creates, each officer with a view about the job rather than a plot. Everything is labeled proposed, and the audit, the bill and the culvert stay open.
+- **Renamed under John's standing permission (2026-12-17):** Oswin Barlow is **Oswin Hatherly** (Barlow is one letter from Marlow in Rhovane, and was dropped from the Korda ballot for that yesterday); Greta Whitfield is **Judith Whitfield** (Greta Winslade is on the Orath ballot); Willa Brame is **Philippa Brame** (one letter from Rilla Wexler). KNOWN-NAMES leaves out ballot names, so your check could not see two of these.
+- **Until John decides:** none of the three is canon. Use no one from this filing in a story or record.

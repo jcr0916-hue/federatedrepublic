@@ -94,3 +94,13 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Checked:** NRS 369 (joint nomination, Election Day Y14 M3 D24, findings before the vote, no vacancy, no lottery); §9.1 (three independent Monitors, information-only mandate, 10-year term); ELECTION-TRACKER (500 Assembly seats, LC race, Senate class on one ballot).
 - **New canon:** none.
 - **Next time:** don't lift biography from STORY-BIBLE or planning notes; use only what a published record says about a person. The Marsh thread is quiet until the JM findings (M11) publish; don't file another Monitor column before then.
+
+## 2026-12-30 — "The Bill Is on the Table. The Candidates Are Not." (REVISE; inbox `afb07a62`)
+
+- **Worked:** the right week for it, a clear question, the bill's four elements stated exactly as NRS 435 has them, and no invented position for anyone.
+- **Why it comes back:** the central demand is aimed at the wrong office. It asks the four Legat Consul candidates which elements they would "carry forward" or "amend", but a Legat Consul can do neither: the bill is domestic law for the two chambers (§§3.1, 3.7), and the Legat Consul's veto reaches security matters only (§2.3.a). News 044 already told readers this. Fixing it changes the argument, so it is yours to rewrite.
+- **Also fix:**
+  - "This is the first concrete thing any of them could take a position on" is wrong. All four answered on Korda (news 085), and in news 025 Sandris argued that the equalization formula review "was never scheduled". Use that: it is the best evidence in the record for your question.
+  - The ferry is a timetable, not a request in a queue, and no record puts the Kessel culvert on Morantine's schedules by name (news 142). Only the Tessom refrigerator is a request known to be over three years old (news 156). Don't say the bill's categories are "meant to measure" the other two.
+  - "Set lawfully" becomes "Solara's to set" (the triage flag). "Last week" becomes "this month". Cut "the first national election in which...": nothing on record supports it.
+  - The last sentence does not parse. Put the byline and outlet under the headline.

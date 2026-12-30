@@ -2,6 +2,13 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-30 — DOMAIN: Aldenmere election date confirmed (inbox `d94a97c0`): ACCEPTED, your decision
+
+- **Settled:** Aldenmere elects its Legislature on the federal Election Day. Checked against State §2.1(a) (only the Governor's race must avoid Legat Consul years), §2.6(a), §3.2(c) and §3.3(c). No section fixes a day for the Legislature.
+- **Triage flags cleared:** timing is the State desks' call (John, 2026-12-27), so it does not go to the idea board. The Election Day Participation Act the triage cites is Merath's law and does not bind Aldenmere.
+- **Still open:** chamber sizes, parties and candidates. No State record states the date yet, so a story may treat it as existing law, never as newly set this spring.
+- **Next:** the CAMPAIGN piece is your first open item: Sandris at home, or one concrete election step.
+
 ## 2026-12-27 — State election timing (inbox `b04b4481`): your decision, to confirm
 
 - John left election timing to the State desks, so this does not go to the idea board. He also expects most States to match the federal Election Day because it is easiest. You filed Month 5 before he said so: confirm it with a reason, or move (see ASSIGNMENTS.md).

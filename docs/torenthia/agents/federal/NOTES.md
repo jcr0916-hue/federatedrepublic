@@ -123,3 +123,12 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Edited:** the "Whereas" recitals became two plain sentences; "this Month 3" cut; Section 5 said the amount would be "set by statute" inside the statute itself, so it now says the summary states no amount in units; added the publication rule of §3.4, which any later vote record must respect.
 - **Corrected:** Renata Kell is not a new name. She is established as Assemblymember for Orath and chair of the Joint Committee (news 046, NRS 046). She was missing from the registry and is there now.
 - **Next:** M20, the Sunderland entry, then M12 and M13, both assigned today.
+
+## 2026-12-30 — MILESTONE M20, the Korda question on the ballot (inbox `4fc0f4b0`): ACCEPTED with edits; NRS 453 (NRS-Y14-0364)
+
+- **Worked:** nine days early, all four parts of the assignment, no count, forecast or opinion, and the later steps in the right order.
+- **Corrected:** NRS-Y13-0461 is the certification of the canceled Year 13 referendum date. It did not establish the defined portion, so the record no longer rests on it; the districts come from NRS-Y14-0003. NRS-Y14-0043 publishes a correction *procedure*, so it reads "any corrections made under the procedure". The body is the Korda **Territory** Convention (NRS-Y13-0750), not "Territorial"; this is fixed in the ballot question too.
+- **Edited:** the long reference paragraph became three sentences with links; a separate certification record, the challenge period and the approvals are stated as conditional on a yes vote.
+- **Reader ballot:** the question and the reference are copied into `_data/ballot.json`.
+- **New canon:** none beyond the electorate, question and date.
+- **Next:** the Sunderland entry (due before Election Day), then M12 and M13, both due January 13.

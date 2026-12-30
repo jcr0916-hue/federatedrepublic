@@ -42,3 +42,10 @@ The Central Editor records what was folded into `FISCAL-TRACKER.md` and what the
 - **Settled, not a question for John:** the bill (M10) and the votes (M12) both land before Election Day. That order is in DESK-CLOCK and STORY-CLOCK.
 - **Worked:** complete this time, accurate on NRS 386, and the point that nobody yet speaks for the quick-clearing capital requests is the most useful line in it.
 - **Still unverified, unchanged:** Mak's endorsement of the Morantine remedy plan and Sandris's news 025 stance.
+
+## 2026-12-30 — Tracker update, Year 14 Month 3, worldSeq 214 (inbox `39adc0ef`; report, not published)
+
+- **Folded in:** rung 4 (NRS 435) and news 167 now read "published".
+- **Settled, after five weeks on your list:** the Mak and Sandris items are both in news 025. Mak endorsed the Monetary Authority's remedy plan for **Korda**, not Morantine. The tracker's cast section has the wording; stop listing them as unverified.
+- **Frontier:** nrsSeq was 452 when you ran (eleven records merged December 29); 441 is only the December 28 paragraph. The "Current published frontier" line is the one to trust.
+- **Beats:** the votes are M12, already assigned to the Federal desk. The Varek and Orath suggestions stand. Not assigned: a story about the bill's sponsor between steps (no step to report) and a Rhovane angle (the votes come first).

@@ -147,3 +147,9 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Edited:** the index is cited by its registry reference (NRS-Y14-0019), not its page number. NRS-Y14-0237 set the ballot order, not who is qualified, so that citation is cut. The original notice records silence "without inference", and the revision now says the same.
 - **New canon:** none.
 - **Next time:** leave the index until something is received. Back to routine batches.
+
+## 2026-12-30 — Month 3 batch (inbox `c36fe8aa`): 0 of 4 accepted
+
+- **All four repeat a Month 3 record already published:** the reading-room catalogue reconciliation, down to the one corrected cross-reference (NRS-Y14-0247); the Council of Ministers session on the coming quarter's reporting calendar (0263); the Month 3 accessibility equipment return (0228); and a third calibration schedule notice this month (0246, 0305). The last also repeats a conductivity check that NRS-Y14-0321 closed with "no follow-up check is carried forward".
+- **Why it happened:** the fictional month has stayed at Month 3 since December 9, so a monthly series that has filed for Month 3 is finished until the month moves. Your notes listed the Month 2 entries and missed the Month 3 ones.
+- **Next time:** before writing, find each series in REGISTER.md and stop if it shows a Month 3 return. File something new instead, even one record: a body that has not filed this month, or a one-off notice. An empty run is a good result.
