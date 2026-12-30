@@ -120,11 +120,13 @@ Everything else is classified. The ground stated at classification (§10.2) is t
 
 ---
 
-## F. The Research Agency — how the Legislature creates an independent agency (idea; John, 2026-12-30)
+## F. The Research Agency — how the Legislature creates an independent agency (John, 2026-12-30)
 
-**Status:** idea only (arc A21). Not canon, not assigned; no agency name, sponsor or outcome is set. Nothing publishes before the post-election review (about January 23, 2027).
+**Status:** planned for after the election (arcs A21 and A22). Not canon, not assigned; no agency name, legislator or outcome is set. Nothing publishes before the results do (M15).
 
-**The idea (John):** the Republic forms a research funding agency something like the US National Science Foundation, so readers can follow how the Legislature creates an independent agency. Starting point: a push by a few legislators who worked in research fields.
+**The idea (John):** the Republic forms a research funding agency something like the US National Science Foundation, so readers can follow how the Legislature creates an independent agency.
+
+**The opening (John, 2026-12-30):** an editorial by a new legislator appears in one of the national outlets. The writer worked in medical research "or something," always thought a central federal science and research agency would be useful, and decided the only way to push for it was to get into the Legislature. They draw a few supporters, including a mention by the Civic Consul. Then it sits for a while before a committee finally takes it up, and it flows naturally from there. John suggested someone from Arvane or Aldenmere.
 
 **What the Constitution allows** (checked against the current text):
 
@@ -136,14 +138,25 @@ Everything else is classified. The ground stated at classification (§10.2) is t
 
 **Possible beats:**
 
-1. The push: a few legislators with research backgrounds make the case, and a bill is introduced in the Assembly (§3.1), one subject only, full text published (§3.4).
-2. The argument: is this a federal job (§3.10), who picks the leaders and the grants, and what does it cost.
-3. Assembly passage by absolute majority of full membership (§3.7), then the Senate, which has 90 days and may amend (§3.1).
-4. Review by both Consuls, 10 business days (§2.7). The Civic Consul may veto or send a reconsideration notice; the Legat Consul may veto only on a security-domain concern (§2.3.a).
-5. Setup: money by appropriation (§12.3) and leaders chosen as the statute provides (§3.9). An interim budget cannot start a new program (§12.2(4)).
-6. Afterward: first grants, the Executive Monitor's audit (§9.1.b), and possibly a repeal petition within 90 days of enactment (§13.1).
+1. **The editorial.** The new legislator's signed opinion piece in a national outlet: why they left research to run, and what the agency would do. It proposes; there is no bill yet.
+2. **A few supporters.** Two or three other members say they agree, and Civic Consul Thoss mentions it once, in passing, inside a record or story about something else. A friendly mention, not a commitment or a government bill.
+3. **The quiet stretch.** Nothing moves for about two in-world months (roughly seven real weeks). No scheduled stories; at most one line in an unrelated piece noting that it has gone nowhere. The gap is deliberate, so it has its own row, A22, and its end date.
+4. **The committee takes it up.** An Assembly committee puts it on a hearing notice. This is a dry NRS record first, then the coverage. The bill is introduced in the Assembly (§3.1), one subject only, full text published (§3.4).
+5. The argument: is this a federal job (§3.10), who picks the leaders and the grants, and what does it cost.
+6. Assembly passage by absolute majority of full membership (§3.7), then the Senate, which has 90 days and may amend (§3.1).
+7. Review by both Consuls, 10 business days (§2.7). The Civic Consul may veto or send a reconsideration notice; the Legat Consul may veto only on a security-domain concern (§2.3.a).
+8. Setup: money by appropriation (§12.3) and leaders chosen as the statute provides (§3.9). An interim budget cannot start a new program (§12.2(4)).
+9. Afterward: first grants, the Executive Monitor's audit (§9.1.b), and possibly a repeal petition within 90 days of enactment (§13.1).
 
-**Sponsors:** no sitting federal legislator in the people registry has a recorded research background (checked 2026-12-30), and none should be given one retroactively. Use members of the new Assembly or Senate, proposed by their State desks as PROFILE filings after the results publish. One already-listed candidate has a related field: Jena Corbe (watershed planner, GRA, Selvane-3), usable only if elected. Renata Kell (Orath) and Dessa Orin (Korda) hold relevant committee posts but have no research background, and whether either returns is not established. Do not plan on any seat before the results publish.
+**The legislator: Aldenmere recommended, in the Assembly.**
+
+- **Not the Senate.** Neither State has a Senate seat on the spring ballot (NRS 426), so a newcomer from either can arrive only through the Assembly, where every seat is up (two-year terms, §3.2(4)).
+- **Seats.** No federal Assembly race or sitting member from either State is named in the record, so a newcomer displaces no established character. Avoid Aldenmere-9, Nadia Sorrel's former seat, whose later holder is not established. The desk names the district only after the results publish, consistent with them.
+- **Why Aldenmere.** Its constitution requires at least one public university (State §7.4) and a floor for health and social-service spending, so a medical researcher has an obvious career behind them. No Aldenmere university or hospital is named yet; the desk would propose one.
+- **What Arvane is better for.** Its limited-government tradition makes it the natural home of the honest objection: why is this a federal job? Use an Arvane member or The Westport Ledger as the skeptic. If John prefers an Arvane legislator, the story becomes a member arguing against their own State's instincts.
+- **How the person is made.** The Aldenmere desk files a PROFILE: for the legislator after the results publish, and John approves it. The background is medical research; party is the desk's proposal. Supporters come from other newly elected members or from established ones with no invented research past: no sitting federal legislator in the people registry has one on record (checked 2026-12-30).
+
+**Timeline (real-world, check-by dates):** profile filed and approved by February 12, 2027; editorial by February 26 (A21); supporters and the Civic Consul's mention by about March 12; quiet until the committee notice, by April 30 (A22). The Story Clock desk may move these with the pace of in-world months, but keeps the gap.
 
 ## Held / not activated
 

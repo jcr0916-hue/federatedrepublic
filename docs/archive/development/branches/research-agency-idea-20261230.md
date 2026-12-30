@@ -6,10 +6,10 @@
 **Status:** proposed
 
 ## Purpose
-Record John's December 30, 2026 idea for a research funding agency as arc A21, with a constitutional check and a list of possible beats.
+Record John's December 30, 2026 idea for a research funding agency as arcs A21 and A22, with a constitutional check and a list of possible beats.
 
 ## Changes and artifacts
-- `docs/torenthia/STORY-CLOCK.md`: arc A21, status `idea`, check-by January 23, 2027.
+- `docs/torenthia/STORY-CLOCK.md`: arcs A21 (editorial, check-by February 26, 2027) and A22 (committee pickup after a deliberate quiet stretch, check-by April 30, 2027), both `parked`.
 - `docs/torenthia/STORYLINES-Y14.md`: section F.
 
 ## Results and verification
@@ -20,7 +20,7 @@ Record John's December 30, 2026 idea for a research funding agency as arc A21, w
 - No canon, names or stories were added, so no people, picture or name tracker changes.
 
 ## Open follow-ups
-- John decides whether A21 becomes a planned arc. Federal competence (§3.10) is left as an in-story argument.
+- John chooses Aldenmere (recommended) or Arvane for the legislator, and approves the profile after the election. Federal competence (§3.10) is left as an in-story argument.
 
 ## Preservation and branch disposition
 - Results live on `main` after merge. Dependency review and disposition: not yet checked; handled by the rolling cleanup.
