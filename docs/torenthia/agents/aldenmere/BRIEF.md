@@ -37,7 +37,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - No department head or President of the Senate is named.
 
 **Missing: fill these, labeled as proposed**
-- When the State votes: you filed Month 5 of even-numbered years; confirm it or move to the federal Election Day (see ASSIGNMENTS.md).
+- When the State votes: **settled 2026-12-30, the federal Election Day**, for the Legislature: the whole Assembly (§3.2(c)) and about half the Senate (§3.3(c)). No Governor or Lieutenant Governor race in Year 14 (§§2.1(a), 2.6(a)).
 - Who heads the departments already named.
 - Party balance in both chambers, and the President of the Senate.
 - How living beside the federal seat shapes Aldenmere politics: who in Terenne resents or courts Verentum.

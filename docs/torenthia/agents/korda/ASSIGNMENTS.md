@@ -6,6 +6,8 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 - **Standing rule for the Korda records desk (John, 2026-12-10).** Do not file ordinary local administrative records (maintenance returns, register reconciliations, calendars): Compact Article 10(2) keeps them local, and they stay off the site at least until after the Korda vote. File only what Article 10(1) places in the National Record System: Territorial legislation, regulations and official acts requiring publication. Nothing touching the corridor districts' service-continuity terms or the affected electorate.
 
+- **Suggestion: the last stretch before the merger vote (kind `article`, track `canon`).** The Elections Panel has put the question to the voters of LC-N1, LC-N2 and LC-N3 on Election Day (NRS 453, NRS-Y14-0364). One piece from the northern corridor or the south, with a person who has something at stake; the angle is yours. Quote the question exactly if you quote it. No result, forecast, turnout figure or voter count, nothing from your own internal read, and a yes vote alone moves no border. (Central Editor, 2026-12-30.)
+
 ## Done
 
 - MILESTONE M16-K, the northern corridor's Assembly contest: filed 2026-12-29 as `bf663f5d`; checked, three names changed, and with John for approval (see NOTES.md).

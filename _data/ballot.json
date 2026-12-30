@@ -147,8 +147,8 @@
       "stateContests": [],
       "referendum": {
         "title": "Northern corridor: merger with Kelvant",
-        "question": null,
-        "record": null,
+        "question": "Shall the districts LC-N1 (Varenne Station), LC-N2 (Upper Lake Road) and LC-N3 (North Freight Landing) merge with the State of Kelvant on the terms of the Northern Lake Settlement adopted by the Korda Territory Convention?",
+        "record": "NRS-Y14-0364",
         "choices": [
           "Approve",
           "Reject"

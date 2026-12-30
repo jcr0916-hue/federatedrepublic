@@ -2,7 +2,7 @@
 
 Kelvant bodies that have filed routine entries to the Kelvant State Record (the State Record in the State constitution), and their series. The Kelvant State Record and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **414**, latest reference **NRS-Y14-0326** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **456**, latest reference **NRS-Y14-0367** (Year 14, Month 3).
 
 ## State Treasury (State §7.2)
 - Monthly receipt reconciliation, Month 2: three lines corrected by new entry under §9.3, nothing transferred, no appropriation exercised (NRS-Y14-0101); Month 3, two lines corrected by new entry (NRS-Y14-0265). *Monthly; custody and reconciliation only.*
@@ -18,7 +18,7 @@ Published frontier at last update: nrsSeq **414**, latest reference **NRS-Y14-03
 - Month 2 local petition responses: two resident petitions answered (public works yard gate hours; speeds on the county road serving the public boat launch); no count date set, nothing changed (NRS-Y14-0155); Month 3: a blocked roadside ditch and a handrail at the county offices, no date set (NRS-Y14-0324). *County administration only. Lorvale is near the Korda corridor: keep it to ordinary petitions and never touch boundaries, maps, road maintenance transfers or the settlement.*
 
 ## Kelvant State Record (State §9.3)
-- Month 2 integrity return: entries through Month 2 checked, nothing altered, no correction needed (NRS-Y14-0156). *Monthly or quarterly cadence is not established.*
+- Month 2 integrity return: entries through Month 2 checked, nothing altered, no correction needed (NRS-Y14-0156); Month 3 return, nothing altered, missing or misfiled (NRS-Y14-0365). *Monthly or quarterly cadence is not established.*
 
 ## State Election Commission (State §6.3)
 - Month 2 filing-log reconciliation and recount-equipment verification; nothing missing or altered; verification repeated with a spare-parts count, all units serviceable (NRS-Y14-0205); Month 3, nothing missing or altered, verification run once, all units serviceable (NRS-Y14-0267). *Administrative side only: never a date, ballot, qualification, recount or certification.*
@@ -28,6 +28,12 @@ Published frontier at last update: nrsSeq **414**, latest reference **NRS-Y14-03
 
 ## Cleven County (State §1.13)
 - Month 2 local petition responses: winter office hours posted; speed-limit review on the road serving the Cleven school grounds recorded, nothing changed (NRS-Y14-0207); Month 3: marked crossing on that road recorded for the next sight-line review (no date), farm-road culvert already on the inspection list, nothing done (NRS-Y14-0266). *Inland county; keep it away from the shore and the Korda corridor.*
+
+## Marston County (State §1.13)
+- Month 3 local petition responses: a gravel road shoulder on the maintenance list, no date; an evening opening of the land-records office under review (NRS-Y14-0366). *Inland county; no board, officer or place within it is established.*
+
+## City of Rhondel — permits (State §5.1)
+- Month 3 building and occupancy permits: three issued, one application returned for corrected drawings and still open (NRS-Y14-0367). *Issuance only; keep the ferry landings and the public shore out.*
 
 ## Quiet threads
 - **South Landing lamp fixture (NRS-Y14-0326).** The lamp in one fixture did not seat evenly; no fault was found and it stays in service. Next ordinary step: a second look at the next maintenance round, which may simply find it fine. Never a reason for anything about the ferries.

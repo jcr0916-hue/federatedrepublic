@@ -45,3 +45,12 @@ Editorial notes for the Merath records desk. The Central Editor records what was
 - **Edited:** the second facility visit is cut (the Month 1 return already used that detail); the calibration "workshop, Reedford" is cut as a new place; the Labor return no longer covers "the quarter ending at the close of Month 3", since Month 3 has not closed, and no quarterly cadence is on record.
 - **New canon:** none.
 - **Next time:** check the register's closed threads before filing. The load cell sent to its manufacturer in Month 2 (0105) is an open, ordinary step.
+
+## 2026-12-30 — Merath Month 3 batch (inbox `f0debfbd`): 3 of 3 accepted (NRS 457–459)
+
+- **Accepted:** Department of Industry load cell return (NRS-Y14-0368); Committee on Industry meeting notice (0369); Eastvale Industrial District disclosure (0370). None decides anything.
+- **Edited (0368):** the Month 2 return put a replacement unit into service, so the old cell cannot go back into its scale. It is now checked, within tolerance and available, and the replacement stays in use.
+- **Edited (0369, 0370):** "no change to membership or procedures" and the "fixed monthly rate" are cut as needless detail; the disclosure runs from the last one (0106) because no reporting period is established.
+- **Quiet threads:** none. The load cell item from 0105 is closed.
+- **New canon:** none.
+- **Next time:** good work closing the open step. Try a municipality other than Reedford or Osford.

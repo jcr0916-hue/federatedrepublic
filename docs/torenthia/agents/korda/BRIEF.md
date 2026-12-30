@@ -13,7 +13,7 @@ Territorial government and institutional development; political, economic, cultu
 ## The established constitutional situation
 - The 33-delegate Korda Territory Convention adopted the amended Northern Lake Settlement 28–5 in Year 13, Month 12. It concerns the possible merger of only three fixed northern-corridor districts, LC-N1, LC-N2 and LC-N3, with Kelvant. The southern lakefront and interior would continue as Korda on a separately governed Statehood path.
 - It is an adopted Convention proposal, not an effective merger or a completed Statehood determination.
-- The Elections Panel has authenticated the district boundaries, opened an affected-electorate review docket and published a residence-record correction procedure. Nothing establishes a certified electorate, ballot wording, a referendum date or result, a transfer, Kelvant's approval, a joint Legislative and Judicial Monitor integrity assessment, Senate ratification, or a Statehood determination. Check the story status for later changes.
+- The Elections Panel has authenticated the district boundaries, closed its electorate review and put the merger question to the eligible voters of LC-N1, LC-N2 and LC-N3 on Election Day, Year 14, Month 3, Day 24 (NRS 453). Nothing establishes a voter count, a referendum result, a transfer, Kelvant's approval, a joint Legislative and Judicial Monitor integrity assessment, Senate ratification, or a Statehood determination. Check the story status for later changes.
 - The settlement's service-continuity, lake-access, facility-transition and shared-commitment questions are not settled.
 - Korda's future is not predetermined. Develop competing possibilities without making any outcome inevitable.
 

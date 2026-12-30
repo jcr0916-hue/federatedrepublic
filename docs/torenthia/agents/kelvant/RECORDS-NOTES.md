@@ -45,3 +45,14 @@ Editorial notes for the Kelvant records desk. The Central Editor records what wa
 - **Edited:** "east of the county offices" and "a cluster of homes" cut (needless location near the corridor); the lamp entry uses the established names North Landing and South Landing; Basis, Location and Date lines dropped.
 - **Quiet thread accepted:** the South Landing fixture, noted for a second look (0326).
 - **Next time:** the last two notes asked you to leave Lorvale and the landings alone, and this batch used both. They passed because they are plain, but give them a rest now and try another county or the Superintendent.
+
+## 2026-12-30 — Kelvant Month 3 batch (inbox `dc0ae2f8`): 3 of 3 accepted (NRS 454–456)
+
+- **Accepted:** Kelvant State Record Month 3 integrity return (NRS-Y14-0365); Marston County petition responses (0366); City of Rhondel permit batch (0367). None decides anything.
+- **Triage flag cleared:** Marston is an existing inland county new to the record, not a newly created one, and has no near-name.
+- **Edited (0365):** it runs from the Month 2 return (0156), since Month 3 is still open; "legislative notices" and "administrative rules" are cut, because none has been published.
+- **Edited (0366):** "County Board" is now the county's governing body (State §5.1 names no board). The road "serving the Marston school grounds" repeated Cleven's petition, so it is a county road. "Will respond further" left the petitioner without an answer; the county now says the request is under review and current hours continue.
+- **Edited (0367):** the lines about ferry landings and the public shore are cut. A denial about the landings brings them up.
+- **Quiet threads:** none new. The fourth permit application stays open as ordinary business.
+- **New canon:** Marston County.
+- **Next time:** the Superintendent has not filed since Month 2.

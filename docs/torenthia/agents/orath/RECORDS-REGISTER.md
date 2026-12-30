@@ -2,7 +2,7 @@
 
 Orath bodies that have filed routine entries to the Orath State Record (the State Record in the State constitution), and their series. The Orath State Record and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **420**, latest reference **NRS-Y14-0332** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **460**, latest reference **NRS-Y14-0371** (Year 14, Month 3).
 
 ## Toren Tributary Water Board (State §10.2)
 - Quarterly water-rights register reconciliation: no new transfers; one upstream producer's transfer application pending and incomplete (NRS-Y14-0107); Month 3 quarter, no transfers, the application still incomplete (NRS-Y14-0271). *The Board never approves or decides anything in a routine record.*
@@ -14,7 +14,7 @@ Published frontier at last update: nrsSeq **420**, latest reference **NRS-Y14-03
 - Mobile office hours schedule: county administration buildings in Eastmoor, Gresham and Linden and two cooperative halls in the eastern grain districts (NRS-Y14-0109); next period, one hall's visit a week later (NRS-Y14-0331). *No sponsorship decision, criterion or federal certification change.*
 
 ## Records Officer (State §8.2)
-- Annual compliance certification: required State filings complete and timely, none known outstanding with a scheduled publication date (NRS-Y14-0160). *Completeness and timeliness only; never a verdict on any record's substance.*
+- Annual compliance certification: required State filings complete and timely, none known outstanding with a scheduled publication date (NRS-Y14-0160); Month 3 filing presence confirmation, all checked filings present and readable (NRS-Y14-0371). *Completeness and timeliness only; never a verdict on any record's substance.*
 
 ## Dorven Municipal Council (State §5.3)
 - Seasonal public works inspection schedule: streets, drainage inlets, public works yard, second half of the month; no new fee or authorization (NRS-Y14-0161); completion return, three inlets near the freight depot cleared, yard shed listed for a roof patch (NRS-Y14-0273). *New filing body for Dorven; the council's members and officers are not established. Do not touch the Dorven freight estimate or source-table series.*

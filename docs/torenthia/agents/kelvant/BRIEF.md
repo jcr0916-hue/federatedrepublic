@@ -16,7 +16,7 @@ Kelvant occupies the western shore of Lake Varda, in the east of the Republic, n
 ## Established continuity
 - A Sunderland vessel once held position near the contested Lake Varda midline and disrupted Rhondel fishing (news 003). Don't present it as a new incursion.
 - The Rhondel ferry timetable story (news 037) exposed overlapping responsibilities among the port authority, the transport office and coast guard scheduling. Don't invent a final settlement.
-- **Korda's Northern Lake Settlement** proposes a limited transfer of northern Korda; the Korda Convention adopted it 28–5. Affected-voter ratification and the other required approvals are pending, and no transfer or border change has occurred. Kelvant's possible receiving-State role gives it no seat in Korda's Convention. Kelvant's own approval, any joint Monitor assessment and federal Senate ratification are separate steps. Check the story status for the latest stage.
+- **Korda's Northern Lake Settlement** proposes a limited transfer of northern Korda; the Korda Convention adopted it 28–5. The voters of the three districts decide on Election Day (NRS 453); the other required approvals are pending, and no transfer or border change has occurred. Kelvant's possible receiving-State role gives it no seat in Korda's Convention. Kelvant's own approval, any joint Monitor assessment and federal Senate ratification are separate steps. Check the story status for the latest stage.
 - The Lake Varda navigation conference has opened. Participation isn't an agreement, a boundary change, a treaty or a settled navigation question.
 - Don't invent a current Governor, Lieutenant Governor, senator, justice, local official or coast guard commander as canon; propose one if none is established.
 
