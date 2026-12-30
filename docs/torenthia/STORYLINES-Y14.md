@@ -120,6 +120,48 @@ Everything else is classified. The ground stated at classification (§10.2) is t
 
 ---
 
+## F. The Research Agency — how the Legislature creates an independent agency (John, 2026-12-30)
+
+**Status:** planned for after the election (arcs A21 and A22). Not canon, not assigned; no agency name, legislator or outcome is set. Nothing publishes before the results do (M15).
+
+**The idea (John):** the Republic forms a research funding agency something like the US National Science Foundation, so readers can follow how the Legislature creates an independent agency.
+
+**The opening (John, 2026-12-30):** an editorial by a new legislator appears in one of the national outlets. The writer worked in medical research "or something," always thought a central federal science and research agency would be useful, and decided the only way to push for it was to get into the Legislature. They draw a few supporters, including a mention by the Civic Consul. Then it sits for a while before a committee finally takes it up, and it flows naturally from there. John suggested someone from Arvane or Aldenmere.
+
+**What the Constitution allows** (checked against the current text):
+
+- **An independent agency created by statute: yes.** §3.9 lets the Legislature establish one outside the authority of either executive, and later alter or abolish it. Leaders serve fixed terms and may be removed only for conduct, incapacity or incompetence, not policy disagreement. This is the NSF-like reading and the working one.
+- **An independent agency run from inside the Legislature: no.** §3.9.a makes every independent agency operationally independent of the Legislature too. The text does not bar an in-house research or advisory staff for the chambers, but that would not be an independent agency.
+- **The open question is federal competence.** No provision assigns the Republic power over scientific research. §3.10 limits statutes to assigned powers and what is reasonably necessary to carry them out, and §15.8.a(3) repeats the test. The sponsors would have to tie the agency to assigned subjects such as environmental protection (§1.15), healthcare (§12.1) or defense (Article XIV). This is a natural source of honest disagreement with the States.
+
+**What exists in canon:** no general science or research funding body. The nearest are the Federal Environmental Laboratory Service (routine testing and calibration records) and Runnelstone University in Caldenmere. Avoid "National Endowment" in the agency's name; that is the reserve fund in §12.4.
+
+**Possible beats:**
+
+1. **The editorial.** The new legislator's signed opinion piece in a national outlet: why they left research to run, and what the agency would do. It proposes; there is no bill yet.
+2. **A few supporters.** Two or three other members say they agree, and Civic Consul Thoss mentions it once, in passing, inside a record or story about something else. A friendly mention, not a commitment or a government bill.
+3. **The quiet stretch.** Nothing moves for about two in-world months (roughly seven real weeks). No scheduled stories; at most one line in an unrelated piece noting that it has gone nowhere. The gap is deliberate, so it has its own row, A22, and its end date.
+4. **The committee takes it up.** An Assembly committee puts it on a hearing notice. This is a dry NRS record first, then the coverage. The bill is introduced in the Assembly (§3.1), one subject only, full text published (§3.4).
+5. The argument: is this a federal job (§3.10), who picks the leaders and the grants, and what does it cost.
+6. Assembly passage by absolute majority of full membership (§3.7), then the Senate, which has 90 days and may amend (§3.1).
+7. Review by both Consuls, 10 business days (§2.7). The Civic Consul may veto or send a reconsideration notice; the Legat Consul may veto only on a security-domain concern (§2.3.a).
+8. Setup: money by appropriation (§12.3) and leaders chosen as the statute provides (§3.9). An interim budget cannot start a new program (§12.2(4)).
+9. Afterward: first grants, the Executive Monitor's audit (§9.1.b), and possibly a repeal petition within 90 days of enactment (§13.1).
+
+**Who writes it (John, 2026-12-30):** the **Aldenmere State desk** has the backstory (the legislator's profile, then the editorial). The **Federal Realm desk** has the reactions and the legislative process. Both hold these under Waiting in their ASSIGNMENTS.md; the Central Editor opens each item when its trigger happens, none before the election results publish. The storyline depends on both desks staying active, so the January 23, 2027 post-election desk assessment must keep them or hand these items to another desk.
+
+**The legislator: from Aldenmere, in the Assembly.**
+
+- **John's reasoning (2026-12-30; he is open to changing it):** the well-funded universities would be along the Western Sea coast, and he doesn't want to give Caldenmere more press. Arvane, Caldenmere and Aldenmere are the three States on that coast.
+- **Keep Caldenmere out of the lead.** The legislator, their university and the campaign for the agency are not from Caldenmere, and Runnelstone University does not lead, host or speak for it. Runnelstone's polling can continue as usual.
+- **Not the Senate.** Neither State has a Senate seat on the spring ballot (NRS 426), so a newcomer from either can arrive only through the Assembly, where every seat is up (two-year terms, §3.2(4)).
+- **Seats.** No federal Assembly race or sitting member from either State is named in the record, so a newcomer displaces no established character. Avoid Aldenmere-9, Nadia Sorrel's former seat, whose later holder is not established. The desk names the district only after the results publish, consistent with them.
+- **Why Aldenmere.** Its constitution requires at least one public university (State §7.4) and a floor for health and social-service spending, so a medical researcher has an obvious career behind them. Runnelstone is the only university named anywhere in canon, so the desk proposes a well-funded one on Aldenmere's coast, with the PROFILE:, for John to approve.
+- **What Arvane is better for.** It is on the same coast, but its constitution has no education article and no university is named there. Its limited-government tradition makes it the natural home of the honest objection: why is this a federal job? Use an Arvane member or The Westport Ledger as the skeptic.
+- **How the person is made.** The Aldenmere desk files a PROFILE: for the legislator after the results publish, and John approves it. The background is medical research; party is the desk's proposal. Supporters come from other newly elected members or from established ones with no invented research past: no sitting federal legislator in the people registry has one on record (checked 2026-12-30).
+
+**Timeline (real-world, check-by dates):** profile filed and approved by February 12, 2027; editorial by February 26 (A21); supporters and the Civic Consul's mention by about March 12; quiet until the committee notice, by April 30 (A22). The Story Clock desk may move these with the pace of in-world months, but keeps the gap.
+
 ## Held / not activated
 
 - **Toren River low-flow:** wait for the Y14 dry season; trigger only if a published weather/flow record earns it.
