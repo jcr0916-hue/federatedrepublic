@@ -32,6 +32,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 - Aldous Fenn is a Caldenmere senator (federal) in the registry.
 - No sitting Governor, President of the State Senate or Minister is named. Historical: **Governor Selda Marr** (she) in Year 9 (Caldenmere test 01); unrelated to Selda Wren (Corindal).
 - Settled history (tests 02 and 03, approved 2026-12-10): the Sovereign Recourse's sixty days run from the veto itself, counted against the State Election Office's certified roll on the day of the veto (Year 4); Strategic State Infrastructure may override zoning for a genuine purpose but may not be enforced by a coercive grant condition (§5.4; the Salthaven tidegate, Year 11). Historical names: Representative Galen Hurst (he), Salthaven homeowner Ivo Thane (he).
+- **State elections fall on the federal Election Day.** In Year 14: every seat in the House of Districts (§3.2). State senators are appointed for life (§3.4) and never on a ballot; no Governor's race this year. The desk's own decision, settled 2026-12-31 (inbox `fb61d34f`). Unpublished until a State record says it.
 - Spring Year 14 ballot (approved by John 2026-12-20, unpublished): the Calden Harbor district and the open Senate seat (Aldous Fenn term-limited) in `election-tracker/M16-BALLOT.md` and the Story Bible.
 
 **Missing: fill these, labeled as proposed**

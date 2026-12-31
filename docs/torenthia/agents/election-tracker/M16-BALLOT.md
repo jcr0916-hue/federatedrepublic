@@ -143,7 +143,7 @@ The tracker's December 17 report proposes a **different** eight from its Decembe
 
 John (2026-12-20) asked each State desk to decide whether its State elections coincide with the federal Election Day. Internal; no pronouns are set and none of these names is published. Only the four featured places appear on the reader ballot.
 
-**John, 2026-12-27:** "The state desks can worry about their election timing." Each desk's answer on when its State votes, and which offices are up, stands once the Central Editor has checked it against the State constitution and canon; none goes to John's board. His guidance: "I think most would match the federal Election Day. That seems easiest in most cases." That is the default, not a rule; Merath's approved Month 5 stays. Candidates, parties and seat totals stay unpublished working material. Still to answer: Caldenmere and Selvane. Harren (2026-12-29) and Aldenmere (2026-12-30) confirmed the federal day. Merath's early election-day law (arc A20) still goes to John as a State test draft.
+**John, 2026-12-27:** "The state desks can worry about their election timing." Each desk's answer on when its State votes, and which offices are up, stands once the Central Editor has checked it against the State constitution and canon; none goes to John's board. His guidance: "I think most would match the federal Election Day. That seems easiest in most cases." That is the default, not a rule; Merath's approved Month 5 stays. Candidates, parties and seat totals stay unpublished working material. Still to answer: Selvane. Harren (2026-12-29), Aldenmere (2026-12-30) and Caldenmere (2026-12-31) confirmed the federal day. Merath's early election-day law (arc A20) still goes to John as a State test draft.
 
 | State | Coincides? | Status |
 |---|---|---|
@@ -157,6 +157,7 @@ John (2026-12-20) asked each State desk to decide whether its State elections co
 | Norvane | Yes (State §§2.2(a), 4.2(a): held with federal Assembly elections); that the Governor, Deputy Governor and all 75 Assembly seats are up this year is the desk's proposal | Filed 2026-12-26 (inbox `4071c495`); settled 2026-12-27, the desk's decision |
 | Aldenmere | Yes for the Legislature (no State section fixes the day): the whole Assembly (§3.2(c)) and about half the Senate (§3.3(c)); no Governor or Lieutenant Governor race, which cannot fall in a Legat Consul year (§§2.1(a), 2.6(a)) | First filed as Month 5 (inbox `b04b4481`); moved to the federal day 2026-12-30 (inbox `d94a97c0`); settled, the desk's decision |
 | Orath | Yes (the State constitution fixes four-year terms and no date, State §§2.2(d), 7.1): the whole General Assembly, proposed at 93 seats (62 district, 31 statewide); the Steward is chosen by the Assembly afterward (State §3.2) | Filed 2026-12-28 (inbox `7ace6ee8`); settled 2026-12-28, the desk's decision. Treat the State election law as already in force, not as passed this spring (State §7.6(c) bars late changes to the electoral formula) |
+| Caldenmere | Yes (no State section fixes the day): every seat in the House of Districts (§3.2); no State Senate race ever (§3.4, life appointments); that the Governor is mid-term until Year 16 is the desk's proposal | Filed 2026-12-31 (inbox `fb61d34f`); settled, the desk's decision |
 
 **Orath State race (featured; unpublished).** Linden East, District 12, General Assembly. Not on the reader ballot: the State ballot is a separate document from the federal one (NRS 408).
 
@@ -168,6 +169,17 @@ John (2026-12-20) asked each State desk to decide whether its State elections co
 | Imogen Stroud (filed as Brena Koss) | CRM | County records clerk; the State Record's completeness |
 
 Renamed by the editor under John's standing permission: Talia repeats Talia Serr; Dell is one letter from Rell and Kell; Parn from Marn and Varn; Brena from Brea Callen and Koss from Voss.
+
+**Caldenmere State race (featured; unpublished).** Tern Landing–Salthaven District, House of Districts, proportional ranked choice; the district name is proposed and no seat count is given. Not on the reader ballot.
+
+| Candidate | Party | Line |
+|---|---|---|
+| Leopold Tredway (filed as Ansel; incumbent) | LRP | Former tariff clerk at the Calden Port Authority; known for its published tariff decisions |
+| Nadine Lindall (filed as Bria) | SDA | Dock safety committee chair; harbor workers in the fish plants and freight terminals |
+| Theron Malloy | GRA | Coastal commons trustee; shoreline stewardship and the fishing towns |
+| Edmund Penrith (filed as Joss) | CRM | Salthaven town treasurer; clean books and the Registry's public record |
+
+Renamed by the editor under John's standing permission: Ansel is one letter from Anse Dorvallo and Joss repeats Joss Brenner (both on Solara's ballot); Bria is one letter from Brea Callen.
 
 **Kelvant State races.** The whole State Assembly (80 seats) and about half the State Senate (40 seats) are up. Governor Elian Rusk and Lieutenant Governor Hollis Grant are mid-term.
 

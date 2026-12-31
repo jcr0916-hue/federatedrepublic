@@ -2,7 +2,7 @@
 
 Federal bodies that have filed routine NRS records, and their series. The Central Editor updates this when records are published. Desks: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **460**, latest reference **NRS-Y14-0371** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **466**, latest reference **NRS-Y14-0377** (Year 14, Month 3).
 
 ## NRS Panel
 - **Administration / Records Administration.** Records-storage cabinet order **RP-13-118** (24 cabinets): contract modification (NRS-Y13-0707), first consignment of 12 accepted (0715), final 12 accepted (0722), final payment authorized with warranty in force (0728), placement and inventory tagging (0735). *Series complete; warranty open.*
@@ -24,6 +24,9 @@ Published frontier at last update: nrsSeq **460**, latest reference **NRS-Y14-03
 - Regional water laboratory sample-chain review (NRS-Y14-0006); second round, nothing missing or inconsistent, no cadence set (NRS-Y14-0169). *Do not call it recurring; no cadence is established.*
 - Temperature-log review for the six regional refrigerated-storage units: every reading within band (NRS-Y14-0322). *New series after the closed award; no cadence established.*
 - Departmental records schedule reconciliation: regional health offices, procurement office and records office checked against the retention schedule, nothing overdue, nothing transferred or destroyed (NRS-Y14-0152). *New series; recurring reconciliation, no outstanding item.*
+
+## Federal Appellate Court
+- Opinion and judgment in *Sutter v. Department of Health*, a reimbursement claim; determination affirmed; Judge Della Morrow writing (NRS-Y14-0372). *One-off, filed by the Judicial Pool desk; the federal records desk files no court opinions.*
 
 ## Federal Environmental Laboratory Service
 - Regional water-sampling equipment calibration notice, rotating groups (NRS-Y13-0742); Month 2 group complete, no instrument removed from service (NRS-Y14-0085). *Recurring; the next group on the rotation remains.*

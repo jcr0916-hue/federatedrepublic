@@ -2,6 +2,14 @@
 
 The Central Editor records what was folded into `JUDICIAL-POOL-TRACKER.md` and what the desk should do differently. Newest first.
 
+## 2026-12-31 — Sutter v. Department of Health (inbox `bd388139`): ACCEPTED, edited (NRS 461, NRS-Y14-0372)
+
+- **Worked:** dry, short and about nothing but the case. It names Judge Della Morrow as the writing judge and says nothing of the Supreme Court, a vacancy or the Pool.
+- **Edited:** "an application for social-state assistance" is now "a claim for reimbursement". No record gives the Department of Health the social assistance program, and denying one of §12.1's guarantees is not an ordinary appeal. "Even taken as true" is cut: a court reviewing a record does not take objections as true. "Entered this day" is cut because the record has no day.
+- **Triage flag cleared:** the Department of Health is a published federal body (Minister Tomas Verel). No other record touches this case.
+- **New name:** Risa Sutter, appellant, used once; no pronouns set. In the registry and KNOWN-NAMES.
+- **Next:** your work on Morrow is done until the election results and the seat-class record publish. Until then, one short field report on your usual schedule. No second Morrow opinion: a run of them would draw attention to her.
+
 ## 2026-12-28 — three contenders made canon: Morrow, Norbrook, Olwick
 
 - **Della Morrow** (yours, `a03c42f1`) is canon with the two fixes noted on December 24: her term runs Year 3, Month 2 to Year 15, Month 2, and most of her practice came before the founding. Your routine record is now open: an ordinary Appellate Court entry naming her.

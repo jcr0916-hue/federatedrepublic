@@ -4,7 +4,7 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-- **Della Morrow is canon (2026-12-28): file one routine record (kind `nrs-proposal`, track `record`, `worldMundane: true`).** A dry federal Appellate Court entry in Year 14, Month 3 that shows her ordinary work (for example an opinion filed in an unremarkable appeal, writing judge named). It must not mention the Supreme Court, any vacancy or the Pool.
+_None open. Your regular field report is standing work._
 
 ## Waiting (not open yet; the editor moves an item to Open when its trigger happens)
 
@@ -12,4 +12,5 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Done
 
+- Della Morrow's routine record: filed 2026-12-31 as `bd388139`; staged as NRS 461 (NRS-Y14-0372). Do not file another opinion by her.
 - PROFILE, the Aldenmere slot (Della Morrow): filed 2026-12-24 as `a03c42f1`; made canon 2026-12-28 with two fixes (see NOTES.md).
