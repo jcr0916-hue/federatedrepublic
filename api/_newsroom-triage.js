@@ -331,7 +331,7 @@ async function runTriage({ env = process.env, fetchImpl = fetch, now = new Date(
   let retried = false;
   let result = { summary: '', items: [] };
   if (items.length) {
-    const ask = (msgs) => core.callModel(fetchImpl, { token, model: cfg.model || 'anthropic/claude-haiku-5.5', messages: msgs, maxTokens: cfg.maxOutputTokens || 6000, timeoutMs: 120000, deskId: TRIAGE_DESK, json: false });
+    const ask = (msgs) => core.callModel(fetchImpl, { token, model: cfg.model || 'anthropic/claude-haiku-5.5', messages: msgs, maxTokens: cfg.maxOutputTokens || 16000, timeoutMs: 120000, deskId: TRIAGE_DESK, json: false });
     const parse = (text) => { try { return core.extractJson(text); } catch { return { summary: 'The desk editor reply was not JSON; filings follow the track their desk declared.', items: [] }; } };
     r = await ask(messages);
     result = parse(r.text);
