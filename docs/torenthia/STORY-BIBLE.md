@@ -242,7 +242,9 @@ Approved for the reader ballot and voter guide; the full lines, parties and edit
   Year 15, Month 2; the most senior eligible appellate judge by continuous service. **Elara Norbrook**
   (she, 53) — appellate lawyer in Rhondel, Kelvant, and former Federal Prosecution Service
   prosecutor; keep her out of the Korda story. **Winifred Olwick** (she, 63) — presiding judge of the
-  Verdmont Territorial Tribunal. All three made canon 2026-12-28 as Judicial Pool members (arc A19);
+  Verdmont Territorial Tribunal. All three made canon 2026-12-28 as Judicial Pool members (arc A19).
+  **Garrick Colwell** (he, 57) — justice of the Varek Supreme Court, term Year 8, Month 4 to Year 18,
+  Month 4; made canon 2027-01-01, also a Pool member. For all four,
   that they are talked about for the Supreme Court is internal until after the election results.
 
 ### Supreme Court
@@ -356,7 +358,8 @@ merely records it. This is the slowest burn in the World and should remain mostl
 - **Lake Varda / Sunderland:** refugee crossings, coast-guard pressure, intelligence/redaction,
   diplomatic non-response, and the emerging regional conference are distinct but interacting layers.
   From Year 14 Month 3 a classified backchannel (talks with Sunderland's warring parties and with
-  neighbors over a Valedon-led stabilization force) is a further layer; see STORYLINES-Y14 §D2.
+  neighbors over a Valedon-led stabilization force) is a further layer; see STORYLINES-Y14 §D2. Its only
+  published trace is the log in NRS 468: briefings, and meetings with Valedon and Caldris, nothing more.
 - **Toren River:** the Year 4 framework and unresolved dispute-resolution gap remain a separate
   Caldris relationship from Lake Varda diplomacy.
 - **Fiscal Equalization (§12.6):** the Constitution requires the EM to publish its findings to the

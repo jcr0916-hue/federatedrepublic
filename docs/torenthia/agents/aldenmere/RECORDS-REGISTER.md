@@ -2,7 +2,7 @@
 
 Aldenmere bodies that have filed routine entries to the Aldenmere State Record, and their series. The Aldenmere State Record and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **428**, latest reference **NRS-Y14-0340** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **473**, latest reference **NRS-Y14-0384** (Year 14, Month 3).
 
 ## Department of Transportation and Infrastructure (State §2.3), Maintenance Division
 - Seamark Hill Road seasonal culvert cleaning, km 4.2–6.8; headwall spot repair near km 5.6; re-inspection of that culvert on the district list for Month 4 (NRS-Y14-0065). *Seasonal.*
@@ -10,12 +10,14 @@ Published frontier at last update: nrsSeq **428**, latest reference **NRS-Y14-03
 
 ## Department of Health and Social Services (State §2.3), Terenne Regional Office
 - Quarterly outreach and intake schedule: Terenne center, Seamark Hill outreach room, mobile window at the Terenne community hall; two temporary intake staff through Month 4 (NRS-Y14-0066). *Recurring quarterly.*
+- Licensed care facility inspections, Terenne County: three facilities, one documentation item corrected, no license affected (NRS-Y14-0384). *New series; no cadence established.*
 
 ## Terenne County Public Works (State §6.1)
-- Biennial bridge-inspection register: 14 county bridges, two inspected in Month 1, twelve assigned across Months 3–6; two replacement traffic counters calibrated and in service (NRS-Y14-0117). Month 3 group: three bridges inspected, no closure or restriction, nine remain for Months 3–6 (NRS-Y14-0222). Approach guardrail replacement on one Month 3 bridge scheduled, materials ordered, no date, no restriction (NRS-Y14-0285). *Inspection returns for the remaining twelve bridges can follow in Months 3–6.*
+- Biennial bridge-inspection register: 14 county bridges, two inspected in Month 1, twelve assigned across Months 3–6; two replacement traffic counters calibrated and in service (NRS-Y14-0117). Month 3 group: three bridges inspected, no closure or restriction, nine remain for Months 3–6 (NRS-Y14-0222). Approach guardrail replacement on one Month 3 bridge scheduled, materials ordered, no date, no restriction (NRS-Y14-0285). *The next group is Month 4; nine bridges remain.*
 
 ## City of Terenne Municipal Office (State §6.1)
 - Annual beach-access stairway maintenance return, Terenne shoreline: Stairway A handrail section replaced; Stairway B landing bracket shored, back in service, follow-up inspection entered for the coming month (NRS-Y14-0284). *First municipal filer. Next: the Stairway B follow-up, in Month 4, if it is ordinary.*
+- Park and recreation equipment inspection: one play-structure bracket on order, nothing closed (NRS-Y14-0383). *Seasonal.*
 
 ## Office of the State Auditor (State §5.4)
 - Quarterly records reconciliation of expenditure and debt-service entries; six variance items returned to departments for documentation, re-review complete, all six cleared (NRS-Y14-0118). *Recurring quarterly; the next entry is the next quarter's reconciliation, not before Month 4. Keep it routine.*

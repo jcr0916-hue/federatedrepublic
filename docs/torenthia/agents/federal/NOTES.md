@@ -132,3 +132,9 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Reader ballot:** the question and the reference are copied into `_data/ballot.json`.
 - **New canon:** none beyond the electorate, question and date.
 - **Next:** the Sunderland entry (due before Election Day), then M12 and M13, both due January 13.
+
+## 2027-01-01 — Sunderland log of briefings and meetings (arc A18, stage 1; inbox `591d0744`): ACCEPTED with edits, staged as NRS 468
+
+- **Worked:** it keeps to the two forms John set, adds no substance, and states the §10.2 ground.
+- **Edited:** (1) "[country]" is a blank to fill in, so the meetings now name Valedon and Caldris, the two neighbors in the approved plan. No meeting with any Sunderland party is listed. (2) Cut the lines saying the record names no "faction, armed force, or negotiating term" and nothing from the Interim Authority: a denial that specific gives the secret away. (3) Cut the Election Day reference and the paragraph on ratification, which is M13's. (4) Each briefing is its own line.
+- **Next:** M12, then M13. Neither mentions these talks.

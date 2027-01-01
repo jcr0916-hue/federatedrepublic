@@ -668,7 +668,9 @@ Six portrait files were deleted from the library on the editor's direction (Nov 
 
 Every other registry person (for example most local Dispatch voices off the Who's Who chart) has no portrait. A picture of one of them needs a description from the editor. When the editor supplies one, do the image, then give the finished prompt block in your return note so it can be added to this file. A line in the editor's picture queue (IDs like P-001) counts as that description and as approval to design the person.
 
-Every person on the Who's Who chart has a portrait as of 2026-12-29. The earlier queue entries that stood here are finished; their look-sheets are in the groups above.
+One person on the Who's Who chart has no portrait yet (2027-01-01). Earlier queue entries are finished; their look-sheets are in the groups above.
+
+- **Garrick Colwell** (P-144, `Garrick-Colwell.png`). Justice of the Varek Supreme Court. Registry pronouns: he. Planned look: Middle Eastern man, late 50s, thick silver-gray hair combed back, clean-shaven, no glasses, dark olive jacket over a cream shirt, no tie, cool slate backdrop.
 
 ## When the editor asks for "a person" with no name
 

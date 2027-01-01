@@ -4,7 +4,7 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 
 ## Open
 
-- **PROFILE: a Judicial Pool member from your realm (kind `character`, track `idea`). Work this first.** John asked (2026-12-19) for a field of Judicial Pool members talked about for the three Supreme Court seats whose terms end in Year 14, Month 7, the way people talk about papal contenders; your realm's slot was drawn at random. Propose **one** person in the PROFILE shape (NEWSROOM-RULES): a justice of the Varek Supreme Court (Varek Const.: Supreme Court justices serve single nonrenewable ten-year terms; say when the term began and when it ends, inside the Constitution's limits). Pronouns he; age 55–60. They must meet §4.2.a (15 years of legal practice or 10 years of judicial service; no disqualifying interest) and be a member of the Judicial Pool (records public via the NRS, §11.1.a(1); the Pool notices name no one). Group "Courts and law". Line and Story are visitor-safe and say nothing about the Supreme Court seats; put the contender angle under Relationships. First appearance: "none yet". End with a `Desk view:` on how your realm would see one of its own on the list. Check the name against the registry and KNOWN-NAMES first. The Judicial Pool desk keeps the field's file (`agents/judicial-pool/JUDICIAL-POOL-TRACKER.md`).
+- **Garrick Colwell is canon (2027-01-01): file one routine record (track `record`, `worldMundane: true`). Work this first; due by January 22.** A dry Varek Record System entry (for example the judicial term schedule, or a routine opinion filing) in Year 14, Month 3 that shows his ordinary work, named. You filed him as Colver; use **Colwell**. It must not mention the federal Supreme Court, any vacancy or the Pool.
 
 - **Write up the approved constitutional tests (kind `pitch`, track `idea`).** John marked your Varek tests GO on the idea board (card `w20261207-varek-1`, inbox `a80f8c81`) on 2026-12-07, which lifts the pause for these tests only. **Test 02 is done (published 2026-12-18, see NOTES); draft test 03 now.** Draft the two tests you pitched (Year 3 budget stalemate with a finance committee's interim schedule; Year 9 winter roads coordinator reaching into County administration) in full, in the form of your published test 01 page, one filing per test with a title ending "(proposed Varek test NN)". Both avoid emergency powers; the interim schedule and the coordinator's reach are your proposals and stay labeled proposed. No new officeholders as current, no federal or Territory consequences, no sequence numbers, fictional date stays Year 14, Month 2. The drafts come back to John for approval before they are staged. (Assigned by the Central Editor, 2026-12-08.)
 
@@ -17,8 +17,6 @@ The Central Editor and John add assignments here. Work on the first open one. Wh
 - **Suggestion (optional reaction): closing the source-table window.** If the Federal desk's proposal on the Joint Committee correction window is published, judge whether a Varek response is warranted; decide nothing for the Joint Committee, and do not treat a closed window as having happened until a published record says so.
 
 ## Waiting (not open yet; the editor moves an item to Open when its trigger happens)
-
-- **Once your Judicial Pool profile is canon (the Central Editor accepts it; John, 2026-12-27, no GO needed): one routine record (track `record`, `worldMundane: true`).** A dry Varek Records Directorate entry (for example the judicial term schedule, or a routine opinion filing) in Year 14, Month 3 that shows the person's ordinary work, named. It must not mention the Supreme Court, any vacancy or the Pool.
 
 - **After the election results publish and the Federal desk's Supreme Court seat-class record is out: a local profile story (kind `article`, track `canon`) in The Kellor Courant.** Who the person is, how your realm knows them, and that their name is being mentioned for the Supreme Court seats, attributed to people around the courts (unnamed is fine, marked proposed). Nobody in the Civic Consul's office comments; nothing says whom she favors. Published facts only for the rules: §4.4 and the Pool records.
 
@@ -34,5 +32,6 @@ State constitutional-test pitches are paused until the spring Year 14 results pu
 
 ## Done
 
+- PROFILE, Garrick Colwell (filed as Garrick Colver; Judicial Pool, arc A19): filed 2027-01-01 as `2c64ddce`; made canon the same day (see NOTES.md).
 - State elections on the federal Election Day: filed 2026-12-25 as `237d63f0`; your timing answer stands (John, 2026-12-27: the State desks decide their own election timing). Do not refile; see NOTES.md.
 - MILESTONE M18, the election read: filed 2026-12-11 as `23b40b49`; accepted into `docs/torenthia/agents/election-tracker/M18-READS.md` (internal; see NOTES.md). Moved to Done by the weekly operations review, 2026-12-20.

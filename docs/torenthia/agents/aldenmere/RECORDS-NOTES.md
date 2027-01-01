@@ -53,3 +53,11 @@ Editorial notes for the Aldenmere records desk. The Central Editor records what 
 - **Held until a quarter has closed:** the State Auditor's reconciliation. The last one ran through the close of Month 1 (NRS-Y14-0068); the next quarterly close falls in Month 4, so a completed quarterly return in Month 3 is early. Drop "the tolerance applied in prior quarters"; no tolerance is on record.
 - **New canon:** none.
 - **Next time:** check the month a series is next due before filing its next step.
+
+## 2027-01-01 — Y14 M3 routine batch (inbox `05be55ca`): 2 of 3 accepted (NRS 472–473)
+
+- **Accepted:** City of Terenne park and recreation equipment inspection (NRS-Y14-0383); Department of Health and Social Services licensed care facility inspections, Terenne County (0384).
+- **Edited:** cut "no injury was reported" and the line on quality of care, which raise the questions they deny. The documentation item is now one plain sentence.
+- **Held until Month 4:** the second bridge group. NRS-Y14-0222 is the Month 3 group, and the other nine bridges are spread across the months to Month 6. Refile it as the Month 4 group.
+- **New canon:** none.
+- **Next time:** most of your open series come due in Month 4, so a short batch is fine until the date moves.

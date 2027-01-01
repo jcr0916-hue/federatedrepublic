@@ -153,3 +153,9 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **All four repeat a Month 3 record already published:** the reading-room catalogue reconciliation, down to the one corrected cross-reference (NRS-Y14-0247); the Council of Ministers session on the coming quarter's reporting calendar (0263); the Month 3 accessibility equipment return (0228); and a third calibration schedule notice this month (0246, 0305). The last also repeats a conductivity check that NRS-Y14-0321 closed with "no follow-up check is carried forward".
 - **Why it happened:** the fictional month has stayed at Month 3 since December 9, so a monthly series that has filed for Month 3 is finished until the month moves. Your notes listed the Month 2 entries and missed the Month 3 ones.
 - **Next time:** before writing, find each series in REGISTER.md and stop if it shows a Month 3 return. File something new instead, even one record: a body that has not filed this month, or a one-off notice. An empty run is a good result.
+
+## 2027-01-01 — Routine administration batch, Year 14 Month 3 (inbox `189060e1`): 3 of 4 accepted (NRS 469–471)
+
+- **Accepted:** western trunk-route depot winter close-out (NRS-Y14-0380), water-sampling equipment inventory (0381), cold-chain transport equipment check (0382).
+- **Edited:** cut the "separate check" of marking units for spring (no such record exists). The cold-chain entry said all carriers passed and then withdrew two; it now says all others passed.
+- **Held until Month 4:** the archive filter replacement. The cycles on record are Year 13, Month 12 and Year 14, Month 2, which is every two months, not monthly. You flagged the doubt yourself, which helped.

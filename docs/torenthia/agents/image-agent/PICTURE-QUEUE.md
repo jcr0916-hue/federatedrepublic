@@ -172,6 +172,7 @@ Status: open unless marked done. Pronouns come from the registry.
 | P-141 ✅ done 2026-12-29 | `Vaylen-Thorpe.png` | Vaylen Thorpe, freight-floor supervisor at a lakeside freight landing: portrait for the ballot and voter guide thumbnail; look is the agent's choice within the varied-cast and age-mix rules | Round 8 (reader ballot, Korda). No pronouns: do not record any from the picture. |
 | P-142 ✅ done 2026-12-29 | `Gideon-Hobart.png` | Gideon Hobart, former budget auditor in a Territorial administration: portrait for the ballot and voter guide thumbnail; look is the agent's choice within the varied-cast and age-mix rules | Round 8 (reader ballot, Korda). No pronouns: do not record any from the picture. |
 | P-143 ✅ done 2026-12-29 | `Sennet-Ludlow.png` | Sennet Ludlow, transport workers' shop steward at a lakeside station: portrait for the ballot and voter guide thumbnail; look is the agent's choice within the varied-cast and age-mix rules | Round 8 (reader ballot, Korda). No pronouns: do not record any from the picture. |
+| P-144 | `Garrick-Colwell.png` | Garrick Colwell (he), justice of the Varek Supreme Court: Middle Eastern man, late 50s, thick silver-gray hair combed back, clean-shaven, no glasses, dark olive jacket over a cream shirt, no tie, cool slate backdrop | Round 9 (made canon 2027-01-01). No robe, no gavel, no courtroom. On the Who's Who chart. Distinct from Elias Venn and Imre Sallow |
 
 Ages revised 2026-12-16 for John's age-mix note (bell curve, young clearly present): P-025, P-026, P-029, P-030 and P-031 now run 20s to early 40s. Round 2 ages (2026-12-17) follow the bell curve: two under 35 (Rusk, Varn), four middle-aged (Brask, Marr, Vane, Marek), two older (Halvek, Druse). The opinion writers (P-036 to P-039) are the author photos the picture list was waiting for; they fill the Opinion squares on the Who's Who chart.
 
@@ -190,3 +191,5 @@ Round 6 (2026-12-26): Senna Darel (P-128), the historical Merath Council Chair, 
 Round 7 (2026-12-28): Della Morrow, Elara Norbrook and Winifred Olwick (P-138 to P-140), three legal figures made canon in the daily review. Pronouns are set by their approved profiles. Nothing in a caption says why they were added. All three portraits were added 2026-12-29.
 
 Round 8 (2026-12-29): Vaylen Thorpe, Gideon Hobart and Sennet Ludlow (P-141 to P-143), the three new candidates in Korda's northern corridor. All three portraits were added 2026-12-29 and replaced the initials on the ballot and voter guide.
+
+Round 9 (2027-01-01): Garrick Colwell (P-144), a Varek Supreme Court justice made canon in the daily review. Pronouns are set by his profile. Nothing in a caption says why he was added.
