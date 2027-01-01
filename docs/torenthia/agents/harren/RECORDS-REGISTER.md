@@ -2,7 +2,7 @@
 
 Harren bodies that have filed routine entries to the Harren State Record (Article IX of the State constitution), and their series. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **424**, latest reference **NRS-Y14-0336** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **466**, latest reference **NRS-Y14-0377** (Year 14, Month 3).
 
 ## Harren State Archives (Hadrin)
 - Reading-room winter hours (NRS-Y14-0024); spring hours (NRS-Y14-0217). *Seasonal.*
@@ -10,6 +10,7 @@ Published frontier at last update: nrsSeq **424**, latest reference **NRS-Y14-03
 
 ## Hadrin municipal records office
 - Temporary counter schedule during ventilation replacement (NRS-Y14-0036); counter reopening (NRS-Y14-0038). *Series complete.*
+- Spring records transfer from the municipal departments: sixteen boxes accepted and indexed, none restricted (NRS-Y14-0375). *Seasonal.*
 
 ## State Records Division (State Administrator's administrative departments)
 - Quarterly preservation and interoperability reconciliation of the Harren State Record (NRS-Y14-0054). Accession backlog of pre-consolidation county paper registers: 312 volumes, unchanged. *Recurring quarterly.*
@@ -24,10 +25,10 @@ Published frontier at last update: nrsSeq **424**, latest reference **NRS-Y14-03
 - Annual spring load-restriction notice for county roads, dates and appeal process unchanged (NRS-Y14-0111). *Annual; a county body, filed to the Harren State Record, never to the federal Joint Committee.* Source-table review returned to the State administration, one earlier-year entry set aside for rechecking (NRS-Y14-0164); recheck completed, entry reconciled to the paper register and the result returned to the State administration (NRS-Y14-0216).
 
 ## Harren State Election Commission
-- Poll-worker training schedule for the spring federal electoral period, at Hadrin and each county seat (NRS-Y14-0276). *State §6.3 body; administers its part of federal elections through the National Voting System (federal §7.2(4)). Never sets procedures, hours, ballot form, counts or results.*
+- Poll-worker training schedule for the spring federal electoral period, at Hadrin and each county seat (NRS-Y14-0276); sessions held and completion recorded (NRS-Y14-0373). *Series complete for this spring.* *State §6.3 body; administers its part of federal elections through the National Voting System (federal §7.2(4)). Never sets procedures, hours, ballot form, counts or results.*
 
 ## Harren Harbor Authority
-- Spring fitting-out inspection of buoys and moorings, worn fittings renewed, nothing closed (NRS-Y14-0218). *Seasonal.*
+- Spring fitting-out inspection of buoys and moorings, worn fittings renewed, nothing closed (NRS-Y14-0218); one worn chain in the outer mooring field replaced on a re-check, nothing further to do (NRS-Y14-0374). *Seasonal.*
 
 ## Quiet threads
 Details planted in routine records that might grow into storylines. The editor lists each accepted one here with the entry that carries it. Continue an open thread only by small, ordinary steps.

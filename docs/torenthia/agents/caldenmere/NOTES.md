@@ -2,6 +2,14 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2026-12-31 — DOMAIN: Caldenmere State contests on Election Day (inbox `fb61d34f`): ACCEPTED, your decision
+
+- **Settled:** Caldenmere's State general election falls on the federal Election Day. In Year 14 the only State contest is the House of Districts, every seat. Checked against State §3.2 (two-year terms), §3.4 (senators appointed for life, so never on a ballot), §2.2 and §7.1. No section fixes a day.
+- **Triage flags cleared:** both chamber descriptions match your constitution. Timing is the State desks' call (John, 2026-12-27), so nothing here goes to the idea board.
+- **Still proposed:** that the Governor's term began in Year 12 (it fits Governor Marr in Year 9 and the next race in Year 16), the Tern Landing–Salthaven District, and the four candidates. No State record states the date yet, so a story treats the State election law as already in force, never as passed this spring.
+- **Renamed under John's standing permission:** Ansel → **Leopold Tredway** (Anse Dorvallo is on Solara's ballot), Bria → **Nadine Lindall** (one letter from Brea Callen) and Joss → **Edmund Penrith** (Joss Brenner is on Solara's ballot). Theron Malloy stays. Check names against `election-tracker/M16-BALLOT.md` too: KNOWN-NAMES leaves out ballot names.
+- **Next:** the Judicial Pool profile, wanted by January 11, then the Runnelstone history.
+
 ## 2026-11-19 — "The Crane Operator and the Canvas Bag" (ACCEPTED, edited; news 143; inbox `bb3d48a2`)
 
 - **Worked:** the right return to Halsey Maddox (news 120). One person, one café, two voters with real questions, and the State/federal line drawn from the State constitution (§§2.1, 2.4, 6.4) rather than lectured. Nothing open is treated as settled, and the notes ledger is complete.

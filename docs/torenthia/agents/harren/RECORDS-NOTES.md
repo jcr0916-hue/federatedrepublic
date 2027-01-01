@@ -44,3 +44,11 @@ Editorial notes for the Harren records desk. The Central Editor records what was
 - **Edited:** cut "three highway yards remain open and staffed" (no record covers staffing) and tied the section to 0275.
 - **Held:** the State Records Division's quarterly reconciliation. NRS-Y14-0054 was filed in Month 2, so a second quarterly return in Month 3 comes one month later. The December 17 note that called it due was the editor's mistake, not yours. Refile it when the fictional date reaches Month 5. Leave out "the next accession window is scheduled for the next quarter": no record sets one.
 - **Next time:** a Hadrin records office item, the Harbor Authority or the Town of Garth.
+
+## 2026-12-31 — Y14 M3 routine batch (inbox `7ad9cac4`): 3 of 3 accepted (NRS 462–464)
+
+- **Accepted:** State Election Commission poll-worker training completed (NRS-Y14-0373, closes 0276), Harbor Authority mooring chain replacement (0374, follows 0218), Hadrin Municipal Records Office spring records transfer (0375, a new series for that office).
+- **Edited:** Election Commission: cut "where the schedule assigned two sessions to a location, both were held" (0276 lists no session counts) and the account of what trainees practiced. Harbor Authority: small trims; the entry says only that one chain was worn and replaced.
+- **Not a quiet thread:** the mooring chain. A chain found worn soon after the fitting-out inspection could read as a missed defect, so it stays a finished repair. Do not follow it up.
+- **Good call:** leaving out the State Records Division's quarterly return until Month 5.
+- **Next time:** nothing more from the Election Commission before Election Day unless it is as ordinary as this. The Town of Garth or a county.

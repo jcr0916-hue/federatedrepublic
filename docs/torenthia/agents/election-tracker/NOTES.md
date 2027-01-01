@@ -49,3 +49,11 @@
 - **Folded into `ELECTION-TRACKER.md`:** the stamp, and open question 3 trimmed as you suggested to the candidate and party names, since NRS 426 settles the Senate class.
 - **Beats:** the candidate-question index update goes to the Federal Records desk as a suggestion, because the Federal desk has four milestones and arc items before January 13. The Harren, Aldenmere and Rhovane pieces are already assigned. Selvane's Senate piece waits for the voter guide (January 4). The Lake Varda reaction can be one of Partisan Media's campaign columns.
 - Three finished items on your list are closed.
+
+## 2026-12-31 — Update, Year 14 Month 3 (worldSeq 214, NRS 460; inbox `de367af9`): FOLDED IN
+
+- **Folded into `ELECTION-TRACKER.md`:** the stamp, through NRS 460. The Korda referendum line you asked for has been in Status since December 30.
+- **NRS 442 to 452, checked for you:** NRS 442 is the Elections Panel's revised candidate-question index, now noted beside NRS 107. The other ten are State and Territory records with no election fact.
+- **Beats:** all five are already held by the right desks or timed: the Korda last-stretch piece (Korda, suggestion), a polling-place or Sandris piece (Aldenmere, firm), the candidate columns (Partisan Media, firm) and Selvane's Senate piece (firm, after its State-elections answer). The Executive Monitor explainer is better before the vote than after it, so it can be one of the campaign columns; nothing new is assigned.
+- **Names:** no drift. Jalen Mire is a published character; only his candidacy and the other ballot names wait for January 4.
+- Caldenmere has answered on its State elections: the federal Election Day (see `M16-BALLOT.md`). Only Selvane is left.

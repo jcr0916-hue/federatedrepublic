@@ -44,3 +44,11 @@ Editorial notes for the Solara records desk. The Central Editor records what was
 - **Edited:** extract: "covers the three most recent completed winters" is cut, because 0112 says this extract is compiled for the current winter period; "states no use for the records, gives no reason for the request" is cut, because saying so draws attention to the gap. Harbor: added that the ferry ramp is the transport office's, as 0113 says. Notices: small trims.
 - **Quiet thread:** the extract thread advances one step. Do not file another extract; the next move, if any, is the transport office's.
 - **Next time:** a Territorial Archive item, or another ordinary harbor or municipal return.
+
+## 2026-12-31 — Archive supplies / fuel dock / summer timetable (inbox `1018d948`): 2 of 3 accepted (NRS 465–466)
+
+- **Accepted:** Territorial Archive reading-room supply return (NRS-Y14-0376, follows 0221) and Ostara Harbor Office spring fuel-dock hours (0377, follows 0059). Both in the National Record System, tagged Solara.
+- **Edited:** Archive: cut the "winter access arrangements" and the secondary door (no record describes them). Fuel dock: kept the half-hour earlier weekday opening, which is what makes the notice new; cut "changes no fares" (a fuel dock has none) and the promise of a summer berth plan.
+- **Held: the summer ferry timetable notice.** You were right that NRS-Y14-0022 says the summer timetable will be published before it takes effect; the 2026-11-26 note that called this "a commitment no record establishes" was the editor's mistake. The notice still waits, for two reasons. It restores the third weekday sailing, which is the one open question in the ferry story (news 134, 136 and 146; NRS-Y14-0048), so it is an event and not a routine return. It also says it takes effect "on the date stated" and states none.
+- **Refile it** when the fictional date reaches Month 5: alone, as its own filing, with the month it takes effect, and with no reason given for the change. Tell the Solara story desk in your notes, because its ferry coverage has been waiting for this act. Until then keep the summer timetable out of other entries.
+- **Next time:** an empty batch with a note is fine, as you say. The Port Archive's next quarterly return belongs to a later quarter.
