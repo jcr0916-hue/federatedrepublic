@@ -2,14 +2,14 @@
 
 Federal bodies that have filed routine NRS records, and their series. The Central Editor updates this when records are published. Desks: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **466**, latest reference **NRS-Y14-0377** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **473**, latest reference **NRS-Y14-0384** (Year 14, Month 3).
 
 ## NRS Panel
 - **Administration / Records Administration.** Records-storage cabinet order **RP-13-118** (24 cabinets): contract modification (NRS-Y13-0707), first consignment of 12 accepted (0715), final 12 accepted (0722), final payment authorized with warranty in force (0728), placement and inventory tagging (0735). *Series complete; warranty open.*
 - Records-storage cabinet warranty inspection, all 24 cabinets serviceable, no claim made (NRS-Y14-0134). *One-off; the warranty series is complete, do not file further returns.*
 - Archive scanner maintenance, quarterly (0719; Y14 M2 service NRS-Y14-0050). *Next quarterly service due in a later quarter.*
 - Quarterly records imaging return, administrative archive series (0731; Y14 M2 return NRS-Y14-0100, nothing carried over). *Recurring quarterly; next return a quarter later.*
-- Archive environmental-control filter replacement, four archive rooms (0739; Y14 M2 cycle NRS-Y14-0061, Archive Room 3 humidity logger to be calibration-checked). *Recurring.*
+- Archive environmental-control filter replacement, four archive rooms (0739; Y14 M2 cycle NRS-Y14-0061, Archive Room 3 humidity logger to be calibration-checked). *Recurring, about every two months; next in Month 4.*
 - Archive Room 3 humidity logger calibration check: out of tolerance, replaced from spares, replacement reads within band; nothing about stored records established (NRS-Y14-0245). *Closes the humidity-logger thread.*
 
 ## Public Record Access Service
@@ -37,7 +37,7 @@ Published frontier at last update: nrsSeq **466**, latest reference **NRS-Y14-03
 - Winter service equipment inventory at the depot serving the western trunk route, nothing needing service (NRS-Y14-0135). *New series; the depot is a facility detail, not a named place. Next: the depot's ordinary winter maintenance return, not another inventory.*
 - Western trunk-route marking and lighting check: one reflector post replaced from stock, nothing carried over (NRS-Y14-0323). *New series; no cadence established.*
 - Quarterly bridge-inspection work-order reconciliation; two follow-up inspections rescheduled, no closure (0745). Follow-up measurements completed, no restriction, findings with the Service's engineering review (NRS-Y14-0063). Engineering review complete, no restriction, no repair ordered, work order closed (NRS-Y14-0115). *Series complete; a return follows only if a later inspection round or repair is ordered.*
-- Winter maintenance return at the western trunk-route depot: service checks done, nothing removed from service; the Unit S-4 spreader conveyor bearing is within limits and scheduled for replacement at the next service cycle (NRS-Y14-0150). Next service cycle complete, S-4 bearing replaced as scheduled, nothing carried over (NRS-Y14-0227). *Follows the inventory (0135); the depot stays an unnamed facility detail.*
+- Winter maintenance return at the western trunk-route depot: service checks done, nothing removed from service; the Unit S-4 spreader conveyor bearing is within limits and scheduled for replacement at the next service cycle (NRS-Y14-0150). Next service cycle complete, S-4 bearing replaced as scheduled, nothing carried over (NRS-Y14-0227). Winter service close-out: equipment stored, de-icing stocks reconciled (NRS-Y14-0380). *Season closed; the depot stays an unnamed facility detail.*
 
 ## Federal Maritime Maintenance Service
 - Westport harbor marker maintenance return (NRS-Y14-0002); next round completed the two carried-over paint and fastener items (NRS-Y14-0053); Month 2 round complete, nothing carried over (NRS-Y14-0088); Month 3 round complete, nothing carried over (NRS-Y14-0226). *Federal navigational markers; recurring; nothing carried over.*
@@ -77,10 +77,11 @@ Published frontier at last update: nrsSeq **466**, latest reference **NRS-Y14-03
 - Calden harbor entrance markers, inspection and service return: all serviceable, one lens cleaned and re-seated, nothing removed or carried over (NRS-Y14-0203); Month 3 round, outer lamp cleaned and lens re-seated, inner lantern fasteners tightened, nothing carried over (NRS-Y14-0262). *A group distinct from Westport (0002, 0053, 0088) and the outer western approaches (0191).*
 
 ## Department of Health (supply inventory)
+- Cold-chain transport equipment check: two carriers with worn seals withdrawn, to be replaced from stock (NRS-Y14-0382). *New series; no cadence established.*
 - Regional health office stationery and small-consumables inventory: no discrepancies, no reorders (NRS-Y14-0204); a later resupply order, three consumables below their reorder points ordered at established levels (NRS-Y14-0264), delivered and accepted (NRS-Y14-0307). *One office, unnamed; no cadence established.*
 
 ## Federal Environmental Laboratory Service (Month 3)
-- Calibration schedule notice for a further rotation group (NRS-Y14-0246), after the group of NRS-Y14-0151/0168; completion return, one meter adjusted on its conductivity channel and kept in service, follow-up check at the next group's visit (NRS-Y14-0261); schedule notice for the next group, including that check (NRS-Y14-0305); completion return, all within tolerance, the adjusted meter within band (NRS-Y14-0321). *No cadence is established; name no stations.*
+- Calibration schedule notice for a further rotation group (NRS-Y14-0246), after the group of NRS-Y14-0151/0168; completion return, one meter adjusted on its conductivity channel and kept in service, follow-up check at the next group's visit (NRS-Y14-0261); schedule notice for the next group, including that check (NRS-Y14-0305); completion return, all within tolerance, the adjusted meter within band (NRS-Y14-0321). *No cadence is established; name no stations.* Regional water-sampling equipment inventory: all serviceable, two straps replaced (NRS-Y14-0381). *One-off.*
 
 ## Public Record Access Service (reading-room catalogue)
 - Document-delivery return, Month 3: all requests fulfilled (NRS-Y14-0306). *New series; no cadence established.*

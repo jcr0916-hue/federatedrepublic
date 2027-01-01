@@ -1,5 +1,7 @@
 # World Story Status
 
+**January 1, 2027 — a log of briefings on Lake Varda, and a Varek justice named:** **NRS 468** (NRS-Y14-0379, Year 14 Month 3), *Directorate of Foreign Affairs — Log of Briefings and Meetings, Lake Varda*, drafted by the Federal desk (arc A18, stage 1) and edited by the Central Editor. In the form John set on December 16, it lists four briefings "on Lake Varda regarding Sunderland" (Legat Consul to the Senate leadership and to the Civic Consul; Civic Consul to the Assembly leadership; the four Legat Consul candidates) and meetings with representatives of Valedon and of Caldris. Everything else is classified under §10.2, the ground being ongoing diplomatic negotiations, with the whole record to be released when they conclude. It names no Sunderland party, force or terms, and the Interim Authority stays publicly silent. The same day adds five routine records (NRS 469–471, federal; NRS 472–473, Aldenmere). **Garrick Colwell** (he), a justice of the Varek Supreme Court, is made canon (arc A19), not yet in a published record. The fictional date does not move. The frontier moves to nrsSeq **473**.
+
 **January 1, 2027 — Corindal's own account of the failed audits:** **NRS 467** (NRS-Y14-0378, Corindal Register, Year 14 Month 3), *Remediation Plans and Legislative Proceedings, Years 5–9*, a historical compilation drafted by the Corindal desk, edited by the Central Editor and approved by John (arc A13). It is the State's side of NRS 434: two Remediation Plans, neither leading to a corrected federal Assembly district law; a State Senate in which no draft reached twenty-six of fifty-one votes; the three groups led by Senators Dannick Rove, Brea Callen and Selda Wren; and objections raised in debate and in the plan submissions, never by formal challenge. It leaves open whether an interim map was drawn and records nothing after Year 9. No new names; the fictional date does not move. The *Corindal Ledger* retrospective may now rest on it. The frontier moves to nrsSeq **467**.
 
 **December 30, 2026 — the Korda merger question goes on the Election Day ballot:** **NRS 453** (NRS-Y14-0364, Year 14 Month 3), *Elections Panel — Korda Referendum on the Northern Lake Settlement: Affected Electorate and Ballot Question*, drafted by the Federal desk (milestone M20) and edited by the Central Editor. The Panel closes the docket opened in NRS 095 and puts one question, Approve or Reject, to the eligible voters of LC-N1, LC-N2 and LC-N3 on Election Day, Year 14, Month 3, Day 24, as a supplement to the ballot form (NRS 408) for those voters only. It states the §15.4 standard and the steps left after certification: the 30-day challenge period, Kelvant's approval, the joint Monitor assessment and Senate ratification. It gives no voter count, result, polling hours or counting procedure, and changes no boundary or status. The reader ballot and voter guide now carry the question. The same day adds seven routine State records (NRS 454–456, Kelvant; NRS 457–459, Merath; NRS 460, Orath). The frontier moves to nrsSeq **460**.
@@ -122,7 +124,7 @@ The structured chronology and clock registries in `_data/worldChronology.json` a
 
 **Purpose:** current operational handoff for Torenthia World publishing. This file answers **what is live, what is on a clock, and what can happen next**. Durable canon, geography, character identities, and arc premises belong in `STORY-BIBLE.md`. Historical planning notes are preserved on the `archive/legacy-project-material` cold-storage branch; see [PROJECT-SOURCES.md](../../PROJECT-SOURCES.md).
 
-**Current published frontier:** Year 14, Month 3 · worldSeq through **214** · nrsSeq through **467**.
+**Current published frontier:** Year 14, Month 3 · worldSeq through **214** · nrsSeq through **473**.
 
 The Year 14 Month 1 fiscal analysis in news 111 compares the three existing §12.6 options without recording a committee vote, new fiscal estimates, or an Executive Monitor finding. The story advances the public argument, not the legal timetable.
 
@@ -207,7 +209,7 @@ Still open:
 
 Do not make the Sunderland Interim Authority suddenly communicative without a story reason; its pattern of non-response is established characterization.
 
-Planned, not yet published (John, 2026-12-16): a classified backchannel with Sunderland's warring parties and neighbors over a multinational stabilization force (STORYLINES-Y14 §D2, arc A18). Until it concludes, records show only "briefing on Lake Varda regarding Sunderland" or "meeting with representatives of [country]", classified for ongoing diplomatic negotiations. The Interim Authority stays publicly silent.
+Published only as a log (NRS 468, 2027-01-01); the rest is planned, not published (John, 2026-12-16): a classified backchannel with Sunderland's warring parties and neighbors over a multinational stabilization force (STORYLINES-Y14 §D2, arc A18). Until it concludes, records show only "briefing on Lake Varda regarding Sunderland" or "meeting with representatives of [country]", classified for ongoing diplomatic negotiations. The Interim Authority stays publicly silent.
 
 ### Argent Ridge — LIVE, slow background thread
 

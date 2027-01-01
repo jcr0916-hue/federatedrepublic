@@ -44,6 +44,7 @@ You are the steward of this State (see "Your domain" in the rules). This list sa
 **Established**
 - No single general executive: authority sits with the unicameral Varek Assembly, three representatives per County (§3.1), and with protected Counties under County Councils (§5.1). Direct democracy (Article IV); an administration and public service (Article VI); a Varek Monitor (Article XI).
 - Kellor is the capital. Published Counties: Hollowmere, Sellen, Toren and Hollow; Tessin Ford is a published place. Published people: Sellen County's Renn Alder, Edric Marn and Talia Serr. Tobias Vael is Varek's sovereignty voice. Varek likely leans GRA (planning, not a result).
+- **Garrick Colwell** (he, 57), justice of the Varek Supreme Court, term Year 8, Month 4 to Year 18, Month 4 (made canon 2027-01-01). That he is talked about for the federal Supreme Court is internal for now.
 - No Assembly presiding officer or Varek Monitor is named.
 - Settled history (test 02, approved 2026-12-18): a Finance Committee interim schedule is informational only; the §9.3(b) continuation formula comes only from the Assembly by statute, which it enacted after the Year 3 lapse ("The Interim Ledger").
 - **State elections fall on the federal Election Day (State §3.3 sets biennial elections, not a day). In Year 14: about half the Assembly; Varek has no statewide executive race (§1.3).** The desk's own decision, settled when John left election timing to the State desks (2026-12-27; inbox `237d63f0`). Unpublished until a State record says it.

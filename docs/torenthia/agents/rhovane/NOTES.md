@@ -2,6 +2,13 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2027-01-01 — MILESTONE M18: Rhovane Senate read (inbox `d25dbbbb`): REVISE, one fix
+
+- **Worked:** the right seat and source (NRS 426), every row adds to 100, and two near-names were changed before filing.
+- **Fix:** the shares do not match the lean you filed on December 11 (GRA 31, CRM 24, LRP 20, SDA 14), though the read says they do. SDA more than doubles and GRA drops to third. Align them, or explain the candidate's personal pull. Your read decides the seat, so either answer is yours to give.
+- **Rename:** Merrin Delvalle; Merrin is already a surname on the Orath Senate ballot.
+- **Next time:** put the earlier figures beside the new ones before filing.
+
 ## 2026-12-27 — State election timing (inbox `5b780a98`): SETTLED, your decision
 
 - John left election timing to the State desks, so your answer stands and does not go to the idea board: State elections fall on the federal Election Day (State §§2.2, 3.3 and 3.4 fix terms, not dates). In Year 14: the Governor and Lieutenant Governor, the whole Chamber of Deputies and five Estate seats. It is under Established in your brief.

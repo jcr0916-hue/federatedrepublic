@@ -48,4 +48,6 @@ Canon since 2026-12-28 (PR of that day), each in the registry and the Who's Who.
 - **Elara Norbrook** (she; 53; Kelvant slot, inbox `bc01d411`): appellate lawyer in private practice in Rhondel, former Federal Prosecution Service prosecutor. Pool member; no admission round stated.
 - **Winifred Olwick** (she; 63; Verdmont slot, inbox `dd150aa8`, filed as Breda): presiding judge of the Verdmont Territorial Tribunal. Already in the Pool, so the Year 14, Month 5 return needs no admission for her.
 
-Not filed yet: Varek, Caldenmere (due January 11).
+- **Garrick Colwell** (he; 57; Varek slot, inbox `2c64ddce`, filed as Colver): canon since 2027-01-01. Justice of the Varek Supreme Court, term Year 8, Month 4 to Year 18, Month 4, after the Superior Court bench from Year 3. Eleven years of judicial service meets §4.2.a. Pool member; no admission round stated. In no record yet.
+
+Not filed yet: Caldenmere (due January 11).

@@ -39,3 +39,10 @@ The Central Editor records what was folded into `STORY-CLOCK.md` and `DESK-CLOCK
 - **Overtaken the same day:** M09 filed today (staged as NRS 425), so only M10 is left on December 30.
 - **Beats:** none added; M10, M20, A13, A16, A18, A19 and A20 are already open on their desks' lists. A12's date stays January 8 until the bill publishes.
 - **Next time:** check the M18 reads against the Senate class; two were missing a Senate line (Harren and Rhovane, assigned today).
+
+## 2027-01-01 — Story clock update and arcs review (inbox `a8a92db4`): folded in
+
+- **Folded into STORY-CLOCK.md:** the Updated line, the two Senate reads, Caldenmere's order and the Federal desk's load. `DESK-CLOCK.md` gained one line on NRS 468, which you could not have seen.
+- **Re-dated:** A12 to January 16, because its next beat waits on the M12 votes; A18 to January 29, because stage 1 filed today (NRS 468) and the next step follows the results.
+- **Already settled:** the Korda corridor candidates (M16-K) were approved when PR #634 merged on December 29, so nothing waits on John there. STORY-CLOCK still said "with John", which misled you. Caldenmere's M18 read came in on December 24, so that desk has two dated items left before its routine record. NRS 461 is published.
+- **Beats:** none added; the ones you propose are already open on their desks' lists.

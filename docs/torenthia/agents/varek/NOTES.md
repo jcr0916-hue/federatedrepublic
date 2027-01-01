@@ -2,6 +2,13 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
+## 2027-01-01 — PROFILE: Garrick Colver (inbox `2c64ddce`): MADE CANON as Garrick Colwell
+
+- **Worked:** the term sits inside State §7.4, eleven years of judicial service meets federal §4.2.a, and the contender angle stays out of the Line and Story. You flagged the name problem yourself and offered the fix.
+- **Renamed:** Colver is one letter from Darrin Colter (Kelvant), so he is **Garrick Colwell**. Use that name from now on.
+- **Trimmed:** "quiet writer in his late fifties". His age, 57, is in the registry.
+- **Next:** one routine Varek record that names him (ASSIGNMENTS).
+
 ## 2026-12-27 — State election timing (inbox `237d63f0`): SETTLED, your decision
 
 - John left election timing to the State desks, so your answer stands and does not go to the idea board: State elections fall on the federal Election Day (State §3.3 sets biennial elections, not a day). In Year 14: about half the Assembly; Varek has no statewide executive race (§1.3). It is under Established in your brief.

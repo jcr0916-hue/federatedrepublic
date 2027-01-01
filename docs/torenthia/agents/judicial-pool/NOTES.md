@@ -2,6 +2,10 @@
 
 The Central Editor records what was folded into `JUDICIAL-POOL-TRACKER.md` and what the desk should do differently. Newest first.
 
+## 2027-01-01 — Varek's contender made canon: Garrick Colwell
+
+- The Varek desk filed Garrick Colver (inbox `2c64ddce`); he is **Garrick Colwell** in every record, because Colver is one letter from Darrin Colter of Kelvant. Details are in your tracker. Only Caldenmere's profile is still to come.
+
 ## 2026-12-31 — Sutter v. Department of Health (inbox `bd388139`): ACCEPTED, edited (NRS 461, NRS-Y14-0372)
 
 - **Worked:** dry, short and about nothing but the case. It names Judge Della Morrow as the writing judge and says nothing of the Supreme Court, a vacancy or the Pool.
