@@ -2,7 +2,7 @@
 
 Corindal bodies that have filed routine entries to the Corindal Register (State constitution §8.1), and their series. The Corindal Register and the federal NRS are distinct systems; entries published on the Republic's website are still State acts. The Central Editor updates this when entries are published. Records desk: continue open series in order, and prefer these bodies.
 
-Published frontier at last update: nrsSeq **433**, latest reference **NRS-Y14-0345** (Year 14, Month 3).
+Published frontier at last update: nrsSeq **467**, latest reference **NRS-Y14-0378** (Year 14, Month 3).
 
 ## Town of Ardwell (State constitution §6.2)
 - Seasonal readiness checklist at the public works yard; no purchase, service or ordinance change (NRS-Y14-0125). *Seasonal.*
@@ -22,6 +22,7 @@ Published frontier at last update: nrsSeq **433**, latest reference **NRS-Y14-03
 ## Corindal Register office (State constitution §8.1)
 - Monthly index update; public search index current through month end; staffed reading-room assistance weekdays 9:00 to 5:00; no prior entry changed (NRS-Y14-0180). *Recurring monthly.*
 - Month 3 index update, index current through Month 2; same hours; no prior entry changed (NRS-Y14-0235).
+- Historical compilation, Remediation Plans and Legislative Proceedings, Years 5–9 (NRS-Y14-0378). *One-off, approved by John; the records desk does not continue it.*
 
 ## State Auditor's office (State constitution §5.4(b))
 - Audit calendar: the audit of the Corindal Development Commission's accounts is scheduled to begin at the start of the coming month; no examination begun, no finding; date administrative (NRS-Y14-0181). *Scheduling only; keep it free of findings.* A Month 3 start notice was filed 2026-12-12 (inbox `d62491b1`) and held for John: see RECORDS-NOTES. Named "State Auditor's office" to avoid a near-twin with Aldenmere's Office of the State Auditor.

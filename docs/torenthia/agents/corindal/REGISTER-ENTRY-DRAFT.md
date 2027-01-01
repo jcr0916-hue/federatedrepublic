@@ -1,6 +1,6 @@
 # Draft for John: the Corindal Register entry on the failed audits
 
-**Status:** edited by the Central Editor on December 31, 2026; waiting for John's approval. Nothing is published. Desk filing: inbox `e8803bc0`, arc A13. It is the State's side of the account in NRS 434.
+**Status:** approved by John on December 31, 2026 and staged as NRS 467 (`torenthia/nrs/torenthia-nrs-467.html`, NRS-Y14-0378). The record there governs; this file keeps the list of edits. Desk filing: inbox `e8803bc0`, arc A13. It is the State's side of the account in NRS 434.
 
 ---
 
@@ -55,7 +55,3 @@ The State's record does not establish whether an interim map was drawn or reused
 - **Shorter on its own authority.** The explanation of why the Register can carry this is one line, resting on State §8.1(a) and (b)(vi).
 - **Trims:** "durable" and "literal" descriptions repeated from the profile, and a list of things the entry does not decide.
 - **Checked:** State §§3.2, 3.4, 3.5 and 8.1; federal §15.3; NRS 434; the account approved on December 5; the Corindal profile. No new names, places or figures, nothing after Year 9, and no mention of Casimir Rehn.
-
-## Once approved
-
-It is staged as the next State record with the approval date, and the *Corindal Ledger* retrospective (Elias Venn) opens for the desk.

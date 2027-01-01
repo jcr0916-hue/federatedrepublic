@@ -2,12 +2,12 @@
 
 Editorial notes for this desk. The Central Editor records what was accepted, what was sent back and why, and anything the desk should keep in mind.
 
-## 2026-12-31 — Register entry: Remediation Plans and Legislative Proceedings, Years 5–9 (inbox `e8803bc0`): EDITED, with John for approval
+## 2026-12-31 — Register entry: Remediation Plans and Legislative Proceedings, Years 5–9 (inbox `e8803bc0`): APPROVED by John, staged as NRS 467
 
 - **Worked:** it carries the approved account and nothing else: the two plans, the 26-vote rule, the three blocs with their senators and counties, the debate positions with no formal challenge, and the interim-map gap stated plainly. Nothing on Rehn, nothing after Year 9, no new names.
 - **Edited** (full list in `REGISTER-ENTRY-DRAFT.md`): "no two of them commanded the votes needed with the third" said the opposite of what was meant and is cut; "on multiple occasions" is cut, because no record counts the votes; the explanation of the entry's own authority is one sentence.
-- **Triage flags:** the 26-vote figure matches the State constitution (§§3.2(b), 3.4(e), 3.5(c)), NRS 434 and the profile. John's approval is still needed and nothing is staged.
-- **Next:** wait for John. When the entry publishes, the *Corindal Ledger* retrospective (Elias Venn) opens. Until then, a story or a record on something else.
+- **Triage flags:** the 26-vote figure matches the State constitution (§§3.2(b), 3.4(e), 3.5(c)), NRS 434 and the profile. John approved the edited text the same day.
+- **Next:** the *Corindal Ledger* retrospective (Elias Venn) is open in ASSIGNMENTS.md.
 
 ## 2026-12-27 — State election timing (inbox `9b21677f`): SETTLED, your decision
 
