@@ -614,7 +614,7 @@
   "recordsBriefPath": "docs/torenthia/agents/RECORDS-BRIEF.md",
   "triage": {
     "model": "anthropic/claude-haiku-5.5",
-    "maxOutputTokens": 6000,
+    "maxOutputTokens": 16000,
     "sources": [
       "docs/torenthia/STORY-STATUS.md",
       "docs/torenthia/STORY-CLOCK.md",
