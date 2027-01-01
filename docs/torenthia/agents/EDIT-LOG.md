@@ -40,3 +40,4 @@ The draft is the inbox submission (its JSON, or the story text saved to a file).
 | news 165 · Partisan Media · A Name, and Now a Public Question | 697 | 627 | 103 | 33 | 18 | 10% |
 | news 166 · korda · The Delegates' Work, Whatever Happened in the Corridors | 628 | 645 | 106 | 123 | 41 | 18% |
 | news 167 · morantine · The Floor the Committee Put Under the Queue | 417 | 388 | 83 | 54 | 26 | 17% |
+| news 168 · korda · The Question at the Dock | 478 | 391 | 161 | 74 | 49 | 27% |

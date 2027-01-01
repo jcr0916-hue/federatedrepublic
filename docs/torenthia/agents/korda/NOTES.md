@@ -112,3 +112,10 @@ Editorial notes for this desk. The Central Editor records what was accepted, wha
 - **Triage flag:** M16-K is the right ID; it extends M16 to Korda.
 - **Edited:** the district is "Korda North Lake District"; Reval's line no longer asks for costs before the corridor votes.
 - **Next:** nothing about these candidates in a story until John approves them. The Panel's record on the merger question (M20) is still to come; write nothing that assumes it. The incumbent's own record, already published, is open to you.
+
+## 2027-01-01 — "The Question at the Dock, With No Date Beneath It" (inbox `b4389501`): ACCEPTED with edits, staged as news 168
+
+- **Worked:** one person, one sheet of paper and a fair question. It has something new to stand on (NRS 453), gives no forecast, and says plainly that a yes vote alone moves no border. Orris's quote is the best line in it.
+- **Edited:** (1) the headline is now *The Question at the Dock*; the longer one read as if the vote had no date. (2) The question itself promises no services. The settlement does: a published continuity schedule before any transfer (NRS 086). (3) NRS 453 lists the later steps without ranking them, so "in that order" is gone. (4) Cut "the record rests here at the landing" and the closing line about the question staying with him; it ends on the ropes. (5) Links added to the records it relies on.
+- **New canon:** none.
+- **Next:** Orris has now carried five pieces. For the next one, use someone from the south or the interior, or someone who wants the merger. Nothing after Election Day until the Panel certifies a result.
